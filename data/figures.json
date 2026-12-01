@@ -1,4 +1,44 @@
 {
+  "2611.32226": {
+    "url": "https://arxiv.org/html/2611.32226v1/method_new.png",
+    "alt": "RELACT先比较画面前后各个场景元素的关系，再根据关系变化推断潜动作并预测未来特征。",
+    "source": "https://arxiv.org/html/2611.32226v1#S3.F2"
+  },
+  "2611.27290": {
+    "url": "https://arxiv.org/html/2611.27290v1/overview-v111.png",
+    "alt": "EgoLAM从双帧的物体特征开始学习，再用腕部运动监督动作编码，并单独建模头部运动。",
+    "source": "https://arxiv.org/html/2611.27290v1#S1.F2"
+  },
+  "2611.24836": {
+    "url": "https://arxiv.org/html/2611.24836v1/figures/arch2.png",
+    "alt": "DiWALI从人和机器人自由操作的画面推断潜动作，用其训练世界模型，并在模型内学习扩散策略。",
+    "source": "https://arxiv.org/html/2611.24836v1#S3.F2"
+  },
+  "2611.17110": {
+    "url": "https://arxiv.org/html/2611.17110v2/method_overview.png",
+    "alt": "SALA让人类和机器人视频共用动作编码器，用语言描述对齐动作，再用学到的潜动作训练策略。",
+    "source": "https://arxiv.org/html/2611.17110v2#S2.F2"
+  },
+  "2611.14420": {
+    "url": "https://arxiv.org/html/2611.14420v1/onlyact_method.png",
+    "alt": "OnlyAct先对比不同场景下的帧间动作，再把学到的动作表示用作视频世界模型的控制条件。",
+    "source": "https://arxiv.org/html/2611.14420v1#S3.F2"
+  },
+  "2611.11674": {
+    "url": "https://arxiv.org/html/2611.11674v1/fig2_results.svg",
+    "alt": "研究者把动作码本的几何结构与前运动皮层记录进行比较，检验这种对应关系在留出的形状上能否保持。",
+    "source": "https://arxiv.org/html/2611.11674v1#S4.F2"
+  },
+  "2611.10523": {
+    "url": "https://arxiv.org/html/2611.10523v1/fig_model.png",
+    "alt": "角色动作迁移实验先用无动作标签的动画训练模型，再测试同一潜动作在不同体型角色上的表现。",
+    "source": "https://arxiv.org/html/2611.10523v1#S3.F2"
+  },
+  "2611.05443": {
+    "url": "https://arxiv.org/html/2611.05443v1/introduction.png",
+    "alt": "SurgTransfer从手术示范片段提取可组合的动作，再将动作迁移到新的初始画面。",
+    "source": "https://arxiv.org/html/2611.05443v1#S1.F1"
+  },
   "2611.01844": {
     "url": "https://arxiv.org/html/2611.01844v2/training.png",
     "alt": "OpenNWM先从无动作标签的导航视频预训练潜动作模型，再分阶段学习导航预测和控制。",

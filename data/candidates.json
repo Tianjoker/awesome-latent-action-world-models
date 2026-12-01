@@ -48,14 +48,6 @@
     "status": "pending"
   },
   {
-    "title": "SurgTransfer: Multi-Step Latent Action Modeling for Action Transfer in Surgical World Model",
-    "arxiv": "2611.05443",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2611.05443",
-    "published": "2026-11-03",
-    "status": "pending"
-  },
-  {
     "title": "Concertina: Embodying Manipulation and Cognition in One Diffusion Vision-Language Model",
     "arxiv": "2611.07513",
     "doi": null,
@@ -80,14 +72,6 @@
     "status": "pending"
   },
   {
-    "title": "Action Transfer Across Character Body Plans in Latent-Action World Models: An Empirical Study of Animated Characters",
-    "arxiv": "2611.10523",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2611.10523",
-    "published": "2026-11-07",
-    "status": "pending"
-  },
-  {
     "title": "Dynamics-Informed Action Learning for Goal-Conditioned Latent Planning",
     "arxiv": "2611.10660",
     "doi": null,
@@ -100,14 +84,6 @@
     "arxiv": "2611.11140",
     "doi": null,
     "source": "https://arxiv.org/abs/2611.11140",
-    "published": "2026-11-08",
-    "status": "pending"
-  },
-  {
-    "title": "Brain-Aligned Latent Actions: Imposing Premotor Cortex Geometry on a Robot's Action Vocabulary",
-    "arxiv": "2611.11674",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2611.11674",
     "published": "2026-11-08",
     "status": "pending"
   },
@@ -144,22 +120,6 @@
     "status": "pending"
   },
   {
-    "title": "OnlyAct: Extracting Action Representations from Foundation Models for World Models",
-    "arxiv": "2611.14420",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2611.14420",
-    "published": "2026-11-10",
-    "status": "pending"
-  },
-  {
-    "title": "SALA: Semantically Aligned Latent Actions Enable Dual-Axis Scaling of Embodied Foundation Models",
-    "arxiv": "2611.17110",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2611.17110",
-    "published": "2026-11-12",
-    "status": "pending"
-  },
-  {
     "title": "Beyond Prediction Gain: LASR as a Metric for Action-Grounded Latents in World Models",
     "arxiv": "2611.17775",
     "doi": null,
@@ -192,14 +152,6 @@
     "status": "pending"
   },
   {
-    "title": "DiWALI: Diffusion Policy Learning in World Models via Latent Action Inference from Human and Robot Play",
-    "arxiv": "2611.24836",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2611.24836",
-    "published": "2026-11-18",
-    "status": "pending"
-  },
-  {
     "title": "Learning to Move from and for Manipulation Policies: Spatializing Latent Action Representations for Goal-Pose-Free Mobile Manipulation",
     "arxiv": "2611.25366",
     "doi": null,
@@ -212,14 +164,6 @@
     "arxiv": "2611.27029",
     "doi": null,
     "source": "https://arxiv.org/abs/2611.27029",
-    "published": "2026-11-20",
-    "status": "pending"
-  },
-  {
-    "title": "EgoLAM: Learning Latent Actions from Hand and Head Motion",
-    "arxiv": "2611.27290",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2611.27290",
     "published": "2026-11-20",
     "status": "pending"
   },
@@ -296,20 +240,12 @@
     "status": "pending"
   },
   {
-    "title": "Relation Before Action: Explicit Relation Modeling for Latent Action Pretraining",
-    "arxiv": "2611.32226",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2611.32226",
-    "published": "2026-11-24",
-    "status": "pending"
-  },
-  {
     "title": "Learning World Models through Contrastive Identification of Actions",
     "arxiv": "2611.32776",
     "doi": null,
     "source": "https://arxiv.org/abs/2611.32776",
     "published": "2026-11-24",
-    "status": "pending"
+    "status": "dismissed"
   },
   {
     "title": "FreshVLA: Frequency-Regularized Time Scale Hierarchical Latent Actions for Vision-Language-Action Models",
