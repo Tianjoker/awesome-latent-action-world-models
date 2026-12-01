@@ -1844,5 +1844,29 @@
     "published": "2026-11-27",
     "status": "dismissed",
     "reason": "研究对象属于其他生成、软件或感知任务，未研究用于具身控制或世界预测的潜动作。"
+  },
+  {
+    "title": "Motion Chain of Thought: Disentangling Motion Semantics from Visual Appearance for Robotic Manipulation",
+    "arxiv": "2611.32241",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.32241",
+    "published": "2026-11-24",
+    "status": "pending"
+  },
+  {
+    "title": "Eq.Bot: Model-Agnostic Canonicalization for Equivariant Robotic Manipulation",
+    "arxiv": "2611.40348",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.40348",
+    "published": "2026-11-30",
+    "status": "pending"
+  },
+  {
+    "title": "Gravis: Embodied-Native Pretraining for Generalizable World Action Models",
+    "arxiv": "2611.40617",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.40617",
+    "published": "2026-11-30",
+    "status": "pending"
   }
 ]
