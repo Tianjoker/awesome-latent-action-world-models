@@ -1,19 +1,12 @@
 [
   {
-    "title": "INTERACT: Learning Interaction-Aware World Dynamics from Driving Videos for Autonomous Driving",
-    "arxiv": "2611.02526",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2611.02526",
-    "published": "2026-11-02",
-    "status": "pending"
-  },
-  {
     "title": "Scaling Action-Free Video Latent Prediction for Transferable Representations in End-to-End Autonomous Driving",
     "arxiv": "2611.02853",
     "doi": null,
     "source": "https://arxiv.org/abs/2611.02853",
     "published": "2026-11-02",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "方法学习视频或交互状态的特征来指导策略。文章没有从观测转移学习独立的动作码。"
   },
   {
     "title": "Embodied AI for Scientific Discovery: From Physical Action to Scientific Evidence",
@@ -21,15 +14,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2611.04371",
     "published": "2026-11-03",
-    "status": "pending"
-  },
-  {
-    "title": "IGRD: Intent-Guided Representation Disentanglement for Human-to-Robot Manipulation Transfer",
-    "arxiv": "2611.04522",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2611.04522",
-    "published": "2026-11-03",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "综述或系统评测覆盖通用具身智能，未专门评估潜动作学习。"
   },
   {
     "title": "PrimeSim: A Generalist World Model Simulator from Large-Scale Cross-Embodiment Demonstrations",
@@ -37,15 +23,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2611.04870",
     "published": "2026-11-03",
-    "status": "pending"
-  },
-  {
-    "title": "FloMo: 3D Scene Flow as a World Action Model Intermediate for Learning from Human Video",
-    "arxiv": "2611.05062",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2611.05062",
-    "published": "2026-11-03",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "输入已有动作或重定向轨迹，工作研究其表示、生成或控制。未从无动作标注的观测转移辨识动作码。"
   },
   {
     "title": "Concertina: Embodying Manipulation and Cognition in One Diffusion Vision-Language Model",
@@ -53,7 +32,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2611.07513",
     "published": "2026-11-05",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "输入已有动作或重定向轨迹，工作研究其表示、生成或控制。未从无动作标注的观测转移辨识动作码。"
   },
   {
     "title": "La-JEPA: Compact Robot Policies with Latent World Modeling",
@@ -61,7 +41,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2611.08156",
     "published": "2026-11-05",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "研究有动作条件的潜状态动力学。动作来自已有控制量，学习的潜变量表示观测状态。"
   },
   {
     "title": "MotionCore: A Latent Neural Simulator for Video Generation with Rigid-Body Dynamics",
@@ -69,7 +50,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2611.08904",
     "published": "2026-11-06",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "用刚体动力学预测场景中物体的物理状态，再以此指导画面生成。"
   },
   {
     "title": "Dynamics-Informed Action Learning for Goal-Conditioned Latent Planning",
@@ -77,7 +59,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2611.10660",
     "published": "2026-11-07",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "研究有动作条件的潜状态动力学。动作来自已有控制量，学习的潜变量表示观测状态。"
   },
   {
     "title": "SurgWorld: Learning Surgical Representations Beyond Observation via Latent Prediction",
@@ -85,7 +68,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2611.11140",
     "published": "2026-11-08",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "通过指定图像变换构造代理控制条件，未从观测中学习动作空间。"
   },
   {
     "title": "Action Representation for Spatial Generalization in Robot World Models",
@@ -93,7 +77,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2611.11869",
     "published": "2026-11-09",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "输入已有动作或重定向轨迹，工作研究其表示、生成或控制。未从无动作标注的观测转移辨识动作码。"
   },
   {
     "title": "$Σ$-LeWM: Learning World Models via S-Information for Robot Control",
@@ -101,7 +86,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2611.12732",
     "published": "2026-11-09",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "研究有动作条件的潜状态动力学。动作来自已有控制量，学习的潜变量表示观测状态。"
   },
   {
     "title": "From Egocentric Human Video to Robot Manipulation in the Era of Embodied Intelligence",
@@ -109,7 +95,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2611.13610",
     "published": "2026-11-10",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "综述或系统评测覆盖通用具身智能，未专门评估潜动作学习。"
   },
   {
     "title": "Ego Guidance: Enhancing Robot Policy Learning with Action-Free Human Egocentric Videos",
@@ -117,31 +104,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2611.13685",
     "published": "2026-11-10",
-    "status": "pending"
-  },
-  {
-    "title": "Beyond Prediction Gain: LASR as a Metric for Action-Grounded Latents in World Models",
-    "arxiv": "2611.17775",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2611.17775",
-    "published": "2026-11-13",
-    "status": "pending"
-  },
-  {
-    "title": "Latent World Modeling for Point-Cloud Video Pretraining",
-    "arxiv": "2611.20090",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2611.20090",
-    "published": "2026-11-15",
-    "status": "pending"
-  },
-  {
-    "title": "Latent Action Policies from Suboptimal Data",
-    "arxiv": "2611.24482",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2611.24482",
-    "published": "2026-11-18",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "方法学习视频或交互状态的特征来指导策略。文章没有从观测转移学习独立的动作码。"
   },
   {
     "title": "SHAPE: Discrete Supervision and Parallel Continuous Streams for Learning Dexterous Manipulation from Egocentric Human Data",
@@ -149,7 +113,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2611.24585",
     "published": "2026-11-18",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "输入已有动作或重定向轨迹，工作研究其表示、生成或控制。未从无动作标注的观测转移辨识动作码。"
   },
   {
     "title": "Learning to Move from and for Manipulation Policies: Spatializing Latent Action Representations for Goal-Pose-Free Mobile Manipulation",
@@ -157,47 +122,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2611.25366",
     "published": "2026-11-19",
-    "status": "pending"
-  },
-  {
-    "title": "Mind World Models: Joint Learning of Motor EEG Representations and Action-Conditioned World Dynamics",
-    "arxiv": "2611.27029",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2611.27029",
-    "published": "2026-11-20",
-    "status": "pending"
-  },
-  {
-    "title": "Ego4Gen: Generating Geometry-Grounded Motion Tokens as a World-Action Interface",
-    "arxiv": "2611.27513",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2611.27513",
-    "published": "2026-11-20",
-    "status": "pending"
-  },
-  {
-    "title": "WorldWeave: Rethinking Embodied Navigation through Cross-Task World Modeling",
-    "arxiv": "2611.28553",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2611.28553",
-    "published": "2026-11-21",
-    "status": "pending"
-  },
-  {
-    "title": "NAT: Scaling Causal Neural Action Tokenizers Across Embodiments",
-    "arxiv": "2611.28873",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2611.28873",
-    "published": "2026-11-21",
-    "status": "pending"
-  },
-  {
-    "title": "What Should World Models Plan Over? Learning Geometry-Aligned Representations of Body Motion",
-    "arxiv": "2611.29759",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2611.29759",
-    "published": "2026-11-22",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "使用已有策略的隐藏特征预测各位置的操作成功率，再训练导航策略。"
   },
   {
     "title": "RoboAda: Adapting Frozen Robot Policies at Test Time to Physics They Cannot See",
@@ -205,7 +131,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2611.30209",
     "published": "2026-11-23",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "逆动力学用已有动作或物理量定义预测目标，据此恢复或修正可执行控制。"
   },
   {
     "title": "VeriTouch: Verified Visuo-Tactile World Models that Improve Robot Policy Learning",
@@ -213,7 +140,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2611.30572",
     "published": "2026-11-23",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "逆动力学用已有动作或物理量定义预测目标，据此恢复或修正可执行控制。"
   },
   {
     "title": "VITA-WAM: Manifold-Aligned World-Action Modeling for Real-Time Robot Control",
@@ -221,15 +149,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2611.31195",
     "published": "2026-11-23",
-    "status": "pending"
-  },
-  {
-    "title": "Learning Agent States for Latent Action Modeling",
-    "arxiv": "2611.32017",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2611.32017",
-    "published": "2026-11-24",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "输入已有动作或重定向轨迹，工作研究其表示、生成或控制。未从无动作标注的观测转移辨识动作码。"
   },
   {
     "title": "Duo: Towards Spatiotemporal Action Coordination in Bimanual Policies",
@@ -237,7 +158,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2611.32108",
     "published": "2026-11-24",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "输入已有动作或重定向轨迹，工作研究其表示、生成或控制。未从无动作标注的观测转移辨识动作码。"
   },
   {
     "title": "Learning World Models through Contrastive Identification of Actions",
@@ -245,15 +167,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2611.32776",
     "published": "2026-11-24",
-    "status": "dismissed"
-  },
-  {
-    "title": "FreshVLA: Frequency-Regularized Time Scale Hierarchical Latent Actions for Vision-Language-Action Models",
-    "arxiv": "2611.33635",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2611.33635",
-    "published": "2026-11-25",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "研究有动作条件的潜状态动力学。动作来自已有控制量，学习的潜变量表示观测状态。"
   },
   {
     "title": "Normalizing Flows are Capable World Models",
@@ -261,23 +176,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2611.33872",
     "published": "2026-11-25",
-    "status": "pending"
-  },
-  {
-    "title": "Co-World Model for Human-Video-to-Robot Transfer via Co-Constructed Shared Latent Dynamics",
-    "arxiv": "2611.34302",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2611.34302",
-    "published": "2026-11-25",
-    "status": "pending"
-  },
-  {
-    "title": "ELMO: Emergent Representations In Imitation Learning Via Dynamic Hierarchical Action Chunking",
-    "arxiv": "2611.34741",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2611.34741",
-    "published": "2026-11-25",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "研究有动作条件的潜状态动力学。动作来自已有控制量，学习的潜变量表示观测状态。"
   },
   {
     "title": "CarryQ: Temporal Error Compensation for Robot Action Tokenization",
@@ -285,7 +185,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2611.35389",
     "published": "2026-11-26",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "输入已有动作或重定向轨迹，工作研究其表示、生成或控制。未从无动作标注的观测转移辨识动作码。"
   },
   {
     "title": "FoLA: Latent Forethought Guides Unified Image Generation",
@@ -293,7 +194,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2611.36426",
     "published": "2026-11-26",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "研究对象属于其他生成、软件或感知任务，未研究用于具身控制或世界预测的潜动作。"
   },
   {
     "title": "Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots",
@@ -301,7 +203,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2611.37799",
     "published": "2026-11-27",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "输入已有动作或重定向轨迹，工作研究其表示、生成或控制。未从无动作标注的观测转移辨识动作码。"
   },
   {
     "title": "Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction",
@@ -309,15 +212,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2611.39249",
     "published": "2026-11-29",
-    "status": "pending"
-  },
-  {
-    "title": "FreeAct: Demonstration-Free Robot Adaptation via Action-Grounded Generated Videos",
-    "arxiv": "2611.40406",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2611.40406",
-    "published": "2026-11-30",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "在已有策略的动作采样空间提取干预方向，并据此调整执行。"
   },
   {
     "title": "SVA-WAM: Learning Future Representations for World Action Models via Subgoals and Visual-Action",
@@ -325,7 +221,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2611.40464",
     "published": "2026-11-30",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "方法学习视频或交互状态的特征来指导策略。文章没有从观测转移学习独立的动作码。"
   },
   {
     "title": "GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos",
@@ -333,7 +230,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2611.40739",
     "published": "2026-11-30",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "输入已有动作或重定向轨迹，工作研究其表示、生成或控制。未从无动作标注的观测转移辨识动作码。"
   },
   {
     "title": "Says Left, Reaches Right: Language and Action Diverge in a Hybrid VLA",
@@ -341,7 +239,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2611.41640",
     "published": "2026-11-30",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "研究已有策略的动作分布、推理或解释；未从状态转移学习潜动作。"
   },
   {
     "title": "FlexLAM: Resolving the Bottleneck Trade-off in Latent Action Learning",
@@ -360,30 +259,6 @@
     "status": "pending"
   },
   {
-    "title": "Skeleton-Grounded Latent Action Model for Robot World Models",
-    "arxiv": "2610.31474",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2610.31474",
-    "published": "2026-10-22",
-    "status": "pending"
-  },
-  {
-    "title": "Self-Supervised Latent Action-Conditioned World Modeling for Time Series",
-    "arxiv": "2610.37963",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2610.37963",
-    "published": "2026-10-27",
-    "status": "pending"
-  },
-  {
-    "title": "SonoWorld: Towards Interactive Pose-Controllable Ultrasound World Models",
-    "arxiv": "2610.19327",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2610.19327",
-    "published": "2026-10-14",
-    "status": "pending"
-  },
-  {
     "title": "Learning Visual Feature-Based World Models via Residual Latent Action",
     "arxiv": "2605.07079",
     "doi": null,
@@ -397,7 +272,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2609.38057",
     "published": "2026-09-29",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
   },
   {
     "title": "PoLAR: Factorizing Extent and Mode in Latent Actions for Robot Policy Learning",
@@ -416,35 +292,11 @@
     "status": "pending"
   },
   {
-    "title": "Action Forcing: Training World Models on Unsupervised Video by Recovering Underlying Egomotion Bases",
-    "arxiv": "2609.30595",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2609.30595",
-    "published": "2026-09-24",
-    "status": "pending"
-  },
-  {
-    "title": "What Matters for Latent Actions in Robot Learning",
-    "arxiv": "2608.19613",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2608.19613",
-    "published": "2026-08-20",
-    "status": "pending"
-  },
-  {
     "title": "CLAW: Continuous Latent Action World Models via Adversarial Regularization",
     "arxiv": "2606.04130",
     "doi": null,
     "source": "https://arxiv.org/abs/2606.04130",
     "published": "2026-06-02",
-    "status": "pending"
-  },
-  {
-    "title": "LAPT-Scale: Scaling Embodied Policies with Latent Action Pre-Training on Human Videos",
-    "arxiv": "2610.13732",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2610.13732",
-    "published": "2026-10-09",
     "status": "pending"
   },
   {
@@ -472,28 +324,13 @@
     "status": "pending"
   },
   {
-    "title": "LAWM-3D: Learning 3D-Aware Latent Actions from Human Videos for Generalizable Robot World Models",
-    "arxiv": "2608.05706",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2608.05706",
-    "published": "2026-08-06",
-    "status": "pending"
-  },
-  {
     "title": "World-Action Models for Robot Learning and Control: A Survey",
     "arxiv": "2609.16074",
     "doi": null,
     "source": "https://arxiv.org/abs/2609.16074",
     "published": "2026-09-13",
-    "status": "pending"
-  },
-  {
-    "title": "UniLAP: A Unified Latent Action Policy for Cross-Embodiment Manipulation",
-    "arxiv": "2610.16969",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2610.16969",
-    "published": "2026-10-12",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "研究工具、数据、性能或一般世界动作模型综述，没有独立的潜动作模型或专项评测。"
   },
   {
     "title": "Learning Additively Compositional Latent Actions for Embodied AI",
@@ -512,35 +349,11 @@
     "status": "pending"
   },
   {
-    "title": "Reconstructing Is Not Acting: Action-Centric Latent Dynamics Modeling",
-    "arxiv": "2609.15189",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2609.15189",
-    "published": "2026-09-14",
-    "status": "pending"
-  },
-  {
     "title": "ShadowDancer: Teaching Video World Models Any Action by Learning Unified Dynamics Representations from a Video and Its Shadow",
     "arxiv": "2607.28362",
     "doi": null,
     "source": "https://arxiv.org/abs/2607.28362",
     "published": "2026-07-30",
-    "status": "pending"
-  },
-  {
-    "title": "Improving Cross-embodiment Transfer in Latent Action Models with Action-Similarity Supervision",
-    "arxiv": "2609.19846",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2609.19846",
-    "published": "2026-09-17",
-    "status": "pending"
-  },
-  {
-    "title": "GDLAM: Group-Disentangled Latent Action Model for Highly Disentangled Embodied Pretraining",
-    "arxiv": "2609.26118",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2609.26118",
-    "published": "2026-08-10",
     "status": "pending"
   },
   {
@@ -589,7 +402,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2609.09210",
     "published": "2026-09-06",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "以显式控制量驱动环境预测或规划，潜变量对应环境状态。"
   },
   {
     "title": "WALL-SS: Scaling Long-horizon World Models via Next-Scale Autoregression",
@@ -597,14 +411,1438 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2608.26239",
     "published": "2026-08-26",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "以显式控制量驱动环境预测或规划，潜变量对应环境状态。"
   },
   {
-    "title": "TERRA: Learning Transportable Latent Actions through Temporal Effect Representation and Relational Alignment",
-    "arxiv": "2610.09509",
+    "title": "Embodied Passive Aeroacoustic Perception Enables Relative Sensing and Pursuit Between Aerial Robots",
+    "arxiv": "2608.00401",
     "doi": null,
-    "source": "https://arxiv.org/abs/2610.09509",
+    "source": "https://arxiv.org/abs/2608.00401",
+    "published": "2026-08-01",
+    "status": "dismissed",
+    "reason": "研究问题不涉及从物理场景的状态转移学习控制量。"
+  },
+  {
+    "title": "LiLa-WAM: Lightweight Latent Reasoning World-Action Model for Robotic Manipulation",
+    "arxiv": "2608.03701",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.03701",
+    "published": "2026-08-04",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "GORDON: Graph-based Object-centric Rewards for Decomposition of Long-Horizon Manipulation",
+    "arxiv": "2608.03753",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.03753",
+    "published": "2026-08-04",
+    "status": "dismissed",
+    "reason": "研究动作边界、运动对应或状态表征，没有用推断的潜动作驱动预测或策略。"
+  },
+  {
+    "title": "MobileWAM: Bridging World Action Models to Mobile Manipulation with Chain-of-Foresight",
+    "arxiv": "2608.04657",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.04657",
+    "published": "2026-08-05",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "D-CLOT: Double Closed Loop Optimal Transport for Unsupervised Action Segmentation",
+    "arxiv": "2608.05877",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.05877",
+    "published": "2026-08-06",
+    "status": "dismissed",
+    "reason": "研究动作边界、运动对应或状态表征，没有用推断的潜动作驱动预测或策略。"
+  },
+  {
+    "title": "Robust-WAM: Bridging Generative Pretraining and Semantic Foresight in World-Action Models",
+    "arxiv": "2608.05903",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.05903",
+    "published": "2026-08-06",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "GeniWorld: A Generalizable Interactive World Model for Robotic Manipulation via Visual Actions",
+    "arxiv": "2608.06332",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.06332",
+    "published": "2026-08-06",
+    "status": "dismissed",
+    "reason": "通过URDF把有记录的控制量渲染成视觉动作。"
+  },
+  {
+    "title": "TaskSense: Focusing on What Matters in World Models",
+    "arxiv": "2608.06544",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.06544",
+    "published": "2026-08-06",
+    "status": "dismissed",
+    "reason": "以显式控制量驱动环境预测或规划，潜变量对应环境状态。"
+  },
+  {
+    "title": "TEMPO: Semantic-Action Decoupled RL Post-Training for Vision-Language-Action Models",
+    "arxiv": "2608.07314",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.07314",
+    "published": "2026-08-07",
+    "status": "dismissed",
+    "reason": "基于有标注的动作或运动轨迹学习控制码，未把视频状态转移编码为可重用动作。"
+  },
+  {
+    "title": "GWM-VLA: Geometry-Aware Latent World Modeling for Vision-Language-Action Learning",
+    "arxiv": "2608.07619",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.07619",
+    "published": "2026-08-07",
+    "status": "dismissed",
+    "reason": "动作查询由当前观测和指令生成，用未来变化作为监督；没有从示范转移编码出的动作接口。"
+  },
+  {
+    "title": "Vid2WAM: Distilling Video Diffusion Priors into World Action Models",
+    "arxiv": "2608.08558",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.08558",
+    "published": "2026-08-09",
+    "status": "dismissed",
+    "reason": "逆动态模型回标具体机器人的动作，供动作专家训练。"
+  },
+  {
+    "title": "Degradation-Guided Underwater Image Restoration with Task-Oriented Latent Control",
+    "arxiv": "2608.08661",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.08661",
+    "published": "2026-08-09",
+    "status": "dismissed",
+    "reason": "研究问题不涉及从物理场景的状态转移学习控制量。"
+  },
+  {
+    "title": "WA-SpecDec: World-Aware Speculative Decoding for Vision-Language-Action Models",
+    "arxiv": "2608.08725",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.08725",
+    "published": "2026-08-09",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "SLIM-0.5B: Learning Action-Grounded Predictive Latents for Robot Manipulation",
+    "arxiv": "2608.09771",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.09771",
+    "published": "2026-08-10",
+    "status": "dismissed",
+    "reason": "在有动作的轨迹上重建动作并预测下一步表征，观测潜变量承担预测状态的作用。"
+  },
+  {
+    "title": "FACT: Failure-Aware Causal Training for World-Action Models",
+    "arxiv": "2608.10232",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.10232",
+    "published": "2026-08-10",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "Surgical WAM: A World-Action Model for Data-Efficient Surgical Robot Learning",
+    "arxiv": "2608.11204",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.11204",
+    "published": "2026-08-11",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "BrainWAM: Action-Space Coordination of Semantic Priors and Predictive Dynamics for Autonomous Driving",
+    "arxiv": "2608.12854",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.12854",
+    "published": "2026-08-13",
+    "status": "dismissed",
+    "reason": "基于有标注的动作或运动轨迹学习控制码，未把视频状态转移编码为可重用动作。"
+  },
+  {
+    "title": "Pareto-Aware Hierarchical Reinforcement Learning for Online Resource Allocation in RIS-assisted Large-Scale IoT Systems",
+    "arxiv": "2608.13032",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.13032",
+    "published": "2026-08-13",
+    "status": "dismissed",
+    "reason": "研究问题不涉及从物理场景的状态转移学习控制量。"
+  },
+  {
+    "title": "Stochastic Control Policies for Robust Molecular Transition Path Sampling",
+    "arxiv": "2608.13800",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.13800",
+    "published": "2026-08-13",
+    "status": "dismissed",
+    "reason": "研究问题不涉及从物理场景的状态转移学习控制量。"
+  },
+  {
+    "title": "Concept Guidance: Precise, Training-Free Latent Control for Text-to-Image Generation",
+    "arxiv": "2608.14172",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.14172",
+    "published": "2026-08-14",
+    "status": "dismissed",
+    "reason": "研究问题不涉及从物理场景的状态转移学习控制量。"
+  },
+  {
+    "title": "MAE I Trust Myself? Self-Evaluating VLA Action Generation with Markov Attention Entropy",
+    "arxiv": "2608.16697",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.16697",
+    "published": "2026-08-17",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "VLCP: Vision Language Control Policy Closed-Loop Code Replanning for Robot Manipulation",
+    "arxiv": "2608.16978",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.16978",
+    "published": "2026-08-17",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "No Gaussian Required: Contrastive Inverse Dynamics for JEPA World Models",
+    "arxiv": "2608.17542",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.17542",
+    "published": "2026-08-18",
+    "status": "dismissed",
+    "reason": "对比逆动态训练预测记录的控制量，未定义从无标注转移提取的动作码。"
+  },
+  {
+    "title": "Decision-Metric Alignment in Latent World Models: Diagnostics and Action-Conditioned Objectives for MPC Planning",
+    "arxiv": "2608.18746",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.18746",
+    "published": "2026-08-19",
+    "status": "dismissed",
+    "reason": "以显式控制量驱动环境预测或规划，潜变量对应环境状态。"
+  },
+  {
+    "title": "PVRA: A Pointwise Key-point Voting Framework for Robotic Assembly",
+    "arxiv": "2608.19968",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.19968",
+    "published": "2026-08-20",
+    "status": "dismissed",
+    "reason": "研究动作边界、运动对应或状态表征，没有用推断的潜动作驱动预测或策略。"
+  },
+  {
+    "title": "Graph-Operator World Models for Morphology-Parameter Generalization in Continuous Control",
+    "arxiv": "2608.20936",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.20936",
+    "published": "2026-08-21",
+    "status": "dismissed",
+    "reason": "以显式控制量驱动环境预测或规划，潜变量对应环境状态。"
+  },
+  {
+    "title": "A Neurosymbolic Approach for Constructing Planning Domain Models from Clinical Narratives",
+    "arxiv": "2608.21186",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.21186",
+    "published": "2026-08-21",
+    "status": "dismissed",
+    "reason": "研究问题不涉及从物理场景的状态转移学习控制量。"
+  },
+  {
+    "title": "DELE-w0.5: Inferring Action from Future Latent State for Robotic Manipulation",
+    "arxiv": "2608.22067",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.22067",
+    "published": "2026-08-22",
+    "status": "dismissed",
+    "reason": "用紧凑未来状态预测实际动作，潜变量对应机器人未来状态。"
+  },
+  {
+    "title": "Primate vision reveals a missing principle for robust dynamic AI",
+    "arxiv": "2608.23790",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.23790",
+    "published": "2026-08-24",
+    "status": "dismissed",
+    "reason": "研究动作边界、运动对应或状态表征，没有用推断的潜动作驱动预测或策略。"
+  },
+  {
+    "title": "LeFlow: Generative Latent Flow Planning for World Models",
+    "arxiv": "2608.24855",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.24855",
+    "published": "2026-08-25",
+    "status": "dismissed",
+    "reason": "以显式控制量驱动环境预测或规划，潜变量对应环境状态。"
+  },
+  {
+    "title": "Bayesian Flow Networks for Offline Trajectory Planning",
+    "arxiv": "2608.25163",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.25163",
+    "published": "2026-08-25",
+    "status": "dismissed",
+    "reason": "以显式控制量驱动环境预测或规划，潜变量对应环境状态。"
+  },
+  {
+    "title": "PathBridger: Subgoal Bridges for Offline Goal-Conditioned Reinforcement Learning",
+    "arxiv": "2608.29061",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.29061",
+    "published": "2026-08-29",
+    "status": "dismissed",
+    "reason": "研究动作边界、运动对应或状态表征，没有用推断的潜动作驱动预测或策略。"
+  },
+  {
+    "title": "Does Latent Planning Survive Point Clouds? Action-Conditioned JEPA World Models for Geometric Observations and Goals",
+    "arxiv": "2608.29434",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.29434",
+    "published": "2026-08-29",
+    "status": "dismissed",
+    "reason": "以显式控制量驱动环境预测或规划，潜变量对应环境状态。"
+  },
+  {
+    "title": "See the Change, Keep the Flow: Unsupervised Action Segmentation via Spectral-Temporal Representation Learning",
+    "arxiv": "2608.29611",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.29611",
+    "published": "2026-08-30",
+    "status": "dismissed",
+    "reason": "研究动作边界、运动对应或状态表征，没有用推断的潜动作驱动预测或策略。"
+  },
+  {
+    "title": "AcrossWAM1.0:A Modular Latent World-Action Stack for Compact Robot Policies",
+    "arxiv": "2608.29937",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.29937",
+    "published": "2026-08-30",
+    "status": "dismissed",
+    "reason": "动作生成条件来自当前观察，世界解码器预测未来子目标。"
+  },
+  {
+    "title": "ZimaBlue: Evolving Generalizable World Action Models through Scalable Video Pre-training",
+    "arxiv": "2609.00188",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.00188",
+    "published": "2026-08-31",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "AGI Maze Prediction Datasets: A Compact Benchmark for Learning World Dynamics with Transformers",
+    "arxiv": "2609.02339",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.02339",
+    "published": "2026-09-02",
+    "status": "dismissed",
+    "reason": "以显式控制量驱动环境预测或规划，潜变量对应环境状态。"
+  },
+  {
+    "title": "Toward Physically Grounded JEPA World Models for Goal-Conditioned Robotic Planning",
+    "arxiv": "2609.03565",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.03565",
+    "published": "2026-09-03",
+    "status": "dismissed",
+    "reason": "以显式控制量驱动环境预测或规划，潜变量对应环境状态。"
+  },
+  {
+    "title": "SV-WAM: An Efficient Surround-View World-Action Model for End-to-End Autonomous Driving",
+    "arxiv": "2609.03602",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.03602",
+    "published": "2026-09-03",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "GIFT: Guided Intermediate Feature Training via Action-Oriented Structural Supervision for Robotic Manipulation",
+    "arxiv": "2609.04193",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.04193",
+    "published": "2026-09-03",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "GE-Act 2.0: Pretraining and Scaling a World-Action Model for Robotic Manipulation",
+    "arxiv": "2609.05588",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.05588",
+    "published": "2026-09-04",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "Topological Necessities: Mechanism-Invariant Strategic Subgoals for Cross-Embodiment Goal-Conditioned Control",
+    "arxiv": "2609.11014",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.11014",
+    "published": "2026-09-10",
+    "status": "dismissed",
+    "reason": "以显式控制量驱动环境预测或规划，潜变量对应环境状态。"
+  },
+  {
+    "title": "Beyond Noise Steering: Dual-Latent Space Reinforcement Learning for Generative Robot Policy",
+    "arxiv": "2609.11270",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.11270",
+    "published": "2026-09-10",
+    "status": "dismissed",
+    "reason": "基于有标注的动作或运动轨迹学习控制码，未把视频状态转移编码为可重用动作。"
+  },
+  {
+    "title": "Pelican-Sim 1.0: A General World Model Simulator for Embodied Intelligence",
+    "arxiv": "2609.12036",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.12036",
+    "published": "2026-09-10",
+    "status": "dismissed",
+    "reason": "以显式控制量驱动环境预测或规划，潜变量对应环境状态。"
+  },
+  {
+    "title": "LePlanner: An Iterative Amortized Controller For World Models",
+    "arxiv": "2609.13845",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.13845",
+    "published": "2026-09-12",
+    "status": "dismissed",
+    "reason": "以显式控制量驱动环境预测或规划，潜变量对应环境状态。"
+  },
+  {
+    "title": "VGFM: Expressive Robot Policies via Dense Value Guidance in Flow Matching",
+    "arxiv": "2609.14261",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.14261",
+    "published": "2026-09-13",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "Open-UniMo: Towards Unified Motion-Language Understanding and Generation in the Open World",
+    "arxiv": "2609.14615",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.14615",
+    "published": "2026-09-13",
+    "status": "dismissed",
+    "reason": "基于有标注的动作或运动轨迹学习控制码，未把视频状态转移编码为可重用动作。"
+  },
+  {
+    "title": "Visual Cue Guided Video Planning for Generalizable Robot Navigation",
+    "arxiv": "2609.16737",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.16737",
+    "published": "2026-09-15",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "TacBPM: A Tactile-conditioned Behavior Prior Model for Dexterous Reorientation",
+    "arxiv": "2609.18174",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.18174",
+    "published": "2026-09-16",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "M2Tok: Multi-head Multi-codebook Discrete Action Tokenization for Vision-Language-Action Models",
+    "arxiv": "2609.18259",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.18259",
+    "published": "2026-09-16",
+    "status": "dismissed",
+    "reason": "基于有标注的动作或运动轨迹学习控制码，未把视频状态转移编码为可重用动作。"
+  },
+  {
+    "title": "HAP: A Hand-Driven Active Perception Framework for Egocentric Head Motion Prediction",
+    "arxiv": "2609.18548",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.18548",
+    "published": "2026-09-16",
+    "status": "dismissed",
+    "reason": "研究动作边界、运动对应或状态表征，没有用推断的潜动作驱动预测或策略。"
+  },
+  {
+    "title": "GestureFAR: Streaming Co-Speech Gesture Generation with Flow Autoregression",
+    "arxiv": "2609.21576",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.21576",
+    "published": "2026-09-18",
+    "status": "dismissed",
+    "reason": "基于有标注的动作或运动轨迹学习控制码，未把视频状态转移编码为可重用动作。"
+  },
+  {
+    "title": "MotionJEPA: Preventing Temporal Feature Collapse by Capturing Visual Changes in Latent Space",
+    "arxiv": "2609.23881",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.23881",
+    "published": "2026-09-20",
+    "status": "dismissed",
+    "reason": "研究动作边界、运动对应或状态表征，没有用推断的潜动作驱动预测或策略。"
+  },
+  {
+    "title": "D-JEPA: A Decision-Aligned Latent World Model",
+    "arxiv": "2609.24749",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.24749",
+    "published": "2026-09-21",
+    "status": "dismissed",
+    "reason": "以显式控制量驱动环境预测或规划，潜变量对应环境状态。"
+  },
+  {
+    "title": "MSK-Bench: Benchmarking Full-Body Musculoskeletal Motor Control Across Tasks, Control Paradigms, and Physiological Metrics",
+    "arxiv": "2609.26872",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.26872",
+    "published": "2026-09-22",
+    "status": "dismissed",
+    "reason": "研究工具、数据、性能或一般世界动作模型综述，没有独立的潜动作模型或专项评测。"
+  },
+  {
+    "title": "Behavior-Aligned Action Tokenization for Robot Policy Learning",
+    "arxiv": "2609.27513",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.27513",
+    "published": "2026-09-23",
+    "status": "dismissed",
+    "reason": "基于有标注的动作或运动轨迹学习控制码，未把视频状态转移编码为可重用动作。"
+  },
+  {
+    "title": "Representation World Model: Learning States, Transition and Executable Plans in Representation",
+    "arxiv": "2609.29171",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.29171",
+    "published": "2026-09-24",
+    "status": "dismissed",
+    "reason": "在状态表征之间构造规划路径，逆动态头把路径解回实际动作。"
+  },
+  {
+    "title": "Mathematical modelling of a multicluster open system: transfer-operator recovery from aggregate data under a least-action prior",
+    "arxiv": "2609.29628",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.29628",
+    "published": "2026-08-28",
+    "status": "dismissed",
+    "reason": "研究问题不涉及从物理场景的状态转移学习控制量。"
+  },
+  {
+    "title": "AD-WM: Action-Discriminative World Models for Counterfactual Model Predictive Control",
+    "arxiv": "2609.30264",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.30264",
+    "published": "2026-09-24",
+    "status": "dismissed",
+    "reason": "以显式控制量驱动环境预测或规划，潜变量对应环境状态。"
+  },
+  {
+    "title": "WALT: Learning World-Model-Aligned Latent Trajectories for Autonomous Driving",
+    "arxiv": "2609.30436",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.30436",
+    "published": "2026-09-24",
+    "status": "dismissed",
+    "reason": "潜变量编码有记录的行车轨迹，再由世界模型指导轨迹选择。"
+  },
+  {
+    "title": "RoboMonitor: Label-Efficient Runtime Monitoring of Robot Task Execution via Predictive Representation Learning",
+    "arxiv": "2609.30715",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.30715",
+    "published": "2026-09-25",
+    "status": "dismissed",
+    "reason": "研究动作边界、运动对应或状态表征，没有用推断的潜动作驱动预测或策略。"
+  },
+  {
+    "title": "InternW0-$Δ$: A World Action Model Bridging Predictive Dynamics and Actions with 20K+ Hours of Open Data",
+    "arxiv": "2609.31394",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.31394",
+    "published": "2026-09-25",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "GameBoyWorlds: A Testbed for Self-Improvement in Embodied Video Games",
+    "arxiv": "2609.32093",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.32093",
+    "published": "2026-09-25",
+    "status": "dismissed",
+    "reason": "研究工具、数据、性能或一般世界动作模型综述，没有独立的潜动作模型或专项评测。"
+  },
+  {
+    "title": "SLIP-VLA: Single-Step Latent Imagination for Policy Learning in Vision-Language-Action Models",
+    "arxiv": "2609.33575",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.33575",
+    "published": "2026-09-27",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "Principal Steering Subspaces for Online Adaptation of Frozen Generative Robot Policies",
+    "arxiv": "2609.33765",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.33765",
+    "published": "2026-09-27",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "Brain-Conditioned Action Policies for Neural Motor Decoding",
+    "arxiv": "2609.34561",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.34561",
+    "published": "2026-09-28",
+    "status": "dismissed",
+    "reason": "研究问题不涉及从物理场景的状态转移学习控制量。"
+  },
+  {
+    "title": "Online Inference of Human Intention as a Latent Control State from Single-Trial EEG",
+    "arxiv": "2609.35778",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.35778",
+    "published": "2026-08-03",
+    "status": "dismissed",
+    "reason": "研究问题不涉及从物理场景的状态转移学习控制量。"
+  },
+  {
+    "title": "DynamicHOI: Coupled Dynamics for Physics-aware HOI Reconstruction",
+    "arxiv": "2609.36454",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.36454",
+    "published": "2026-09-29",
+    "status": "dismissed",
+    "reason": "研究动作边界、运动对应或状态表征，没有用推断的潜动作驱动预测或策略。"
+  },
+  {
+    "title": "RoXDrive: Closed-Loop Reinforcement Learning for End-to-End Autonomous Driving via Action-Faithful Rollouts",
+    "arxiv": "2609.36851",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.36851",
+    "published": "2026-09-29",
+    "status": "dismissed",
+    "reason": "以显式控制量驱动环境预测或规划，潜变量对应环境状态。"
+  },
+  {
+    "title": "WeLike2Party! In-Context Motion Transfer for Multi-Human Image Animation",
+    "arxiv": "2609.36937",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.36937",
+    "published": "2026-09-29",
+    "status": "dismissed",
+    "reason": "以参考视频的动作作为生成条件，未提出能单独学习和重用的动作编码。"
+  },
+  {
+    "title": "MotionMaestro: Masked Tokenization for Unified Motion Generation",
+    "arxiv": "2609.37495",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.37495",
+    "published": "2026-09-26",
+    "status": "dismissed",
+    "reason": "基于有标注的动作或运动轨迹学习控制码，未把视频状态转移编码为可重用动作。"
+  },
+  {
+    "title": "CogWAM: Aligning Semantic Cognition with World Action Modeling via Event-Driven Interfaces",
+    "arxiv": "2609.37721",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.37721",
+    "published": "2026-09-29",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "Pixels to Keys: Exploring Spatial and Motion Cues in Gameplay Inverse Dynamics",
+    "arxiv": "2609.37907",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.37907",
+    "published": "2026-09-29",
+    "status": "dismissed",
+    "reason": "用有按键标注的游戏录像训练逆动态模型恢复原始按键。"
+  },
+  {
+    "title": "WorldLine: Action-Driven Visual Simulation for Robotic Manipulation",
+    "arxiv": "2609.38059",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.38059",
+    "published": "2026-09-29",
+    "status": "dismissed",
+    "reason": "以显式控制量驱动环境预测或规划，潜变量对应环境状态。"
+  },
+  {
+    "title": "EVOKE: Eliciting World Knowledge in Agents for Transferable Decision-Making",
+    "arxiv": "2609.38334",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.38334",
+    "published": "2026-09-29",
+    "status": "dismissed",
+    "reason": "研究问题不涉及从物理场景的状态转移学习控制量。"
+  },
+  {
+    "title": "BIND: Binding 3D Robot Actions to 2D Image Features",
+    "arxiv": "2609.38443",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.38443",
+    "published": "2026-09-29",
+    "status": "dismissed",
+    "reason": "研究动作边界、运动对应或状态表征，没有用推断的潜动作驱动预测或策略。"
+  },
+  {
+    "title": "MotionWeave: Learning Motion-Centered Future Dynamics for Vision-Language-Action Policies",
+    "arxiv": "2609.39324",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.39324",
+    "published": "2026-09-30",
+    "status": "dismissed",
+    "reason": "学习动作相关的未来视觉状态作为策略监督。"
+  },
+  {
+    "title": "LatentHarness: Learning Latent Actions for Memory and Reasoning via Counterfactual Policy Distillation",
+    "arxiv": "2609.39740",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.39740",
+    "published": "2026-09-30",
+    "status": "dismissed",
+    "reason": "研究问题不涉及从物理场景的状态转移学习控制量。"
+  },
+  {
+    "title": "Toward Real-Time VLAs: Stage-Aware Two-Step Flow Denoising and System-Level Evaluation",
+    "arxiv": "2609.39822",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.39822",
+    "published": "2026-09-30",
+    "status": "dismissed",
+    "reason": "研究工具、数据、性能或一般世界动作模型综述，没有独立的潜动作模型或专项评测。"
+  },
+  {
+    "title": "Dream4ACT: A Shared Visual Action Interface for Multi-Embodiment Video-Action Modeling",
+    "arxiv": "2609.40153",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.40153",
+    "published": "2026-09-30",
+    "status": "dismissed",
+    "reason": "共同的视觉动作接口是机械臂与人手的运动学渲染。"
+  },
+  {
+    "title": "Social-WM: Safety-Aware Latent World Models for Robot Social Navigation",
+    "arxiv": "2609.40177",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.40177",
+    "published": "2026-09-30",
+    "status": "dismissed",
+    "reason": "以显式控制量驱动环境预测或规划，潜变量对应环境状态。"
+  },
+  {
+    "title": "Learning Skills from Historical Action Trajectories: Action Experience Dictionary for World Action Models",
+    "arxiv": "2609.40219",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.40219",
+    "published": "2026-09-30",
+    "status": "dismissed",
+    "reason": "基于有标注的动作或运动轨迹学习控制码，未把视频状态转移编码为可重用动作。"
+  },
+  {
+    "title": "TOAST: Stochastic Robot Action Tokenization for Autoregressive Vision-Language-Action Models",
+    "arxiv": "2610.00899",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.00899",
+    "published": "2026-10-01",
+    "status": "dismissed",
+    "reason": "基于有标注的动作或运动轨迹学习控制码，未把视频状态转移编码为可重用动作。"
+  },
+  {
+    "title": "World Action Modeling with Progressive Visual Planning",
+    "arxiv": "2610.02508",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.02508",
+    "published": "2026-10-01",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "Proprioceptive Sketches as Long-Horizon Intent for Generative Action Policies",
+    "arxiv": "2610.02759",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.02759",
+    "published": "2026-10-02",
+    "status": "dismissed",
+    "reason": "基于有标注的动作或运动轨迹学习控制码，未把视频状态转移编码为可重用动作。"
+  },
+  {
+    "title": "RIFAR: Reliability-Informed and Forgetting-Aware Replay for Continual Robot Learning with World-Action Models",
+    "arxiv": "2610.03079",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.03079",
+    "published": "2026-10-02",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "Keeping JEPA World Models Plannable When Little of the Frame Moves",
+    "arxiv": "2610.03137",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.03137",
+    "published": "2026-10-02",
+    "status": "dismissed",
+    "reason": "以显式控制量驱动环境预测或规划，潜变量对应环境状态。"
+  },
+  {
+    "title": "Native Action-Prior Learning from Videos for World Action Models",
+    "arxiv": "2610.03391",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.03391",
+    "published": "2026-10-02",
+    "status": "dismissed",
+    "reason": "预训练策略从无动作视频学习动作先验，明确省去独立的潜动作接口。"
+  },
+  {
+    "title": "Frozen in a Frame: The Velocity Blind Spot in JEPA World Models",
+    "arxiv": "2610.04585",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.04585",
+    "published": "2026-10-03",
+    "status": "dismissed",
+    "reason": "以显式控制量驱动环境预测或规划，潜变量对应环境状态。"
+  },
+  {
+    "title": "H-JEPA: End-to-End Learning of Hierarchical World Models for Visual Planning",
+    "arxiv": "2610.06805",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.06805",
+    "published": "2026-10-05",
+    "status": "dismissed",
+    "reason": "以显式控制量驱动环境预测或规划，潜变量对应环境状态。"
+  },
+  {
+    "title": "Preserving Unstable Modes Through Inverse Dynamics in JEPA World Models",
+    "arxiv": "2610.07540",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.07540",
+    "published": "2026-10-06",
+    "status": "dismissed",
+    "reason": "以显式控制量驱动环境预测或规划，潜变量对应环境状态。"
+  },
+  {
+    "title": "OpenWAM: An Open Framework for Composable World-Action Models",
+    "arxiv": "2610.07922",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.07922",
+    "published": "2026-10-06",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "VOMMI: Collecting and Leveraging Portable Demonstrations for Mobile Manipulation",
+    "arxiv": "2610.08220",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.08220",
+    "published": "2026-10-06",
+    "status": "dismissed",
+    "reason": "研究工具、数据、性能或一般世界动作模型综述，没有独立的潜动作模型或专项评测。"
+  },
+  {
+    "title": "WareFly-VLA: A Vision-Language-Action Framework for UAV Navigation and Human Tracking in Smart Warehouses",
+    "arxiv": "2610.08526",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.08526",
+    "published": "2026-10-06",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "Beyond Reconstruction: What Matters in Action Tokenization for Robot Policies?",
+    "arxiv": "2610.09170",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.09170",
+    "published": "2026-10-06",
+    "status": "dismissed",
+    "reason": "基于有标注的动作或运动轨迹学习控制码，未把视频状态转移编码为可重用动作。"
+  },
+  {
+    "title": "CAP: Codebook-Aligned Prediction for Tokenized Robot Policies",
+    "arxiv": "2610.09178",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.09178",
+    "published": "2026-10-06",
+    "status": "dismissed",
+    "reason": "基于有标注的动作或运动轨迹学习控制码，未把视频状态转移编码为可重用动作。"
+  },
+  {
+    "title": "ΔWAM: Distilling Action Tangent Fields into World Action Models",
+    "arxiv": "2610.09734",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.09734",
     "published": "2026-10-07",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "Video Prediction Policy 2: Predict Better, Act Better",
+    "arxiv": "2610.10270",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.10270",
+    "published": "2026-10-07",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "HWAM: Humanoid World Action Model With Joint State--Action Generation",
+    "arxiv": "2610.12026",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.12026",
+    "published": "2026-10-08",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "MiniWAM: Learning Compact Future Targets for Efficient World-Action Modeling",
+    "arxiv": "2610.12194",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.12194",
+    "published": "2026-10-08",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "Diffusion-Steering-Based MPC with a JEPA World Action Model",
+    "arxiv": "2610.12407",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.12407",
+    "published": "2026-10-08",
+    "status": "dismissed",
+    "reason": "以显式控制量驱动环境预测或规划，潜变量对应环境状态。"
+  },
+  {
+    "title": "LeapBot-JAC: Joint Action Chains for World Action Models",
+    "arxiv": "2610.12886",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.12886",
+    "published": "2026-10-09",
+    "status": "dismissed",
+    "reason": "基于有标注的动作或运动轨迹学习控制码，未把视频状态转移编码为可重用动作。"
+  },
+  {
+    "title": "ReAT: Residual Action Tokenization for Autoregressive Robot Policies",
+    "arxiv": "2610.13093",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.13093",
+    "published": "2026-10-09",
+    "status": "dismissed",
+    "reason": "基于有标注的动作或运动轨迹学习控制码，未把视频状态转移编码为可重用动作。"
+  },
+  {
+    "title": "Grounded-Dreamer: Robot Learning from World Model Synthetic Data with Physical Grounding",
+    "arxiv": "2610.13164",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.13164",
+    "published": "2026-10-09",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "EndoRSI: Physical-Evidence-Driven Recursive Improvement of Endoscopic Robot Policies",
+    "arxiv": "2610.13376",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.13376",
+    "published": "2026-10-09",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "Beyond Successful Robot Demonstrations: Learning from Human Interactions and Modeling Failure Dynamics",
+    "arxiv": "2610.13522",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.13522",
+    "published": "2026-10-09",
+    "status": "dismissed",
+    "reason": "点流是与视频并行预测的辅助目标。"
+  },
+  {
+    "title": "Learning Transferable World-Action Models from Task-Paired Human Videos",
+    "arxiv": "2610.14351",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.14351",
+    "published": "2026-10-09",
+    "status": "dismissed",
+    "reason": "使用配对演示的视频和有记录的动作作为上下文。"
+  },
+  {
+    "title": "Scaling Latent Motor Adaptation to Coordinated Bimanual Manipulation",
+    "arxiv": "2610.14833",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.14833",
+    "published": "2026-10-10",
+    "status": "dismissed",
+    "reason": "基于有标注的动作或运动轨迹学习控制码，未把视频状态转移编码为可重用动作。"
+  },
+  {
+    "title": "Vision-Predictor-Action: Towards Efficient Embodied AI via Neuro-Symbolic JEPA Predictors",
+    "arxiv": "2610.15556",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.15556",
+    "published": "2026-10-11",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "P-BFM: Perceptive Behavioral Foundation Models for Humanoid Control via Unsupervised Reinforcement Learning",
+    "arxiv": "2610.15833",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.15833",
+    "published": "2026-10-11",
+    "status": "dismissed",
+    "reason": "基于有标注的动作或运动轨迹学习控制码，未把视频状态转移编码为可重用动作。"
+  },
+  {
+    "title": "Dissipative Lagrangian Neural Networks for the Interpretable Modelling of Passive Mechanical Systems",
+    "arxiv": "2610.15996",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.15996",
+    "published": "2026-10-11",
+    "status": "dismissed",
+    "reason": "研究问题不涉及从物理场景的状态转移学习控制量。"
+  },
+  {
+    "title": "What Limits Cross-Task Generalization in World Action Models?",
+    "arxiv": "2610.16641",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.16641",
+    "published": "2026-10-12",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "RAN-JEPA: An Action-Conditioned World Model for Energy-efficient Mobile Network Control",
+    "arxiv": "2610.17584",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.17584",
+    "published": "2026-10-13",
+    "status": "dismissed",
+    "reason": "以显式控制量驱动环境预测或规划，潜变量对应环境状态。"
+  },
+  {
+    "title": "Data-Free Continual Learning for World Action Model with Rectified Generative Replay",
+    "arxiv": "2610.18038",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.18038",
+    "published": "2026-10-13",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "Thinker-WM: A Unified World Model with Shared Multimodal Representations for Embodied Intelligence",
+    "arxiv": "2610.18447",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.18447",
+    "published": "2026-10-13",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "WAVE-0: Bridging VLA Policies and WAMs with Lightweight Latent Future Prediction",
+    "arxiv": "2610.18568",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.18568",
+    "published": "2026-10-13",
+    "status": "dismissed",
+    "reason": "以已知动作训练世界模型，潜变量表征策略要预测的未来。"
+  },
+  {
+    "title": "ForceWAM: Decoupling Future and Response Learning from Demo and Play Data for Contact-Rich Manipulation",
+    "arxiv": "2610.18852",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.18852",
+    "published": "2026-10-13",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "LoopWAM: Closed-Loop Generalist Policy Improvement from Deployment Rollouts",
+    "arxiv": "2610.18873",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.18873",
+    "published": "2026-10-13",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "Decoupling Appearance and Geometry in Diffusion World Models",
+    "arxiv": "2610.20625",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.20625",
+    "published": "2026-09-28",
+    "status": "dismissed",
+    "reason": "以显式控制量驱动环境预测或规划，潜变量对应环境状态。"
+  },
+  {
+    "title": "Perceive, Predict, and Plan: a Unified World Action Model for Egocentric Dexterous Manipulation",
+    "arxiv": "2610.22363",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.22363",
+    "published": "2026-10-15",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "PASS-VLN: Passability-Aware Local-Command Vision-and-Language Navigation",
+    "arxiv": "2610.22812",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.22812",
+    "published": "2026-10-16",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "Sample-Efficient Reinforcement Learning for Policy Improvement via Flow-Reversed Action Anchors",
+    "arxiv": "2610.22852",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.22852",
+    "published": "2026-10-16",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "Unifying Embodied Foundation Models via a Model-to-Policy Formulation",
+    "arxiv": "2610.23053",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.23053",
+    "published": "2026-10-16",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "Generative Policy Improvement from Observational Data",
+    "arxiv": "2610.23436",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.23436",
+    "published": "2026-10-16",
+    "status": "dismissed",
+    "reason": "把文本或图像内容作为动作，研究文本策略改进。"
+  },
+  {
+    "title": "Beyond Action Prediction: Learning Search-Free Planning in Latent Space",
+    "arxiv": "2610.23615",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.23615",
+    "published": "2026-10-16",
+    "status": "dismissed",
+    "reason": "以显式控制量驱动环境预测或规划，潜变量对应环境状态。"
+  },
+  {
+    "title": "UMI-WM: Interactive World Modeling for Bimanual Manipulation from Wrist Cameras",
+    "arxiv": "2610.23913",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.23913",
+    "published": "2026-09-30",
+    "status": "dismissed",
+    "reason": "以显式控制量驱动环境预测或规划，潜变量对应环境状态。"
+  },
+  {
+    "title": "Self-Improving Video-to-Action Models",
+    "arxiv": "2610.24177",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.24177",
+    "published": "2026-10-16",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "PICA-WAM: Visual Perturbation Invariance via Cross-Appearance Self-Alignment in World Action Models",
+    "arxiv": "2610.26813",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.26813",
+    "published": "2026-10-19",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "Decoupling Action from Egocentric Observation for World Simulation",
+    "arxiv": "2610.27946",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.27946",
+    "published": "2026-10-20",
+    "status": "dismissed",
+    "reason": "推理时用第一人称视频运动对应关系控制生成，未训练独立的潜动作编码器。"
+  },
+  {
+    "title": "Learning the 4D World through Point Trajectory Forecasting",
+    "arxiv": "2610.28594",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.28594",
+    "published": "2026-10-20",
+    "status": "dismissed",
+    "reason": "研究动作边界、运动对应或状态表征，没有用推断的潜动作驱动预测或策略。"
+  },
+  {
+    "title": "UniFlowWAM: A Unified World-Action Model with Visual Semantics and 4D Geometry",
+    "arxiv": "2610.30991",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.30991",
+    "published": "2026-10-22",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "Inside-JEPA: From Prediction to Relational Grounding in Latent World Models",
+    "arxiv": "2610.31194",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.31194",
+    "published": "2026-10-22",
+    "status": "dismissed",
+    "reason": "以显式控制量驱动环境预测或规划，潜变量对应环境状态。"
+  },
+  {
+    "title": "KiRoSe: Using Kinematic Data for Efficient Segmentation of Robot Demonstrations",
+    "arxiv": "2610.31801",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.31801",
+    "published": "2026-10-22",
+    "status": "dismissed",
+    "reason": "研究动作边界、运动对应或状态表征，没有用推断的潜动作驱动预测或策略。"
+  },
+  {
+    "title": "ACWM-RM: A Reference-Free Reward Model from Complementary Mismatch Preferences",
+    "arxiv": "2610.32222",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.32222",
+    "published": "2026-10-23",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "UniAction: Unified Action Conditioning for World Models",
+    "arxiv": "2610.32977",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.32977",
+    "published": "2026-10-23",
+    "status": "dismissed",
+    "reason": "统一环境已有动作的条件表示，具体控制输入来自已知的游戏与机器人指令。"
+  },
+  {
+    "title": "SWIM: Learning What Matters from Behaviors for JEPA World Models",
+    "arxiv": "2610.36662",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.36662",
+    "published": "2026-10-27",
+    "status": "dismissed",
+    "reason": "以显式控制量驱动环境预测或规划，潜变量对应环境状态。"
+  },
+  {
+    "title": "TAPESTRY: A Single Backbone for Video Generation and Robot Control",
+    "arxiv": "2610.36823",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.36823",
+    "published": "2026-10-27",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "WorldFlow: Joint Video and 3D Motion Prediction via Large-Scale Pretraining",
+    "arxiv": "2610.39278",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.39278",
+    "published": "2026-10-29",
+    "status": "dismissed",
+    "reason": "研究动作边界、运动对应或状态表征，没有用推断的潜动作驱动预测或策略。"
+  },
+  {
+    "title": "HiFOR: Hierarchical Foresight with Action-Guided World Grounding for Vision-Language-Action Model",
+    "arxiv": "2610.40373",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.40373",
+    "published": "2026-10-29",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "Continuous-Action World Models: Learning Cross-Embodiment Spatiotemporal Dynamics Priors",
+    "arxiv": "2610.40401",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.40401",
+    "published": "2026-10-29",
+    "status": "dismissed",
+    "reason": "用已知末端轨迹训练动作函数重建器，世界模型另从当前观测与指令预测此函数。"
+  },
+  {
+    "title": "WorldBridge: Bridging Video and Action for Task Generalization in World Action Models",
+    "arxiv": "2610.40748",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.40748",
+    "published": "2026-10-29",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "Cross-Embodiment Motion Planning by Coupling Body-Agnostic World Model with Differentiable Ego-Dynamics",
+    "arxiv": "2610.41330",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.41330",
+    "published": "2026-10-30",
+    "status": "dismissed",
+    "reason": "以显式控制量驱动环境预测或规划，潜变量对应环境状态。"
+  },
+  {
+    "title": "Hierarchical World Models with Implicit Dynamics",
+    "arxiv": "2610.42146",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.42146",
+    "published": "2026-10-30",
+    "status": "dismissed",
+    "reason": "以显式控制量驱动环境预测或规划，潜变量对应环境状态。"
+  },
+  {
+    "title": "SparseWAM: Driving World-Action Models are Worth 16 Register Tokens",
+    "arxiv": "2611.00044",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.00044",
+    "published": "2026-10-08",
+    "status": "dismissed",
+    "reason": "研究机器人策略或世界动作模型，输出执行指令或未来目标，未给出从转移反推的动作码。"
+  },
+  {
+    "title": "Synthesizing Dexterous Robot Demonstrations from Human Videos via Virtual Try-On",
+    "arxiv": "2611.05163",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.05163",
+    "published": "2026-11-03",
+    "status": "dismissed",
+    "reason": "逆动力学用已有动作或物理量定义预测目标，据此恢复或修正可执行控制。"
+  },
+  {
+    "title": "Securing Web Agents with the Compile-Then-Execute Paradigm",
+    "arxiv": "2611.06039",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.06039",
+    "published": "2026-11-04",
+    "status": "dismissed",
+    "reason": "研究对象属于其他生成、软件或感知任务，未研究用于具身控制或世界预测的潜动作。"
+  },
+  {
+    "title": "Semantic Residual Vector Quantization for Sign Language Generation",
+    "arxiv": "2611.06781",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.06781",
+    "published": "2026-11-04",
+    "status": "dismissed",
+    "reason": "研究对象属于其他生成、软件或感知任务，未研究用于具身控制或世界预测的潜动作。"
+  },
+  {
+    "title": "FFMT: Frequency-Factorized Multi-Rate Tokenization for Music-to-Dance Generation",
+    "arxiv": "2611.07384",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.07384",
+    "published": "2026-11-05",
+    "status": "dismissed",
+    "reason": "研究对象属于其他生成、软件或感知任务，未研究用于具身控制或世界预测的潜动作。"
+  },
+  {
+    "title": "LHNav: Long-Horizon Humanoid Navigation via Multirate Coordination and Physics-Grounded Action Data",
+    "arxiv": "2611.12136",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.12136",
+    "published": "2026-11-09",
+    "status": "dismissed",
+    "reason": "输入已有动作或重定向轨迹，工作研究其表示、生成或控制。未从无动作标注的观测转移辨识动作码。"
+  },
+  {
+    "title": "LaST0.5: A Generalist World Action Model with Interaction-Centric Latent Reasoning",
+    "arxiv": "2611.14048",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.14048",
+    "published": "2026-11-10",
+    "status": "dismissed",
+    "reason": "方法学习视频或交互状态的特征来指导策略。文章没有从观测转移学习独立的动作码。"
+  },
+  {
+    "title": "NereidVLA: Learning to Understand and Navigate the Underwater World",
+    "arxiv": "2611.24864",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.24864",
+    "published": "2026-11-18",
+    "status": "dismissed",
+    "reason": "输入已有动作或重定向轨迹，工作研究其表示、生成或控制。未从无动作标注的观测转移辨识动作码。"
+  },
+  {
+    "title": "Drifting, Discriminating, and Directioning for Action Coordination in Higher-dimensional Action Space",
+    "arxiv": "2611.25385",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.25385",
+    "published": "2026-11-19",
+    "status": "dismissed",
+    "reason": "研究已有策略的动作分布、推理或解释；未从状态转移学习潜动作。"
+  },
+  {
+    "title": "IRIS: Inverse Dynamics from Random Exploration with Eye-in-hand Sensing",
+    "arxiv": "2611.28707",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.28707",
+    "published": "2026-11-21",
+    "status": "dismissed",
+    "reason": "逆动力学用已有动作或物理量定义预测目标，据此恢复或修正可执行控制。"
+  },
+  {
+    "title": "KineState-SWAM: A Surgical World Action Model with Explicit Kinematics and Causal Interaction Dynamics",
+    "arxiv": "2611.28871",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.28871",
+    "published": "2026-11-21",
+    "status": "dismissed",
+    "reason": "输入已有动作或重定向轨迹，工作研究其表示、生成或控制。未从无动作标注的观测转移辨识动作码。"
+  },
+  {
+    "title": "Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness",
+    "arxiv": "2611.31201",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.31201",
+    "published": "2026-11-23",
+    "status": "dismissed",
+    "reason": "综述或系统评测覆盖通用具身智能，未专门评估潜动作学习。"
+  },
+  {
+    "title": "G0.7: Scaling Up a Fast World Action Model with Long Context",
+    "arxiv": "2611.31822",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.31822",
+    "published": "2026-11-24",
+    "status": "dismissed",
+    "reason": "输入已有动作或重定向轨迹，工作研究其表示、生成或控制。未从无动作标注的观测转移辨识动作码。"
+  },
+  {
+    "title": "Hetero-Associative Visuomotor Memory: Soft Recall as a Base for Learned Residuals in Few-Demonstration Imitation",
+    "arxiv": "2611.34014",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.34014",
+    "published": "2026-11-25",
+    "status": "dismissed",
+    "reason": "研究已有策略的动作分布、推理或解释；未从状态转移学习潜动作。"
+  },
+  {
+    "title": "Speculative Action Generation for World Action Models",
+    "arxiv": "2611.36009",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.36009",
+    "published": "2026-11-26",
+    "status": "dismissed",
+    "reason": "研究已有策略的动作分布、推理或解释；未从状态转移学习潜动作。"
+  },
+  {
+    "title": "MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory",
+    "arxiv": "2611.37359",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.37359",
+    "published": "2026-11-27",
+    "status": "dismissed",
+    "reason": "研究对象属于其他生成、软件或感知任务，未研究用于具身控制或世界预测的潜动作。"
   }
 ]

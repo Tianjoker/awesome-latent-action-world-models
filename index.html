@@ -48,11 +48,12 @@
     <div class="wrap library" id="library">
       <aside class="sidebar" aria-label="论文筛选与维护记录">
         <section>
-          <h2 class="side-title" id="group-label">研究目录</h2>
+          <h2 class="side-title" id="group-label">研究专题</h2>
           <div class="group-buttons" role="group" aria-labelledby="group-label">
             <button type="button" data-group="all" aria-pressed="true">全部论文<span data-count="all">…</span></button>
-            <button type="button" data-group="world" aria-pressed="false">世界模型<span data-count="world">…</span></button>
-            <button type="button" data-group="related" aria-pressed="false">相关方法<span data-count="related">…</span></button>
+            <button type="button" data-group="world" aria-pressed="false">潜动作世界模型<span data-count="world">…</span></button>
+            <button type="button" data-group="representation" aria-pressed="false">潜动作表示学习<span data-count="representation">…</span></button>
+            <button type="button" data-group="policy" aria-pressed="false">潜动作策略与控制<span data-count="policy">…</span></button>
           </div>
         </section>
         <section class="updates">
@@ -70,9 +71,13 @@
           <p id="result-count" role="status" aria-live="polite">正在读取论文清单</p>
         </div>
         <div class="tools">
-          <label class="search"><span class="sr-only">搜索论文标题、作者或中文简介</span><span class="magnifier" aria-hidden="true"></span><input type="search" id="search" placeholder="搜索标题、作者或方法…" autocomplete="off"></label>
-          <label class="select-wrap"><span class="sr-only">筛选动作表示</span><select id="representation"><option value="all">全部动作表示</option><option value="discrete">离散动作</option><option value="continuous">连续动作</option><option value="other">其他动作表示</option></select></label>
-          <label class="select-wrap"><span class="sr-only">按论文首次发表日期排序</span><select id="sort"><option value="desc">最新发表</option><option value="asc">最早发表</option></select></label>
+          <label class="search"><span class="sr-only">搜索论文、作者、署名单位或方法</span><span class="magnifier" aria-hidden="true"></span><input type="search" id="search" placeholder="搜索论文、作者或单位…" autocomplete="off"></label>
+          <label class="select-wrap"><span class="sr-only">按论文首次公开日期排序</span><select id="sort"><option value="desc">最新公开</option><option value="asc">最早公开</option></select></label>
+          <div class="facets">
+            <label class="select-wrap" hidden><span class="sr-only">筛选研究标签</span><select id="research-tag"><option value="all">全部研究标签</option></select></label>
+            <label class="select-wrap" hidden><span class="sr-only">筛选模型类型</span><select id="model-type"><option value="all">全部模型类型</option></select></label>
+            <label class="select-wrap"><span class="sr-only">筛选动作表示</span><select id="representation"><option value="all">全部动作表示</option><option value="discrete">离散动作</option><option value="continuous">连续动作</option><option value="other">其他或未注明</option></select></label>
+          </div>
         </div>
         <p id="group-description" class="group-description" hidden></p>
         <div id="paper-list" aria-busy="true"></div>

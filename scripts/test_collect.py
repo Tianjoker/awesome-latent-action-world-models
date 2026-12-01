@@ -51,6 +51,10 @@ class TestCatalogue(unittest.TestCase):
     def test_keywords_and_prior_work_alone_are_insufficient(self):
         self.assertEqual(collect.classify(METHOD)["group"], "world")
         self.assertEqual(collect.classify(METHOD)["representation"], "discrete")
+        base = "We learn discrete latent actions from unlabeled videos. "
+        self.assertEqual(collect.classify(base + "We use these latent actions to train policies.")["group"], "policy")
+        self.assertEqual(collect.classify(base + "Our latent space supports cross-scene action transfer.")["group"],
+                         "representation")
         self.assertIsNone(collect.classify("We introduce a benchmark. Prior work learns latent actions from videos. "
                                            "Their dynamics model conditions on these latent actions."))
         self.assertIsNone(collect.classify("We learn continuous action representations from video clips. "
@@ -58,6 +62,22 @@ class TestCatalogue(unittest.TestCase):
         self.assertIsNone(collect.classify("Latent actions and inverse dynamics appear in our literature review."))
         self.assertIsNone(collect.classify("We learn discrete latent actions from videos. We do not use these "
                                            "latent actions to generate future frames."))
+
+    def test_preprint_of_anonymous_submission_keeps_first_public_date(self):
+        preprint = article()
+        forum = "https://openreview.net/forum?id=example"
+        earlier = {**preprint, "id": "or-example", "authors": [], "arxiv": None, "arxiv_version": None,
+                   "source": forum, "openreview": forum, "openreview_date": "2024-08-10",
+                   "published": "2024-08-10", "publication_status": "匿名投稿"}
+        papers = [earlier]
+        self.assertEqual(collect.merge(papers, [], [preprint, preprint]), [])
+        self.assertEqual(len(papers), 1)
+        self.assertEqual(earlier["id"], "or-example")
+        self.assertEqual(earlier["published"], "2024-08-10")
+        self.assertEqual(earlier["source"], preprint["source"])
+        self.assertEqual(earlier["authors"], preprint["authors"])
+        self.assertNotIn("publication_status", earlier)
+        self.assertEqual(earlier["openreview"], forum)
 
     def test_render_dates_manual_additions_once(self):
         with TemporaryDirectory() as temp:

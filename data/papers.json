@@ -25,7 +25,15 @@
     "project": "https://pawteam-eai.github.io/native-lam/",
     "arxiv_version": 1,
     "revised_at": "2026-11-23T16:01:06Z",
-    "added_at": "2026-12-01T10:50:29Z"
+    "added_at": "2026-12-01T10:50:29Z",
+    "model_types": [
+      "潜动作视频世界模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "跨场景动作迁移",
+      "跨具身迁移"
+    ]
   },
   {
     "id": "2611.26617",
@@ -50,7 +58,15 @@
     "project": "https://showlab.github.io/o2laf/",
     "arxiv_version": 1,
     "revised_at": "2026-11-19T18:58:14Z",
-    "added_at": "2026-12-01T10:50:29Z"
+    "added_at": "2026-12-01T10:50:29Z",
+    "model_types": [
+      "潜动作视频世界模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "跨场景动作迁移",
+      "跨具身迁移"
+    ]
   },
   {
     "id": "2610.36791",
@@ -82,7 +98,14 @@
     "project": "https://alibaba-damo-academy.github.io/RynnWorld-Latent.github.io/",
     "arxiv_version": 1,
     "revised_at": "2026-10-27T07:54:16Z",
-    "added_at": "2026-12-01T10:50:29Z"
+    "added_at": "2026-12-01T10:50:29Z",
+    "model_types": [
+      "潜动作视频世界模型"
+    ],
+    "tags": [
+      "跨具身迁移",
+      "跨场景动作迁移"
+    ]
   },
   {
     "id": "2610.34356",
@@ -104,7 +127,7 @@
       "Zhongyu Li"
     ],
     "published": "2026-10-25",
-    "group": "related",
+    "group": "policy",
     "representation": "continuous",
     "summary": "RynnLAM借助扣除相机运动的三维场景流学习连续潜动作，RynnVLA再根据图像和指令预测一段潜动作，并适配到不同机器人的控制空间。",
     "source": "https://arxiv.org/abs/2610.34356",
@@ -114,7 +137,15 @@
     "project": "https://alibaba-damo-academy.github.io/RynnVLA-Latent.github.io/",
     "arxiv_version": 2,
     "revised_at": "2026-11-01T08:18:05Z",
-    "added_at": "2026-12-01T10:50:29Z"
+    "added_at": "2026-12-01T10:50:29Z",
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "跨具身迁移",
+      "运动解耦"
+    ]
   },
   {
     "id": "2610.20160",
@@ -138,7 +169,15 @@
     "project": "https://fantasy-amap.github.io/OneLA/",
     "arxiv_version": 1,
     "revised_at": "2026-10-14T13:14:53Z",
-    "added_at": "2026-12-01T10:50:29Z"
+    "added_at": "2026-12-01T10:50:29Z",
+    "model_types": [
+      "潜动作视频世界模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "跨场景动作迁移",
+      "跨具身迁移"
+    ]
   },
   {
     "id": "2602.16229",
@@ -163,7 +202,14 @@
     "project": "https://wangzizhao.github.io/flam/",
     "arxiv_version": 2,
     "revised_at": "2026-05-25T05:51:24Z",
-    "added_at": "2026-12-01T10:50:29Z"
+    "added_at": "2026-12-01T10:50:29Z",
+    "model_types": [
+      "潜动作视频世界模型",
+      "潜动作状态世界模型"
+    ],
+    "tags": [
+      "运动解耦"
+    ]
   },
   {
     "id": "2602.10104",
@@ -185,7 +231,15 @@
     "project": "https://showlab.github.io/Olaf-World/",
     "arxiv_version": 2,
     "revised_at": "2026-05-26T06:14:19Z",
-    "added_at": "2026-12-01T10:50:29Z"
+    "added_at": "2026-12-01T10:50:29Z",
+    "model_types": [
+      "潜动作视频世界模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "跨场景动作迁移",
+      "少样本适配"
+    ]
   },
   {
     "id": "2602.06949",
@@ -233,7 +287,13 @@
     "project": "https://dreamdojo-world.github.io/",
     "arxiv_version": 1,
     "revised_at": "2026-02-06T18:49:43Z",
-    "added_at": "2026-12-01T10:50:29Z"
+    "added_at": "2026-12-01T10:50:29Z",
+    "model_types": [
+      "潜动作视频世界模型"
+    ],
+    "tags": [
+      "跨具身迁移"
+    ]
   },
   {
     "id": "2601.05230",
@@ -257,7 +317,15 @@
     "project": null,
     "arxiv_version": 2,
     "revised_at": "2026-01-20T14:03:19Z",
-    "added_at": "2026-12-01T10:50:29Z"
+    "added_at": "2026-12-01T10:50:29Z",
+    "model_types": [
+      "潜动作视频世界模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "跨场景动作迁移",
+      "规划控制"
+    ]
   },
   {
     "id": "2512.10016",
@@ -269,7 +337,7 @@
       "Philip Becker-Ehmck"
     ],
     "published": "2025-12-10",
-    "group": "world",
+    "group": "policy",
     "representation": "continuous",
     "summary": "模型把从被动轨迹推断的动作与有标签的控制指令放进同一潜空间，用两类数据共同训练动力学模型和离线强化学习策略。",
     "source": "https://arxiv.org/abs/2512.10016",
@@ -279,7 +347,15 @@
     "project": null,
     "arxiv_version": 1,
     "revised_at": "2025-12-10T19:09:45Z",
-    "added_at": "2026-12-01T10:50:29Z"
+    "added_at": "2026-12-01T10:50:29Z",
+    "model_types": [
+      "潜动作状态世界模型",
+      "策略模型"
+    ],
+    "tags": [
+      "少样本适配",
+      "规划控制"
+    ]
   },
   {
     "id": "2505.04999",
@@ -294,7 +370,7 @@
       "Stephen Tu"
     ],
     "published": "2025-05-08",
-    "group": "related",
+    "group": "representation",
     "representation": "continuous",
     "summary": "CLAM借助动力学预测从相邻观测推断连续潜动作，再用少量带动作标签的自由探索数据把它们译成机器人控制指令。",
     "source": "https://arxiv.org/abs/2505.04999",
@@ -304,7 +380,13 @@
     "project": "https://clamrobot.github.io/",
     "arxiv_version": 2,
     "revised_at": "2026-07-30T01:04:01Z",
-    "added_at": "2026-12-01T10:50:29Z"
+    "added_at": "2026-12-01T10:50:29Z",
+    "model_types": [
+      "动作编码器"
+    ],
+    "tags": [
+      "少样本适配"
+    ]
   },
   {
     "id": "2503.18938",
@@ -327,7 +409,15 @@
     "project": "https://adaptable-world-model.github.io/",
     "arxiv_version": 4,
     "revised_at": "2025-06-02T14:37:52Z",
-    "added_at": "2026-12-01T10:50:29Z"
+    "added_at": "2026-12-01T10:50:29Z",
+    "model_types": [
+      "潜动作视频世界模型"
+    ],
+    "tags": [
+      "跨场景动作迁移",
+      "少样本适配",
+      "规划控制"
+    ]
   },
   {
     "id": "2502.00379",
@@ -342,7 +432,7 @@
       "Vladislav Kurenkov"
     ],
     "published": "2025-02-01",
-    "group": "related",
+    "group": "representation",
     "representation": "continuous",
     "summary": "LAOM从视频里学习连续潜动作，通过加入会移动的背景等干扰，检验少量真实动作监督能否帮策略识别可控运动。",
     "source": "https://arxiv.org/abs/2502.00379",
@@ -352,7 +442,15 @@
     "project": "https://laom.dunnolab.ai/",
     "arxiv_version": 5,
     "revised_at": "2025-06-12T16:28:52Z",
-    "added_at": "2026-12-01T10:50:29Z"
+    "added_at": "2026-12-01T10:50:29Z",
+    "model_types": [
+      "动作编码器",
+      "评测研究"
+    ],
+    "tags": [
+      "运动解耦",
+      "少样本适配"
+    ]
   },
   {
     "id": "2412.04445",
@@ -368,7 +466,7 @@
       "Xihui Liu"
     ],
     "published": "2024-12-05",
-    "group": "related",
+    "group": "policy",
     "representation": "discrete",
     "summary": "Moto把视频中的运动编码成离散符号，用预测下一个运动符号预训练策略，再用机器人动作数据微调。",
     "source": "https://arxiv.org/abs/2412.04445",
@@ -378,7 +476,14 @@
     "project": "https://chenyi99.github.io/moto/",
     "arxiv_version": 4,
     "revised_at": "2025-10-16T14:13:23Z",
-    "added_at": "2026-12-01T10:50:29Z"
+    "added_at": "2026-12-01T10:50:29Z",
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "跨具身迁移"
+    ]
   },
   {
     "id": "2410.11758",
@@ -402,7 +507,7 @@
       "Minjoon Seo"
     ],
     "published": "2024-10-15",
-    "group": "related",
+    "group": "policy",
     "representation": "discrete",
     "summary": "LAPA把相邻画面的变化量化为离散潜动作，让策略根据图像和指令预测这些动作，再用机器人示范学会输出真实控制量。",
     "source": "https://arxiv.org/abs/2410.11758",
@@ -412,7 +517,15 @@
     "project": "https://latentactionpretraining.github.io/",
     "arxiv_version": 2,
     "revised_at": "2025-05-15T12:13:37Z",
-    "added_at": "2026-12-01T10:50:29Z"
+    "added_at": "2026-12-01T10:50:29Z",
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "跨具身迁移",
+      "少样本适配"
+    ]
   },
   {
     "id": "2402.15391",
@@ -455,7 +568,13 @@
     "project": "https://sites.google.com/view/genie-2024/",
     "arxiv_version": 1,
     "revised_at": "2024-02-23T15:47:26Z",
-    "added_at": "2026-12-01T10:50:29Z"
+    "added_at": "2026-12-01T10:50:29Z",
+    "model_types": [
+      "潜动作视频世界模型"
+    ],
+    "tags": [
+      "多步预测"
+    ]
   },
   {
     "id": "2312.10812",
@@ -465,7 +584,7 @@
       "Minqi Jiang"
     ],
     "published": "2023-12-17",
-    "group": "related",
+    "group": "policy",
     "representation": "other",
     "summary": "LAPO从前后观测推断连续动作表示，量化后用于预测下一帧，同时用推断出的动作训练模仿策略。",
     "source": "https://arxiv.org/abs/2312.10812",
@@ -475,7 +594,14 @@
     "project": null,
     "arxiv_version": 2,
     "revised_at": "2024-03-27T00:15:16Z",
-    "added_at": "2026-12-01T10:50:29Z"
+    "added_at": "2026-12-01T10:50:29Z",
+    "model_types": [
+      "动作编码器",
+      "策略模型"
+    ],
+    "tags": [
+      "少样本适配"
+    ]
   },
   {
     "id": "2203.01914",
@@ -500,7 +626,14 @@
     "project": "https://willi-menapace.github.io/playable-environments-website/",
     "arxiv_version": 2,
     "revised_at": "2022-03-15T18:13:26Z",
-    "added_at": "2026-12-01T10:50:29Z"
+    "added_at": "2026-12-01T10:50:29Z",
+    "model_types": [
+      "潜动作视频世界模型",
+      "潜动作状态世界模型"
+    ],
+    "tags": [
+      "运动解耦"
+    ]
   },
   {
     "id": "2101.12195",
@@ -523,7 +656,13 @@
     "project": "https://willi-menapace.github.io/playable-video-generation-website/",
     "arxiv_version": 1,
     "revised_at": "2021-01-28T18:55:58Z",
-    "added_at": "2026-12-01T10:50:29Z"
+    "added_at": "2026-12-01T10:50:29Z",
+    "model_types": [
+      "潜动作视频世界模型"
+    ],
+    "tags": [
+      "多步预测"
+    ]
   },
   {
     "id": "1805.07914",
@@ -535,7 +674,7 @@
       "Charles L. Isbell"
     ],
     "published": "2018-05-21",
-    "group": "related",
+    "group": "policy",
     "representation": "discrete",
     "summary": "ILPO从专家轨迹里学习每种离散动作会引起怎样的状态变化，再用少量环境交互把潜动作对应到可执行指令。",
     "source": "https://arxiv.org/abs/1805.07914",
@@ -545,7 +684,14 @@
     "project": null,
     "arxiv_version": 3,
     "revised_at": "2019-05-13T07:13:07Z",
-    "added_at": "2026-12-01T10:50:29Z"
+    "added_at": "2026-12-01T10:50:29Z",
+    "model_types": [
+      "策略模型",
+      "潜动作状态世界模型"
+    ],
+    "tags": [
+      "少样本适配"
+    ]
   },
   {
     "title": "OpenNWM: A Generalist Navigation World Model with Latent Action Pretraining",
@@ -560,7 +706,7 @@
       "Hangbin Wu",
       "Long Chen"
     ],
-    "published": "2026-11-01",
+    "published": "2026-10-03",
     "source": "https://arxiv.org/abs/2611.01844",
     "arxiv": "2611.01844",
     "doi": null,
@@ -572,7 +718,15 @@
     "revised_at": "2026-11-05T04:49:34Z",
     "code": "https://github.com/OpenSpace-Lab/OpenNWM",
     "project": "https://openspace-lab.github.io/OpenNWM/",
-    "added_at": "2026-12-01T10:51:48Z"
+    "added_at": "2026-12-01T10:51:48Z",
+    "model_types": [
+      "潜动作视频世界模型"
+    ],
+    "tags": [
+      "多步预测"
+    ],
+    "openreview_date": "2026-10-03",
+    "openreview": "https://openreview.net/forum?id=4tCVBxWBY4"
   },
   {
     "title": "DreamX: Video Diffusion Model is a Universal Latent Action Learner",
@@ -587,7 +741,7 @@
       "Fu-En Yang",
       "Seungryong Kim"
     ],
-    "published": "2026-11-03",
+    "published": "2026-10-03",
     "source": "https://arxiv.org/abs/2611.05377",
     "arxiv": "2611.05377",
     "doi": null,
@@ -599,7 +753,17 @@
     "revised_at": "2026-11-03T18:59:56Z",
     "code": null,
     "project": "https://cvlab-kaist.github.io/DreamX/",
-    "added_at": "2026-12-01T10:51:48Z"
+    "added_at": "2026-12-01T10:51:48Z",
+    "model_types": [
+      "潜动作视频世界模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "跨场景动作迁移",
+      "跨具身迁移"
+    ],
+    "openreview_date": "2026-10-03",
+    "openreview": "https://openreview.net/forum?id=7DH2mj6meg"
   },
   {
     "title": "ELA: End-to-End Latent Action Policy Learning from Video Demonstrations",
@@ -607,11 +771,11 @@
       "Cheng-Chun Hsu",
       "Peter Stone"
     ],
-    "published": "2026-11-03",
+    "published": "2026-09-04",
     "source": "https://arxiv.org/abs/2611.05571",
     "arxiv": "2611.05571",
     "doi": null,
-    "group": "related",
+    "group": "policy",
     "representation": "discrete",
     "summary": "ELA把示范视频中两次观测之间的变化量化为离散潜动作，联合训练策略和解码器，让策略学会预测潜动作，让解码器借助少量带标注的示范把它还原为机器人指令。",
     "id": "2611.05571",
@@ -619,7 +783,16 @@
     "revised_at": "2026-11-03T20:03:16Z",
     "code": null,
     "project": "https://end2end-latent-action.github.io/",
-    "added_at": "2026-12-01T10:51:48Z"
+    "added_at": "2026-12-01T10:51:48Z",
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "少样本适配"
+    ],
+    "openreview_date": "2026-09-04",
+    "openreview": "https://openreview.net/forum?id=iy5oCeLdEF"
   },
   {
     "title": "ReLAP: Latent Action Pretraining through Recurrent Video Prediction in JEPA Space",
@@ -633,7 +806,7 @@
     "source": "https://arxiv.org/abs/2611.22077",
     "arxiv": "2611.22077",
     "doi": null,
-    "group": "world",
+    "group": "representation",
     "representation": "continuous",
     "summary": "ReLAP从相邻观测推断16维连续潜动作，用它在JEPA特征空间逐步预测未来，让后几步的误差也能校正前面的动作表示，再将这种表示教给机器人策略。",
     "id": "2611.22077",
@@ -641,7 +814,16 @@
     "revised_at": "2026-11-17T01:56:39Z",
     "code": null,
     "project": null,
-    "added_at": "2026-12-01T10:51:48Z"
+    "added_at": "2026-12-01T10:51:48Z",
+    "model_types": [
+      "潜动作特征世界模型",
+      "动作编码器",
+      "策略模型"
+    ],
+    "tags": [
+      "JEPA特征预测",
+      "多步预测"
+    ]
   },
   {
     "title": "DexLatentWorld: 3D Cross-Embodiment Latent Action World Models for Zero-Shot Robotic Manipulation",
@@ -654,7 +836,7 @@
     "source": "https://arxiv.org/abs/2611.30907",
     "arxiv": "2611.30907",
     "doi": null,
-    "group": "world",
+    "group": "policy",
     "representation": "continuous",
     "summary": "DexLatentWorld用点云学习不同机械手执行同一动作时共有的连续表示。规划时尝试不同潜动作，预测各点如何移动，再把选中的运动还原为机器人指令。",
     "id": "2611.30907",
@@ -662,7 +844,15 @@
     "revised_at": "2026-11-23T16:05:37Z",
     "code": "https://github.com/VinayMohan0409/DexLatentWorld",
     "project": "https://vinaymohan0409.github.io/DexLatentWorld/",
-    "added_at": "2026-12-01T10:51:48Z"
+    "added_at": "2026-12-01T10:51:48Z",
+    "model_types": [
+      "潜动作状态世界模型",
+      "策略模型"
+    ],
+    "tags": [
+      "跨具身迁移",
+      "规划控制"
+    ]
   },
   {
     "title": "Relation Before Action: Explicit Relation Modeling for Latent Action Pretraining",
@@ -678,12 +868,19 @@
     "arxiv_version": 1,
     "revised_at": "2026-11-24T09:09:13Z",
     "id": "2611.32226",
-    "group": "world",
+    "group": "representation",
     "representation": "continuous",
     "summary": "先从成对观测中提取场景元素之间的关系变化，再结合当前状态推断潜动作，用它预测未来视觉特征并进行规划。",
     "code": null,
     "project": null,
-    "added_at": "2026-12-01T10:56:22Z"
+    "added_at": "2026-12-01T10:56:22Z",
+    "model_types": [
+      "潜动作特征世界模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "规划控制"
+    ]
   },
   {
     "title": "EgoLAM: Learning Latent Actions from Hand and Head Motion",
@@ -710,12 +907,20 @@
     "arxiv_version": 1,
     "revised_at": "2026-11-20T08:29:09Z",
     "id": "2611.27290",
-    "group": "related",
+    "group": "representation",
     "representation": "continuous",
     "summary": "用实测腕部运动监督双帧动作编码，把相机运动单独交给前向模型预测物体特征，再用学到的动作表示预训练机器人策略。",
     "code": "https://github.com/Dzyy123/EgoLAM",
     "project": "https://dzyy123.github.io/EgoLAM-Pages/",
-    "added_at": "2026-12-01T10:56:22Z"
+    "added_at": "2026-12-01T10:56:22Z",
+    "model_types": [
+      "动作编码器",
+      "策略模型"
+    ],
+    "tags": [
+      "运动解耦",
+      "跨具身迁移"
+    ]
   },
   {
     "title": "DiWALI: Diffusion Policy Learning in World Models via Latent Action Inference from Human and Robot Play",
@@ -735,12 +940,20 @@
     "arxiv_version": 1,
     "revised_at": "2026-11-18T18:03:14Z",
     "id": "2611.24836",
-    "group": "world",
+    "group": "policy",
     "representation": "continuous",
     "summary": "从人和机器人视频的相邻帧推断潜动作，用它驱动循环世界模型，再让扩散策略在模型预测的轨迹中练习操作技能。",
     "code": "https://github.com/robot-learning-freiburg/diwali",
     "project": "https://diwali.cs.uni-freiburg.de/",
-    "added_at": "2026-12-01T10:56:22Z"
+    "added_at": "2026-12-01T10:56:22Z",
+    "model_types": [
+      "潜动作状态世界模型",
+      "策略模型"
+    ],
+    "tags": [
+      "跨具身迁移",
+      "规划控制"
+    ]
   },
   {
     "title": "SALA: Semantically Aligned Latent Actions Enable Dual-Axis Scaling of Embodied Foundation Models",
@@ -757,12 +970,19 @@
     "arxiv_version": 2,
     "revised_at": "2026-11-15T14:43:43Z",
     "id": "2611.17110",
-    "group": "related",
+    "group": "representation",
     "representation": "other",
     "summary": "根据动作描述的语义相似度对齐人和机器人的视频片段，用码本上的软分布表示潜动作，训练策略从观察中预测这些动作。",
     "code": null,
     "project": "https://sala-vla.github.io/",
-    "added_at": "2026-12-01T10:56:22Z"
+    "added_at": "2026-12-01T10:56:22Z",
+    "model_types": [
+      "动作编码器",
+      "策略模型"
+    ],
+    "tags": [
+      "跨具身迁移"
+    ]
   },
   {
     "title": "OnlyAct: Extracting Action Representations from Foundation Models for World Models",
@@ -786,7 +1006,15 @@
     "summary": "用相同运动在不同场景下的帧对训练V-JEPA 2动作编码器，再用连续动作向量驱动视频世界模型，在新场景中重现示范动作。",
     "code": "https://github.com/runjiali-rl/onlyact",
     "project": "https://runjiali-rl.github.io/onlyact/",
-    "added_at": "2026-12-01T10:56:22Z"
+    "added_at": "2026-12-01T10:56:22Z",
+    "model_types": [
+      "动作编码器",
+      "潜动作视频世界模型"
+    ],
+    "tags": [
+      "跨场景动作迁移",
+      "运动解耦"
+    ]
   },
   {
     "title": "Brain-Aligned Latent Actions: Imposing Premotor Cortex Geometry on a Robot's Action Vocabulary",
@@ -800,12 +1028,17 @@
     "arxiv_version": 1,
     "revised_at": "2026-11-08T22:59:22Z",
     "id": "2611.11674",
-    "group": "related",
+    "group": "representation",
     "representation": "discrete",
     "summary": "用猴子绘图时的前运动皮层活动约束机器人视频的离散动作编码，检验不同形状的动作在码本中是否保留相似关系。",
     "code": null,
     "project": null,
-    "added_at": "2026-12-01T10:56:22Z"
+    "added_at": "2026-12-01T10:56:22Z",
+    "model_types": [
+      "动作编码器",
+      "评测研究"
+    ],
+    "tags": []
   },
   {
     "title": "Action Transfer Across Character Body Plans in Latent-Action World Models: An Empirical Study of Animated Characters",
@@ -819,12 +1052,19 @@
     "arxiv_version": 1,
     "revised_at": "2026-11-07T06:47:48Z",
     "id": "2611.10523",
-    "group": "related",
+    "group": "representation",
     "representation": "continuous",
     "summary": "从动画角色间隔三帧的画面提取潜动作，再用正确动作与同一角色的错配动作预测另一种体型的运动，检验动作能否跨角色迁移。",
     "code": null,
     "project": null,
-    "added_at": "2026-12-01T10:56:22Z"
+    "added_at": "2026-12-01T10:56:22Z",
+    "model_types": [
+      "评测研究"
+    ],
+    "tags": [
+      "跨具身迁移",
+      "跨场景动作迁移"
+    ]
   },
   {
     "title": "SurgTransfer: Multi-Step Latent Action Modeling for Action Transfer in Surgical World Model",
@@ -851,6 +1091,2421 @@
     "summary": "从手术视频的多步变化中学习可组合的潜动作，把示范动作放到另一张手术画面上，预测器械和组织接下来的运动。",
     "code": "https://github.com/bhattarailab/Surgical-Vision-World-Model",
     "project": null,
-    "added_at": "2026-12-01T10:56:22Z"
+    "added_at": "2026-12-01T10:56:22Z",
+    "model_types": [
+      "潜动作视频世界模型"
+    ],
+    "tags": [
+      "跨场景动作迁移",
+      "多步预测"
+    ]
+  },
+  {
+    "title": "JoyAI-RA 0.5: Scaling Robot Manipulation Learning via Dual Action Alignment",
+    "authors": [
+      "JoyAI-RA Team"
+    ],
+    "published": "2026-08-06",
+    "source": "https://arxiv.org/abs/2608.05674",
+    "arxiv": "2608.05674",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-08-06T07:14:55Z",
+    "id": "2608.05674",
+    "group": "policy",
+    "representation": "other",
+    "summary": "JoyAI-RA从人和机器人视频的视觉变化推断潜动作，用这些动作训练世界模型，再用有记录的末端轨迹把策略接到真实机器人。",
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "跨具身迁移"
+    ],
+    "code": null,
+    "project": "https://joyai-ra-05.github.io/",
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "LAWM-3D: Learning 3D-Aware Latent Actions from Human Videos for Generalizable Robot World Models",
+    "authors": [
+      "Jiarui Yang",
+      "Jiale Zhange",
+      "Jiawei Li",
+      "Hang Guo",
+      "Wen Huang",
+      "Jinpeng Wang",
+      "Peidong Liu",
+      "Shu-Tao Xia"
+    ],
+    "published": "2026-08-06",
+    "source": "https://arxiv.org/abs/2608.05706",
+    "arxiv": "2608.05706",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-08-06T07:47:01Z",
+    "id": "2608.05706",
+    "group": "world",
+    "representation": "other",
+    "summary": "LAWM-3D用同步多视角视频提取共享动作，以几何特征约束视角差异，并用RGB与深度重建抑制未来外观泄漏，再用这些动作训练机器人视频世界模型。",
+    "model_types": [
+      "潜动作视频世界模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "运动解耦"
+    ],
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "BooST: Bridging Semantics and Motions for Efficient Skill Transfer",
+    "authors": [
+      "Jusuk Lee",
+      "Daesol Cho",
+      "Jonghun Shin",
+      "Seungyeon Yoo",
+      "Jonghae Park",
+      "Taekbeom Lee",
+      "H. Jin Kim"
+    ],
+    "published": "2026-08-11",
+    "source": "https://arxiv.org/abs/2608.10600",
+    "arxiv": "2608.10600",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-08-11T07:35:12Z",
+    "id": "2608.10600",
+    "group": "policy",
+    "representation": "discrete",
+    "summary": "BooST把示范的视觉语言信息与动作轨迹编码为离散技能，迁移时用视觉语言分支识别技能，再由轻量策略执行。",
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "跨具身迁移",
+      "少样本适配"
+    ],
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "Foresight Without Seeing: Latent Futures for World Action Models",
+    "authors": [
+      "Jiakai Huang",
+      "Zhongbo Wu",
+      "Siyu Xu",
+      "Zheng Zhang",
+      "Zihan Wang",
+      "Shan You",
+      "Chang Xu",
+      "Tao Huang"
+    ],
+    "published": "2026-08-12",
+    "source": "https://arxiv.org/abs/2608.11605",
+    "arxiv": "2608.11605",
+    "doi": null,
+    "arxiv_version": 2,
+    "revised_at": "2026-10-01T03:20:51Z",
+    "id": "2608.11605",
+    "group": "policy",
+    "representation": "other",
+    "summary": "ForeWAM用冻结动作教师提供的潜动作监督未来动力学表示，策略重复利用这些表示生成机器人指令，推理时省去未来视频渲染。",
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [],
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "What Matters for Latent Actions in Robot Learning",
+    "authors": [
+      "Xizhou Bu",
+      "Qingda Hu",
+      "Lei Zhou",
+      "Lingfeng Zhang",
+      "Yingbo Tang",
+      "Zihao Liu",
+      "Xinyi Tao",
+      "Zhiqiang Ma",
+      "Qingqiu Huang",
+      "Chufeng Tang",
+      "Hongbo Wang",
+      "Jing Zhang",
+      "Jiayi Ma",
+      "Hangjun Ye",
+      "Wei Li",
+      "Xiaoshuai Hao"
+    ],
+    "published": "2026-08-20",
+    "source": "https://arxiv.org/abs/2608.19613",
+    "arxiv": "2608.19613",
+    "doi": null,
+    "arxiv_version": 2,
+    "revised_at": "2026-09-26T09:36:10Z",
+    "id": "2608.19613",
+    "group": "representation",
+    "representation": "other",
+    "summary": "作者在同一训练框架下比较41种潜动作设计，检验动作探针等四类代理指标与下游机器人操作表现的关系。",
+    "model_types": [
+      "评测研究",
+      "动作编码器"
+    ],
+    "tags": [],
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "LD4WAM: Learning Latent Dynamics from Human Videos for World Action Models",
+    "authors": [
+      "Zhenhao Shen",
+      "Jiaqi Liang",
+      "Jasper Lu",
+      "Feng Jiang",
+      "Yuran Wang",
+      "Chuanbo Wei",
+      "Jiayi Liu",
+      "Jianchun Yang",
+      "Qize Yu",
+      "Jiadi You",
+      "Ce Hao",
+      "Guanqi He",
+      "Chen Xie",
+      "Ruihai Wu"
+    ],
+    "published": "2026-08-23",
+    "source": "https://arxiv.org/abs/2608.22403",
+    "arxiv": "2608.22403",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-08-23T13:09:30Z",
+    "id": "2608.22403",
+    "group": "policy",
+    "representation": "other",
+    "summary": "LD4WAM在人的操作视频中结合语义重建和实测运动学习动力学表示，再从生成的未来画面提取相同表示，作为机器人动作生成的条件。",
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "跨具身迁移"
+    ],
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "Latent Action as Intention Enables Efficient Future Imagination for World Action Models",
+    "authors": [
+      "Xiang Li",
+      "Yupeng Zheng",
+      "Songen Gu",
+      "Huailiang Ma",
+      "Feng Yu",
+      "Yuhang Zheng",
+      "Xian Nie",
+      "Shanshuai Yuan",
+      "Yujie Zang",
+      "Weize Li",
+      "Shuai Tian",
+      "Moyang Liu",
+      "Ya-Qin Zhang",
+      "Wenchao Ding"
+    ],
+    "published": "2026-08-25",
+    "source": "https://arxiv.org/abs/2608.24882",
+    "arxiv": "2608.24882",
+    "doi": null,
+    "arxiv_version": 2,
+    "revised_at": "2026-09-01T06:44:23Z",
+    "id": "2608.24882",
+    "group": "policy",
+    "representation": "other",
+    "summary": "LAWA从无动作标注的视频预训练离散动作编码器，策略以其码本为监督，同时预测连续的未来意图和可执行的动作序列。",
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "少样本适配"
+    ],
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "CLAP: Cross-Embodiment Video World Models are Zero-Shot Physical Simulators",
+    "authors": [
+      "Kechen Liu",
+      "Ola Shorinwa"
+    ],
+    "published": "2026-08-27",
+    "source": "https://arxiv.org/abs/2608.27406",
+    "arxiv": "2608.27406",
+    "doi": null,
+    "arxiv_version": 2,
+    "revised_at": "2026-09-11T03:10:43Z",
+    "id": "2608.27406",
+    "group": "world",
+    "representation": "other",
+    "summary": "CLAP先用潜动作在无标注的人类和机器人视频中学习动作后果，再把同一视频预测模型对齐到机器人末端位姿，支持不同机器人的控制。",
+    "model_types": [
+      "潜动作视频世界模型"
+    ],
+    "tags": [
+      "跨具身迁移",
+      "少样本适配"
+    ],
+    "code": null,
+    "project": "https://omni-clap.github.io",
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "GeomVLA: Unifying Scene, Motion, and Action in 3D",
+    "authors": [
+      "Ziyin Xiong",
+      "Nikolaos Gkanatsios",
+      "Moritz Reuss",
+      "Katerina Fragkiadaki"
+    ],
+    "published": "2026-09-12",
+    "source": "https://arxiv.org/abs/2609.13812",
+    "arxiv": "2609.13812",
+    "doi": null,
+    "arxiv_version": 2,
+    "revised_at": "2026-09-15T19:55:53Z",
+    "id": "2609.13812",
+    "group": "policy",
+    "representation": "continuous",
+    "summary": "GeomVLA学习预测场景点的三维运动轨迹，取轨迹去噪器的中间运动表示指导机器人动作生成，使所预测的运动与控制共用同一三维坐标系。",
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [],
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "Reconstructing Is Not Acting: Action-Centric Latent Dynamics Modeling",
+    "authors": [
+      "Dingjie Fu",
+      "Dianxing Shi",
+      "Yangyang Xu",
+      "Jun Yu"
+    ],
+    "published": "2026-09-14",
+    "source": "https://arxiv.org/abs/2609.15189",
+    "arxiv": "2609.15189",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-09-14T08:10:46Z",
+    "id": "2609.15189",
+    "group": "representation",
+    "representation": "other",
+    "summary": "ACT-LAM用动作查询从视觉变化中筛选有用的转移信息，再逐层注入前向预测器，检验这些动作表示能否改善机器人视觉规划。",
+    "model_types": [
+      "动作编码器",
+      "潜动作特征世界模型"
+    ],
+    "tags": [
+      "运动解耦",
+      "规划控制"
+    ],
+    "code": "https://github.com/DingjieFu/ACT-LAM",
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "WLA$^3$: World Latent Action Modeling for Semantics, Dynamics, and Kinematics",
+    "authors": [
+      "Peidong Liu",
+      "Zhiyuan Xiang",
+      "Mingyang Li",
+      "Wenhao Li",
+      "Jiale Zhang",
+      "Jiahao Sun",
+      "Jiawei Li"
+    ],
+    "published": "2026-09-14",
+    "source": "https://arxiv.org/abs/2609.15870",
+    "arxiv": "2609.15870",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-09-14T16:59:00Z",
+    "id": "2609.15870",
+    "group": "policy",
+    "representation": "continuous",
+    "summary": "WLA³将多相机观测与可用的机器人状态变化压缩为局部潜动作，再让策略共同预测潜动作和对应机器人的真实控制量。",
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "跨具身迁移"
+    ],
+    "code": null,
+    "project": "https://wla-3.github.io/",
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "GeoLAM: Learning Geometry-Grounded Latent Actions from Unlabeled Human Videos",
+    "authors": [
+      "Yifan Xie",
+      "Hekun Tian",
+      "Jinkun Liu",
+      "YuAn Wang",
+      "Qiao Sun",
+      "Wenbo Ding"
+    ],
+    "published": "2026-09-15",
+    "source": "https://arxiv.org/abs/2609.17099",
+    "arxiv": "2609.17099",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-09-15T12:31:34Z",
+    "id": "2609.17099",
+    "group": "representation",
+    "representation": "continuous",
+    "summary": "GeoLAM用训练期几何教师提供的三维位移和表面变化监督连续动作编码，再用人类视频学到的编码指导机器人动作预测。",
+    "model_types": [
+      "动作编码器",
+      "策略模型"
+    ],
+    "tags": [
+      "运动解耦"
+    ],
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "UMI-Bridge: Action-Anchored Latent Alignment across Human and Robot Manipulation Data",
+    "authors": [
+      "Haiyi Liu",
+      "Jinming Ma",
+      "Ke Rui",
+      "Yuteng Wei",
+      "Yuan Ma",
+      "Yushen Zuo",
+      "Honglong Tian",
+      "Haoran Jia",
+      "Weitao Zhou",
+      "Jiawei Wang",
+      "Shiyi Chen",
+      "Haiyan Mao",
+      "Jiaqi Zhang",
+      "Chun Zhang",
+      "Minglei Li"
+    ],
+    "published": "2026-09-16",
+    "source": "https://arxiv.org/abs/2609.18232",
+    "arxiv": "2609.18232",
+    "doi": null,
+    "arxiv_version": 2,
+    "revised_at": "2026-09-28T15:12:29Z",
+    "id": "2609.18232",
+    "group": "policy",
+    "representation": "other",
+    "summary": "UMI-Bridge用同步头戴与腕部视频学习双视角动作表示，以手持设备测得的夹爪与末端运动对齐人和机器人的操作，再监督策略微调。",
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "跨具身迁移",
+      "少样本适配"
+    ],
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "Improving Cross-embodiment Transfer in Latent Action Models with Action-Similarity Supervision",
+    "authors": [
+      "Maxime Alvarez",
+      "Renzo Caballero",
+      "Tatsuya Matsushima",
+      "Yusuke Iwasawa",
+      "Yutaka Matsuo"
+    ],
+    "published": "2026-09-17",
+    "source": "https://arxiv.org/abs/2609.19846",
+    "arxiv": "2609.19846",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-09-17T07:55:35Z",
+    "id": "2609.19846",
+    "group": "representation",
+    "representation": "other",
+    "summary": "作者用已知机器人动作序列的相似程度约束视频潜动作之间的距离，检验另一种机器人能否复用相同操作的表示。",
+    "model_types": [
+      "动作编码器",
+      "评测研究"
+    ],
+    "tags": [
+      "跨具身迁移",
+      "运动解耦"
+    ],
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "GALA: Geometry-Aware Latent Action Modeling for Vision-Language-Action Model Pretraining across Embodiments",
+    "authors": [
+      "Yichen Liu",
+      "Puzhen Yuan",
+      "Xiang Zhu",
+      "Yanjiang Guo",
+      "Jianyu Chen"
+    ],
+    "published": "2026-09-18",
+    "source": "https://arxiv.org/abs/2609.21948",
+    "arxiv": "2609.21948",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-09-18T16:05:03Z",
+    "id": "2609.21948",
+    "group": "representation",
+    "representation": "other",
+    "summary": "GALA把视频中的整体动作与手指、夹爪的三维局部运动一起编码，构造跨执行器共享的动作表示，用于机器人策略预训练。",
+    "model_types": [
+      "动作编码器",
+      "策略模型"
+    ],
+    "tags": [
+      "跨具身迁移"
+    ],
+    "code": null,
+    "project": "https://puzhenyuan.github.io/GALA-website/",
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "Algebraic Consistency Alone Does Not Certify Temporal Structure in Latent Action Models",
+    "authors": [
+      "Di Wen",
+      "Ruodi Zhang",
+      "Kailun Yang",
+      "Kunyu Peng"
+    ],
+    "published": "2026-09-20",
+    "source": "https://arxiv.org/abs/2609.23478",
+    "arxiv": "2609.23478",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-09-20T09:03:21Z",
+    "id": "2609.23478",
+    "group": "representation",
+    "representation": "other",
+    "summary": "作者打乱视频帧的时间配对再训练潜动作模型，发现组合与反向一致性指标仍能改善，用错配对照检验动作码是否真的学到了时序。",
+    "model_types": [
+      "评测研究",
+      "动作编码器"
+    ],
+    "tags": [],
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "GDLAM: Group-Disentangled Latent Action Model for Highly Disentangled Embodied Pretraining",
+    "authors": [
+      "Jiarui Yang",
+      "Jiawei Li",
+      "Jiale Zhang",
+      "Hang Guo",
+      "Wen Huang",
+      "Maowei Hu",
+      "Tao Dai",
+      "Shu-Tao Xia"
+    ],
+    "published": "2026-08-10",
+    "source": "https://arxiv.org/abs/2609.26118",
+    "arxiv": "2609.26118",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-08-10T01:38:21Z",
+    "id": "2609.26118",
+    "group": "representation",
+    "representation": "continuous",
+    "summary": "GDLAM把视频潜动作分成各自带有变分瓶颈的若干组，用空间门控和互斥约束分配局部运动，再检验各组能否独立干预动作。",
+    "model_types": [
+      "动作编码器"
+    ],
+    "tags": [
+      "运动解耦"
+    ],
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "Less Language, More Latents: Annotation-Efficient VLAs for Driving",
+    "authors": [
+      "Alexey Zakharov",
+      "Kemal Oksuz",
+      "Puneet K. Dokania"
+    ],
+    "published": "2026-09-23",
+    "source": "https://arxiv.org/abs/2609.27747",
+    "arxiv": "2609.27747",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-09-23T12:00:04Z",
+    "id": "2609.27747",
+    "group": "policy",
+    "representation": "discrete",
+    "summary": "LADA从驾驶观测与轨迹中学出离散的高层驾驶意图，再用少量附带语言指令的样本建立映射，训练能听从指令的驾驶策略。",
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [],
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "Action Forcing: Training World Models on Unsupervised Video by Recovering Underlying Egomotion Bases",
+    "authors": [
+      "Ashish Sundar",
+      "Tiankuo Hou",
+      "Zhong Fan",
+      "Chunbo Luo",
+      "Xiaoyang Wang"
+    ],
+    "published": "2026-09-24",
+    "source": "https://arxiv.org/abs/2609.30595",
+    "arxiv": "2609.30595",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-09-24T22:19:08Z",
+    "id": "2609.30595",
+    "group": "world",
+    "representation": "continuous",
+    "summary": "Action Forcing从无标注视频的像素轨迹中提取反复出现的自运动方向，用主成分形成可组合的前进与转向控制，再训练受这些控制驱动的视频生成器。",
+    "model_types": [
+      "潜动作视频世界模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "运动解耦"
+    ],
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "ATI-VLA: Action-Centric Predictive Vision-Language-Action Models via Actionable Alignment Then Adaptive Injection",
+    "authors": [
+      "Yijie Zhu",
+      "Rui Shao",
+      "Jie He",
+      "Wei Li",
+      "Bo Zhao",
+      "Yelin Wang",
+      "Xiaochen Yuan",
+      "Tao Tan",
+      "Miao Zhang",
+      "Xiaojiang Peng",
+      "Zitong Yu"
+    ],
+    "published": "2026-10-01",
+    "source": "https://arxiv.org/abs/2610.01741",
+    "arxiv": "2610.01741",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-10-01T14:12:23Z",
+    "id": "2610.01741",
+    "group": "policy",
+    "representation": "discrete",
+    "summary": "ATI-VLA用共享的离散码本对齐观测转移与机器人动作，使来自视觉预测的编码能够参与动作解码。",
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [],
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "World Action Learning via Interaction-Centric Spectral Latent Guidance",
+    "authors": [
+      "Zhiming Liu",
+      "Yikun Miao",
+      "Ying Chen",
+      "Hongrui Yin",
+      "Fangqi Zhu",
+      "Xiaoyi Pang",
+      "Quanxin Shou",
+      "Zhengyang Yan",
+      "Haodong Wang",
+      "Song Guo"
+    ],
+    "published": "2026-10-02",
+    "source": "https://arxiv.org/abs/2610.03607",
+    "arxiv": "2610.03607",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-10-02T17:08:12Z",
+    "id": "2610.03607",
+    "group": "policy",
+    "representation": "other",
+    "summary": "WING从第一人称视频中分离观察者运动和手物交互，把交互编码成潜动作，再取人和机器人动作中共有的低频变化指导策略。",
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "跨具身迁移",
+      "运动解耦"
+    ],
+    "code": null,
+    "project": "https://mikuz12.github.io/wing/",
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "TERRA: Learning Transportable Latent Actions through Temporal Effect Representation and Relational Alignment",
+    "authors": [
+      "Tianxingjian Ding",
+      "Mubarak Shah",
+      "Yu Tian"
+    ],
+    "published": "2026-10-07",
+    "source": "https://arxiv.org/abs/2610.09509",
+    "arxiv": "2610.09509",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-10-07T06:07:19Z",
+    "id": "2610.09509",
+    "group": "representation",
+    "representation": "continuous",
+    "summary": "TERRA用片段的净特征变化和片段内的时序变化学习连续动作，把动作放入另一初始状态解码，约束其产生与源片段一致的效果。",
+    "model_types": [
+      "动作编码器"
+    ],
+    "tags": [
+      "跨场景动作迁移",
+      "运动解耦"
+    ],
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "Beyond Masks and Trajectories: Flow-Guided Latent Action Injection for Stable Surgical Video Generation",
+    "authors": [
+      "Tsz-Yui Qin",
+      "Siyu Zhou",
+      "Chi-Keung Tang"
+    ],
+    "published": "2026-10-07",
+    "source": "https://arxiv.org/abs/2610.09800",
+    "arxiv": "2610.09800",
+    "doi": null,
+    "arxiv_version": 2,
+    "revised_at": "2026-10-21T11:49:53Z",
+    "id": "2610.09800",
+    "group": "world",
+    "representation": "other",
+    "summary": "FLAIR从手术视频的光流中学习潜动作先验，用文本预测相应动作，再注入冻结的视频模型以控制所生成的器械运动。",
+    "model_types": [
+      "潜动作视频世界模型",
+      "动作编码器"
+    ],
+    "tags": [],
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "Cross-Embodiment Robot Foundation World Models with Latent Actions",
+    "authors": [
+      "Huang Huang",
+      "Sriram Yenamandra",
+      "Arjun Majumdar",
+      "Elie Aljalbout",
+      "Tushar Nagarajan",
+      "Tsung-Yen Yang",
+      "Akshara Rai",
+      "Michael Rabbat",
+      "Li Fei-Fei",
+      "Jiajun Wu",
+      "Tingfan Wu",
+      "Franziska Meier"
+    ],
+    "published": "2026-10-07",
+    "source": "https://arxiv.org/abs/2610.10846",
+    "arxiv": "2610.10846",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-10-07T19:51:22Z",
+    "id": "2610.10846",
+    "group": "world",
+    "representation": "other",
+    "summary": "LAC-WM把不同机器人观测中的运动编码进同一潜动作空间，再以共享动作为条件训练世界模型，并比较适配新机器人的表现。",
+    "model_types": [
+      "潜动作视频世界模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "跨具身迁移"
+    ],
+    "code": null,
+    "project": "https://lacwm.github.io/",
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "LAPT-Scale: Scaling Embodied Policies with Latent Action Pre-Training on Human Videos",
+    "authors": [
+      "Zhiyuan Xiang",
+      "Peidong Liu",
+      "Mingyang Li",
+      "Jiawei Li",
+      "Wenhow Li",
+      "Wenbo Ding",
+      "Xiang Deng"
+    ],
+    "published": "2026-10-09",
+    "source": "https://arxiv.org/abs/2610.13732",
+    "arxiv": "2610.13732",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-10-09T15:29:20Z",
+    "id": "2610.13732",
+    "group": "policy",
+    "representation": "continuous",
+    "summary": "LAPT-Scale用光流与感知特征约束连续潜动作对人类视频帧间变化的解释，再用这些动作预训练策略，最后对齐到目标机器人。",
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "跨具身迁移"
+    ],
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "UniLAP: A Unified Latent Action Policy for Cross-Embodiment Manipulation",
+    "authors": [
+      "Lei Yao",
+      "Qiao Feng",
+      "Mutian Tong",
+      "Qihao Yun",
+      "Lap-Pui Chau",
+      "Lingjie Liu"
+    ],
+    "published": "2026-10-03",
+    "source": "https://arxiv.org/abs/2610.16969",
+    "arxiv": "2610.16969",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-10-12T15:33:56Z",
+    "id": "2610.16969",
+    "group": "policy",
+    "representation": "continuous",
+    "summary": "UniLAP用无标注运动线索减少外观干扰，再以流匹配将动作教师提取的连续潜动作蒸馏给策略，使其仅凭当前观测就能选动作。",
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "跨具身迁移",
+      "运动解耦"
+    ],
+    "code": null,
+    "project": null,
+    "openreview_date": "2026-10-03",
+    "openreview": "https://openreview.net/forum?id=PaWTanwG91",
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "Interaction Latents as Actions for Contact-Rich Manipulation",
+    "authors": [
+      "Yuhang Zheng",
+      "Yujie Zang",
+      "Yuchen Liu",
+      "Yupeng Zheng",
+      "Zhennan Jiang",
+      "Zebin Xing",
+      "Shuai Tian",
+      "Songen Gu",
+      "Jingxiang Guo",
+      "Chen Gao",
+      "Zhongpu Xia",
+      "Shuicheng Yan"
+    ],
+    "published": "2026-10-13",
+    "source": "https://arxiv.org/abs/2610.18855",
+    "arxiv": "2610.18855",
+    "doi": null,
+    "arxiv_version": 2,
+    "revised_at": "2026-10-14T16:29:07Z",
+    "id": "2610.18855",
+    "group": "policy",
+    "representation": "other",
+    "summary": "ILA在视觉条件下联合重建机器人动作与触觉变化，把运动、接触和力的变化编码为策略可生成的交互表示，再解码成控制指令。",
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [],
+    "code": null,
+    "project": "https://mrsecant.github.io/ILA/",
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "SonoWorld: Towards Interactive Pose-Controllable Ultrasound World Models",
+    "authors": [
+      "Zefan Yang",
+      "Zheyuan Zhang",
+      "Boris Maihe",
+      "Yikang Liu",
+      "Hang Yu",
+      "Ankush Mukherjee",
+      "Xiao Chen",
+      "Pingkun Yan",
+      "Terrence Chen",
+      "Shanhui Sun"
+    ],
+    "published": "2026-10-14",
+    "source": "https://arxiv.org/abs/2610.19327",
+    "arxiv": "2610.19327",
+    "doi": null,
+    "arxiv_version": 2,
+    "revised_at": "2026-10-19T19:17:06Z",
+    "id": "2610.19327",
+    "group": "world",
+    "representation": "other",
+    "summary": "SonoWorld先从无探头位姿标注的超声视频中学习潜动作条件下的画面变化，再用少量电磁跟踪扫描对齐六自由度探头运动，生成后续超声图像。",
+    "model_types": [
+      "潜动作视频世界模型"
+    ],
+    "tags": [
+      "少样本适配",
+      "多步预测"
+    ],
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "VITAL: Visually Grounded Action Tokens for One-Step Driving Planning",
+    "authors": [
+      "Ao Liang",
+      "Youquan Liu",
+      "Mingxiao Li",
+      "Wei Chow",
+      "Lingdong Kong",
+      "Yue Liao",
+      "Dongyue Lu",
+      "Yu Yang",
+      "Wei Yin",
+      "Runnan Chen"
+    ],
+    "published": "2026-10-14",
+    "source": "https://arxiv.org/abs/2610.20604",
+    "arxiv": "2610.20604",
+    "doi": null,
+    "arxiv_version": 2,
+    "revised_at": "2026-11-26T04:08:56Z",
+    "id": "2610.20604",
+    "group": "policy",
+    "representation": "other",
+    "summary": "VITAL从未来驾驶画面提取主要运动，再用紧凑残差修正轨迹误差，以这两部分作为训练目标，使策略能从当前画面和导航指令预测行驶轨迹。",
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [],
+    "code": null,
+    "project": "https://worldbench.github.io/vital",
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "EgoJEPA: Beyond Retargeting for Dexterous Manipulation from Egocentric Videos",
+    "authors": [
+      "Meng Cao",
+      "Can Zhao",
+      "Jinjie Wei",
+      "Haonan Zhao",
+      "Yulong Zhang",
+      "Duo Han",
+      "Xiaofan Li",
+      "Ziwu Song",
+      "Rongtao Xu",
+      "Ruyi Gan",
+      "Hao Wang",
+      "Qian Wang",
+      "Daolin Ma",
+      "Ian Reid",
+      "Xiaodan Liang"
+    ],
+    "published": "2026-10-14",
+    "source": "https://arxiv.org/abs/2610.20904",
+    "arxiv": "2610.20904",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-10-14T20:34:18Z",
+    "id": "2610.20904",
+    "group": "policy",
+    "representation": "other",
+    "summary": "EgoJEPA结合人的手部运动差分与JEPA视觉预测学习潜动作，再联合预测未来视觉变化和潜动作，并用轻量适配器对齐不同机器人。",
+    "model_types": [
+      "策略模型",
+      "潜动作特征世界模型"
+    ],
+    "tags": [
+      "JEPA特征预测",
+      "跨具身迁移"
+    ],
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "LTM: Latent Transition Based In-Context Memory for Vision-Language-Action Models",
+    "authors": [
+      "Qixin Sun",
+      "WenLong Gao",
+      "Xiansheng Chen",
+      "Zhongyuan Wang",
+      "Si Liu",
+      "Pengwei Wang"
+    ],
+    "published": "2026-10-15",
+    "source": "https://arxiv.org/abs/2610.21362",
+    "arxiv": "2610.21362",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-10-15T06:41:20Z",
+    "id": "2610.21362",
+    "group": "policy",
+    "representation": "other",
+    "summary": "LTM用冻结的潜动作编码器把连续观测之间的变化写入历史记忆，让操作策略在目标离开视野后仍可利用早先发生的交互。",
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [],
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "What Should Robot Policies Learn to Predict? Rethinking Supervision Targets in Vision-Language-Action Learning",
+    "authors": [
+      "Haitao Shen",
+      "Hanyu Liu",
+      "Yihan Lin",
+      "Huiping Liu",
+      "Junbo Cui",
+      "Daoheng Li",
+      "Yang Li",
+      "Jing Zhang",
+      "Wenxin Li",
+      "Yuan Yao"
+    ],
+    "published": "2026-10-15",
+    "source": "https://arxiv.org/abs/2610.21915",
+    "arxiv": "2610.21915",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-10-15T14:01:06Z",
+    "id": "2610.21915",
+    "group": "representation",
+    "representation": "other",
+    "summary": "作者在固定预算下比较三种潜动作监督和三种未来视觉监督，对照机器人控制结果，检验策略学到的是相对动作、绝对位置还是任务身份。",
+    "model_types": [
+      "评测研究",
+      "策略模型"
+    ],
+    "tags": [
+      "JEPA特征预测"
+    ],
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "TS-WAM: Temporal Latent Actions and World-Action Coupling for Vision-Language Robot Control",
+    "authors": [
+      "Menghao Yin",
+      "Jiaju Yin",
+      "Xiyue Dong",
+      "Lixin Xu",
+      "Zhenhui Zhang",
+      "Ke Zhang",
+      "Yating Feng",
+      "Renjing Xu"
+    ],
+    "published": "2026-10-15",
+    "source": "https://arxiv.org/abs/2610.21922",
+    "arxiv": "2610.21922",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-10-15T14:05:28Z",
+    "id": "2610.21922",
+    "group": "policy",
+    "representation": "other",
+    "summary": "TS-WAM在机器人示范和人类视频上学习时序表示，再根据当前观测与指令预测潜动作，用它推演未来视觉特征并指导动作生成。",
+    "model_types": [
+      "策略模型",
+      "潜动作特征世界模型"
+    ],
+    "tags": [
+      "JEPA特征预测"
+    ],
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "ViMoLa: Discrete Motion Tokens for Language-Guided Video Generation",
+    "authors": [
+      "Bishoy Galoaa",
+      "Sarah Ostadabbas"
+    ],
+    "published": "2026-10-18",
+    "source": "https://arxiv.org/abs/2610.25595",
+    "arxiv": "2610.25595",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-10-18T23:54:19Z",
+    "id": "2610.25595",
+    "group": "world",
+    "representation": "discrete",
+    "summary": "ViMoLa把视频的稠密运动轨迹压缩成离散运动码，用文本预测这些码并控制图生视频模型，再通过打乱运动码检验方向控制。",
+    "model_types": [
+      "潜动作视频世界模型",
+      "动作编码器"
+    ],
+    "tags": [],
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "Multi-View Latent Action Pretraining for Cross-Embodiment Robot Learning from Videos",
+    "authors": [
+      "Oliver Hausdörfer",
+      "Felix Minzenmay",
+      "Mani Majd",
+      "Maximilian P. Christof",
+      "Shiyuan Zhang",
+      "Angela P. Schoellig"
+    ],
+    "published": "2026-10-20",
+    "source": "https://arxiv.org/abs/2610.27794",
+    "arxiv": "2610.27794",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-10-20T07:55:43Z",
+    "id": "2610.27794",
+    "group": "policy",
+    "representation": "other",
+    "summary": "作者先用交叉注意力融合多机位视频，从同步画面变化推断潜动作，再用两级流匹配连接潜动作预测与机器人动作生成。",
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "跨具身迁移"
+    ],
+    "code": null,
+    "project": "https://learnsyslab.github.io/multiview_latent_action_pretraining/",
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "Quantum-JEPA: Quantum Born Priors for Latent-Action JEPA World Models",
+    "authors": [
+      "Zhiyuan Liu",
+      "Sicheng Liu",
+      "Haiyu Wu"
+    ],
+    "published": "2026-10-20",
+    "source": "https://arxiv.org/abs/2610.27921",
+    "arxiv": "2610.27921",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-10-20T09:33:35Z",
+    "id": "2610.27921",
+    "group": "world",
+    "representation": "discrete",
+    "summary": "Quantum-JEPA从条件量子先验采样二值潜动作，让同一个预测器生成不同的未来特征，并通过预测结果与观测的匹配学习多种可能的运动。",
+    "model_types": [
+      "潜动作特征世界模型"
+    ],
+    "tags": [
+      "JEPA特征预测"
+    ],
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "Skeleton-Grounded Latent Action Model for Robot World Models",
+    "authors": [
+      "Qi Lv",
+      "Jiayi Lin",
+      "Yuxin Jiang",
+      "Jianzong Wang",
+      "Xiang Deng",
+      "Mike Shou Zheng"
+    ],
+    "published": "2026-10-22",
+    "source": "https://arxiv.org/abs/2610.31474",
+    "arxiv": "2610.31474",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-10-22T16:01:33Z",
+    "id": "2610.31474",
+    "group": "world",
+    "representation": "other",
+    "summary": "SkeLAM借助机器人骨架把帧间变化拆成运动学动作与剩余视觉变化，再用两个条件分支预测新画面，并检验人类运动能否迁移给机器人。",
+    "model_types": [
+      "潜动作视频世界模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "跨具身迁移",
+      "运动解耦"
+    ],
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "DynaSlots: Slot-Centric 3D Dynamics Pretraining for Robot Manipulation",
+    "authors": [
+      "Meng Li",
+      "Lijiang Chen",
+      "Qi Zhao",
+      "Jun Jiang",
+      "Longhao Zou",
+      "Shuchang Lyu",
+      "Guangliang Cheng"
+    ],
+    "published": "2026-10-23",
+    "source": "https://arxiv.org/abs/2610.32330",
+    "arxiv": "2610.32330",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-10-23T08:26:13Z",
+    "id": "2610.32330",
+    "group": "world",
+    "representation": "other",
+    "summary": "DynaSlots从前后两帧点云的对象特征差分中为每个对象提取潜动作，用扩散动力学分别预测其未来状态，同时学习对象之间的交互。",
+    "model_types": [
+      "潜动作状态世界模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "运动解耦"
+    ],
+    "code": null,
+    "project": "https://zhucezhanghao12345-source.github.io/DynaSlots-Anonymous/",
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "EXE: Egocentric Cross-Embodiment Pretraining via Factorized Latent Actions for VLA Models",
+    "authors": [
+      "Qingyuan Cai",
+      "Bo Zhang",
+      "Yongzhen Huang",
+      "Jianyu Chen"
+    ],
+    "published": "2026-10-24",
+    "source": "https://arxiv.org/abs/2610.33685",
+    "arxiv": "2610.33685",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-10-24T14:08:42Z",
+    "id": "2610.33685",
+    "group": "policy",
+    "representation": "other",
+    "summary": "EXE把第一人称人类视频中的动作分成共享操作意图与执行者特有的运动，让机械夹爪和灵巧手复用共享部分来训练策略。",
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "跨具身迁移",
+      "运动解耦"
+    ],
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "ThinkWorld: World Imagination Reinforces Chain-of-Dynamics Reasoning",
+    "authors": [
+      "Chaehyun Kim",
+      "Chi-Pin Huang",
+      "Jisoo Kim",
+      "Min-Hung Chen",
+      "Yu-Chiang Frank Wang",
+      "Seungryong Kim",
+      "Fu-En Yang"
+    ],
+    "published": "2026-10-27",
+    "source": "https://arxiv.org/abs/2610.37666",
+    "arxiv": "2610.37666",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-10-27T17:59:52Z",
+    "id": "2610.37666",
+    "group": "policy",
+    "representation": "discrete",
+    "summary": "ThinkWorld把操作过程表示为离散运动码序列，再用这些码预测动作后果，借助无动作标注的人类视频强化能解释实际变化的动作序列。",
+    "model_types": [
+      "策略模型",
+      "潜动作视频世界模型"
+    ],
+    "tags": [
+      "跨具身迁移"
+    ],
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "Self-Supervised Latent Action-Conditioned World Modeling for Time Series",
+    "authors": [
+      "Chia-Han Kuo",
+      "Chengshuai Zhao",
+      "Huan Liu",
+      "Lo Pang-Yun Ting"
+    ],
+    "published": "2026-10-27",
+    "source": "https://arxiv.org/abs/2610.37963",
+    "arxiv": "2610.37963",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-10-27T20:49:21Z",
+    "id": "2610.37963",
+    "group": "world",
+    "representation": "other",
+    "summary": "ACTS-WM从一般时间序列的观测转移中推断潜动作，再以动作和任务信息为条件预测未来的JEPA特征，并在预测与分类任务上评估。",
+    "model_types": [
+      "潜动作特征世界模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "JEPA特征预测"
+    ],
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "BeyondRetarget: Learning Executable Humanoid Motions Directly from Monocular Video",
+    "authors": [
+      "Tianyu Xiong",
+      "Yi Lu",
+      "Jinrui Wang",
+      "Ziqi Liang",
+      "Dandan Lei",
+      "Xiaoyang Zhou",
+      "Xiao-xiao Long",
+      "Qiu Shen",
+      "Xun Cao"
+    ],
+    "published": "2026-09-24",
+    "source": "https://arxiv.org/abs/2609.29850",
+    "arxiv": "2609.29850",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-09-24T14:15:04Z",
+    "id": "2609.29850",
+    "group": "representation",
+    "representation": "continuous",
+    "summary": "BeyondRetarget从单目人体视频编码跨形态共享的连续运动表示，再由各机器人自己的解码器生成可执行的关节轨迹。",
+    "model_types": [
+      "动作编码器"
+    ],
+    "tags": [
+      "跨具身迁移"
+    ],
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "ViDAL: A Visual Dynamics-Grounded Action Latent Space for Vision-Language-Action Models",
+    "authors": [
+      "Yuan Xu",
+      "Yixiang Chen",
+      "Qisen Ma",
+      "Jiabing Yang",
+      "Peiyan Li",
+      "Kai Wang",
+      "Jianhua Yang",
+      "Jianlou Si",
+      "Jun Huang",
+      "Jing Liu",
+      "Nianfeng Liu",
+      "Yan Huang",
+      "Liang Wang"
+    ],
+    "published": "2026-10-03",
+    "source": "https://arxiv.org/abs/2610.08150",
+    "arxiv": "2610.08150",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-10-06T11:02:27Z",
+    "id": "2610.08150",
+    "group": "representation",
+    "representation": "continuous",
+    "summary": "ViDAL把有标注的机器人动作片段压缩为连续码，同时用未来视觉变化约束这些码，供VLA生成动作或预测视频。",
+    "model_types": [
+      "动作编码器"
+    ],
+    "tags": [],
+    "code": null,
+    "project": null,
+    "openreview_date": "2026-10-03",
+    "openreview": "https://openreview.net/forum?id=BFHfRuzkh6",
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "A latent control model for realistic rodent motion",
+    "authors": [
+      "Aidan Sirbu",
+      "Charles Y. Zhang",
+      "Yuanjia Yang",
+      "Bence P. Ölveczky",
+      "Talmo D. Pereira",
+      "Blake A. Richards"
+    ],
+    "published": "2026-10-19",
+    "source": "https://arxiv.org/abs/2610.27279",
+    "arxiv": "2610.27279",
+    "doi": null,
+    "arxiv_version": 2,
+    "revised_at": "2026-11-03T20:51:32Z",
+    "id": "2610.27279",
+    "group": "policy",
+    "representation": "continuous",
+    "summary": "SCAMPER把实测大鼠前后时刻的姿态差与虚拟身体的本体感受压成连续运动码，让策略解码为仿真控制指令，并分别学习运动跟踪与自主探索的先验。",
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "规划控制"
+    ],
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "Whole-Body Humanoid Control via Stochastic Motion Tokenization",
+    "authors": [
+      "Michael Drolet",
+      "Oleg Arenz",
+      "Jan Peters"
+    ],
+    "published": "2026-10-27",
+    "source": "https://arxiv.org/abs/2610.36452",
+    "arxiv": "2610.36452",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-10-27T00:58:02Z",
+    "id": "2610.36452",
+    "group": "policy",
+    "representation": "discrete",
+    "summary": "作者把人形机器人的全身运动参考轨迹压成离散动作码，高层策略根据文本或行为标签生成这些码，再由跟踪策略在实体G1上执行运动。",
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "规划控制"
+    ],
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "INTERACT: Learning Interaction-Aware World Dynamics from Driving Videos for Autonomous Driving",
+    "authors": [
+      "Zhan Chen",
+      "Songyan Zhang",
+      "Wenhui Huang",
+      "Zirui Li",
+      "Zhidong Wang",
+      "Qihang Huang",
+      "Shiyu Fang",
+      "Chen Lv"
+    ],
+    "published": "2026-11-02",
+    "source": "https://arxiv.org/abs/2611.02526",
+    "arxiv": "2611.02526",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-11-02T04:55:48Z",
+    "id": "2611.02526",
+    "group": "world",
+    "model_types": [
+      "潜动作特征世界模型",
+      "策略模型"
+    ],
+    "tags": [
+      "规划控制"
+    ],
+    "summary": "从无动作标注的行车视频推断自车动作，预测周围车辆等实体的下一步特征，再把预测结果教给轨迹规划器。",
+    "representation": "other",
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "IGRD: Intent-Guided Representation Disentanglement for Human-to-Robot Manipulation Transfer",
+    "authors": [
+      "Zhiqian Xia",
+      "Lianyang Ma",
+      "Siyu Xia",
+      "Jiancheng Wang",
+      "Haifeng Xia"
+    ],
+    "published": "2026-11-03",
+    "source": "https://arxiv.org/abs/2611.04522",
+    "arxiv": "2611.04522",
+    "doi": null,
+    "arxiv_version": 2,
+    "revised_at": "2026-11-30T14:30:30Z",
+    "id": "2611.04522",
+    "group": "representation",
+    "model_types": [
+      "动作编码器",
+      "策略模型"
+    ],
+    "tags": [
+      "运动解耦",
+      "跨具身迁移"
+    ],
+    "summary": "IGRD从人手和机器人操作视频中分离动作意图，对齐两者的意图表示，再将其解码为机器人可以执行的动作。",
+    "representation": "other",
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "FloMo: 3D Scene Flow as a World Action Model Intermediate for Learning from Human Video",
+    "authors": [
+      "Jeremy Collins",
+      "Namra Patel",
+      "Ayush Agarwal",
+      "Shitij Govil",
+      "Animesh Garg"
+    ],
+    "published": "2026-11-03",
+    "source": "https://arxiv.org/abs/2611.05062",
+    "arxiv": "2611.05062",
+    "doi": null,
+    "arxiv_version": 2,
+    "revised_at": "2026-11-04T03:57:24Z",
+    "id": "2611.05062",
+    "group": "policy",
+    "model_types": [
+      "策略模型"
+    ],
+    "tags": [
+      "跨具身迁移"
+    ],
+    "summary": "FloMo在无动作标注的人类视频中学习预测三维场景流，并用带动作标签的机器人演示学习控制，比较预测运动和预测画面对策略迁移的影响。",
+    "representation": "other",
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "Beyond Prediction Gain: LASR as a Metric for Action-Grounded Latents in World Models",
+    "authors": [
+      "Yu Zhou",
+      "Changsong Lei",
+      "Yixiang Wei",
+      "Kairui Wen",
+      "Huankun Sheng",
+      "Ming Li",
+      "Yeying Fan",
+      "Yu-Hui Wen",
+      "Yong-Jin Liu"
+    ],
+    "published": "2026-11-13",
+    "source": "https://arxiv.org/abs/2611.17775",
+    "arxiv": "2611.17775",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-11-13T05:35:37Z",
+    "id": "2611.17775",
+    "group": "representation",
+    "model_types": [
+      "评测研究"
+    ],
+    "tags": [],
+    "summary": "LASR用记录的动作和实际状态变化作检验目标，衡量潜表示在已知当前状态后还保留多少动作信息，并检查场景与任务进度等捷径。",
+    "representation": "other",
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "Latent World Modeling for Point-Cloud Video Pretraining",
+    "authors": [
+      "Zhuoyue Zhang",
+      "Jian Liu",
+      "Jihua Zhu",
+      "Ajmal Saeed Mian"
+    ],
+    "published": "2026-11-15",
+    "source": "https://arxiv.org/abs/2611.20090",
+    "arxiv": "2611.20090",
+    "doi": null,
+    "arxiv_version": 2,
+    "revised_at": "2026-11-17T05:44:39Z",
+    "id": "2611.20090",
+    "group": "world",
+    "model_types": [
+      "潜动作特征世界模型",
+      "潜动作状态世界模型"
+    ],
+    "tags": [],
+    "summary": "PointWM从点云视频中学习潜动作，用历史观测和潜动作预测未来点的特征与几何位置，避免目标坐标提前透露运动结果。",
+    "representation": "other",
+    "code": "https://github.com/InitalZ/PointWM",
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "Latent Action Policies from Suboptimal Data",
+    "authors": [
+      "Donghyeon Ki",
+      "Xiaoyu Chen",
+      "Jun Ho Seo",
+      "Hayeong Lee",
+      "Kyungyoon Kim",
+      "Byung-Jun Lee",
+      "Li Zhao"
+    ],
+    "published": "2026-10-03",
+    "source": "https://arxiv.org/abs/2611.24482",
+    "arxiv": "2611.24482",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-11-18T14:18:09Z",
+    "id": "2611.24482",
+    "group": "policy",
+    "model_types": [
+      "策略模型"
+    ],
+    "tags": [
+      "少样本适配"
+    ],
+    "summary": "LAPIS在从无动作视频学出的潜动作空间做离线强化学习，用实际出现过的状态转移约束策略改善，再将选中的潜动作解码为可执行控制。",
+    "representation": "other",
+    "code": null,
+    "project": null,
+    "openreview_date": "2026-10-03",
+    "openreview": "https://openreview.net/forum?id=Xci7UXKyyc",
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "Mind World Models: Joint Learning of Motor EEG Representations and Action-Conditioned World Dynamics",
+    "authors": [
+      "Weikang Qiu",
+      "Zheng Huang",
+      "Tinglin Huang",
+      "Yujun Yan",
+      "Rex Ying"
+    ],
+    "published": "2026-11-20",
+    "source": "https://arxiv.org/abs/2611.27029",
+    "arxiv": "2611.27029",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-11-20T03:00:38Z",
+    "id": "2611.27029",
+    "group": "world",
+    "model_types": [
+      "潜动作特征世界模型",
+      "动作编码器"
+    ],
+    "tags": [],
+    "summary": "从自然活动中同步记录的脑电信号提取运动编码，用它预测第一人称视频的未来视觉特征，并检验编码对实际身体运动的解释力。",
+    "representation": "other",
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "Ego4Gen: Generating Geometry-Grounded Motion Tokens as a World-Action Interface",
+    "authors": [
+      "Yang Liu",
+      "Chao Ye",
+      "Jiahao Zhang",
+      "Zeyuan Hou",
+      "Ruijie Fang",
+      "Xiyin Ni",
+      "Xinyang Ren",
+      "Weiyang Lin"
+    ],
+    "published": "2026-11-20",
+    "source": "https://arxiv.org/abs/2611.27513",
+    "arxiv": "2611.27513",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-11-20T12:04:12Z",
+    "id": "2611.27513",
+    "group": "policy",
+    "model_types": [
+      "动作编码器",
+      "策略模型"
+    ],
+    "tags": [],
+    "summary": "Ego4Gen从第一人称画面预测未来点图和三维场景流，再把几何与运动编码译成机器人动作，检验这种运动表示能否迁移到新环境。",
+    "representation": "other",
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "WorldWeave: Rethinking Embodied Navigation through Cross-Task World Modeling",
+    "authors": [
+      "Xuan Yao",
+      "Jiahao Zhang",
+      "Rongjunchen Zhang",
+      "Kaixuan Huang",
+      "Junyu Gao",
+      "Changsheng Xu"
+    ],
+    "published": "2026-11-21",
+    "source": "https://arxiv.org/abs/2611.28553",
+    "arxiv": "2611.28553",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-11-21T04:19:48Z",
+    "id": "2611.28553",
+    "group": "world",
+    "model_types": [
+      "潜动作特征世界模型",
+      "策略模型"
+    ],
+    "tags": [
+      "规划控制"
+    ],
+    "summary": "WorldWeave用逆向与前向动力学从观测变化推断潜动作，使导航和视觉跟踪共享同一套状态转移模型，并把预测用于各自的控制任务。",
+    "representation": "other",
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "What Should World Models Plan Over? Learning Geometry-Aligned Representations of Body Motion",
+    "authors": [
+      "Renhao Zhang",
+      "Abhranil Chandra",
+      "Bruno Castro da Silva"
+    ],
+    "published": "2026-11-22",
+    "source": "https://arxiv.org/abs/2611.29759",
+    "arxiv": "2611.29759",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-11-22T20:47:53Z",
+    "id": "2611.29759",
+    "group": "policy",
+    "model_types": [
+      "动作编码器",
+      "策略模型"
+    ],
+    "tags": [
+      "规划控制"
+    ],
+    "summary": "MotionPort把身体运动轨迹压缩成低维编码，让相似运动在编码空间中靠近，再搜索能够到达目标的动作序列。",
+    "representation": "continuous",
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "LeanWAM: Learning Latent World Action Models from Frozen Video Models",
+    "authors": [
+      "Shaolong Li",
+      "Hongze Fu",
+      "Joyce Chai",
+      "Yinpei Dai"
+    ],
+    "published": "2026-11-24",
+    "source": "https://arxiv.org/abs/2611.31740",
+    "arxiv": "2611.31740",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-11-24T00:50:08Z",
+    "id": "2611.31740",
+    "group": "policy",
+    "model_types": [
+      "动作编码器",
+      "策略模型"
+    ],
+    "tags": [],
+    "summary": "LeanWAM将两次观测之间的变化压缩成一组预测符号，让其驱动冻结的视频生成器，再把这些符号和生成器特征蒸馏给机器人策略。",
+    "representation": "other",
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "Learning Agent States for Latent Action Modeling",
+    "authors": [
+      "Shaoan Xie",
+      "Fan Feng",
+      "Peiyuan Zhu",
+      "Peter Spirtes",
+      "Kun Zhang"
+    ],
+    "published": "2026-11-24",
+    "source": "https://arxiv.org/abs/2611.32017",
+    "arxiv": "2611.32017",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-11-24T05:59:54Z",
+    "id": "2611.32017",
+    "group": "representation",
+    "model_types": [
+      "动作编码器",
+      "潜动作特征世界模型"
+    ],
+    "tags": [
+      "运动解耦"
+    ],
+    "summary": "Agent-State LAM从视频学习紧凑的主体状态，用同一状态空间推断潜动作和预测转移，并通过时间判别减少背景与固定外观的影响。",
+    "representation": "other",
+    "code": "https://github.com/Mid-Push/Agent-State-LAM",
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "FreshVLA: Frequency-Regularized Time Scale Hierarchical Latent Actions for Vision-Language-Action Models",
+    "authors": [
+      "Jiaming Liang",
+      "Yifeng Zhan",
+      "Rongyi He",
+      "Mu Li",
+      "Jiaqi Fan",
+      "Zhiyuan Zhang",
+      "Qiwei Liang",
+      "Zhengjie Zhang",
+      "Boyang Cai",
+      "Ningyuan Zhang",
+      "Xingjian Jing",
+      "Qiang Nie"
+    ],
+    "published": "2026-11-25",
+    "source": "https://arxiv.org/abs/2611.33635",
+    "arxiv": "2611.33635",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-11-25T02:03:41Z",
+    "id": "2611.33635",
+    "group": "policy",
+    "model_types": [
+      "动作编码器",
+      "策略模型"
+    ],
+    "tags": [
+      "运动解耦"
+    ],
+    "summary": "FreshVLA从无动作标注的视频学习连续潜动作，用不同时间跨度和频域约束区分任务进度与细微动作，再用两类信息训练机器人策略。",
+    "representation": "continuous",
+    "code": null,
+    "project": "https://freshvla.github.io/",
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "Co-World Model for Human-Video-to-Robot Transfer via Co-Constructed Shared Latent Dynamics",
+    "authors": [
+      "Xuetao Li",
+      "Xuan Jiang",
+      "Chen Liu",
+      "Zhongrui Rao",
+      "Yu Ling",
+      "Hui Wang",
+      "Sheng Liu",
+      "Miao Li"
+    ],
+    "published": "2026-11-25",
+    "source": "https://arxiv.org/abs/2611.34302",
+    "arxiv": "2611.34302",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-11-25T12:54:52Z",
+    "id": "2611.34302",
+    "group": "world",
+    "model_types": [
+      "潜动作状态世界模型",
+      "策略模型"
+    ],
+    "tags": [
+      "跨具身迁移",
+      "规划控制"
+    ],
+    "summary": "CoWM从人和机器人的演示中分离物体关系与具身背景，根据动作对物体产生的效果对齐潜动作，再通过滚动规划把人类示范变成机器人指令。",
+    "representation": "other",
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "MotionMEM: Self-Supervised Motion Tokens as Memory for Vision-Language-Action Policies",
+    "authors": [
+      "Hongze Fu",
+      "Shaolong Li",
+      "Byeongju Woo",
+      "Yunhao Luo",
+      "Yinpei Dai",
+      "Joyce Chai",
+      "Nima Fazeli"
+    ],
+    "published": "2026-11-26",
+    "source": "https://arxiv.org/abs/2611.36715",
+    "arxiv": "2611.36715",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-11-26T23:01:54Z",
+    "id": "2611.36715",
+    "group": "representation",
+    "model_types": [
+      "动作编码器",
+      "策略模型"
+    ],
+    "tags": [],
+    "summary": "MotionMEM让一个运动符号配合首帧重建片段，把各段的变化存作机器人策略的记忆，检验这些符号是否能补足稀疏历史帧。",
+    "representation": "other",
+    "code": null,
+    "project": "https://hongzefu.github.io/motionmem",
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "ELMO: Emergent Representations In Imitation Learning Via Dynamic Hierarchical Action Chunking",
+    "authors": [
+      "Jasper Gerigk",
+      "Yang Xu",
+      "Nicholas Rhinehart",
+      "Igor Gilitschenski"
+    ],
+    "published": "2026-11-25",
+    "source": "https://arxiv.org/abs/2611.34741",
+    "arxiv": "2611.34741",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-11-25T17:19:06Z",
+    "id": "2611.34741",
+    "group": "policy",
+    "model_types": [
+      "动作编码器",
+      "策略模型"
+    ],
+    "tags": [],
+    "summary": "ELMO将腕部画面和机器人自身状态的轨迹分成不等长的动作阶段，学习连续的行为码，再结合当前观测解码成可执行的动作。",
+    "representation": "continuous",
+    "code": null,
+    "project": "https://uoft-isl.github.io/elmo.github.io/",
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "FreeAct: Demonstration-Free Robot Adaptation via Action-Grounded Generated Videos",
+    "authors": [
+      "Zhe-Han Mo",
+      "Jia-Ning Li",
+      "Jiaxi Song",
+      "Meng-Hao Guo",
+      "Shi-Min Hu"
+    ],
+    "published": "2026-11-30",
+    "source": "https://arxiv.org/abs/2611.40406",
+    "arxiv": "2611.40406",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-11-30T04:22:58Z",
+    "id": "2611.40406",
+    "group": "policy",
+    "model_types": [
+      "动作编码器",
+      "策略模型"
+    ],
+    "tags": [],
+    "summary": "FreeAct从多个实验室的机器人视频学习离散潜动作，并对齐末端运动与夹爪变化，用这些符号给目标环境生成的视频标注动作并适配策略。",
+    "representation": "discrete",
+    "code": null,
+    "project": "https://freeact.pages.dev",
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "id": "or-ae5C6HTb8Q",
+    "title": "DOLA: Latent Action Pretraining from Delta Observations",
+    "authors": [],
+    "published": "2026-10-03",
+    "source": "https://openreview.net/forum?id=ae5C6HTb8Q",
+    "arxiv": null,
+    "doi": null,
+    "group": "world",
+    "representation": "other",
+    "model_types": [
+      "潜动作特征世界模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "跨具身迁移",
+      "多步预测"
+    ],
+    "summary": "DOLA从相邻观测特征的差值推断潜动作，再用它预测后续多个时刻的特征；机器人用少量标定动作就能执行视频中的轨迹。",
+    "code": null,
+    "project": "https://dola-anon.github.io",
+    "publication_status": "匿名投稿",
+    "openreview": "https://openreview.net/forum?id=ae5C6HTb8Q",
+    "openreview_date": "2026-10-03",
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "id": "or-dFxJh93AKz",
+    "title": "CLASS: Clustered Latent Actions Separated from Body and Scene for Action Generation",
+    "authors": [],
+    "published": "2026-10-03",
+    "source": "https://openreview.net/forum?id=dFxJh93AKz",
+    "arxiv": null,
+    "doi": null,
+    "group": "representation",
+    "representation": "continuous",
+    "model_types": [
+      "动作编码器"
+    ],
+    "tags": [
+      "跨具身迁移",
+      "运动解耦"
+    ],
+    "summary": "CLASS把不同身体执行同类运动时的潜动作聚在一起，解码器另接收身体或场景信息，让同一簇的中心可以驱动不同机器人。",
+    "code": null,
+    "project": null,
+    "publication_status": "匿名投稿",
+    "openreview": "https://openreview.net/forum?id=dFxJh93AKz",
+    "openreview_date": "2026-10-03",
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "id": "or-zfaD5BrWmv",
+    "title": "FOCWM: Factorized Object-Centric World Model for Latent-Action Dynamics",
+    "authors": [],
+    "published": "2026-10-03",
+    "source": "https://openreview.net/forum?id=zfaD5BrWmv",
+    "arxiv": null,
+    "doi": null,
+    "group": "world",
+    "representation": "other",
+    "model_types": [
+      "潜动作状态世界模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "运动解耦"
+    ],
+    "summary": "FOCWM把每个物体分成几何、占据区域与外观，按动作线索组合这些信息，推断每个物体的潜动作并预测它的下一状态。",
+    "code": null,
+    "project": null,
+    "publication_status": "匿名投稿",
+    "openreview": "https://openreview.net/forum?id=zfaD5BrWmv",
+    "openreview_date": "2026-10-03",
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "id": "or-hLTtjANO5B",
+    "title": "SpatialLAM: Latent Actions Need Spatial Structure",
+    "authors": [],
+    "published": "2026-10-03",
+    "source": "https://openreview.net/forum?id=hLTtjANO5B",
+    "arxiv": null,
+    "doi": null,
+    "group": "world",
+    "representation": "other",
+    "model_types": [
+      "潜动作视频世界模型",
+      "动作编码器"
+    ],
+    "tags": [],
+    "summary": "SpatialLAM把潜动作排成与图像位置对应的二维网格，让局部交互能在画面中其他位置复用，并比较这种组织方式对视频预测和机器人策略的影响。",
+    "code": null,
+    "project": null,
+    "publication_status": "匿名投稿",
+    "openreview": "https://openreview.net/forum?id=hLTtjANO5B",
+    "openreview_date": "2026-10-03",
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "id": "or-1bjuVsKVni",
+    "title": "CARVE: Learning Latent Actions under Cross-View Visual Heterogeneity",
+    "authors": [],
+    "published": "2026-10-03",
+    "source": "https://openreview.net/forum?id=1bjuVsKVni",
+    "arxiv": null,
+    "doi": null,
+    "group": "world",
+    "representation": "other",
+    "model_types": [
+      "潜动作视频世界模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "多步预测",
+      "运动解耦"
+    ],
+    "summary": "CARVE从同步相机提取共享动作与视角专属的变化，跨视角传递共享部分，再用各自的线索预测每台相机的未来画面。",
+    "code": null,
+    "project": null,
+    "publication_status": "匿名投稿",
+    "openreview": "https://openreview.net/forum?id=1bjuVsKVni",
+    "openreview_date": "2026-10-03",
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "id": "or-wxPDLIoEfR",
+    "title": "RoboAct-WorldVLA: Reinforcing Action Generation with a Latent Action-Understanding World Model",
+    "authors": [
+      "Zhiyuan Zhang",
+      "Jiaming Liang",
+      "Yuxin He",
+      "Junyu Shi",
+      "Yong Sun",
+      "Danqi Yan",
+      "Zhengjie Zhang",
+      "Linzhu Yue",
+      "Yiqin MA",
+      "Qiang Nie"
+    ],
+    "published": "2026-10-03",
+    "source": "https://openreview.net/forum?id=wxPDLIoEfR",
+    "arxiv": null,
+    "doi": null,
+    "group": "policy",
+    "representation": "other",
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "规划控制"
+    ],
+    "summary": "RoboAct-WorldVLA用视频动作编码器分离动作和外观，以学到的动作表示评估多个候选控制的后果，再由策略选择更符合任务的动作。",
+    "code": null,
+    "project": null,
+    "publication_status": "已撤回投稿",
+    "openreview": "https://openreview.net/forum?id=wxPDLIoEfR",
+    "openreview_date": "2026-10-03",
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "id": "or-gI40n3fdJ6",
+    "title": "Joint Multi-View Latent Actions for Robust Vision-Language-Action Learning",
+    "authors": [],
+    "published": "2026-10-03",
+    "source": "https://openreview.net/forum?id=gI40n3fdJ6",
+    "arxiv": null,
+    "doi": null,
+    "group": "representation",
+    "representation": "discrete",
+    "model_types": [
+      "动作编码器",
+      "策略模型"
+    ],
+    "tags": [],
+    "summary": "JMV-LA把多台相机的帧间变化合成一个离散动作码，从每个相机的首帧预测其后续特征，部署时策略只用主相机就能预测动作码。",
+    "code": null,
+    "project": null,
+    "publication_status": "匿名投稿",
+    "openreview": "https://openreview.net/forum?id=gI40n3fdJ6",
+    "openreview_date": "2026-10-03",
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "id": "or-5lMzKrlqSk",
+    "title": "Adaptive Long-Horizon Latent Action Model",
+    "authors": [
+      "Yihan Liu"
+    ],
+    "published": "2026-10-03",
+    "source": "https://openreview.net/forum?id=5lMzKrlqSk",
+    "arxiv": null,
+    "doi": null,
+    "group": "representation",
+    "representation": "other",
+    "model_types": [
+      "动作编码器"
+    ],
+    "tags": [
+      "多步预测"
+    ],
+    "summary": "ALHLAM为无标注轨迹自适应选择时间跨度，把持续的可控变化与偶发噪声分开，据此发现一个潜动作对应的动作片段。",
+    "code": null,
+    "project": null,
+    "publication_status": "已撤回投稿",
+    "openreview": "https://openreview.net/forum?id=5lMzKrlqSk",
+    "openreview_date": "2026-10-03",
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "id": "or-Y5QfeiFBvu",
+    "title": "DivLAM: Latent Action Discovery in World Models through Demonstrator Diversity",
+    "authors": [
+      "Kazi Ahmed Asif Fuad",
+      "Lizhong Chen"
+    ],
+    "published": "2026-10-03",
+    "group": "representation",
+    "representation": "discrete",
+    "summary": "DivLAM用多个示范者的视频区分想执行的指令与实际发生的运动，检验不同示范策略能否帮助识别隐含动作。",
+    "source": "https://openreview.net/forum?id=Y5QfeiFBvu",
+    "arxiv": null,
+    "doi": null,
+    "code": null,
+    "project": null,
+    "model_types": [
+      "动作编码器",
+      "潜动作特征世界模型"
+    ],
+    "tags": [
+      "运动解耦"
+    ],
+    "openreview": "https://openreview.net/forum?id=Y5QfeiFBvu",
+    "openreview_date": "2026-10-03",
+    "publication_status": "已撤回投稿",
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "id": "or-0DG07qsmPs",
+    "title": "LA-Control: A Control-Oriented Latent Action Model for Autonomous Driving",
+    "authors": [
+      "Qingtian Zhu",
+      "Alex Matsumura",
+      "Keishi Ishihara",
+      "Yifan Zhan",
+      "Muyao Niu",
+      "Kotaro Tanahashi"
+    ],
+    "published": "2026-10-03",
+    "group": "representation",
+    "representation": "other",
+    "summary": "LA-Control从驾驶视频学习潜动作，用车辆状态及其变化监督未来预测，检验编码能否还原物理控制量并用于规划器预训练。",
+    "source": "https://openreview.net/forum?id=0DG07qsmPs",
+    "arxiv": null,
+    "doi": null,
+    "code": null,
+    "project": null,
+    "model_types": [
+      "动作编码器"
+    ],
+    "tags": [],
+    "openreview": "https://openreview.net/forum?id=0DG07qsmPs",
+    "openreview_date": "2026-10-03",
+    "publication_status": "已撤回投稿",
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "id": "or-iNlg4MIed8",
+    "title": "LaRA-WM: Test-Time Latent Action Refinement for Robotic Manipulation in Dynamic Environments",
+    "authors": [
+      "Chenjie Yang",
+      "Jinman Zhao",
+      "Zheng Lin",
+      "Yuchao Hou"
+    ],
+    "published": "2026-10-03",
+    "group": "policy",
+    "representation": "continuous",
+    "summary": "LaRA-WM从操作演示学习紧凑的动作意图，执行前先在潜空间按奖励分数搜索，再将选中的意图解码成机器人指令。",
+    "source": "https://openreview.net/forum?id=iNlg4MIed8",
+    "arxiv": null,
+    "doi": null,
+    "code": null,
+    "project": null,
+    "model_types": [
+      "动作编码器",
+      "策略模型"
+    ],
+    "tags": [
+      "规划控制"
+    ],
+    "openreview": "https://openreview.net/forum?id=iNlg4MIed8",
+    "openreview_date": "2026-10-03",
+    "publication_status": "已撤回投稿",
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "id": "or-tlx2Fgld7U",
+    "title": "SphLA: Spherical Latent Action Flow Matching for Humanoid Whole-Body Control",
+    "authors": [],
+    "published": "2026-10-03",
+    "group": "policy",
+    "representation": "continuous",
+    "summary": "SphLA在预训练全身控制策略的球面潜动作空间上做流匹配，让语言或视觉任务指令生成供底层策略执行的动作。",
+    "source": "https://openreview.net/forum?id=tlx2Fgld7U",
+    "arxiv": null,
+    "doi": null,
+    "code": null,
+    "project": null,
+    "model_types": [
+      "策略模型"
+    ],
+    "tags": [
+      "规划控制"
+    ],
+    "openreview": "https://openreview.net/forum?id=tlx2Fgld7U",
+    "openreview_date": "2026-10-03",
+    "publication_status": "匿名投稿",
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "id": "or-PqygDMdaMX",
+    "title": "3D Motion Priors for Data-Efficient and View-Robust Latent Action Learning",
+    "authors": [
+      "Dongyun Kim",
+      "Hanjung Kim",
+      "Jinho Jeong",
+      "Jaehyun Kang",
+      "Youngwoon Lee",
+      "Seon Joo Kim"
+    ],
+    "published": "2026-11-02",
+    "group": "representation",
+    "representation": "other",
+    "summary": "从统一坐标下的三维场景运动学习潜动作先验，用它预训练策略，再用少量带标签的示范把视觉观测映射为控制指令。",
+    "source": "https://openreview.net/forum?id=PqygDMdaMX",
+    "arxiv": null,
+    "doi": null,
+    "code": null,
+    "project": null,
+    "model_types": [
+      "动作编码器",
+      "策略模型"
+    ],
+    "tags": [
+      "少样本适配"
+    ],
+    "openreview": "https://openreview.net/forum?id=PqygDMdaMX",
+    "openreview_date": "2026-11-02",
+    "publication_status": "CoRL TAG 2026海报",
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "EgoAlign: Bridging the Human-Humanoid Gap for Long-Range Loco-Manipulation",
+    "authors": [
+      "Yiming Jiang",
+      "Jin Chen",
+      "Chongyang Xu",
+      "Yilun Chen",
+      "Aimin Hao",
+      "Yisheng He"
+    ],
+    "published": "2026-09-29",
+    "source": "https://arxiv.org/abs/2609.38046",
+    "arxiv": "2609.38046",
+    "doi": null,
+    "arxiv_version": 3,
+    "revised_at": "2026-10-01T18:03:42Z",
+    "id": "2609.38046",
+    "group": "policy",
+    "representation": "continuous",
+    "summary": "EgoAlign用SONIC把动作捕捉得到的人体姿态序列编码为64维运动码，将它与仿真恢复的机器人状态配对训练策略，再由同一控制器解码并执行整身动作。",
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "跨具身迁移"
+    ],
+    "code": null,
+    "project": "https://lambdahumanoid.github.io/EgoAlign/",
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "HuGe: Scaling Humanoid Generalist Vision-Language-Action Models with Egocentric Experience",
+    "authors": [
+      "Yang Liu",
+      "Jiacheng Liu",
+      "Hengtao Li",
+      "Yuheng Huang",
+      "Zijian Yang",
+      "Ji Dai",
+      "Maoxin Wang",
+      "Yi Gao",
+      "Qishen Wang",
+      "Baohua Yin",
+      "Peiyang Li",
+      "Shuanghao Bai",
+      "Mingyang Sun",
+      "Pengxiang Ding",
+      "Jianqin Yin",
+      "Lixin Yang",
+      "Donglin Wang"
+    ],
+    "published": "2026-10-25",
+    "source": "https://arxiv.org/abs/2610.34186",
+    "arxiv": "2610.34186",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-10-25T09:46:41Z",
+    "id": "2610.34186",
+    "group": "policy",
+    "representation": "continuous",
+    "summary": "HuGe用预训练的SONIC控制器把人的运动示范与机器人的运动表示为共享的64维连续码，策略从视频和指令预测运动码与手部开合指令。",
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "跨具身迁移"
+    ],
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "title": "NAT: Scaling Causal Neural Action Tokenizers Across Embodiments",
+    "authors": [
+      "Ahad Jawaid",
+      "Alexander Swerdlow",
+      "Yu Xiang"
+    ],
+    "published": "2026-11-21",
+    "source": "https://arxiv.org/abs/2611.28873",
+    "arxiv": "2611.28873",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-11-21T15:43:07Z",
+    "id": "2611.28873",
+    "group": "policy",
+    "model_types": [
+      "动作编码器",
+      "策略模型"
+    ],
+    "tags": [
+      "跨具身迁移"
+    ],
+    "summary": "NAT把观测到的人手关节轨迹编码为离散动作符号。只在人手数据上训练的编码器也能迁移到机器人，机器人策略另用本身的示范训练。",
+    "representation": "discrete",
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-01T11:29:33Z"
   }
 ]

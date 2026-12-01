@@ -33,6 +33,7 @@ NS = {"a": "http://www.w3.org/2005/Atom", "o": "http://a9.com/-/spec/opensearch/
 ARXIV_ID = re.compile(r"(?:\d{4}\.\d{4,5}|[a-z-]+(?:\.[a-z]+)?/\d{7})(?:v(\d+))?$", re.I)
 DATE_FORMAT = "%Y%m%d%H%M"
 PAPER_FIELDS = ("title", "authors", "published", "source", "arxiv", "doi")
+GROUPS = {"world": "潜动作世界模型", "representation": "潜动作表示学习", "policy": "潜动作策略与控制"}
 
 # Search both explicit terms and combinations describing a differently named method.
 def terms(*phrases):
@@ -42,9 +43,12 @@ def terms(*phrases):
 EXPLICIT = terms("latent action", "latent actions", "pseudo-action", "pseudo-actions",
                  "unsupervised action discovery", "action-free video", "actionless video")
 METHOD = terms("inverse dynamics", "action token", "action tokens", "latent controls",
-               "action representation", "action representations", "action codebook")
+               "action representation", "action representations", "action codebook",
+               "motion tokens", "motion codes", "inferred actions", "action discovery",
+               "visual action tokens", "implicit actions", "transition tokens")
 APPLICATION = terms("world model", "world models", "video prediction", "video generation",
-                    "visual dynamics", "robot policy", "policy pretraining", "future observations")
+                    "visual dynamics", "robot policy", "policy pretraining", "future observations",
+                    "action transfer", "imitation learning", "robot manipulation")
 QUERY = f"({EXPLICIT} OR ({METHOD} AND {APPLICATION})) AND (cat:cs.* OR cat:stat.ML OR cat:eess.IV)"
 
 # Only auto-publish when the authors describe both learning an action AND using it.
@@ -80,7 +84,7 @@ def classify(abstract):
         # Policy papers sometimes state the visual source and training objective in one claim.
         if (OWN.search(sentence) and "video demonstrations" in sentence and
             re.search(r"via latent actions? jointly optimiz\w* for policy learning and action decoding", sentence)):
-            return {"group": "related", "representation": "other",
+            return {"group": "policy", "representation": "other", "model_types": ["策略模型"], "tags": [],
                     "summary": "从视频示范学习潜动作，用策略学习和动作解码共同训练动作表示。"}
         # One sentence must explicitly connect visual evidence, inference and actions.
         if not (re.search(LEARN, sentence) and re.search(ACTION, sentence) and re.search(VISION, sentence)):
@@ -100,18 +104,24 @@ def classify(abstract):
         policy = any(re.search(pattern, s) for s in nearby for pattern in POLICY)
         observation = "观测序列" if "observations" in evidence.group() else "视频观测"
         use = None
+        model_type = "潜动作世界模型"
+        tags = []
         if world:
             use = "用学到的动作作为条件预测后续观测"
         elif ("world model" in text and
               re.search(r"latent actions? condition [^.!?]{0,45}future predictions?", " ".join(nearby))):
             observation = "点云观测" if "point-cloud observations" in evidence.group() else observation
+            model_type = "潜动作状态世界模型"
             world, use = True, "以学到的动作为条件预测未来状态"
         elif ("world model" in " ".join(preceding + [sentence]) and
               re.search(r"through visual prediction pretraining", sentence)):
             world, use = True, "通过视觉预测训练世界模型"
+            model_type = "潜动作视频世界模型"
         elif (re.search(r"latent world model [^.!?]{0,40}predicts? [^.!?]{0,40}future [^.!?]{0,30}features", sentence)
               and re.search(r"errors?[^.!?]{0,100}backpropagate[^.!?]{0,75}latent actions?", " ".join(nearby))):
             world, use = True, "让世界模型递推未来特征，并用多步预测误差训练动作表示"
+            model_type = "潜动作特征世界模型"
+            tags = ["多步预测"]
         elif policy:
             use = "用学到的动作训练策略"
         elif any(re.search(r"(?:latent space|action representations?) (?:supports?|enables?) [^.!?]{0,90}action transfer", s)
@@ -124,7 +134,10 @@ def classify(abstract):
             if re.search(rf"\b{name}\s+{ACTION}", evidence.group()):
                 representation = name
         kind = {"discrete": "离散", "continuous": "连续", "other": ""}[representation]
-        return {"group": "world" if world else "related", "representation": representation,
+        group = "world" if world else ("policy" if policy else "representation")
+        if not world:
+            model_type = "策略模型" if policy else "动作编码器"
+        return {"group": group, "representation": representation, "model_types": [model_type], "tags": tags,
                 "summary": f"从{observation}中学习{kind}动作表示，{use}。"}
     return None
 
@@ -270,9 +283,15 @@ def revise(existing, item):
     """Retain editorial notes and links. Refresh official metadata from the newest revision."""
     if not item.get("arxiv_version") or item["arxiv_version"] < (existing.get("arxiv_version") or 0):
         return
+    if existing.get("openreview") and not existing.get("arxiv"):
+        existing["source"] = item["source"]
+        if existing.get("publication_status") in ("匿名投稿", "公开投稿"):
+            existing.pop("publication_status")
     for name in ("title", "authors", "published", "arxiv", "doi", "arxiv_version", "revised_at"):
         if item.get(name):
             existing[name] = item[name]
+    if existing.get("openreview_date"):
+        existing["published"] = min(existing["published"], existing["openreview_date"])
 
 
 def merge(papers, candidates, entries):
@@ -350,13 +369,16 @@ def render_readme(path, papers):
     before, remaining = original.split(start)
     _, after = remaining.split(end)
     lines = []
-    for key, heading in (("world", "潜动作世界模型"), ("related", "相关方法")):
+    for key, heading in GROUPS.items():
         group = sorted((p for p in papers if p["group"] == key), key=lambda p: p["published"], reverse=True)
         lines.extend([f"### {heading}（{len(group)}）", ""])
         for p in group:
             title = escape(p["title"]).replace("[", "\\[").replace("]", "\\]")
-            links = [f"[{label}](<{p[field]}>)" for field, label in (("code", "Code"), ("project", "Project"))
-                     if p.get(field)]
+            links = [f"[{label}](<{p[field]}>)" for field, label in
+                     (("code", "Code"), ("project", "Project"), ("openreview", "OpenReview"))
+                     if p.get(field) and p[field] != p["source"]]
+            if p.get("publication_status"):
+                links.append(p["publication_status"])
             extra = " · " + " · ".join(links) if links else ""
             lines.append(f"- {p['published']} · [{title}](<{p['source']}>)" + extra)
         lines.append("")

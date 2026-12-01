@@ -74,11 +74,13 @@ button { background: none }
 .catalog-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem }
 .catalog-heading h2 { font-size: clamp(1.65rem, 2.2vw, 2.15rem); letter-spacing: -.035em; line-height: 1.3 }
 #result-count { color: var(--muted); font-size: .89rem; white-space: nowrap }
-.tools { display: grid; grid-template-columns: minmax(135px, 1fr) auto auto; gap: .55rem; margin-block: 1.12rem }
+.tools { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .55rem; margin-block: 1.12rem }
+.facets { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: .45rem }
 .tools input, .tools select { height: 44px; border: 1px solid #bdcdd2; background: #fff; width: 100%; font-size: .9rem }
 .tools input { padding: .55em .7em .55em 2.5em }
 .tools input::placeholder { color: #5a707b }
 .tools select { appearance: none; padding: .55em 2.1em .55em .8em }
+.facets select { font-size: .875rem; height: 38px }
 .search, .select-wrap { position: relative; min-width: 0 }
 .select-wrap::after { content: ""; position: absolute; right: .88em; top: calc(50% - 4px); width: 6px; height: 6px; border-bottom: 1.5px solid #3b5566; border-right: 1.5px solid #3b5566; transform: rotate(45deg); pointer-events: none }
 .magnifier { position: absolute; left: .86em; top: calc(50% - 7px); width: 12px; height: 12px; border: 1.6px solid #435c69; border-radius: 50%; pointer-events: none }
@@ -94,13 +96,29 @@ button { background: none }
 .paper-meta, .paper-links { display: flex; align-items: center; flex-wrap: wrap; gap: .48rem .75rem }
 .paper-meta { font-size: .82rem; line-height: 1.4; color: var(--muted) }
 .tag { display: inline-block; padding: .18em .52em; border-radius: 3px; font-weight: 650; color: #15594b; background: #e2f1ea }
-.tag.related { color: #3d4d7d; background: #ecedf8 }
+.tag.representation { color: #454878; background: #edecf7 }
+.tag.policy { color: #6b492d; background: #f5eee6 }
 .paper-meta time { margin-left: auto; font-variant-numeric: tabular-nums }
 .paper h3 { font-family: var(--serif); font-size: clamp(1.4rem, 2vw, 1.85rem); font-weight: 600; line-height: 1.14; letter-spacing: -.025em; margin-block: .68rem .35rem; overflow-wrap: anywhere }
 .paper h3 a { text-decoration: none }
 .paper h3 a:hover { text-decoration: underline; color: var(--accent) }
 .authors { color: var(--muted); font-size: .89rem; line-height: 1.45; overflow-wrap: anywhere }
+.affiliations, .affil-rest { display: flex; align-items: baseline; flex-wrap: wrap; gap: .18rem .7rem }
+.affiliations { margin-top: .35rem; color: var(--muted); font-size: .875rem; line-height: 1.5; overflow-wrap: anywhere }
+.affil-label, .label-caption { color: #435b69; font-weight: 600 }
+.institution { min-width: 0 }
+.institution-type { color: var(--muted); font-weight: 400; margin-left: .3em }
+.institution-type::before { content: "（" }
+.institution-type::after { content: "）" }
+.affiliations a, .affil-extra summary { color: var(--accent); text-underline-offset: .2em }
+.affil-extra summary { cursor: pointer; text-decoration: underline }
+.affil-extra[open] { flex-basis: 100% }
+.affil-rest { margin-top: .2rem }
+.affil-extra:not([open]) .collapse-units, .affil-extra[open] .expand-units { display: none }
 .summary { margin-top: .65rem; line-height: 1.7; color: #2c4351; font-size: 1rem; overflow-wrap: anywhere }
+.paper-labels { display: grid; gap: .1rem; margin-top: .55rem; font-size: .875rem; color: var(--muted) }
+.paper-label-row { display: flex; align-items: baseline; gap: .6rem; line-height: 1.5; overflow-wrap: anywhere }
+.label-caption { flex-shrink: 0 }
 .paper-links { margin-top: .8rem; gap: .5rem 1.2rem }
 .paper-links a { font-size: .87rem; font-weight: 650; color: var(--accent) }
 .paper-links a:hover, .text-button:hover { color: #0a3a31 }
@@ -116,7 +134,7 @@ footer { border-top: 1px solid var(--line); padding: 1.3rem 0; color: var(--mute
   .updates { grid-row: 3; margin: 0; padding-top: 1rem }
   .updates dl { display: grid; grid-template-columns: max-content 1fr; align-items: baseline; gap: .2rem 1rem }
   .updates dl :is(dt, dd) { margin: 0 }
-  .group-buttons { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 570px }
+  .group-buttons { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 570px }
   .sidebar > section:first-child .side-title { margin-bottom: .4rem }
   .catalog { grid-row: 2 }
   .hero-inner { grid-template-columns: 1.05fr .95fr; gap: 1.4rem }
@@ -139,8 +157,8 @@ footer { border-top: 1px solid var(--line); padding: 1.3rem 0; color: var(--mute
   .stage { gap: 6px }
   .stage-label { font-size: .8rem }
   .connector { margin-top: 28px }
-  .tools { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .45rem }
-  .search { grid-column: 1 / -1 }
+  .tools { gap: .45rem }
+  .facets .select-wrap { max-width: 100% }
   .group-buttons button { padding: .45rem .45rem; font-size: .88rem }
   .paper { padding: 1rem }
   .paper.has-figure { display: flex; flex-direction: column; align-items: stretch; gap: .85rem }
