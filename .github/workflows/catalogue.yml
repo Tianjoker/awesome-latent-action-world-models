@@ -1,0 +1,84 @@
+name: Update and publish paper catalogue
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '15 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: paper-catalogue-main
+  cancel-in-progress: false
+
+jobs:
+  catalogue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      contents: write
+    outputs:
+      publish: ${{ steps.decide.outputs.publish }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Check update day
+        id: decide
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [[ "$EVENT" == "schedule" ]]; then
+            due=$(python3 scripts/collect.py due)
+          fi
+          if [[ "$EVENT" == "workflow_dispatch" || "${due:-no}" == "yes" ]]; then
+            echo "update=true" >> "$GITHUB_OUTPUT"
+            echo "publish=true" >> "$GITHUB_OUTPUT"
+          elif [[ "$EVENT" == "push" ]]; then
+            echo "publish=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Collect papers and refresh catalogue
+        if: steps.decide.outputs.update == 'true'
+        env:
+          S2_API_KEY: ${{ secrets.S2_API_KEY }}
+        run: python3 scripts/collect.py update
+      - name: Render contributor updates
+        if: github.event_name == 'push'
+        run: python3 scripts/collect.py render
+      - name: Save catalogue changes
+        if: steps.decide.outputs.publish == 'true'
+        run: |
+          git add -- data README.md
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh research catalogue'
+            git push origin HEAD:main
+          fi
+      - name: Prepare public website
+        if: steps.decide.outputs.publish == 'true'
+        run: |
+          mkdir -p _site/data
+          cp index.html _site/
+          cp -R assets _site/
+          cp data/papers.json data/status.json data/figures.json _site/data/
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.decide.outputs.publish == 'true'
+        with:
+          path: _site
+
+  publish:
+    needs: catalogue
+    if: needs.catalogue.outputs.publish == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish website
+        id: deployment
+        uses: actions/deploy-pages@v4

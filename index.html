@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b40">
+  <meta name="description" content="按方法整理潜动作世界模型与相关研究，浏览论文原文、代码和中文方法简介。">
+  <title>Awesome Latent Action World Models · 潜动作世界模型论文库</title>
+  <link rel="stylesheet" href="./assets/site.css">
+  <script defer src="./assets/site.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#library">跳到论文目录</a>
+  <header class="topbar">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="潜动作世界模型论文库首页"><span class="brand-mark" aria-hidden="true"><b></b><b></b><b></b></span>潜动作世界模型论文库</a>
+      <nav aria-label="站点导航">
+        <a href="#library">论文目录</a>
+        <a data-repo-link hidden>GitHub 仓库</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <h1 id="hero-title" lang="en">Latent Action<br> World Models</h1>
+          <p>从观测中学出动作，用动作预测未来。<br>追踪潜动作世界模型与动作表示研究。</p>
+        </div>
+        <figure class="mechanism" aria-label="模型从前后观测推断潜动作，用学到的动作控制未来预测。图中方块的位置变化表示一段运动。">
+          <div class="stage">
+            <div class="stage-art frames" aria-hidden="true"><i class="observation frame-first"><b></b></i><i class="observation frame-second"><b></b></i></div>
+            <span class="stage-label">观测序列</span>
+          </div>
+          <span class="connector" aria-hidden="true"></span>
+          <div class="stage">
+            <div class="stage-art encoding" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="stage-label">潜动作表示</span>
+          </div>
+          <span class="connector" aria-hidden="true"></span>
+          <div class="stage">
+            <div class="stage-art prediction" aria-hidden="true"><i class="observation frame-future"><b></b></i></div>
+            <span class="stage-label">未来预测</span>
+          </div>
+        </figure>
+      </div>
+    </section>
+    <div class="wrap library" id="library">
+      <aside class="sidebar" aria-label="论文筛选与维护记录">
+        <section>
+          <h2 class="side-title" id="group-label">研究目录</h2>
+          <div class="group-buttons" role="group" aria-labelledby="group-label">
+            <button type="button" data-group="all" aria-pressed="true">全部论文<span data-count="all">…</span></button>
+            <button type="button" data-group="world" aria-pressed="false">世界模型<span data-count="world">…</span></button>
+            <button type="button" data-group="related" aria-pressed="false">相关方法<span data-count="related">…</span></button>
+          </div>
+        </section>
+        <section class="updates">
+          <h2 class="side-title">更新记录</h2>
+          <dl>
+            <dt>最近成功检索</dt><dd id="last-check">载入中</dd>
+            <dt>最近新增论文</dt><dd id="last-added">载入中</dd>
+          </dl>
+          <button type="button" class="text-button" id="show-latest" aria-pressed="false" hidden>查看本批新增</button>
+        </section>
+      </aside>
+      <section class="catalog" aria-labelledby="catalog-title">
+        <div class="catalog-heading">
+          <h2 id="catalog-title">全部论文</h2>
+          <p id="result-count" role="status" aria-live="polite">正在读取论文清单</p>
+        </div>
+        <div class="tools">
+          <label class="search"><span class="sr-only">搜索论文标题、作者或中文简介</span><span class="magnifier" aria-hidden="true"></span><input type="search" id="search" placeholder="搜索标题、作者或方法…" autocomplete="off"></label>
+          <label class="select-wrap"><span class="sr-only">筛选动作表示</span><select id="representation"><option value="all">全部动作表示</option><option value="discrete">离散动作</option><option value="continuous">连续动作</option><option value="other">其他动作表示</option></select></label>
+          <label class="select-wrap"><span class="sr-only">按论文首次发表日期排序</span><select id="sort"><option value="desc">最新发表</option><option value="asc">最早发表</option></select></label>
+        </div>
+        <p id="group-description" class="group-description" hidden></p>
+        <div id="paper-list" aria-busy="true"></div>
+        <noscript><p>在线筛选需要启用JavaScript。<a href="./data/papers.json">打开完整论文清单</a></p></noscript>
+      </section>
+    </div>
+  </main>
+  <footer><div class="wrap footer-inner"><span lang="en">Awesome Latent Action World Models</span><a data-contribute hidden>推荐论文</a><a href="#top">回到顶部</a></div></footer>
+</body>
+</html>

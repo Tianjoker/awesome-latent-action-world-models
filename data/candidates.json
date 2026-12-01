@@ -1,0 +1,410 @@
+[
+  {
+    "title": "INTERACT: Learning Interaction-Aware World Dynamics from Driving Videos for Autonomous Driving",
+    "arxiv": "2611.02526",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.02526",
+    "published": "2026-11-02",
+    "status": "pending"
+  },
+  {
+    "title": "Scaling Action-Free Video Latent Prediction for Transferable Representations in End-to-End Autonomous Driving",
+    "arxiv": "2611.02853",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.02853",
+    "published": "2026-11-02",
+    "status": "pending"
+  },
+  {
+    "title": "Embodied AI for Scientific Discovery: From Physical Action to Scientific Evidence",
+    "arxiv": "2611.04371",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.04371",
+    "published": "2026-11-03",
+    "status": "pending"
+  },
+  {
+    "title": "IGRD: Intent-Guided Representation Disentanglement for Human-to-Robot Manipulation Transfer",
+    "arxiv": "2611.04522",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.04522",
+    "published": "2026-11-03",
+    "status": "pending"
+  },
+  {
+    "title": "PrimeSim: A Generalist World Model Simulator from Large-Scale Cross-Embodiment Demonstrations",
+    "arxiv": "2611.04870",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.04870",
+    "published": "2026-11-03",
+    "status": "pending"
+  },
+  {
+    "title": "FloMo: 3D Scene Flow as a World Action Model Intermediate for Learning from Human Video",
+    "arxiv": "2611.05062",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.05062",
+    "published": "2026-11-03",
+    "status": "pending"
+  },
+  {
+    "title": "SurgTransfer: Multi-Step Latent Action Modeling for Action Transfer in Surgical World Model",
+    "arxiv": "2611.05443",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.05443",
+    "published": "2026-11-03",
+    "status": "pending"
+  },
+  {
+    "title": "Concertina: Embodying Manipulation and Cognition in One Diffusion Vision-Language Model",
+    "arxiv": "2611.07513",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.07513",
+    "published": "2026-11-05",
+    "status": "pending"
+  },
+  {
+    "title": "La-JEPA: Compact Robot Policies with Latent World Modeling",
+    "arxiv": "2611.08156",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.08156",
+    "published": "2026-11-05",
+    "status": "pending"
+  },
+  {
+    "title": "MotionCore: A Latent Neural Simulator for Video Generation with Rigid-Body Dynamics",
+    "arxiv": "2611.08904",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.08904",
+    "published": "2026-11-06",
+    "status": "pending"
+  },
+  {
+    "title": "Action Transfer Across Character Body Plans in Latent-Action World Models: An Empirical Study of Animated Characters",
+    "arxiv": "2611.10523",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.10523",
+    "published": "2026-11-07",
+    "status": "pending"
+  },
+  {
+    "title": "Dynamics-Informed Action Learning for Goal-Conditioned Latent Planning",
+    "arxiv": "2611.10660",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.10660",
+    "published": "2026-11-07",
+    "status": "pending"
+  },
+  {
+    "title": "SurgWorld: Learning Surgical Representations Beyond Observation via Latent Prediction",
+    "arxiv": "2611.11140",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.11140",
+    "published": "2026-11-08",
+    "status": "pending"
+  },
+  {
+    "title": "Brain-Aligned Latent Actions: Imposing Premotor Cortex Geometry on a Robot's Action Vocabulary",
+    "arxiv": "2611.11674",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.11674",
+    "published": "2026-11-08",
+    "status": "pending"
+  },
+  {
+    "title": "Action Representation for Spatial Generalization in Robot World Models",
+    "arxiv": "2611.11869",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.11869",
+    "published": "2026-11-09",
+    "status": "pending"
+  },
+  {
+    "title": "$Σ$-LeWM: Learning World Models via S-Information for Robot Control",
+    "arxiv": "2611.12732",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.12732",
+    "published": "2026-11-09",
+    "status": "pending"
+  },
+  {
+    "title": "From Egocentric Human Video to Robot Manipulation in the Era of Embodied Intelligence",
+    "arxiv": "2611.13610",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.13610",
+    "published": "2026-11-10",
+    "status": "pending"
+  },
+  {
+    "title": "Ego Guidance: Enhancing Robot Policy Learning with Action-Free Human Egocentric Videos",
+    "arxiv": "2611.13685",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.13685",
+    "published": "2026-11-10",
+    "status": "pending"
+  },
+  {
+    "title": "OnlyAct: Extracting Action Representations from Foundation Models for World Models",
+    "arxiv": "2611.14420",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.14420",
+    "published": "2026-11-10",
+    "status": "pending"
+  },
+  {
+    "title": "SALA: Semantically Aligned Latent Actions Enable Dual-Axis Scaling of Embodied Foundation Models",
+    "arxiv": "2611.17110",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.17110",
+    "published": "2026-11-12",
+    "status": "pending"
+  },
+  {
+    "title": "Beyond Prediction Gain: LASR as a Metric for Action-Grounded Latents in World Models",
+    "arxiv": "2611.17775",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.17775",
+    "published": "2026-11-13",
+    "status": "pending"
+  },
+  {
+    "title": "Latent World Modeling for Point-Cloud Video Pretraining",
+    "arxiv": "2611.20090",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.20090",
+    "published": "2026-11-15",
+    "status": "pending"
+  },
+  {
+    "title": "Latent Action Policies from Suboptimal Data",
+    "arxiv": "2611.24482",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.24482",
+    "published": "2026-11-18",
+    "status": "pending"
+  },
+  {
+    "title": "SHAPE: Discrete Supervision and Parallel Continuous Streams for Learning Dexterous Manipulation from Egocentric Human Data",
+    "arxiv": "2611.24585",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.24585",
+    "published": "2026-11-18",
+    "status": "pending"
+  },
+  {
+    "title": "DiWALI: Diffusion Policy Learning in World Models via Latent Action Inference from Human and Robot Play",
+    "arxiv": "2611.24836",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.24836",
+    "published": "2026-11-18",
+    "status": "pending"
+  },
+  {
+    "title": "Learning to Move from and for Manipulation Policies: Spatializing Latent Action Representations for Goal-Pose-Free Mobile Manipulation",
+    "arxiv": "2611.25366",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.25366",
+    "published": "2026-11-19",
+    "status": "pending"
+  },
+  {
+    "title": "Mind World Models: Joint Learning of Motor EEG Representations and Action-Conditioned World Dynamics",
+    "arxiv": "2611.27029",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.27029",
+    "published": "2026-11-20",
+    "status": "pending"
+  },
+  {
+    "title": "EgoLAM: Learning Latent Actions from Hand and Head Motion",
+    "arxiv": "2611.27290",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.27290",
+    "published": "2026-11-20",
+    "status": "pending"
+  },
+  {
+    "title": "Ego4Gen: Generating Geometry-Grounded Motion Tokens as a World-Action Interface",
+    "arxiv": "2611.27513",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.27513",
+    "published": "2026-11-20",
+    "status": "pending"
+  },
+  {
+    "title": "WorldWeave: Rethinking Embodied Navigation through Cross-Task World Modeling",
+    "arxiv": "2611.28553",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.28553",
+    "published": "2026-11-21",
+    "status": "pending"
+  },
+  {
+    "title": "NAT: Scaling Causal Neural Action Tokenizers Across Embodiments",
+    "arxiv": "2611.28873",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.28873",
+    "published": "2026-11-21",
+    "status": "pending"
+  },
+  {
+    "title": "What Should World Models Plan Over? Learning Geometry-Aligned Representations of Body Motion",
+    "arxiv": "2611.29759",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.29759",
+    "published": "2026-11-22",
+    "status": "pending"
+  },
+  {
+    "title": "RoboAda: Adapting Frozen Robot Policies at Test Time to Physics They Cannot See",
+    "arxiv": "2611.30209",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.30209",
+    "published": "2026-11-23",
+    "status": "pending"
+  },
+  {
+    "title": "VeriTouch: Verified Visuo-Tactile World Models that Improve Robot Policy Learning",
+    "arxiv": "2611.30572",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.30572",
+    "published": "2026-11-23",
+    "status": "pending"
+  },
+  {
+    "title": "VITA-WAM: Manifold-Aligned World-Action Modeling for Real-Time Robot Control",
+    "arxiv": "2611.31195",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.31195",
+    "published": "2026-11-23",
+    "status": "pending"
+  },
+  {
+    "title": "Learning Agent States for Latent Action Modeling",
+    "arxiv": "2611.32017",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.32017",
+    "published": "2026-11-24",
+    "status": "pending"
+  },
+  {
+    "title": "Duo: Towards Spatiotemporal Action Coordination in Bimanual Policies",
+    "arxiv": "2611.32108",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.32108",
+    "published": "2026-11-24",
+    "status": "pending"
+  },
+  {
+    "title": "Relation Before Action: Explicit Relation Modeling for Latent Action Pretraining",
+    "arxiv": "2611.32226",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.32226",
+    "published": "2026-11-24",
+    "status": "pending"
+  },
+  {
+    "title": "Learning World Models through Contrastive Identification of Actions",
+    "arxiv": "2611.32776",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.32776",
+    "published": "2026-11-24",
+    "status": "pending"
+  },
+  {
+    "title": "FreshVLA: Frequency-Regularized Time Scale Hierarchical Latent Actions for Vision-Language-Action Models",
+    "arxiv": "2611.33635",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.33635",
+    "published": "2026-11-25",
+    "status": "pending"
+  },
+  {
+    "title": "Normalizing Flows are Capable World Models",
+    "arxiv": "2611.33872",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.33872",
+    "published": "2026-11-25",
+    "status": "pending"
+  },
+  {
+    "title": "Co-World Model for Human-Video-to-Robot Transfer via Co-Constructed Shared Latent Dynamics",
+    "arxiv": "2611.34302",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.34302",
+    "published": "2026-11-25",
+    "status": "pending"
+  },
+  {
+    "title": "ELMO: Emergent Representations In Imitation Learning Via Dynamic Hierarchical Action Chunking",
+    "arxiv": "2611.34741",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.34741",
+    "published": "2026-11-25",
+    "status": "pending"
+  },
+  {
+    "title": "CarryQ: Temporal Error Compensation for Robot Action Tokenization",
+    "arxiv": "2611.35389",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.35389",
+    "published": "2026-11-26",
+    "status": "pending"
+  },
+  {
+    "title": "FoLA: Latent Forethought Guides Unified Image Generation",
+    "arxiv": "2611.36426",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.36426",
+    "published": "2026-11-26",
+    "status": "pending"
+  },
+  {
+    "title": "Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots",
+    "arxiv": "2611.37799",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.37799",
+    "published": "2026-11-27",
+    "status": "pending"
+  },
+  {
+    "title": "Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction",
+    "arxiv": "2611.39249",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.39249",
+    "published": "2026-11-29",
+    "status": "pending"
+  },
+  {
+    "title": "FreeAct: Demonstration-Free Robot Adaptation via Action-Grounded Generated Videos",
+    "arxiv": "2611.40406",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.40406",
+    "published": "2026-11-30",
+    "status": "pending"
+  },
+  {
+    "title": "SVA-WAM: Learning Future Representations for World Action Models via Subgoals and Visual-Action",
+    "arxiv": "2611.40464",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.40464",
+    "published": "2026-11-30",
+    "status": "pending"
+  },
+  {
+    "title": "GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos",
+    "arxiv": "2611.40739",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.40739",
+    "published": "2026-11-30",
+    "status": "pending"
+  },
+  {
+    "title": "Says Left, Reaches Right: Language and Action Diverge in a Hybrid VLA",
+    "arxiv": "2611.41640",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.41640",
+    "published": "2026-11-30",
+    "status": "pending"
+  }
+]

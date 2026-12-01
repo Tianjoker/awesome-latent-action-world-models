@@ -1,0 +1,25 @@
+{
+  "last_checked_at": "2026-12-01T10:51:48Z",
+  "latest_added_at": "2026-12-01T10:51:48Z",
+  "latest_added_ids": [
+    "2611.01844",
+    "2611.05377",
+    "2611.05571",
+    "2611.22077",
+    "2611.30907"
+  ],
+  "schedule_anchor": "2026-12-01T10:51:48Z",
+  "citation_sources": {
+    "2402.15391": {
+      "last_attempt_at": "2026-12-01T10:51:48Z",
+      "offset": 100,
+      "state": "retry"
+    },
+    "2503.18938": {
+      "state": "retry"
+    },
+    "2410.11758": {
+      "state": "retry"
+    }
+  }
+}
