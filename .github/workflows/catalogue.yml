@@ -44,7 +44,22 @@ jobs:
         if: steps.decide.outputs.update == 'true'
         env:
           S2_API_KEY: ${{ secrets.S2_API_KEY }}
-        run: python3 scripts/collect.py update
+        run: |
+          for attempt in 1 2; do
+            if python3 scripts/collect.py update; then
+              exit 0
+            else
+              code=$?
+            fi
+            if [[ "$code" != 75 ]]; then exit "$code"; fi
+            git diff --exit-code HEAD -- data/papers.json data/candidates.json data/status.json README.md
+            if [[ "$attempt" == 1 ]]; then
+              echo 'arXiv temporarily unavailable. Retrying once in 15 seconds.'
+              sleep 15
+            fi
+          done
+          echo '::warning title=arXiv collection deferred::Two attempts failed. The catalogue and search cursor are intact. Stars and Pages will continue.'
+          echo 'arXiv collection was deferred after two temporary failures. The catalogue and last successful search time were preserved for the next due run. GitHub Stars and Pages updates will continue.' >> "$GITHUB_STEP_SUMMARY"
       - name: Render contributor updates
         if: github.event_name == 'push'
         run: python3 scripts/collect.py render

@@ -10,15 +10,17 @@ or mark its status "dismissed" in data/candidates.json to suppress it.
 import argparse
 from datetime import datetime, timedelta, timezone
 from html import escape
+from http.client import IncompleteRead
 import json
 import os
 from pathlib import Path
 import re
+import socket
 import sys
 import tempfile
 import time
 import unicodedata
-from urllib.error import URLError
+from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 import xml.etree.ElementTree as ET
@@ -69,6 +71,17 @@ BACKGROUND = re.compile(r"\b(?:prior|previous|existing|earlier|other) (?:work|st
 OWN = re.compile(r"\b(?:this (?:paper|work) (?:introduces|proposes|presents)|we (?:first |then |further |also )?(?:propose|introduce|present|develop|train|pretrain|use|learn|infer|extract|design|build)|our (?:method|approach|model|framework|policy|system))\b")
 CITATION_SIGNAL = re.compile(r"latent[- ]actions?|pseudo[- ]actions?|inverse dynamics|action (?:tokens?|representations?|discovery|codebooks?)|latent controls?|action[- ]free|actionless|(?:infer|learn|extract)\w*[^.!?]{0,55}(?:control signals?|actions?)[^.!?]{0,55}(?:frames?|videos?)", re.I)
 SOURCE_ERRORS = (URLError, TimeoutError, OSError, ValueError, ET.ParseError)
+
+
+def temporary_source_failure(error):
+    """Identify retryable HTTP or transport errors while reading primary metadata."""
+    if isinstance(error, HTTPError):
+        return error.code in {408, 429, 500, 502, 503, 504}
+    if isinstance(error, URLError):
+        error = error.reason
+    if isinstance(error, socket.gaierror):
+        return error.errno == socket.EAI_AGAIN
+    return isinstance(error, (TimeoutError, socket.timeout, ConnectionError, IncompleteRead))
 
 
 def classify(abstract):
@@ -437,8 +450,11 @@ def update(root, sources, now):
         ids = {canonical_arxiv(p.get("arxiv")) for p in papers}
         ids.update(canonical_arxiv(p.get("arxiv")) for p in candidates if p["status"] == "pending")
         fresh.extend(sources.by_id(ids - seen_ids - {None}))
-    except SOURCE_ERRORS as error:
-        raise SystemExit(f"arXiv update incomplete; catalogue and check time retained: {error}") from error
+    except (OSError, IncompleteRead) as error:
+        if not temporary_source_failure(error):
+            raise
+        print(f"arXiv update deferred; catalogue and check time retained: {error}", file=sys.stderr)
+        raise SystemExit(75) from error
     citations = []
     audit = dict(status.get("citation_sources") or {})
     seeds = sorted(SEEDS, key=lambda seed: audit.get(seed, {}).get("last_attempt_at", ""))

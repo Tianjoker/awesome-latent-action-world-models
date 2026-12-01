@@ -1,12 +1,15 @@
 """Regression checks for persistent discovery state. Run python3 -B scripts/test_collect.py."""
+from contextlib import redirect_stderr
 from datetime import datetime, timedelta, timezone
+import io
 import json
+import socket
 import subprocess
 import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
-from urllib.error import HTTPError
+from urllib.error import HTTPError, URLError
 
 import collect
 
@@ -124,12 +127,12 @@ class TestCatalogue(unittest.TestCase):
         class Sources:
             def __init__(self):
                 self.starts = []
-                self.broken = False
+                self.broken = None
 
             def search(self, since, now):
                 self.since = since
                 if self.broken:
-                    raise TimeoutError("test outage")
+                    raise self.broken
                 return [article()]
 
             def by_id(self, ids):
@@ -156,11 +159,19 @@ class TestCatalogue(unittest.TestCase):
             self.assertEqual(first["latest_added_ids"], ["2410.12345"])
             self.assertEqual(first["citation_sources"][collect.SEEDS[0]]["offset"], 100)
             before = {p: p.read_bytes() for p in [*data.iterdir(), root / "README.md"]}
-            sources.broken = True
-            with self.assertRaises(SystemExit):
-                collect.update(root, sources, now + timedelta(days=3))
+            for sources.broken in (TimeoutError("test outage"), URLError(socket.timeout("timed out")),
+                                   HTTPError("arxiv", 503, "unavailable", {}, None)):
+                message = io.StringIO()
+                with self.assertRaises(SystemExit) as failure, redirect_stderr(message):
+                    collect.update(root, sources, now + timedelta(days=3))
+                self.assertEqual(failure.exception.code, 75)
+                self.assertIn(str(sources.broken), message.getvalue())
+            for sources.broken in (PermissionError("local fault"), ValueError("bad schema"),
+                                   HTTPError("arxiv", 400, "bad query", {}, None)):
+                with self.assertRaises(type(sources.broken)):
+                    collect.update(root, sources, now + timedelta(days=3))
             self.assertEqual(before, {p: p.read_bytes() for p in before})
-            sources.broken = False
+            sources.broken = None
             sources.starts.clear()
             collect.update(root, sources, now + timedelta(days=9))
             self.assertEqual(sources.since, now - timedelta(days=7))
