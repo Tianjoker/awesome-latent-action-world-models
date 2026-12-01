@@ -1,5 +1,5 @@
 {
-  "last_checked_at": "2026-12-01T10:51:48Z",
+  "last_checked_at": "2026-12-01T10:59:11Z",
   "latest_added_at": "2026-12-01T10:56:22Z",
   "latest_added_ids": [
     "2611.32226",
@@ -19,7 +19,9 @@
       "state": "retry"
     },
     "2503.18938": {
-      "state": "retry"
+      "state": "retry",
+      "last_attempt_at": "2026-12-01T10:59:11Z",
+      "offset": 100
     },
     "2410.11758": {
       "state": "retry"

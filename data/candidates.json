@@ -342,5 +342,269 @@
     "source": "https://arxiv.org/abs/2611.41640",
     "published": "2026-11-30",
     "status": "pending"
+  },
+  {
+    "title": "FlexLAM: Resolving the Bottleneck Trade-off in Latent Action Learning",
+    "arxiv": "2606.19408",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2606.19408",
+    "published": "2026-06-17",
+    "status": "pending"
+  },
+  {
+    "title": "LA-Pose: Latent Action Pretraining Meets Pose Estimation",
+    "arxiv": "2604.27448",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2604.27448",
+    "published": "2026-04-30",
+    "status": "pending"
+  },
+  {
+    "title": "Skeleton-Grounded Latent Action Model for Robot World Models",
+    "arxiv": "2610.31474",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.31474",
+    "published": "2026-10-22",
+    "status": "pending"
+  },
+  {
+    "title": "Self-Supervised Latent Action-Conditioned World Modeling for Time Series",
+    "arxiv": "2610.37963",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.37963",
+    "published": "2026-10-27",
+    "status": "pending"
+  },
+  {
+    "title": "SonoWorld: Towards Interactive Pose-Controllable Ultrasound World Models",
+    "arxiv": "2610.19327",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.19327",
+    "published": "2026-10-14",
+    "status": "pending"
+  },
+  {
+    "title": "Learning Visual Feature-Based World Models via Residual Latent Action",
+    "arxiv": "2605.07079",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2605.07079",
+    "published": "2026-05-08",
+    "status": "pending"
+  },
+  {
+    "title": "EVO-WAM: Evolving World Action Models through Video-Action Verification",
+    "arxiv": "2609.38057",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.38057",
+    "published": "2026-09-29",
+    "status": "pending"
+  },
+  {
+    "title": "PoLAR: Factorizing Extent and Mode in Latent Actions for Robot Policy Learning",
+    "arxiv": "2606.21139",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2606.21139",
+    "published": "2026-06-19",
+    "status": "pending"
+  },
+  {
+    "title": "ALAM: Algebraically Consistent Latent Action Model for Vision-Language-Action Models",
+    "arxiv": "2605.10819",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2605.10819",
+    "published": "2026-05-11",
+    "status": "pending"
+  },
+  {
+    "title": "Action Forcing: Training World Models on Unsupervised Video by Recovering Underlying Egomotion Bases",
+    "arxiv": "2609.30595",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.30595",
+    "published": "2026-09-24",
+    "status": "pending"
+  },
+  {
+    "title": "What Matters for Latent Actions in Robot Learning",
+    "arxiv": "2608.19613",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.19613",
+    "published": "2026-08-20",
+    "status": "pending"
+  },
+  {
+    "title": "CLAW: Continuous Latent Action World Models via Adversarial Regularization",
+    "arxiv": "2606.04130",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2606.04130",
+    "published": "2026-06-02",
+    "status": "pending"
+  },
+  {
+    "title": "LAPT-Scale: Scaling Embodied Policies with Latent Action Pre-Training on Human Videos",
+    "arxiv": "2610.13732",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.13732",
+    "published": "2026-10-09",
+    "status": "pending"
+  },
+  {
+    "title": "LaWAM: Latent World Action Models for Efficient Dynamics-Aware Robot Policies",
+    "arxiv": "2606.15768",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2606.15768",
+    "published": "2026-06-14",
+    "status": "pending"
+  },
+  {
+    "title": "Causally Debiased Latent Action Model for Embodied Action-Conditioned World Models",
+    "arxiv": "2607.09185",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2607.09185",
+    "published": "2026-07-10",
+    "status": "pending"
+  },
+  {
+    "title": "Native Video-Action Pretraining for Generalizable Robot Control",
+    "arxiv": "2607.08639",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2607.08639",
+    "published": "2026-07-09",
+    "status": "pending"
+  },
+  {
+    "title": "LAWM-3D: Learning 3D-Aware Latent Actions from Human Videos for Generalizable Robot World Models",
+    "arxiv": "2608.05706",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.05706",
+    "published": "2026-08-06",
+    "status": "pending"
+  },
+  {
+    "title": "World-Action Models for Robot Learning and Control: A Survey",
+    "arxiv": "2609.16074",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.16074",
+    "published": "2026-09-13",
+    "status": "pending"
+  },
+  {
+    "title": "UniLAP: A Unified Latent Action Policy for Cross-Embodiment Manipulation",
+    "arxiv": "2610.16969",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.16969",
+    "published": "2026-10-12",
+    "status": "pending"
+  },
+  {
+    "title": "Learning Additively Compositional Latent Actions for Embodied AI",
+    "arxiv": "2604.03340",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2604.03340",
+    "published": "2026-04-03",
+    "status": "pending"
+  },
+  {
+    "title": "Render, Don't Decode: Weight-Space World Models with Latent Structural Disentanglement",
+    "arxiv": "2605.06298",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2605.06298",
+    "published": "2026-05-07",
+    "status": "pending"
+  },
+  {
+    "title": "Reconstructing Is Not Acting: Action-Centric Latent Dynamics Modeling",
+    "arxiv": "2609.15189",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.15189",
+    "published": "2026-09-14",
+    "status": "pending"
+  },
+  {
+    "title": "ShadowDancer: Teaching Video World Models Any Action by Learning Unified Dynamics Representations from a Video and Its Shadow",
+    "arxiv": "2607.28362",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2607.28362",
+    "published": "2026-07-30",
+    "status": "pending"
+  },
+  {
+    "title": "Improving Cross-embodiment Transfer in Latent Action Models with Action-Similarity Supervision",
+    "arxiv": "2609.19846",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.19846",
+    "published": "2026-09-17",
+    "status": "pending"
+  },
+  {
+    "title": "GDLAM: Group-Disentangled Latent Action Model for Highly Disentangled Embodied Pretraining",
+    "arxiv": "2609.26118",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.26118",
+    "published": "2026-08-10",
+    "status": "pending"
+  },
+  {
+    "title": "Why Latent Actions Fail, and How to Prevent It",
+    "arxiv": "2605.20223",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2605.20223",
+    "published": "2026-05-13",
+    "status": "pending"
+  },
+  {
+    "title": "DiLA: Disentangled Latent Action World Models",
+    "arxiv": "2605.15725",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2605.15725",
+    "published": "2026-05-15",
+    "status": "pending"
+  },
+  {
+    "title": "From Imagined Futures to Executable Actions: Mixture of Latent Actions for Robot Manipulation",
+    "arxiv": "2605.12167",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2605.12167",
+    "published": "2026-05-12",
+    "status": "pending"
+  },
+  {
+    "title": "Latent State Design for World Models under Sufficiency Constraints",
+    "arxiv": "2605.01694",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2605.01694",
+    "published": "2026-05-03",
+    "status": "pending"
+  },
+  {
+    "title": "LARY: A Latent Action Representation Yielding Benchmark for Generalizable Vision-to-Action Alignment",
+    "arxiv": "2604.11689",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2604.11689",
+    "published": "2026-04-13",
+    "status": "pending"
+  },
+  {
+    "title": "Identifying Habit, Physics, and Nuisance in Robot World Models",
+    "arxiv": "2609.09210",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.09210",
+    "published": "2026-09-06",
+    "status": "pending"
+  },
+  {
+    "title": "WALL-SS: Scaling Long-horizon World Models via Next-Scale Autoregression",
+    "arxiv": "2608.26239",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.26239",
+    "published": "2026-08-26",
+    "status": "pending"
+  },
+  {
+    "title": "TERRA: Learning Transportable Latent Actions through Temporal Effect Representation and Relational Alignment",
+    "arxiv": "2610.09509",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.09509",
+    "published": "2026-10-07",
+    "status": "pending"
   }
 ]
