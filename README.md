@@ -1,6 +1,6 @@
 # Awesome Latent Action World Models
 
-[浏览论文网站](https://tianjoker.github.io/awesome-latent-action-world-models/) · [推荐论文](https://github.com/Tianjoker/awesome-latent-action-world-models/issues/new)
+[浏览论文网站](https://tianjoker.github.io/awesome-latent-action-world-models/) · [GitHub Stars 榜单](https://tianjoker.github.io/awesome-latent-action-world-models/#/leaderboard) · [推荐论文](https://github.com/Tianjoker/awesome-latent-action-world-models/issues/new)
 
 从一段视频中学到的动作，能否让另一幕场景重现同样的运动？这里按论文主要回答的问题分三个专题，每篇只列一次。**潜动作世界模型** 关注用动作预测未来画面或状态。**潜动作表示学习** 关注动作如何学出来、保留了哪些运动信息。**潜动作策略与控制** 关注机器人如何利用这些表示做规划或选动作。
 
@@ -21,14 +21,14 @@
 - 2026-11-02 · [INTERACT: Learning Interaction-Aware World Dynamics from Driving Videos for Autonomous Driving](<https://arxiv.org/abs/2611.02526>)
 - 2026-10-27 · [RynnWorld-Latent: A Cross-Embodiment World Model Conditioned on Universal Latent Actions](<https://arxiv.org/abs/2610.36791>) · [Code](<https://github.com/alibaba-damo-academy/RynnWorld-Latent>) · [Project](<https://alibaba-damo-academy.github.io/RynnWorld-Latent.github.io/>)
 - 2026-10-27 · [Self-Supervised Latent Action-Conditioned World Modeling for Time Series](<https://arxiv.org/abs/2610.37963>)
-- 2026-10-23 · [DynaSlots: Slot-Centric 3D Dynamics Pretraining for Robot Manipulation](<https://arxiv.org/abs/2610.32330>) · [Project](<https://zhucezhanghao12345-source.github.io/DynaSlots-Anonymous/>)
+- 2026-10-23 · [DynaSlots: Slot-Centric 3D Dynamics Pretraining for Robot Manipulation](<https://arxiv.org/abs/2610.32330>) · [Code](<https://github.com/zhucezhanghao12345-source/DynaSlots-Anonymous>) · [Project](<https://zhucezhanghao12345-source.github.io/DynaSlots-Anonymous/>)
 - 2026-10-22 · [Skeleton-Grounded Latent Action Model for Robot World Models](<https://arxiv.org/abs/2610.31474>)
 - 2026-10-20 · [Quantum-JEPA: Quantum Born Priors for Latent-Action JEPA World Models](<https://arxiv.org/abs/2610.27921>)
 - 2026-10-18 · [ViMoLa: Discrete Motion Tokens for Language-Guided Video Generation](<https://arxiv.org/abs/2610.25595>)
 - 2026-10-14 · [OneLA: Learning Many Worlds from Latent Actions](<https://arxiv.org/abs/2610.20160>) · [Project](<https://fantasy-amap.github.io/OneLA/>)
 - 2026-10-14 · [SonoWorld: Towards Interactive Pose-Controllable Ultrasound World Models](<https://arxiv.org/abs/2610.19327>)
 - 2026-10-07 · [Beyond Masks and Trajectories: Flow-Guided Latent Action Injection for Stable Surgical Video Generation](<https://arxiv.org/abs/2610.09800>)
-- 2026-10-07 · [Cross-Embodiment Robot Foundation World Models with Latent Actions](<https://arxiv.org/abs/2610.10846>) · [Project](<https://lacwm.github.io/>)
+- 2026-10-07 · [Cross-Embodiment Robot Foundation World Models with Latent Actions](<https://arxiv.org/abs/2610.10846>) · [Code](<https://github.com/qingh097/Latent_action_world_model>) · [Project](<https://lacwm.github.io/>)
 - 2026-10-03 · [OpenNWM: A Generalist Navigation World Model with Latent Action Pretraining](<https://arxiv.org/abs/2611.01844>) · [Code](<https://github.com/OpenSpace-Lab/OpenNWM>) · [Project](<https://openspace-lab.github.io/OpenNWM/>) · [OpenReview](<https://openreview.net/forum?id=4tCVBxWBY4>)
 - 2026-10-03 · [DreamX: Video Diffusion Model is a Universal Latent Action Learner](<https://arxiv.org/abs/2611.05377>) · [Project](<https://cvlab-kaist.github.io/DreamX/>) · [OpenReview](<https://openreview.net/forum?id=7DH2mj6meg>)
 - 2026-10-03 · [DOLA: Latent Action Pretraining from Delta Observations](<https://openreview.net/forum?id=ae5C6HTb8Q>) · [Project](<https://dola-anon.github.io>) · 匿名投稿
@@ -36,7 +36,7 @@
 - 2026-10-03 · [SpatialLAM: Latent Actions Need Spatial Structure](<https://openreview.net/forum?id=hLTtjANO5B>) · 匿名投稿
 - 2026-10-03 · [CARVE: Learning Latent Actions under Cross-View Visual Heterogeneity](<https://openreview.net/forum?id=1bjuVsKVni>) · 匿名投稿
 - 2026-09-24 · [Action Forcing: Training World Models on Unsupervised Video by Recovering Underlying Egomotion Bases](<https://arxiv.org/abs/2609.30595>)
-- 2026-08-27 · [CLAP: Cross-Embodiment Video World Models are Zero-Shot Physical Simulators](<https://arxiv.org/abs/2608.27406>) · [Project](<https://omni-clap.github.io>)
+- 2026-08-27 · [CLAP: Cross-Embodiment Video World Models are Zero-Shot Physical Simulators](<https://arxiv.org/abs/2608.27406>) · [Code](<https://github.com/omni-CLAP/clap>) · [Project](<https://omni-clap.github.io>)
 - 2026-08-06 · [LAWM-3D: Learning 3D-Aware Latent Actions from Human Videos for Generalizable Robot World Models](<https://arxiv.org/abs/2608.05706>)
 - 2026-02-18 · [Factored Latent Action World Models](<https://arxiv.org/abs/2602.16229>) · [Code](<https://github.com/wangzizhao/flam>) · [Project](<https://wangzizhao.github.io/flam/>)
 - 2026-02-10 · [Olaf-World: Orienting Latent Actions for Video World Modeling](<https://arxiv.org/abs/2602.10104>) · [Code](<https://github.com/showlab/Olaf-World>) · [Project](<https://showlab.github.io/Olaf-World/>)
@@ -70,18 +70,18 @@
 - 2026-10-03 · [LA-Control: A Control-Oriented Latent Action Model for Autonomous Driving](<https://openreview.net/forum?id=0DG07qsmPs>) · 已撤回投稿
 - 2026-09-24 · [BeyondRetarget: Learning Executable Humanoid Motions Directly from Monocular Video](<https://arxiv.org/abs/2609.29850>)
 - 2026-09-20 · [Algebraic Consistency Alone Does Not Certify Temporal Structure in Latent Action Models](<https://arxiv.org/abs/2609.23478>)
-- 2026-09-18 · [GALA: Geometry-Aware Latent Action Modeling for Vision-Language-Action Model Pretraining across Embodiments](<https://arxiv.org/abs/2609.21948>) · [Project](<https://puzhenyuan.github.io/GALA-website/>)
+- 2026-09-18 · [GALA: Geometry-Aware Latent Action Modeling for Vision-Language-Action Model Pretraining across Embodiments](<https://arxiv.org/abs/2609.21948>) · [Code](<https://github.com/PuzhenYuan/GALA>) · [Project](<https://puzhenyuan.github.io/GALA-website/>)
 - 2026-09-17 · [Improving Cross-embodiment Transfer in Latent Action Models with Action-Similarity Supervision](<https://arxiv.org/abs/2609.19846>)
 - 2026-09-15 · [GeoLAM: Learning Geometry-Grounded Latent Actions from Unlabeled Human Videos](<https://arxiv.org/abs/2609.17099>)
-- 2026-09-14 · [Reconstructing Is Not Acting: Action-Centric Latent Dynamics Modeling](<https://arxiv.org/abs/2609.15189>) · [Code](<https://github.com/DingjieFu/ACT-LAM>)
-- 2026-08-20 · [What Matters for Latent Actions in Robot Learning](<https://arxiv.org/abs/2608.19613>)
+- 2026-09-14 · [Reconstructing Is Not Acting: Action-Centric Latent Dynamics Modeling](<https://arxiv.org/abs/2609.15189>) · [Project](<https://github.com/DingjieFu/ACT-LAM>)
+- 2026-08-20 · [What Matters for Latent Actions in Robot Learning](<https://arxiv.org/abs/2608.19613>) · [Code](<https://github.com/XizoB/What-Matters-for-Latent-Actions-in-Robot-Learning>)
 - 2026-08-10 · [GDLAM: Group-Disentangled Latent Action Model for Highly Disentangled Embodied Pretraining](<https://arxiv.org/abs/2609.26118>)
 - 2025-05-08 · [CLAM: Continuous Latent Action Models for Robot Learning from Unlabeled Demonstrations](<https://arxiv.org/abs/2505.04999>) · [Code](<https://github.com/clamrobot/clam>) · [Project](<https://clamrobot.github.io/>)
 - 2025-02-01 · [Latent Action Learning Requires Supervision in the Presence of Distractors](<https://arxiv.org/abs/2502.00379>) · [Code](<https://github.com/dunnolab/laom>) · [Project](<https://laom.dunnolab.ai/>)
 
 ### 潜动作策略与控制（46）
 
-- 2026-11-30 · [FreeAct: Demonstration-Free Robot Adaptation via Action-Grounded Generated Videos](<https://arxiv.org/abs/2611.40406>) · [Project](<https://freeact.pages.dev>)
+- 2026-11-30 · [FreeAct: Demonstration-Free Robot Adaptation via Action-Grounded Generated Videos](<https://arxiv.org/abs/2611.40406>) · [Code](<https://github.com/Mo-ZheHan/FreeAct>) · [Project](<https://freeact.pages.dev>)
 - 2026-11-25 · [FreshVLA: Frequency-Regularized Time Scale Hierarchical Latent Actions for Vision-Language-Action Models](<https://arxiv.org/abs/2611.33635>) · [Project](<https://freshvla.github.io/>)
 - 2026-11-25 · [ELMO: Emergent Representations In Imitation Learning Via Dynamic Hierarchical Action Chunking](<https://arxiv.org/abs/2611.34741>) · [Project](<https://uoft-isl.github.io/elmo.github.io/>)
 - 2026-11-24 · [LeanWAM: Learning Latent World Action Models from Frozen Video Models](<https://arxiv.org/abs/2611.31740>)
@@ -100,7 +100,7 @@
 - 2026-10-19 · [A latent control model for realistic rodent motion](<https://arxiv.org/abs/2610.27279>)
 - 2026-10-15 · [LTM: Latent Transition Based In-Context Memory for Vision-Language-Action Models](<https://arxiv.org/abs/2610.21362>)
 - 2026-10-15 · [TS-WAM: Temporal Latent Actions and World-Action Coupling for Vision-Language Robot Control](<https://arxiv.org/abs/2610.21922>)
-- 2026-10-14 · [VITAL: Visually Grounded Action Tokens for One-Step Driving Planning](<https://arxiv.org/abs/2610.20604>) · [Project](<https://worldbench.github.io/vital>)
+- 2026-10-14 · [VITAL: Visually Grounded Action Tokens for One-Step Driving Planning](<https://arxiv.org/abs/2610.20604>) · [Code](<https://github.com/worldbench/VITAL>) · [Project](<https://worldbench.github.io/vital>)
 - 2026-10-14 · [EgoJEPA: Beyond Retargeting for Dexterous Manipulation from Egocentric Videos](<https://arxiv.org/abs/2610.20904>)
 - 2026-10-13 · [Interaction Latents as Actions for Contact-Rich Manipulation](<https://arxiv.org/abs/2610.18855>) · [Project](<https://mrsecant.github.io/ILA/>)
 - 2026-10-09 · [LAPT-Scale: Scaling Embodied Policies with Latent Action Pre-Training on Human Videos](<https://arxiv.org/abs/2610.13732>)
@@ -109,9 +109,9 @@
 - 2026-10-03 · [RoboAct-WorldVLA: Reinforcing Action Generation with a Latent Action-Understanding World Model](<https://openreview.net/forum?id=wxPDLIoEfR>) · 已撤回投稿
 - 2026-10-03 · [LaRA-WM: Test-Time Latent Action Refinement for Robotic Manipulation in Dynamic Environments](<https://openreview.net/forum?id=iNlg4MIed8>) · 已撤回投稿
 - 2026-10-03 · [SphLA: Spherical Latent Action Flow Matching for Humanoid Whole-Body Control](<https://openreview.net/forum?id=tlx2Fgld7U>) · 匿名投稿
-- 2026-10-02 · [World Action Learning via Interaction-Centric Spectral Latent Guidance](<https://arxiv.org/abs/2610.03607>) · [Project](<https://mikuz12.github.io/wing/>)
+- 2026-10-02 · [World Action Learning via Interaction-Centric Spectral Latent Guidance](<https://arxiv.org/abs/2610.03607>) · [Code](<https://github.com/MIKUZ12/WING_code>) · [Project](<https://mikuz12.github.io/wing/>)
 - 2026-10-01 · [ATI-VLA: Action-Centric Predictive Vision-Language-Action Models via Actionable Alignment Then Adaptive Injection](<https://arxiv.org/abs/2610.01741>)
-- 2026-09-29 · [EgoAlign: Bridging the Human-Humanoid Gap for Long-Range Loco-Manipulation](<https://arxiv.org/abs/2609.38046>) · [Project](<https://lambdahumanoid.github.io/EgoAlign/>)
+- 2026-09-29 · [EgoAlign: Bridging the Human-Humanoid Gap for Long-Range Loco-Manipulation](<https://arxiv.org/abs/2609.38046>) · [Code](<https://github.com/LambdaHumanoid/EgoAlign>) · [Project](<https://lambdahumanoid.github.io/EgoAlign/>)
 - 2026-09-23 · [Less Language, More Latents: Annotation-Efficient VLAs for Driving](<https://arxiv.org/abs/2609.27747>)
 - 2026-09-16 · [UMI-Bridge: Action-Anchored Latent Alignment across Human and Robot Manipulation Data](<https://arxiv.org/abs/2609.18232>)
 - 2026-09-14 · [WLA$^3$: World Latent Action Modeling for Semantics, Dynamics, and Kinematics](<https://arxiv.org/abs/2609.15870>) · [Project](<https://wla-3.github.io/>)
@@ -136,6 +136,8 @@
 
 ## 更新方式
 
+榜单按论文官方代码仓库的GitHub Stars降序排列。多篇论文共用一个仓库时合计为一行。每轮更新从GitHub读取星数并记录时间。遇到限流时保留上次成功读取的星数和日期，首次取数失败的仓库显示待获取。
+
 GitHub Actions在北京时间09:15检查是否到了更新日，以首次成功检索当天为起点，每隔3个自然日检索一次。漏跑后会在下一次检查补查。任务读取arXiv的标题和摘要，用动作推断与未来预测等表述搜寻名称不同的工作。Semantic Scholar补充代表论文的后续引用，限流后保留进度供后续重试。可选的仓库Secret `S2_API_KEY` 用于提高该来源的请求配额。
 
 近期论文从2026年8月1日起回溯，另保留此前收录的经典工作。日期使用arXiv首版或已核实的OpenReview公开日期，同一篇论文取较早者。公开投稿保留相应状态，撤回会议投稿也单独标注。匿名稿显示作者单位尚未公开，具名论文暂缺机构证据时显示待核实。单位可以引自论文首页、结构化作者栏或作者项目页的署名，致谢和资助单位不计入。
@@ -159,6 +161,7 @@ python3 -m http.server 8000 --bind 127.0.0.1
 ```sh
 python3 scripts/collect.py update
 python3 -B scripts/affiliations.py
+python3 -B scripts/stars.py
 python3 scripts/collect.py render
 ```
 

@@ -1258,7 +1258,7 @@
       "动作编码器"
     ],
     "tags": [],
-    "code": null,
+    "code": "https://github.com/XizoB/What-Matters-for-Latent-Actions-in-Robot-Learning",
     "project": null,
     "added_at": "2026-12-01T11:29:33Z"
   },
@@ -1363,7 +1363,7 @@
       "跨具身迁移",
       "少样本适配"
     ],
-    "code": null,
+    "code": "https://github.com/omni-CLAP/clap",
     "project": "https://omni-clap.github.io",
     "added_at": "2026-12-01T11:29:33Z"
   },
@@ -1420,8 +1420,8 @@
       "运动解耦",
       "规划控制"
     ],
-    "code": "https://github.com/DingjieFu/ACT-LAM",
-    "project": null,
+    "code": null,
+    "project": "https://github.com/DingjieFu/ACT-LAM",
     "added_at": "2026-12-01T11:29:33Z"
   },
   {
@@ -1585,7 +1585,7 @@
     "tags": [
       "跨具身迁移"
     ],
-    "code": null,
+    "code": "https://github.com/PuzhenYuan/GALA",
     "project": "https://puzhenyuan.github.io/GALA-website/",
     "added_at": "2026-12-01T11:29:33Z"
   },
@@ -1770,7 +1770,7 @@
       "跨具身迁移",
       "运动解耦"
     ],
-    "code": null,
+    "code": "https://github.com/MIKUZ12/WING_code",
     "project": "https://mikuz12.github.io/wing/",
     "added_at": "2026-12-01T11:29:33Z"
   },
@@ -1861,7 +1861,7 @@
     "tags": [
       "跨具身迁移"
     ],
-    "code": null,
+    "code": "https://github.com/qingh097/Latent_action_world_model",
     "project": "https://lacwm.github.io/",
     "added_at": "2026-12-01T11:29:33Z"
   },
@@ -2030,7 +2030,7 @@
       "动作编码器"
     ],
     "tags": [],
-    "code": null,
+    "code": "https://github.com/worldbench/VITAL",
     "project": "https://worldbench.github.io/vital",
     "added_at": "2026-12-01T11:29:33Z"
   },
@@ -2315,7 +2315,7 @@
     "tags": [
       "运动解耦"
     ],
-    "code": null,
+    "code": "https://github.com/zhucezhanghao12345-source/DynaSlots-Anonymous",
     "project": "https://zhucezhanghao12345-source.github.io/DynaSlots-Anonymous/",
     "added_at": "2026-12-01T11:29:33Z"
   },
@@ -3050,7 +3050,7 @@
     "tags": [],
     "summary": "FreeAct从多个实验室的机器人视频学习离散潜动作，并对齐末端运动与夹爪变化，用这些符号给目标环境生成的视频标注动作并适配策略。",
     "representation": "discrete",
-    "code": null,
+    "code": "https://github.com/Mo-ZheHan/FreeAct",
     "project": "https://freeact.pages.dev",
     "added_at": "2026-12-01T11:29:33Z"
   },
@@ -3434,7 +3434,7 @@
     "tags": [
       "跨具身迁移"
     ],
-    "code": null,
+    "code": "https://github.com/LambdaHumanoid/EgoAlign",
     "project": "https://lambdahumanoid.github.io/EgoAlign/",
     "added_at": "2026-12-01T11:29:33Z"
   },

@@ -3,47 +3,62 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#102b40">
+  <meta name="theme-color" content="#102e32">
   <meta name="description" content="按方法整理潜动作世界模型与相关研究，浏览论文原文、代码和中文方法简介。">
   <title>Awesome Latent Action World Models · 潜动作世界模型论文库</title>
   <link rel="stylesheet" href="./assets/site.css">
   <script defer src="./assets/site.js"></script>
 </head>
 <body id="top">
-  <a class="skip-link" href="#library">跳到论文目录</a>
+  <a class="skip-link" href="#main-content">跳到主要内容</a>
   <header class="topbar">
     <div class="wrap nav-inner">
-      <a class="brand" href="#top" aria-label="潜动作世界模型论文库首页"><span class="brand-mark" aria-hidden="true"><b></b><b></b><b></b></span>潜动作世界模型论文库</a>
+      <a class="brand" href="#top" aria-label="潜动作世界模型论文库首页"><span class="brand-mark" aria-hidden="true"><b></b><b></b><b></b></span><span class="brand-short" lang="en">LAWM</span><span class="brand-name">潜动作世界模型论文库</span></a>
       <nav aria-label="站点导航">
-        <a href="#library">论文目录</a>
-        <a data-repo-link hidden>GitHub 仓库</a>
+        <a href="#library" id="nav-library">论文目录</a>
+        <a href="#/leaderboard" id="nav-board">Stars 榜单</a>
+        <a data-repo-link hidden>GitHub<span class="out-arrow" aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </header>
-  <main>
-    <section class="hero" aria-labelledby="hero-title">
+  <main id="main-content" tabindex="-1">
+    <section class="hero" id="home-hero" aria-labelledby="hero-title">
       <div class="wrap hero-inner">
         <div class="hero-copy">
-          <h1 id="hero-title" lang="en">Latent Action<br> World Models</h1>
-          <p>从观测中学出动作，用动作预测未来。<br>追踪潜动作世界模型与动作表示研究。</p>
+          <h1 id="hero-title" lang="en">Latent Action<br><span>World Models</span></h1>
+          <p>从观测中学出动作，用动作预测未来。<br>按研究问题浏览论文，追踪公开代码与作者单位。</p>
+          <a class="hero-action" href="#library">浏览论文目录 <span aria-hidden="true">↓</span></a>
         </div>
-        <figure class="mechanism" aria-label="模型从前后观测推断潜动作，用学到的动作控制未来预测。图中方块的位置变化表示一段运动。">
-          <div class="stage">
-            <div class="stage-art frames" aria-hidden="true"><i class="observation frame-first"><b></b></i><i class="observation frame-second"><b></b></i></div>
-            <span class="stage-label">观测序列</span>
-          </div>
-          <span class="connector" aria-hidden="true"></span>
-          <div class="stage">
-            <div class="stage-art encoding" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-            <span class="stage-label">潜动作表示</span>
-          </div>
-          <span class="connector" aria-hidden="true"></span>
-          <div class="stage">
-            <div class="stage-art prediction" aria-hidden="true"><i class="observation frame-future"><b></b></i></div>
-            <span class="stage-label">未来预测</span>
-          </div>
-        </figure>
+        <section class="highlights" aria-labelledby="highlights-title">
+          <div class="highlights-head"><h2 id="highlights-title"><span class="star-icon" aria-hidden="true"></span>GitHub Stars</h2><a href="#/leaderboard">完整榜单 <span aria-hidden="true">→</span></a></div>
+          <div id="top-repos" aria-live="polite"><p class="panel-status">正在读取仓库星数</p></div>
+        </section>
       </div>
+    </section>
+    <section id="board-page" hidden aria-labelledby="board-title">
+      <div class="hero board-hero">
+        <div class="wrap hero-inner">
+          <div class="hero-copy">
+            <h1 id="board-title" lang="en">Stars <span>Leaderboard</span></h1>
+            <p>按GitHub星数查看潜动作研究的公开代码。<br>同一仓库合并排行，保留每篇关联论文。</p>
+          </div>
+          <div class="board-metrics">
+            <div><span>已记录星数合计</span><strong id="star-total">…</strong></div>
+            <div><span>收录代码仓库</span><strong id="repo-total">…</strong></div>
+            <div><span>关联论文 / 全部论文</span><strong><span id="coded-total">…</span><small id="paper-total"></small></strong></div>
+          </div>
+        </div>
+      </div>
+      <section class="wrap board-body" aria-labelledby="ranking-title">
+        <div class="board-heading"><h2 id="ranking-title">仓库排名</h2><p id="star-checked">正在读取同步时间</p></div>
+        <div class="tools board-tools">
+          <label class="search"><span class="sr-only">搜索仓库或论文</span><span class="magnifier" aria-hidden="true"></span><input type="search" id="repo-search" placeholder="搜索仓库或论文…" autocomplete="off"></label>
+          <label class="select-wrap"><span class="sr-only">按研究专题筛选仓库</span><select id="board-group"><option value="all">全部研究专题</option><option value="world">潜动作世界模型</option><option value="representation">潜动作表示学习</option><option value="policy">潜动作策略与控制</option></select></label>
+        </div>
+        <p class="board-result" id="board-result" role="status"></p>
+        <div id="repo-list" aria-busy="true"></div>
+        <noscript><p>启用JavaScript即可查看榜单。<a href="./data/stars.json">打开星数快照</a></p></noscript>
+      </section>
     </section>
     <div class="wrap library" id="library">
       <aside class="sidebar" aria-label="论文筛选与维护记录">
@@ -85,6 +100,6 @@
       </section>
     </div>
   </main>
-  <footer><div class="wrap footer-inner"><span lang="en">Awesome Latent Action World Models</span><a data-contribute hidden>推荐论文</a><a href="#top">回到顶部</a></div></footer>
+  <footer><div class="wrap footer-inner"><span lang="en">Awesome Latent Action World Models</span><a data-contribute hidden>推荐论文</a><a id="back-top" href="#top">回到顶部</a></div></footer>
 </body>
 </html>

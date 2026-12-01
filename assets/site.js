@@ -33,6 +33,14 @@ let latestIds = new Set();
 let group = "all";
 let latestOnly = false;
 let catalogReady = false;
+let paperLoadFailed = false;
+let starLoadState = "loading";
+let starCheckedAt;
+let rankedRepos = [];
+let reposByPaper = new Map();
+const numbers = new Intl.NumberFormat("en-US");
+const repoSearch = document.querySelector("#repo-search");
+const boardGroup = document.querySelector("#board-group");
 
 function element(tag, className, text) {
   const node = document.createElement(tag);
@@ -134,6 +142,10 @@ function paperCard(paper) {
     const anchor = link(label, href);
     if (!anchor.hasAttribute("href")) continue;
     anchor.setAttribute("aria-label", label + " · " + paper.title);
+    if (label === "代码") {
+      anchor.className = "paper-code";
+      showCodeStars(anchor, paper.id);
+    }
     links.append(anchor);
   }
   const copy = element("div", "paper-copy");
@@ -267,9 +279,14 @@ async function loadPapers() {
       count.textContent = key === "all" ? papers.length : papers.filter(paper => paper.group === key).length;
     }
     catalogReady = true;
+    paperLoadFailed = false;
     render();
+    document.querySelector("#paper-total").textContent = " / " + numbers.format(papers.length);
+    renderRanking();
   } catch (error) {
     console.error(error);
+    paperLoadFailed = true;
+    renderRanking();
     document.querySelector("#result-count").textContent = "清单读取失败";
     const box = element("p", "feedback", "未能载入论文清单。");
     const retry = element("button", "text-button", "重新载入");
@@ -305,6 +322,7 @@ async function loadFigures() {
     for (const card of catalog.querySelectorAll(".paper")) {
       attachFigure(card, papersById.get(card.dataset.paperId));
     }
+    renderRanking();
   } catch (error) {
     console.info("论文图片清单未载入", error.message);
   }
@@ -326,6 +344,212 @@ async function loadStatus() {
   }
 }
 
+function hasStars(repo) {
+  return repo.status !== "unavailable" && Number.isInteger(repo.stars) && repo.stars >= 0;
+}
+
+function snapshotDate(value) {
+  return value ? checkTimeFormat.format(new Date(value)) : "未记录";
+}
+
+function showCodeStars(anchor, paperId) {
+  const repo = reposByPaper.get(paperId);
+  if (!repo) return;
+  anchor.replaceChildren(document.createTextNode("代码"));
+  if (!hasStars(repo)) {
+    anchor.append(element("span", "paper-star-note", "星数待获取"));
+    return;
+  }
+  const star = element("span", "code-stars", numbers.format(repo.stars));
+  star.prepend(element("i", "star-icon"));
+  anchor.append(star);
+  if (repo.status === "stale") anchor.append(element("span", "paper-star-note", "上次记录"));
+  anchor.setAttribute("aria-label", "代码 · " + repo.full_name + " · " + repo.stars + " Stars" + (repo.status === "stale" ? "，上次记录" : ""));
+  if (repo.checked_at) anchor.title = "星数记录于 " + snapshotDate(repo.checked_at) + "（北京时间）";
+}
+
+async function loadStars() {
+  try {
+    const data = await readData("./data/stars.json");
+    starCheckedAt = data.checked_at;
+    rankedRepos = data.repositories.slice().sort((a, b) => {
+      if (hasStars(a) !== hasStars(b)) return hasStars(a) ? -1 : 1;
+      return (hasStars(a) ? b.stars - a.stars : 0) || a.full_name.localeCompare(b.full_name, "en");
+    });
+    let rank = 0;
+    rankedRepos.forEach((repo, index) => {
+      if (hasStars(repo)) {
+        if (!index || repo.stars !== rankedRepos[index - 1].stars) rank = index + 1;
+        repo.rank = rank;
+      }
+    });
+    reposByPaper = new Map(rankedRepos.flatMap(repo => repo.paper_ids.map(id => [id, repo])));
+    starLoadState = "ready";
+    for (const card of catalog.querySelectorAll(".paper")) {
+      const anchor = card.querySelector(".paper-code");
+      if (anchor) showCodeStars(anchor, card.dataset.paperId);
+    }
+  } catch (error) {
+    console.error("星数快照读取失败", error);
+    starLoadState = "error";
+  }
+  renderStarOverview();
+  renderRanking();
+}
+
+function renderStarOverview() {
+  const ok = starLoadState === "ready";
+  const measured = rankedRepos.filter(hasStars);
+  const total = measured.reduce((sum, repo) => sum + repo.stars, 0);
+  const values = [
+    ["#star-total", measured.length ? numbers.format(total) : "暂无"],
+    ["#repo-total", numbers.format(rankedRepos.length)],
+    ["#coded-total", numbers.format(reposByPaper.size)],
+  ];
+  for (const [id, value] of values) document.querySelector(id).textContent = ok ? value : "暂缺";
+  document.querySelector("#star-checked").textContent = ok && starCheckedAt ?
+    "星数同步于 " + snapshotDate(starCheckedAt) + "（北京时间）" : "暂无星数同步时间";
+  const panel = document.querySelector("#top-repos");
+  if (!measured.length) {
+    panel.replaceChildren(element("p", "panel-status", ok ? "尚无可比较的星数。" : "星数快照暂时无法读取。"));
+    return;
+  }
+  const top = element("ol", "top-repos");
+  for (const repo of measured.slice(0, 3)) {
+    const row = element("li");
+    const position = element("span", "preview-position", String(repo.rank).padStart(2, "0"));
+    position.setAttribute("aria-label", "第" + repo.rank + "名");
+    const name = link(repo.full_name, repo.html_url);
+    name.className = "preview-name";
+    const count = element("span", "preview-count", numbers.format(repo.stars));
+    if (repo.status === "stale") count.prepend(element("small", "", "上次记录 "));
+    const track = element("span", "preview-track");
+    track.setAttribute("aria-hidden", "true");
+    const bar = element("i");
+    bar.style.width = (measured[0].stars ? 100 * repo.stars / measured[0].stars : 0) + "%";
+    track.append(bar);
+    row.append(position, name, count, track);
+    top.append(row);
+  }
+  panel.replaceChildren(top);
+}
+
+function repositoryRow(repo) {
+  const row = element("tr");
+  const position = element("td", "rank-num", hasStars(repo) ? String(repo.rank).padStart(2, "0") : "待定");
+  if (repo.rank <= 3) position.classList.add("rank-leading");
+  const project = element("td", "rank-project");
+  const projectLayout = element("div", "rank-layout");
+  const copy = element("div", "rank-copy");
+  const name = link(repo.full_name, repo.html_url);
+  name.className = "repo-name";
+  name.setAttribute("aria-label", "GitHub 仓库 · " + repo.full_name);
+  name.append(element("span", "out-arrow", "↗"));
+  copy.append(name);
+  const linkedPapers = repo.paper_ids.map(id => papersById.get(id)).filter(Boolean);
+  const groups = new Set();
+  for (const paper of linkedPapers) {
+    groups.add(paper.group);
+    const entry = element("div", "rank-paper");
+    const source = link(paper.title, paper.source);
+    source.lang = "en";
+    const date = element("time", "", paper.published);
+    date.dateTime = paper.published;
+    date.title = "论文首次公开日期";
+    entry.append(source, date);
+    copy.append(entry);
+  }
+  projectLayout.append(copy);
+  const illustrated = linkedPapers.find(paper => figures[paper.arxiv]);
+  if (illustrated) attachFigure(projectLayout, illustrated);
+  project.append(projectLayout);
+  const topics = element("td", "rank-topics");
+  for (const group of groups) topics.append(element("span", "tag " + group, groupNames[group]));
+  const count = element("td", "rank-stars");
+  if (hasStars(repo)) {
+    const number = element("strong", "", numbers.format(repo.stars));
+    number.prepend(element("i", "star-icon"));
+    count.append(number);
+    if (repo.status === "stale") {
+      const prior = element("small", "", "上次记录");
+      if (repo.checked_at) prior.append(element("time", "", dateFormat.format(new Date(repo.checked_at))));
+      count.append(prior);
+    }
+  } else {
+    count.append(element("span", "pending-stars", "待获取"));
+  }
+  row.append(position, project, topics, count);
+  return row;
+}
+
+function renderRanking() {
+  const list = document.querySelector("#repo-list");
+  const result = document.querySelector("#board-result");
+  if (starLoadState !== "ready" || !catalogReady) {
+    const failed = starLoadState === "error" || paperLoadFailed;
+    result.textContent = failed ? "榜单暂时无法读取。" : "正在读取榜单";
+    list.setAttribute("aria-busy", String(!failed));
+    if (failed) {
+      const retry = element("button", "text-button", "重新载入榜单");
+      retry.type = "button";
+      retry.addEventListener("click", () => {
+        if (starLoadState === "error") loadStars();
+        if (paperLoadFailed) loadPapers();
+      });
+      list.replaceChildren(retry);
+    }
+    return;
+  }
+  list.setAttribute("aria-busy", "false");
+  const terms = repoSearch.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+  const selected = rankedRepos.filter(repo => {
+    const linked = repo.paper_ids.map(id => papersById.get(id)).filter(Boolean);
+    if (boardGroup.value !== "all" && !linked.some(paper => paper.group === boardGroup.value)) return false;
+    const searchable = [repo.full_name, ...linked.map(paper => paper.title)].join(" ").toLowerCase();
+    return terms.every(term => searchable.includes(term));
+  });
+  result.textContent = selected.length + " 个仓库 · 按星数降序" + (boardGroup.value !== "all" || terms.length ? " · 保留总榜名次" : "");
+  if (!selected.length) {
+    list.replaceChildren(element("p", "feedback", rankedRepos.length ? "没有符合当前条件的仓库。" : "暂未收录公开代码仓库。"));
+    return;
+  }
+  const table = element("table", "rank-table");
+  table.setAttribute("aria-label", "研究代码仓库 GitHub Stars 排名");
+  const head = table.createTHead().insertRow();
+  for (const label of ["名次", "GitHub 仓库 / 论文", "研究专题", "GitHub Stars"]) {
+    const cell = element("th", "", label);
+    cell.scope = "col";
+    head.append(cell);
+  }
+  const body = table.createTBody();
+  body.append(...selected.map(repositoryRow));
+  list.replaceChildren(table);
+}
+
+function updateRoute() {
+  const board = location.hash === "#/leaderboard";
+  document.querySelector("#board-page").hidden = !board;
+  document.querySelector("#home-hero").hidden = board;
+  document.querySelector("#library").hidden = board;
+  document.querySelector("#nav-board").toggleAttribute("aria-current", board);
+  document.querySelector("#nav-library").toggleAttribute("aria-current", !board);
+  document.querySelector(board ? "#nav-board" : "#nav-library").setAttribute("aria-current", "page");
+  document.querySelector("#back-top").href = board ? "#/leaderboard" : "#top";
+  document.title = board ? "Stars Leaderboard · 潜动作世界模型论文库" : "Awesome Latent Action World Models · 潜动作世界模型论文库";
+  if (location.hash === "#library") document.querySelector("#library").scrollIntoView();
+  else if (board || location.hash === "#top") window.scrollTo(0, 0);
+}
+
+repoSearch.addEventListener("input", renderRanking);
+boardGroup.addEventListener("change", renderRanking);
+window.addEventListener("hashchange", updateRoute);
+document.querySelector("#back-top").addEventListener("click", () => window.scrollTo(0, 0));
+document.querySelector(".skip-link").addEventListener("click", event => {
+  event.preventDefault();
+  document.querySelector("#main-content").focus();
+});
+updateRoute();
+loadStars();
 loadPapers();
 loadStatus();
 loadFigures();
