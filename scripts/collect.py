@@ -451,6 +451,9 @@ def update(root, sources, now):
         ids.update(canonical_arxiv(p.get("arxiv")) for p in candidates if p["status"] == "pending")
         fresh.extend(sources.by_id(ids - seen_ids - {None}))
     except (OSError, IncompleteRead) as error:
+        if isinstance(error, HTTPError) and error.code == 403:
+            print(f"arXiv denied this request; catalogue and check time retained: {error}", file=sys.stderr)
+            raise SystemExit(77) from error
         if not temporary_source_failure(error):
             raise
         print(f"arXiv update deferred; catalogue and check time retained: {error}", file=sys.stderr)

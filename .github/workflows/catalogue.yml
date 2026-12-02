@@ -51,15 +51,20 @@ jobs:
             else
               code=$?
             fi
-            if [[ "$code" != 75 ]]; then exit "$code"; fi
+            if [[ "$code" != 75 && "$code" != 77 ]]; then exit "$code"; fi
             git diff --exit-code HEAD -- data/papers.json data/candidates.json data/status.json README.md
+            if [[ "$code" == 77 ]]; then
+              reason='arXiv returned HTTP 403. No retry was attempted.'
+              break
+            fi
+            reason='Two attempts to reach arXiv failed.'
             if [[ "$attempt" == 1 ]]; then
               echo 'arXiv temporarily unavailable. Retrying once in 15 seconds.'
               sleep 15
             fi
           done
-          echo '::warning title=arXiv collection deferred::Two attempts failed. The catalogue and search cursor are intact. Stars and Pages will continue.'
-          echo 'arXiv collection was deferred after two temporary failures. The catalogue and last successful search time were preserved for the next due run. GitHub Stars and Pages updates will continue.' >> "$GITHUB_STEP_SUMMARY"
+          echo "::warning title=arXiv collection deferred::$reason The catalogue and search cursor are intact. Stars and Pages will continue."
+          echo "$reason The catalogue and last successful search time were preserved for the next due run. GitHub Stars and Pages updates will continue." >> "$GITHUB_STEP_SUMMARY"
       - name: Render contributor updates
         if: github.event_name == 'push'
         run: python3 scripts/collect.py render

@@ -166,6 +166,10 @@ class TestCatalogue(unittest.TestCase):
                     collect.update(root, sources, now + timedelta(days=3))
                 self.assertEqual(failure.exception.code, 75)
                 self.assertIn(str(sources.broken), message.getvalue())
+            sources.broken = HTTPError("arxiv", 403, "Forbidden", {}, None)
+            with self.assertRaises(SystemExit) as denied, redirect_stderr(io.StringIO()):
+                collect.update(root, sources, now + timedelta(days=3))
+            self.assertEqual(denied.exception.code, 77)
             for sources.broken in (PermissionError("local fault"), ValueError("bad schema"),
                                    HTTPError("arxiv", 400, "bad query", {}, None)):
                 with self.assertRaises(type(sources.broken)):

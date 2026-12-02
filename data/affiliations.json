@@ -1684,5 +1684,22 @@
       }
     ],
     "source": "https://arxiv.org/html/2611.40406"
+  },
+  "or-PqygDMdaMX": {
+    "institutions": [
+      {
+        "name": "Yonsei University",
+        "type": "大学"
+      },
+      {
+        "name": "RLWRLD",
+        "type": "企业"
+      },
+      {
+        "name": "Seoul National University",
+        "type": "大学"
+      }
+    ],
+    "source": "https://openreview.net/pdf?id=PqygDMdaMX#page=1"
   }
 }
