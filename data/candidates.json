@@ -1871,5 +1871,14 @@
     "published": "2026-11-30",
     "status": "dismissed",
     "reason": "Gravis将人体和机器人轨迹填入预先定义的55维控制空间，用显式末端姿态等物理量监督动作预测。见原文第3.3节。"
+  },
+  {
+    "title": "Decodable, Not Transferable: Latent Actions Across Worlds",
+    "arxiv": null,
+    "doi": null,
+    "source": "https://openreview.net/forum?id=xm1HUPnL4w",
+    "published": null,
+    "status": "pending",
+    "reason": "PTA官方接收目录已列出论文与作者，首次公开日期和原文方法待核对。"
   }
 ]
