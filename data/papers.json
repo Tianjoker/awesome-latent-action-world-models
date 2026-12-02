@@ -3507,5 +3507,228 @@
     "code": null,
     "project": null,
     "added_at": "2026-12-01T11:29:33Z"
+  },
+  {
+    "id": "2612.00978",
+    "title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
+    "authors": [
+      "Shan You",
+      "Fei Wang",
+      "Wenhao Li",
+      "Ruixuan Zhang",
+      "Feng Lv",
+      "Qiming Zhang",
+      "Pu Li",
+      "Zheng Zhang",
+      "Zeyu Liu",
+      "Yuwei Zhang",
+      "Kangkang Zhu",
+      "Zhi Tao",
+      "Cong Wan",
+      "Zhisheng Zheng",
+      "Qiao Tang",
+      "Ziyi Zhang",
+      "Qiang Wu",
+      "Xiaoming Wu",
+      "Xuzeng Fan",
+      "Shaopeng Yin",
+      "Bixuan Jin",
+      "Xiu Su",
+      "Tao Huang",
+      "Chen Change Loy",
+      "Dacheng Tao",
+      "Xiaogang Wang"
+    ],
+    "published": "2026-12-01",
+    "source": "https://arxiv.org/abs/2612.00978",
+    "arxiv": "2612.00978",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-01T05:05:09Z",
+    "group": "policy",
+    "representation": "continuous",
+    "model_types": [
+      "策略模型",
+      "潜动作视频世界模型"
+    ],
+    "tags": [
+      "跨具身迁移",
+      "少样本适配"
+    ],
+    "summary": "Kairos 3.2从第一人称视频提取32维潜动作，与表征身体运动的OmniUAS动作联合训练，再用Latent2Real把学到的运动映射到不同机器人的控制。",
+    "code": null,
+    "project": "https://huggingface.co/collections/kairos-agi/kairos32",
+    "added_at": "2026-12-02T09:28:39Z"
+  },
+  {
+    "id": "2612.00916",
+    "title": "DexLaWAM: Geometry-Grounded Latent World Action Model for Dexterous Manipulation",
+    "authors": [
+      "Yuheng Zhao",
+      "Jianshu Hu",
+      "Zhiyuan Guan",
+      "Shujia Li",
+      "Yutong Ban"
+    ],
+    "published": "2026-12-01",
+    "source": "https://arxiv.org/abs/2612.00916",
+    "arxiv": "2612.00916",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-01T04:21:58Z",
+    "group": "policy",
+    "representation": "other",
+    "model_types": [
+      "策略模型",
+      "潜动作特征世界模型"
+    ],
+    "tags": [],
+    "summary": "DexLaWAM用逆动力学教师从示范提取动作码，策略预测动作码后推演未来视觉特征，再借助手与物体的几何关系生成双手操作指令。",
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-02T09:28:39Z"
+  },
+  {
+    "id": "2610.39478",
+    "title": "Regional Anchor Routing for Multi-Object Motion Transfer",
+    "authors": [
+      "Yuze Li",
+      "Fuchen Long",
+      "Xinlong Sun",
+      "Cheng Yan",
+      "Xinyu Zhang",
+      "Xi Chen"
+    ],
+    "published": "2026-10-29",
+    "source": "https://arxiv.org/abs/2610.39478",
+    "arxiv": "2610.39478",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-10-29T06:46:24Z",
+    "group": "world",
+    "representation": "continuous",
+    "model_types": [
+      "潜动作视频世界模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "跨场景动作迁移",
+      "运动解耦"
+    ],
+    "summary": "RART分别从参考视频中提取各物体的运动码，再把它们绑定到目标图像的指定区域，控制视频生成器在新场景中组合多个物体的运动。",
+    "code": null,
+    "project": null,
+    "added_at": "2026-12-02T09:28:39Z"
+  },
+  {
+    "id": "2611.06564",
+    "title": "Playing Soccer Like Humans Do: Learning Versatile and Agile Humanoid Soccer via Latent Motion Priors",
+    "authors": [
+      "Haoyu Shao",
+      "Yunshen Wang",
+      "Jingze Zhang",
+      "Shaohang Zhu",
+      "Yong-Lu Li",
+      "Tianzhu Zhang",
+      "Baoxiong Jia",
+      "Siyuan Huang"
+    ],
+    "published": "2026-09-04",
+    "source": "https://arxiv.org/abs/2611.06564",
+    "arxiv": "2611.06564",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-11-04T14:28:40Z",
+    "group": "policy",
+    "representation": "continuous",
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "规划控制"
+    ],
+    "summary": "SoccerBot用真人足球动捕训练运动跟踪器，再把它蒸馏为连续潜动作先验。高层策略在该先验上调整动作，让人形机器人能切换运球、停球与射门。",
+    "code": null,
+    "project": "https://soccerbot-humanoid.github.io/",
+    "openreview": "https://openreview.net/forum?id=XnyoJXimAK",
+    "openreview_date": "2026-09-04",
+    "added_at": "2026-12-02T09:28:39Z"
+  },
+  {
+    "id": "2609.31840",
+    "title": "Humanoid Badminton: Learning Dynamic Racket Skills from Limited Human Motion Data",
+    "authors": [
+      "Jingzhi Cui",
+      "Zhexiong Wang",
+      "Bangjie Xu",
+      "Pengyu Zhao",
+      "Youyuan Li",
+      "Zhi Su",
+      "Peng Ren",
+      "Mengdi Xu",
+      "Chao Yu",
+      "Yi Wu",
+      "Luyang Wang",
+      "Zhongyu Li"
+    ],
+    "published": "2026-09-04",
+    "source": "https://arxiv.org/abs/2609.31840",
+    "arxiv": "2609.31840",
+    "doi": null,
+    "arxiv_version": 2,
+    "revised_at": "2026-10-19T11:24:50Z",
+    "group": "policy",
+    "representation": "continuous",
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "规划控制"
+    ],
+    "summary": "作者从人类羽毛球视频重建击球动作，调整击球时刻与拍面接触点，学出连续技能码。机器人根据来球选择技能码，完成正手、反手或起跳回球。",
+    "code": null,
+    "project": "https://sunlight02.github.io/humanoid-badminton/",
+    "openreview": "https://openreview.net/forum?id=hFLtQusqPy",
+    "openreview_date": "2026-09-04",
+    "added_at": "2026-12-02T09:28:39Z"
+  },
+  {
+    "id": "2610.30044",
+    "title": "SP-HLM: Sparse-Pose-Driven Motion Generation and Whole-Body Control for Humanoid Loco-Manipulation",
+    "authors": [
+      "Zhaohui Yang",
+      "Quanbao Lin",
+      "Chengqi Shi",
+      "Zhenglang Weng",
+      "Jicheng Lin",
+      "Boyu Chen",
+      "Tengjie Zhu",
+      "Guanzhu Ren",
+      "Jiahao Xu",
+      "Yang Feng",
+      "Xiaokang Yang",
+      "Yao Mu"
+    ],
+    "published": "2026-10-21",
+    "source": "https://arxiv.org/abs/2610.30044",
+    "arxiv": "2610.30044",
+    "doi": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-10-21T17:03:34Z",
+    "group": "policy",
+    "representation": "continuous",
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "规划控制"
+    ],
+    "summary": "SP-HLM用约190小时的关节与骨盆运动轨迹训练编码器。执行时根据五处身体姿态目标生成全身参考运动，将其压成潜动作，再配合姿态目标驱动人形机器人。",
+    "code": null,
+    "project": "https://sp-hlm.github.io/",
+    "added_at": "2026-12-02T09:28:39Z"
   }
 ]

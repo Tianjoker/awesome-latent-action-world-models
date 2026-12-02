@@ -8,7 +8,7 @@
 
 <!-- papers:start -->
 
-### 潜动作世界模型（36）
+### 潜动作世界模型（37）
 
 - 2026-11-25 · [Co-World Model for Human-Video-to-Robot Transfer via Co-Constructed Shared Latent Dynamics](<https://arxiv.org/abs/2611.34302>)
 - 2026-11-23 · [World Models as Native Latent Action Models](<https://arxiv.org/abs/2611.30898>) · [Project](<https://pawteam-eai.github.io/native-lam/>)
@@ -19,6 +19,7 @@
 - 2026-11-10 · [OnlyAct: Extracting Action Representations from Foundation Models for World Models](<https://arxiv.org/abs/2611.14420>) · [Code](<https://github.com/runjiali-rl/onlyact>) · [Project](<https://runjiali-rl.github.io/onlyact/>)
 - 2026-11-03 · [SurgTransfer: Multi-Step Latent Action Modeling for Action Transfer in Surgical World Model](<https://arxiv.org/abs/2611.05443>) · [Code](<https://github.com/bhattarailab/Surgical-Vision-World-Model>)
 - 2026-11-02 · [INTERACT: Learning Interaction-Aware World Dynamics from Driving Videos for Autonomous Driving](<https://arxiv.org/abs/2611.02526>)
+- 2026-10-29 · [Regional Anchor Routing for Multi-Object Motion Transfer](<https://arxiv.org/abs/2610.39478>)
 - 2026-10-27 · [RynnWorld-Latent: A Cross-Embodiment World Model Conditioned on Universal Latent Actions](<https://arxiv.org/abs/2610.36791>) · [Code](<https://github.com/alibaba-damo-academy/RynnWorld-Latent>) · [Project](<https://alibaba-damo-academy.github.io/RynnWorld-Latent.github.io/>)
 - 2026-10-27 · [Self-Supervised Latent Action-Conditioned World Modeling for Time Series](<https://arxiv.org/abs/2610.37963>)
 - 2026-10-23 · [DynaSlots: Slot-Centric 3D Dynamics Pretraining for Robot Manipulation](<https://arxiv.org/abs/2610.32330>) · [Code](<https://github.com/zhucezhanghao12345-source/DynaSlots-Anonymous>) · [Project](<https://zhucezhanghao12345-source.github.io/DynaSlots-Anonymous/>)
@@ -79,8 +80,10 @@
 - 2025-05-08 · [CLAM: Continuous Latent Action Models for Robot Learning from Unlabeled Demonstrations](<https://arxiv.org/abs/2505.04999>) · [Code](<https://github.com/clamrobot/clam>) · [Project](<https://clamrobot.github.io/>)
 - 2025-02-01 · [Latent Action Learning Requires Supervision in the Presence of Distractors](<https://arxiv.org/abs/2502.00379>) · [Code](<https://github.com/dunnolab/laom>) · [Project](<https://laom.dunnolab.ai/>)
 
-### 潜动作策略与控制（46）
+### 潜动作策略与控制（51）
 
+- 2026-12-01 · [Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents](<https://arxiv.org/abs/2612.00978>) · [Project](<https://huggingface.co/collections/kairos-agi/kairos32>)
+- 2026-12-01 · [DexLaWAM: Geometry-Grounded Latent World Action Model for Dexterous Manipulation](<https://arxiv.org/abs/2612.00916>)
 - 2026-11-30 · [FreeAct: Demonstration-Free Robot Adaptation via Action-Grounded Generated Videos](<https://arxiv.org/abs/2611.40406>) · [Code](<https://github.com/Mo-ZheHan/FreeAct>) · [Project](<https://freeact.pages.dev>)
 - 2026-11-25 · [FreshVLA: Frequency-Regularized Time Scale Hierarchical Latent Actions for Vision-Language-Action Models](<https://arxiv.org/abs/2611.33635>) · [Project](<https://freshvla.github.io/>)
 - 2026-11-25 · [ELMO: Emergent Representations In Imitation Learning Via Dynamic Hierarchical Action Chunking](<https://arxiv.org/abs/2611.34741>) · [Project](<https://uoft-isl.github.io/elmo.github.io/>)
@@ -96,6 +99,7 @@
 - 2026-10-25 · [RynnVLA-Latent: Scaling Robotic Manipulation Foundation Models with 3D-Grounded Latent Actions](<https://arxiv.org/abs/2610.34356>) · [Code](<https://github.com/alibaba-damo-academy/RynnVLA-Latent>) · [Project](<https://alibaba-damo-academy.github.io/RynnVLA-Latent.github.io/>)
 - 2026-10-25 · [HuGe: Scaling Humanoid Generalist Vision-Language-Action Models with Egocentric Experience](<https://arxiv.org/abs/2610.34186>)
 - 2026-10-24 · [EXE: Egocentric Cross-Embodiment Pretraining via Factorized Latent Actions for VLA Models](<https://arxiv.org/abs/2610.33685>)
+- 2026-10-21 · [SP-HLM: Sparse-Pose-Driven Motion Generation and Whole-Body Control for Humanoid Loco-Manipulation](<https://arxiv.org/abs/2610.30044>) · [Project](<https://sp-hlm.github.io/>)
 - 2026-10-20 · [Multi-View Latent Action Pretraining for Cross-Embodiment Robot Learning from Videos](<https://arxiv.org/abs/2610.27794>) · [Project](<https://learnsyslab.github.io/multiview_latent_action_pretraining/>)
 - 2026-10-19 · [A latent control model for realistic rodent motion](<https://arxiv.org/abs/2610.27279>)
 - 2026-10-15 · [LTM: Latent Transition Based In-Context Memory for Vision-Language-Action Models](<https://arxiv.org/abs/2610.21362>)
@@ -117,6 +121,8 @@
 - 2026-09-14 · [WLA$^3$: World Latent Action Modeling for Semantics, Dynamics, and Kinematics](<https://arxiv.org/abs/2609.15870>) · [Project](<https://wla-3.github.io/>)
 - 2026-09-12 · [GeomVLA: Unifying Scene, Motion, and Action in 3D](<https://arxiv.org/abs/2609.13812>)
 - 2026-09-04 · [ELA: End-to-End Latent Action Policy Learning from Video Demonstrations](<https://arxiv.org/abs/2611.05571>) · [Project](<https://end2end-latent-action.github.io/>) · [OpenReview](<https://openreview.net/forum?id=iy5oCeLdEF>)
+- 2026-09-04 · [Playing Soccer Like Humans Do: Learning Versatile and Agile Humanoid Soccer via Latent Motion Priors](<https://arxiv.org/abs/2611.06564>) · [Project](<https://soccerbot-humanoid.github.io/>) · [OpenReview](<https://openreview.net/forum?id=XnyoJXimAK>)
+- 2026-09-04 · [Humanoid Badminton: Learning Dynamic Racket Skills from Limited Human Motion Data](<https://arxiv.org/abs/2609.31840>) · [Project](<https://sunlight02.github.io/humanoid-badminton/>) · [OpenReview](<https://openreview.net/forum?id=hFLtQusqPy>)
 - 2026-08-25 · [Latent Action as Intention Enables Efficient Future Imagination for World Action Models](<https://arxiv.org/abs/2608.24882>)
 - 2026-08-23 · [LD4WAM: Learning Latent Dynamics from Human Videos for World Action Models](<https://arxiv.org/abs/2608.22403>)
 - 2026-08-12 · [Foresight Without Seeing: Latent Futures for World Action Models](<https://arxiv.org/abs/2608.11605>)

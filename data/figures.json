@@ -478,5 +478,35 @@
     "url": "https://arxiv.org/html/2610.27279v2/fig2.png",
     "source": "https://arxiv.org/html/2610.27279v2#S4.F2",
     "alt": "SCAMPER在不同采样噪声下生成的运动及其空间分布。"
+  },
+  "2612.00978": {
+    "url": "https://arxiv.org/html/2612.00978v1/kairos32_teaser.png",
+    "alt": "Kairos 3.2从第一人称视频提取潜动作，对齐稀疏的身体动作记录，用联合预测训练世界动作模型。",
+    "source": "https://arxiv.org/html/2612.00978v1#S1.F1"
+  },
+  "2612.00916": {
+    "url": "https://arxiv.org/html/2612.00916v1/Pipeline_v2.png",
+    "alt": "DexLaWAM以动作码预测未来特征，再用当前和未来特征及手物相对位姿辅助机器人控制。",
+    "source": "https://arxiv.org/html/2612.00916v1#S3.F2"
+  },
+  "2610.39478": {
+    "url": "https://arxiv.org/html/2610.39478v1/pipeline.png",
+    "alt": "RART从各个参考视频提取运动，按设定的区域分别注入目标视频。",
+    "source": "https://arxiv.org/html/2610.39478v1#Sx2.F2"
+  },
+  "2611.06564": {
+    "url": "https://arxiv.org/html/2611.06564v1/method_v2.png",
+    "alt": "SoccerBot先跟踪足球动捕轨迹，再蒸馏潜动作先验，最后在运动先验上训练不同足球技能。",
+    "source": "https://arxiv.org/html/2611.06564v1#S2.F2"
+  },
+  "2609.31840": {
+    "url": "https://arxiv.org/html/2609.31840v2/figures/method_overview_v10.png",
+    "alt": "作者从击球视频重建动作，训练潜技能空间，再由规划器按来球选择技能。",
+    "source": "https://arxiv.org/html/2609.31840v2#S3.F2"
+  },
+  "2610.30044": {
+    "url": "https://arxiv.org/html/2610.30044v1/prism-uploads/pipeline_0915_yzh.png",
+    "alt": "SP-HLM由稀疏姿态生成全身运动，用运动编码器提取潜命令，再由跟踪策略执行。",
+    "source": "https://arxiv.org/html/2610.30044v1#S3.F2"
   }
 }
