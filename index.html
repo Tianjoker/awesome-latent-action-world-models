@@ -18,8 +18,7 @@
     <div class="wrap nav-inner">
       <a class="brand" href="#library" aria-label="潜动作研究控制台首页"><span class="brand-mark" aria-hidden="true"><b></b><b></b><b></b></span><span class="brand-short" lang="en">LAWM</span><span class="brand-name">潜动作研究控制台</span></a>
       <nav aria-label="站点导航">
-        <a href="#library" id="nav-dashboard" aria-current="page">总控制台</a>
-        <a href="#/catalogue" id="nav-library">论文库</a>
+        <a href="#library" id="nav-library" aria-current="page">论文库</a>
         <a href="#/leaderboard" id="nav-board">Stars 榜单</a>
         <a data-repo-link hidden>GitHub<span class="out-arrow" aria-hidden="true">↗</span></a>
       </nav>
@@ -27,10 +26,6 @@
   </header>
   <main id="main-content" tabindex="-1">
     <p id="storage-warning" role="status" hidden></p>
-    <section id="library" class="dashboard" aria-label="研究控制台">
-      <p class="dash-loading" role="status">正在读取论文与导读…</p>
-      <noscript><p>启用JavaScript可浏览研究控制台。<a href="./data/briefs.json">打开导读数据</a></p></noscript>
-    </section>
     <section id="board-page" hidden aria-labelledby="board-title">
       <div class="hero board-hero">
         <div class="wrap hero-inner">
@@ -56,12 +51,12 @@
         <noscript><p>启用JavaScript即可查看榜单。<a href="./data/stars.json">打开星数快照</a></p></noscript>
       </section>
     </section>
-    <section class="reader" id="desk-page" hidden aria-label="论文阅读台">
+    <section class="reader" id="library" aria-label="论文阅读台">
       <div class="reader-toolbar">
         <div class="reader-switches" role="group" aria-label="阅读清单">
-          <button type="button" data-view="inbox" aria-pressed="true"><i class="tab-mark inbox-mark" aria-hidden="true"></i>收件箱 <span data-count="inbox">…</span></button>
+          <button type="button" data-view="inbox" aria-pressed="false"><i class="tab-mark inbox-mark" aria-hidden="true"></i>收件箱 <span data-count="inbox">…</span></button>
           <button type="button" data-view="saved" aria-pressed="false"><i class="tab-mark bookmark-mark" aria-hidden="true"></i>留待精读 <span data-count="saved">…</span></button>
-          <button type="button" data-view="all" aria-pressed="false"><i class="tab-mark library-mark" aria-hidden="true"></i>全部论文 <span data-count="all">…</span></button>
+          <button type="button" data-view="all" aria-pressed="true"><i class="tab-mark library-mark" aria-hidden="true"></i>全部论文 <span data-count="all">…</span></button>
         </div>
         <label class="desk-search search">
           <span class="sr-only">搜索论文、作者或署名单位</span><span class="magnifier" aria-hidden="true"></span>
@@ -96,14 +91,14 @@
 
       <div class="reader-panes">
         <section class="reader-list-pane" aria-labelledby="catalog-title">
-          <header class="list-heading"><h1 id="catalog-title">收件箱</h1><span id="result-count" role="status">正在读取论文</span></header>
+          <header class="list-heading"><h1 id="catalog-title">全部论文</h1><span id="result-count" role="status">正在读取论文</span></header>
           <div id="paper-list" aria-busy="true"></div>
         </section>
         <section class="reader-detail-pane" aria-label="选中论文">
           <button type="button" id="detail-back" class="detail-back">‹ 返回列表</button>
           <div id="paper-detail" tabindex="-1"></div>
           <div id="reader-actions" class="reader-actions" hidden>
-            <a id="read-brief" hidden>阅读导读</a>
+            <a id="read-brief" href="#paper-notes" hidden>读笔记</a>
             <a id="read-fulltext">站内读全文</a>
             <a id="read-original" target="_blank" rel="noopener">读原文 <span aria-hidden="true">↗</span></a>
             <button type="button" id="save-paper" aria-pressed="false">留待精读</button>
@@ -114,7 +109,7 @@
       <div id="notice" class="reader-notice" role="status" hidden><span id="notice-message"></span><button id="undo" type="button" hidden>撤销</button></div>
       <noscript><p>启用JavaScript即可使用阅读台。<a href="./data/papers.json">打开论文清单</a></p></noscript>
     </section>
-    <dialog id="figure-dialog" aria-label="方法图大图"><div class="figure-dialog-bar"><button id="close-figure" type="button" autofocus>关闭大图</button></div><img id="zoom-image" alt=""></dialog>
+    <dialog id="figure-dialog" aria-label="论文插图大图"><div class="figure-dialog-bar"><button id="close-figure" type="button" autofocus>关闭大图</button></div><img id="zoom-image" alt=""></dialog>
   </main>
   <footer><div class="wrap footer-inner"><span lang="en">Awesome Latent Action World Models</span><a data-contribute hidden>推荐论文</a><a id="back-top" href="#top">回到顶部</a></div></footer>
 </body>

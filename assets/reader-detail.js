@@ -14,25 +14,22 @@ function renderPaperDetail(paper) {
   title.id = "detail-heading";
   title.tabIndex = -1;
   title.lang = "en";
-  const byline = element("div", "detail-authors");
-  if (anonymousAuthors(paper.authors)) {
-    byline.textContent = "作者匿名";
-  } else if (paper.authors.length <= 3) {
-    byline.textContent = paper.authors.join(", ");
-  } else {
-    const fullAuthors = element("details");
-    const names = element("summary", "", paper.authors.slice(0, 3).join(", ") + " 等");
-    names.append(element("span", "author-count", "全部" + paper.authors.length + "位作者"));
-    fullAuthors.append(names, element("p", "author-list", paper.authors.join(", ")));
-    byline.append(fullAuthors);
-  }
-  article.append(meta, title, byline, paperAffiliations(paper));
+  article.append(meta, title, paperCredits(paper));
 
-  const method = element("section", "detail-section");
-  method.append(element("h3", "", "方法简介"), element("p", "detail-summary", paper.summary));
-  article.append(method);
-  const figure = figures[paper.arxiv];
-  if (figure && /^https:\/\//i.test(figure.url)) article.append(readerFigure(figure));
+  const brief = briefsById.get(paper.id);
+  const sourceFigure = figures[paper.arxiv];
+  const figure = sourceFigure && /^https:\/\//i.test(sourceFigure.url) ? sourceFigure : null;
+  const overview = element("section", "detail-section");
+  overview.append(element("h3", "", brief ? "核心思想" : "方法简介"),
+    element("p", "detail-summary", brief?.takeaway || paper.summary));
+  article.append(overview);
+  if (figure) article.append(readerFigure(figure));
+  if (brief) {
+    article.append(paperNotes(paper, brief));
+  } else {
+    const status = briefsUnavailable ? "详细笔记暂时无法载入。" : "原文笔记待补。";
+    article.append(element("p", "brief-status", status));
+  }
 
   const labels = element("div", "detail-section paper-labels");
   for (const [caption, values] of [["模型类型", paper.model_types], ["动作表示", [representations[paper.representation]]], ["研究标签", paper.tags]]) {
@@ -58,6 +55,9 @@ function renderPaperDetail(paper) {
     links.append(anchor);
   }
   if (links.childElementCount) article.append(links);
+  const questions = personalActions(paper, brief);
+  questions.dataset.part = "notes";
+  article.append(questions);
   return article;
 }
 

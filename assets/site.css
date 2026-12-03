@@ -260,6 +260,10 @@ body:has(.reader:not([hidden])) footer { display: none }
 .row-summary { -webkit-line-clamp: 1; font-size: .8rem; line-height: 1.5; color: #40564b }
 .row-meta { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; color: #5c6e63; font-size: .72rem; line-height: 1.5 }
 .row-meta > span + span::before { content: "·"; padding-inline: .45em; color: #74857a }
+.row-meta:has(.row-brief) { display: flex; align-items: baseline; min-width: 0 }
+.row-meta:has(.row-brief) .row-units { min-width: 0; overflow: hidden; text-overflow: ellipsis }
+.row-meta:has(.row-brief) > :not(.row-units) { flex: none }
+.row-brief { color: #336048 }
 .reader-detail-pane { background: #fdfdf9 }
 .detail-back { display: none }
 #paper-detail { padding: clamp(22px, 3vw, 48px) var(--detail-edge) 30px; overflow-wrap: anywhere }

@@ -24,7 +24,7 @@ let figures = {};
 let affiliations = {};
 let affiliationStatus = "正在读取署名单位";
 let latestIds = new Set();
-const desk = document.querySelector("#desk-page");
+const desk = document.querySelector("#library");
 const detail = document.querySelector("#paper-detail");
 const group = document.querySelector("#group");
 const codeOnly = document.querySelector("#code-only");
@@ -34,7 +34,7 @@ const viewNames = { inbox: "收件箱", saved: "留待精读", all: "全部论�
 const defaultSort = { inbox: "added", saved: "saved", all: "desc", latest: "added" };
 const storageKey = "lawm-reading-desk-v1";
 let readerState;
-let currentView = "inbox";
+let currentView = "all";
 let selectedId = null;
 let visiblePapers = [];
 let lastProcessed = null;
@@ -228,9 +228,13 @@ function paperRow(paper) {
   const topic = element("span", "row-topic " + paper.group,
     {world: "世界模型", representation: "表示学习", policy: "策略与控制"}[paper.group]);
   const unit = element("span", "row-units", units || (anonymousAuthors(paper.authors) ? "匿名投稿" : affiliationStatus));
-  meta.append(topic, " · ", unit);
-  if (sort.value === "stars" && starValue(paper.id) >= 0) meta.append(" · ", element("span", "row-stars", starValue(paper.id) + " Stars"));
-  row.append(title, element("span", "row-summary", paper.summary), meta);
+  meta.append(topic, unit);
+  if (sort.value === "stars" && starValue(paper.id) >= 0) meta.append(element("span", "row-stars", starValue(paper.id) + " Stars"));
+  if (briefsById.has(paper.id)) meta.append(element("span", "row-brief", "有笔记"));
+  const authors = paper.authors;
+  const byline = authors.length && !anonymousAuthors(authors)
+    ? authors[0] + (authors.length > 1 ? " 等" : "") : authors.length ? "匿名投稿" : "作者待核实";
+  row.append(title, element("span", "row-summary", paper.summary), element("span", "row-meta", byline), meta);
   return row;
 }
 
@@ -277,9 +281,7 @@ function renderDetail() {
     detail.scrollTop = 0;
     detailId = selectedId;
   }
-  const briefLink = document.querySelector("#read-brief");
-  briefLink.hidden = !briefsById.has(selectedId);
-  briefLink.href = "#/brief/" + encodeURIComponent(selectedId);
+  document.querySelector("#read-brief").hidden = !briefsById.has(selectedId);
   const save = document.querySelector("#save-paper");
   const saved = Boolean(readerState.saved[selectedId]);
   save.setAttribute("aria-pressed", String(saved));
@@ -458,35 +460,26 @@ function remember(mode, hash) {
 
 function restoreRoute() {
   const board = location.hash === "#/leaderboard";
-  const paperRoute = location.hash.startsWith("#/paper/");
-  const reading = paperRoute || location.hash.startsWith("#/catalogue");
-  const home = !board && !reading;
+  desk.hidden = board;
   document.querySelector("#board-page").hidden = !board;
-  document.querySelector("#library").hidden = !home;
-  desk.hidden = !reading;
   document.querySelector("#notice").hidden = true;
   document.querySelector("#back-top").href = location.hash || "#library";
-  for (const [id, active] of [["#nav-board", board], ["#nav-library", reading], ["#nav-dashboard", home]]) {
+  for (const [id, active] of [["#nav-board", board], ["#nav-library", !board]]) {
     const nav = document.querySelector(id);
     if (active) nav.setAttribute("aria-current", "page");
     else nav.removeAttribute("aria-current");
   }
-  if (home) {
-    document.title = "LAWM · 潜动作研究控制台";
-    if (catalogReady) renderDashboard();
-    return;
-  }
   document.title = board ? "Stars Leaderboard · 潜动作世界模型论文库" : "LAWM · 潜动作论文库";
   if (board) { renderRanking(); return; }
   if (!catalogReady) return;
-  const rawId = location.hash.match(/^#\/paper\/([^/]+)$/)?.[1];
+  const rawId = location.hash.match(/^#\/(?:paper|brief)\/([^/]+)$/)?.[1];
   let id = null;
   if (rawId) {
     try { id = decodeURIComponent(rawId); }
     catch { id = rawId; }
   }
   const state = history.state?.desk;
-  currentView = state?.view ?? (location.hash === "#/catalogue/saved" ? "saved" : id ? "all" : "inbox");
+  currentView = state?.view ?? (location.hash === "#/catalogue/saved" ? "saved" : "all");
   clearFilters();
   if (state) {
     search.value = state.q;
@@ -503,9 +496,10 @@ function restoreRoute() {
   listScroll = state?.scroll || 0;
   catalog.scrollTop = listScroll;
   if (id && !state && catalog.clientHeight) currentRow()?.scrollIntoView({block: "nearest"});
+  if (id && readerState.lastBrief?.id === id) restoreBriefPart(readerState.lastBrief.part);
   if (id && !papersById.has(id)) notify("此论文尚未收录");
   if (id && selectedId !== id) rememberSelection();
-  else remember("replace", location.hash || "#/catalogue");
+  else remember("replace", location.hash || location.pathname + location.search);
 }
 
 function installControls() {
@@ -518,11 +512,19 @@ function installControls() {
   latestButton.addEventListener("click", () => switchView("latest"));
   for (const control of [group, modelType, representation, researchTag, sort, codeOnly]) control.addEventListener("change", changeFilter);
   search.addEventListener("input", changeFilter);
+  document.querySelector("#read-brief").addEventListener("click", event => {
+    event.preventDefault();
+    const notes = document.getElementById("paper-notes");
+    notes.focus({preventScroll:true});
+    notes.scrollIntoView({block:"start"});
+  });
   document.querySelector("#save-paper").addEventListener("click", toggleSave);
   document.querySelector("#process-paper").addEventListener("click", processPaper);
   document.querySelector("#undo").addEventListener("click", undoProcess);
   document.querySelector("#detail-back").addEventListener("click", closeDetail);
   catalog.addEventListener("scrollend", rememberSelection);
+  detail.addEventListener("scrollend", rememberBriefPart);
+  window.addEventListener("pagehide", rememberBriefPart);
   document.addEventListener("keydown", event => {
     if (desk.hidden || !catalogReady || event.altKey || event.metaKey || event.ctrlKey || event.defaultPrevented ||
         document.querySelector("dialog[open]") || event.isComposing) return;
@@ -548,6 +550,15 @@ function installControls() {
       currentRow()?.scrollIntoView({block: "nearest"});
     }
   });
+}
+
+/** Reflect restored notes in the open editor, keeping a local draft during cross-tab updates. */
+function refreshOpenQuestion(replaceDraft) {
+  const input = detail.querySelector(".brief-question:not([readonly])");
+  if (input && (replaceDraft || input.value === input.defaultValue)) {
+    const question = readerState.questions[detailId] || "";
+    input.value = input.defaultValue = question;
+  }
 }
 
 function installBackup() {
@@ -578,6 +589,7 @@ function installBackup() {
       "，已处理 " + count(state, "processed") + " 篇，留待精读 " + count(state, "saved") + " 篇";
     if (!window.confirm("用备份覆盖本浏览器的阅读记录？\n当前：" + summary(readerState) + "\n备份：" + summary(restored))) return;
     readerState = restored;
+    refreshOpenQuestion(true);
     lastProcessed = null;
     persistState();
     render();
@@ -589,7 +601,7 @@ function installBackup() {
     const latest = readStoredState();
     if (!latest) return;
     readerState = latest;
-    refreshDashboardState();
+    refreshOpenQuestion(false);
     render();
     rememberSelection();
   });
@@ -626,10 +638,10 @@ async function loadPapers() {
     const box = element("p", "feedback", "未能载入论文清单。");
     box.append(makeButton("重新载入", loadPapers));
     catalog.replaceChildren(box);
-    dashboardLoadError();
     return;
   }
-  setDashboardData(briefResult, status.value);
+  briefsUnavailable = briefResult.status !== "fulfilled";
+  briefsById = new Map(Object.entries(briefResult.value?.briefs || {}));
   papers = list.value;
   papersById = new Map(papers.map(paper => [paper.id, paper]));
   affiliations = units.value || {};
@@ -711,7 +723,11 @@ async function loadStars() {
   renderStarOverview();
   renderRanking();
   if (catalogReady && !desk.hidden) {
-    detailId = null;
+    const code = detail.querySelector(".paper-code");
+    if (code) {
+      code.textContent = "代码";
+      showCodeStars(code, detailId);
+    }
     render();
   }
 }
