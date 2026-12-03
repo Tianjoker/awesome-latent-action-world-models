@@ -24,7 +24,7 @@ let figures = {};
 let affiliations = {};
 let affiliationStatus = "正在读取署名单位";
 let latestIds = new Set();
-const desk = document.querySelector("#library");
+const desk = document.querySelector("#desk-page");
 const detail = document.querySelector("#paper-detail");
 const group = document.querySelector("#group");
 const codeOnly = document.querySelector("#code-only");
@@ -135,6 +135,13 @@ function parseState(json) {
   if (state?.version !== 1 || !timestamp(state.since) || !record(state.processed) || !record(state.saved) ||
       ![...Object.values(state.saved), ...Object.values(state.processed)].every(timestamp)) {
     throw new Error("阅读记录格式不匹配");
+  }
+  state.questions ??= {};
+  if (!record(state.questions) || !Object.values(state.questions).every(item => typeof item === "string")) {
+    throw new Error("论文追问格式不匹配");
+  }
+  if (state.lastBrief && (typeof state.lastBrief.id !== "string" || !Object.hasOwn(briefParts, state.lastBrief.part))) {
+    throw new Error("导读位置格式不匹配");
   }
   return state;
 }
@@ -270,6 +277,9 @@ function renderDetail() {
     detail.scrollTop = 0;
     detailId = selectedId;
   }
+  const briefLink = document.querySelector("#read-brief");
+  briefLink.hidden = !briefsById.has(selectedId);
+  briefLink.href = "#/brief/" + encodeURIComponent(selectedId);
   const save = document.querySelector("#save-paper");
   const saved = Boolean(readerState.saved[selectedId]);
   save.setAttribute("aria-pressed", String(saved));
@@ -278,6 +288,7 @@ function renderDetail() {
   process.hidden = Date.parse(paper.added_at) < Date.parse(readerState.since);
   process.disabled = Boolean(readerState.processed[selectedId]);
   process.textContent = process.disabled ? "已处理" : "处理完，下一篇";
+  document.querySelector("#read-fulltext").href = "./assets/fulltext.html?paper=" + encodeURIComponent(paper.id);
   document.querySelector("#read-original").href = paper.source;
 }
 
@@ -322,7 +333,7 @@ function changeFilter() {
   desk.classList.remove("detail-open");
   render();
   catalog.scrollTop = 0;
-  remember("replace", "#library");
+  remember("replace", "#/catalogue");
 }
 
 function switchView(view) {
@@ -334,12 +345,12 @@ function switchView(view) {
   desk.classList.remove("detail-open");
   render();
   catalog.scrollTop = 0;
-  remember("push", "#library");
+  remember("push", "#/catalogue");
 }
 
 function openPaper(id, mode = "push") {
   if (catalog.clientHeight) listScroll = catalog.scrollTop;
-  if (mode === "push") remember("replace", location.hash || "#library");
+  if (mode === "push") remember("replace", location.hash || "#/catalogue");
   selectedId = id;
   desk.classList.add("detail-open");
   for (const row of catalog.querySelectorAll("[data-paper-id]")) {
@@ -356,7 +367,7 @@ function closeDetail() {
   if (!desk.classList.contains("detail-open")) return;
   desk.classList.remove("detail-open");
   catalog.scrollTop = listScroll;
-  remember("replace", "#library");
+  remember("replace", "#/catalogue");
   currentRow()?.focus({preventScroll: true});
 }
 
@@ -377,18 +388,22 @@ function notify(message, undo = false) {
   noticeTimer = setTimeout(dismiss, undo ? 15000 : 3500);
 }
 
-function toggleSave() {
-  if (!selectedId) return;
+function toggleSavedPaper(id) {
   readerState = readStoredState() || readerState;
-  const id = selectedId;
-  const index = visiblePapers.findIndex(paper => paper.id === id);
   const wasSaved = Boolean(readerState.saved[id]);
   if (wasSaved) delete readerState.saved[id];
   else readerState.saved[id] = new Date().toISOString();
   persistState();
+  return !wasSaved;
+}
+
+function toggleSave() {
+  if (!selectedId) return;
+  const index = visiblePapers.findIndex(paper => paper.id === selectedId);
+  const saved = toggleSavedPaper(selectedId);
   render(index);
   rememberSelection();
-  notify(wasSaved ? "已移出精读清单" : "已留待精读");
+  notify(saved ? "已留待精读" : "已移出精读清单");
   if (!selectedId) catalog.querySelector("button")?.focus({preventScroll: true});
 }
 
@@ -427,7 +442,7 @@ function undoProcess() {
 
 function rememberSelection() {
   const showPaper = selectedId && desk.classList.contains("detail-open");
-  remember("replace", showPaper ? "#/paper/" + encodeURIComponent(selectedId) : "#library");
+  remember("replace", showPaper ? "#/paper/" + encodeURIComponent(selectedId) : "#/catalogue");
 }
 
 /** Keep filters and selection in tab history. A shared URL carries only a public paper ID. */
@@ -443,16 +458,25 @@ function remember(mode, hash) {
 
 function restoreRoute() {
   const board = location.hash === "#/leaderboard";
+  const paperRoute = location.hash.startsWith("#/paper/");
+  const reading = paperRoute || location.hash.startsWith("#/catalogue");
+  const home = !board && !reading;
   document.querySelector("#board-page").hidden = !board;
-  desk.hidden = board;
+  document.querySelector("#library").hidden = !home;
+  desk.hidden = !reading;
   document.querySelector("#notice").hidden = true;
-  document.querySelector("#back-top").href = board ? "#/leaderboard" : "#library";
-  for (const [id, active] of [["#nav-board", board], ["#nav-library", !board]]) {
+  document.querySelector("#back-top").href = location.hash || "#library";
+  for (const [id, active] of [["#nav-board", board], ["#nav-library", reading], ["#nav-dashboard", home]]) {
     const nav = document.querySelector(id);
     if (active) nav.setAttribute("aria-current", "page");
     else nav.removeAttribute("aria-current");
   }
-  document.title = board ? "Stars Leaderboard · 潜动作世界模型论文库" : "LAWM · 潜动作论文阅读台";
+  if (home) {
+    document.title = "LAWM · 潜动作研究控制台";
+    if (catalogReady) renderDashboard();
+    return;
+  }
+  document.title = board ? "Stars Leaderboard · 潜动作世界模型论文库" : "LAWM · 潜动作论文库";
   if (board) { renderRanking(); return; }
   if (!catalogReady) return;
   const rawId = location.hash.match(/^#\/paper\/([^/]+)$/)?.[1];
@@ -462,7 +486,7 @@ function restoreRoute() {
     catch { id = rawId; }
   }
   const state = history.state?.desk;
-  currentView = state?.view ?? (id ? "all" : "inbox");
+  currentView = state?.view ?? (location.hash === "#/catalogue/saved" ? "saved" : id ? "all" : "inbox");
   clearFilters();
   if (state) {
     search.value = state.q;
@@ -481,7 +505,7 @@ function restoreRoute() {
   if (id && !state && catalog.clientHeight) currentRow()?.scrollIntoView({block: "nearest"});
   if (id && !papersById.has(id)) notify("此论文尚未收录");
   if (id && selectedId !== id) rememberSelection();
-  else remember("replace", location.hash || "#library");
+  else remember("replace", location.hash || "#/catalogue");
 }
 
 function installControls() {
@@ -565,6 +589,7 @@ function installBackup() {
     const latest = readStoredState();
     if (!latest) return;
     readerState = latest;
+    refreshDashboardState();
     render();
     rememberSelection();
   });
@@ -590,8 +615,8 @@ async function readData(path) {
 
 /** Load the directory and its optional metadata together so the initial queue is stable. */
 async function loadPapers() {
-  const files = ["papers", "status", "affiliations", "figures"];
-  const [list, status, units, images] = await Promise.allSettled(files.map(name => readData("./data/" + name + ".json")));
+  const files = ["papers", "status", "affiliations", "figures", "briefs"];
+  const [list, status, units, images, briefResult] = await Promise.allSettled(files.map(name => readData("./data/" + name + ".json")));
   catalog.setAttribute("aria-busy", "false");
   if (list.status === "rejected") {
     paperLoadFailed = true;
@@ -601,8 +626,10 @@ async function loadPapers() {
     const box = element("p", "feedback", "未能载入论文清单。");
     box.append(makeButton("重新载入", loadPapers));
     catalog.replaceChildren(box);
+    dashboardLoadError();
     return;
   }
+  setDashboardData(briefResult, status.value);
   papers = list.value;
   papersById = new Map(papers.map(paper => [paper.id, paper]));
   affiliations = units.value || {};
@@ -626,9 +653,10 @@ async function loadPapers() {
   if (checkedAt) checked.title = snapshotDate(checkedAt) + "（北京时间）";
   readerState = readStoredState();
   if (!readerState) {
-    readerState = {version: 1, since: latestAddedAt || new Date().toISOString(), processed: {}, saved: {}};
+    readerState = {version: 1, since: latestAddedAt || new Date().toISOString(), processed: {}, saved: {}, questions: {}};
     persistState();
   }
+  migratePreviewState();
   catalogReady = true;
   paperLoadFailed = false;
   document.querySelector("#paper-total").textContent = " / " + numbers.format(papers.length);

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>论文全文 · LAWM</title>
+  <link rel="stylesheet" href="./pdfjs/web/pdf_viewer.css">
+  <link rel="stylesheet" href="./fulltext.css">
+  <script type="module" src="./fulltext.js"></script>
+</head>
+<body>
+<header><a id="return" href="../">返回控制台</a><strong id="paper-title">论文全文</strong><a id="source" hidden target="_blank" rel="noopener">官方原文</a></header>
+<nav aria-label="阅读工具">
+  <label>第 <input id="page" type="number" min="1" value="1" disabled> 页 <span id="total"></span></label>
+  <label><span class="sr">缩放</span><select id="zoom" disabled><option value="page-width">适合页宽</option><option value="page-fit">完整页</option><option value="1.25">125%</option><option value="1.5">150%</option></select></label>
+  <button type="button" id="annotate" disabled>页码笔记</button>
+  <label class="file">选择本机PDF<input id="file" type="file" accept="application/pdf,.pdf" disabled></label>
+</nav>
+<p id="status" role="status">正在载入论文…</p>
+<main>
+  <div id="scroll" tabindex="0" aria-label="连续滚动阅读论文"><div id="viewer" class="pdfViewer"></div></div>
+  <aside hidden id="notes"><button type="button" id="close">关闭</button><h2>我的页码笔记</h2>
+    <form id="form"><label id="note-label" for="note">在当前页记一条</label><textarea id="note" required rows="4"></textarea><button>保存笔记</button></form>
+    <div id="note-list"></div>
+  </aside>
+</main>
+</body></html>

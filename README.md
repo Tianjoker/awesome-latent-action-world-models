@@ -4,11 +4,11 @@
 
 从一段视频中学到的动作，能否让另一幕场景重现同样的运动？这里按论文主要回答的问题分三个专题，每篇只列一次。**潜动作世界模型** 关注用动作预测未来画面或状态。**潜动作表示学习** 关注动作如何学出来、保留了哪些运动信息。**潜动作策略与控制** 关注机器人如何利用这些表示做规划或选动作。
 
-## 在阅读台扫读论文
+## 从研究控制台选论文
 
-[研究控制台设计预览](https://tianjoker.github.io/awesome-latent-action-world-models/assets/research-dashboard.html) 以2026年12月2日的收录批次为样本。DexLaWAM导读将主要结果与几何监督消融并列，可跳到原表、留下一句追问，或复制Markdown精读线索。
+[公开首页](https://tianjoker.github.io/awesome-latent-action-world-models/) 汇总最近收录和已核实的全文导读。导读说明工作在同类研究中的位置，列出关键实验的比较条件、结果和限制。图旁标注原文图号或数据重绘依据。读者可以收藏、记录私人追问或复制Markdown精读线索，个人长笔记由读者自行管理。
 
-首次打开首页，收件箱从最近一批收录开始。桌面左栏选论文，右栏看中文方法简介和原图；手机点题名进入详情，返回可继续浏览原列表。列表里能看到署名单位，详情里可以查完整机构与署名出处。按研究专题筛选后，还可搜索作者或机构名。
+[论文库](https://tianjoker.github.io/awesome-latent-action-world-models/#/catalogue) 的收件箱从首次访问时的最近一批收录开始。桌面左栏选论文，右栏看中文方法简介和原图。列表里能看到署名单位，详情里可以查完整机构与署名出处。按研究专题筛选后，还可搜索作者或机构名。
 
 点「留待精读」保存想细看的论文，点「处理完，下一篇」从收件箱移走当前条目，保存的论文仍可在精读清单里找到。收件箱按收录时间累积，隔几天访问也能接着读。较早的工作可以从「全部论文」查找。
 
@@ -169,6 +169,7 @@ GitHub Actions计划每天北京时间09:15检索论文。当天已成功检索�
 ```sh
 git clone https://github.com/Tianjoker/awesome-latent-action-world-models.git
 cd awesome-latent-action-world-models
+tar -xzf vendor/pdfjs-5.6.205.tar.gz -C assets
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
@@ -182,3 +183,11 @@ python3 scripts/collect.py render
 ```
 
 在线维护使用仓库的 [更新与发布工作流](https://github.com/Tianjoker/awesome-latent-action-world-models/actions/workflows/catalogue.yml)。手动选择Run workflow可立刻运行一次。网站和README使用同一份论文清单。
+
+### 导读日更与历史回填
+
+每天北京时间09:15云端采集题录，10:15的原文复核任务整理新增导读并从历史队列继续回填。运行 `python3 scripts/briefs.py queue` 查看缺件与待复核的arXiv版本。按 `data/papers.json` 中稳定ID把核实后的条目加入 `data/briefs.json`。缺少全文依据时保留题录。更新已有导读前对照论文版本，保留读者收藏与笔记使用的ID。
+
+每篇写明研究问题、方法改变和适合精读的人群。研究簇定位至少对照两篇最接近的工作，并给出关系和出处。实验记录须给出比较指标、单位和原表定位；只把同一协议下的数值绘成一组。能找到有解释力的作者实验图时，附图像地址、图号和具体看点。修订或移除图源前检查正式页面。运行 `python3 -B scripts/briefs.py check` 后提交。发布流程会校验记录结构和图表依赖，实验结论由原文复核者负责。
+
+导读中的全文入口在浏览器内连续显示PDF。可滚动至实验页并保存页码笔记；同一浏览器再次打开同一文件可恢复位置。官方PDF无法跨站读取时可打开官方来源或选择已有PDF，本机文件在浏览器内处理。页面使用随站分发的Mozilla PDF.js 5.6.205，所用运行文件与相应许可证在 `vendor/pdfjs-5.6.205.tar.gz` 内。

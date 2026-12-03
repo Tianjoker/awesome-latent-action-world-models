@@ -4,26 +4,33 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#102e32">
-  <meta name="description" content="按方法整理潜动作世界模型与相关研究，浏览论文原文、代码和中文方法简介。">
-  <title>LAWM · 潜动作论文阅读台</title>
+  <meta name="description" content="追踪潜动作研究，阅读附实验图表和相关工作定位的中文论文导读。">
+  <title>LAWM · 潜动作研究控制台</title>
   <link rel="stylesheet" href="./assets/site.css">
   <script defer src="./assets/reader-detail.js"></script>
+  <link rel="stylesheet" href="./assets/dashboard.css">
+  <script defer src="./assets/dashboard.js"></script>
   <script defer src="./assets/site.js"></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main-content">跳到主要内容</a>
   <header class="topbar">
     <div class="wrap nav-inner">
-      <a class="brand" href="#library" aria-label="潜动作论文阅读台首页"><span class="brand-mark" aria-hidden="true"><b></b><b></b><b></b></span><span class="brand-short" lang="en">LAWM</span><span class="brand-name">潜动作论文阅读台</span></a>
+      <a class="brand" href="#library" aria-label="潜动作研究控制台首页"><span class="brand-mark" aria-hidden="true"><b></b><b></b><b></b></span><span class="brand-short" lang="en">LAWM</span><span class="brand-name">潜动作研究控制台</span></a>
       <nav aria-label="站点导航">
-        <a href="./assets/research-dashboard.html">控制台预览</a>
-        <a href="#library" id="nav-library" aria-current="page">阅读台</a>
+        <a href="#library" id="nav-dashboard" aria-current="page">总控制台</a>
+        <a href="#/catalogue" id="nav-library">论文库</a>
         <a href="#/leaderboard" id="nav-board">Stars 榜单</a>
         <a data-repo-link hidden>GitHub<span class="out-arrow" aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </header>
   <main id="main-content" tabindex="-1">
+    <p id="storage-warning" role="status" hidden></p>
+    <section id="library" class="dashboard" aria-label="研究控制台">
+      <p class="dash-loading" role="status">正在读取论文与导读…</p>
+      <noscript><p>启用JavaScript可浏览研究控制台。<a href="./data/briefs.json">打开导读数据</a></p></noscript>
+    </section>
     <section id="board-page" hidden aria-labelledby="board-title">
       <div class="hero board-hero">
         <div class="wrap hero-inner">
@@ -49,7 +56,7 @@
         <noscript><p>启用JavaScript即可查看榜单。<a href="./data/stars.json">打开星数快照</a></p></noscript>
       </section>
     </section>
-    <section class="reader" id="library" aria-label="论文阅读台">
+    <section class="reader" id="desk-page" hidden aria-label="论文阅读台">
       <div class="reader-toolbar">
         <div class="reader-switches" role="group" aria-label="阅读清单">
           <button type="button" data-view="inbox" aria-pressed="true"><i class="tab-mark inbox-mark" aria-hidden="true"></i>收件箱 <span data-count="inbox">…</span></button>
@@ -86,7 +93,7 @@
         </div>
         <div id="active-filters" aria-label="已选筛选条件"></div>
       </div>
-      <p id="storage-warning" role="status" hidden></p>
+
       <div class="reader-panes">
         <section class="reader-list-pane" aria-labelledby="catalog-title">
           <header class="list-heading"><h1 id="catalog-title">收件箱</h1><span id="result-count" role="status">正在读取论文</span></header>
@@ -96,6 +103,8 @@
           <button type="button" id="detail-back" class="detail-back">‹ 返回列表</button>
           <div id="paper-detail" tabindex="-1"></div>
           <div id="reader-actions" class="reader-actions" hidden>
+            <a id="read-brief" hidden>阅读导读</a>
+            <a id="read-fulltext">站内读全文</a>
             <a id="read-original" target="_blank" rel="noopener">读原文 <span aria-hidden="true">↗</span></a>
             <button type="button" id="save-paper" aria-pressed="false">留待精读</button>
             <button type="button" id="process-paper">处理完，下一篇</button>

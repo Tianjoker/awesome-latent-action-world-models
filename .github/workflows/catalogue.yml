@@ -76,6 +76,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 -B scripts/stars.py
+      - name: Check research briefs and chart evidence
+        if: steps.decide.outputs.publish == 'true'
+        run: python3 -B scripts/briefs.py check
       - name: Save catalogue changes
         if: steps.decide.outputs.publish == 'true'
         run: |
@@ -91,7 +94,8 @@ jobs:
           # A cached script from an older layout can omit fields from the current catalogue.
           sed -E "s@(\./assets/[[:alnum:]_-]+\.(js|css))\"@\1?v=${GITHUB_SHA}\"@g" index.html > _site/index.html
           cp -R assets _site/
-          cp data/papers.json data/status.json data/figures.json data/affiliations.json data/stars.json _site/data/
+          tar -xzf vendor/pdfjs-5.6.205.tar.gz -C _site/assets
+          cp data/papers.json data/status.json data/figures.json data/affiliations.json data/stars.json data/briefs.json _site/data/
       - uses: actions/upload-pages-artifact@v3
         if: steps.decide.outputs.publish == 'true'
         with:
