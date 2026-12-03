@@ -343,6 +343,9 @@ body:has(.reader:not([hidden])) footer { display: none }
   .reader-switches button { padding-inline: .28rem }
   .tab-mark { display: none }
 }
+@media (max-width: 640px) {
+  .topbar .brand-name { display: none }
+}
 @media (max-height: 460px) {
   body:has(.reader:not([hidden])) { min-height: 460px; overflow: auto }
 }
