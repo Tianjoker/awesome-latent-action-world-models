@@ -6,7 +6,7 @@
 
 ## 从研究控制台选论文
 
-[公开首页](https://tianjoker.github.io/awesome-latent-action-world-models/) 汇总最近收录和已核实的全文导读。导读说明工作在同类研究中的位置，列出关键实验的比较条件、结果和限制。图旁标注原文图号或数据重绘依据。读者可以收藏、记录私人追问或复制Markdown精读线索，个人长笔记由读者自行管理。
+[公开首页](https://tianjoker.github.io/awesome-latent-action-world-models/) 汇总最近收录和已核实的全文导读。首页以论文原题为标题，下方分行列出作者与署名单位，再展示中文研究问题。导读说明工作在同类研究中的位置，列出关键实验的比较条件、结果和限制。图旁标注原文图号或数据重绘依据。读者可以收藏、记录私人追问或复制Markdown精读线索，个人长笔记由读者自行管理。
 
 [论文库](https://tianjoker.github.io/awesome-latent-action-world-models/#/catalogue) 的收件箱从首次访问时的最近一批收录开始。桌面左栏选论文，右栏看中文方法简介和原图。列表里能看到署名单位，详情里可以查完整机构与署名出处。按研究专题筛选后，还可搜索作者或机构名。
 

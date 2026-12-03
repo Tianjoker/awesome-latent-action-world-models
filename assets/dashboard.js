@@ -50,12 +50,32 @@ function paperRouteLink(paper, brief = briefsById.has(paper.id)) {
   return (brief ? "#/brief/" : "#/paper/") + encodeURIComponent(paper.id);
 }
 
-function dashboardMeta(paper) {
-  const units = affiliations[paper.id]?.institutions || [];
-  const names = units.slice(0, 2).map(unit => unit.name);
-  if (!names.length) names.push(anonymousAuthors(paper.authors) ? "匿名投稿" : affiliationStatus);
-  if (units.length > 2) names.push("另" + (units.length - 2) + "家");
-  return names.join(" · ");
+/** Show catalogue authors in source order, with the verified institutional byline below. */
+function dashboardCredits(paper) {
+  const credits = element("div", "dashboard-credits");
+  const authors = paper.authors;
+  const anonymous = paper.publication_status === "匿名投稿" || (authors.length > 0 && anonymousAuthors(authors));
+  const row = element("div", "credit-authors");
+  row.append(element("span", "credit-label", "作者"));
+  if (anonymous || !authors.length) {
+    row.append(element("span", "", anonymous ? "匿名投稿" : "作者待核实"));
+  } else if (authors.length <= 5) {
+    row.append(element("span", "", authors.join(", ")));
+  } else {
+    const names = element("div", "credit-names");
+    const more = element("details", "more-authors");
+    more.append(element("summary", "", "共" + authors.length + "位作者"),
+      element("div", "remaining-authors", authors.slice(3).join(", ")));
+    names.append(element("span", "", authors.slice(0, 3).join(", ") + " 等"), more);
+    row.append(names);
+  }
+  const units = paperAffiliations(paper);
+  if (!units.querySelector(".affil-label")) {
+    if (!authors.length && !anonymous) units.textContent = affiliationStatus;
+    units.prepend(element("span", "affil-label", "论文署名单位"));
+  }
+  credits.append(row, units);
+  return credits;
 }
 
 function briefPaperList() {
@@ -102,8 +122,9 @@ function featuredStory(paper) {
   const brief = briefsById.get(paper.id);
   const story = element("article", "dash-feature");
   const copy = element("div", "feature-copy");
-  copy.append(element("span", "feature-category", groupNames[paper.group]), element("h2", "", brief.question),
-    element("p", "feature-takeaway", brief.takeaway), element("p", "feature-paper", paper.title + " · " + dashboardMeta(paper)),
+  copy.append(element("span", "feature-category", groupNames[paper.group] + " · " + paper.published), element("h2", "", paper.title),
+    dashboardCredits(paper), element("p", "guide-question", brief.question),
+    element("p", "feature-takeaway", brief.takeaway),
     dashLink("读导读与实验", paperRouteLink(paper), "dash-primary"));
   story.append(copy, plotExperiment(brief.experiments[0], true));
   return story;
@@ -186,10 +207,11 @@ function dashboardEntries() {
   for (const p of collection.filter(p => dashboardGroup === "all" || dashboardGroup === p.group)) {
     const b = briefsById.get(p.id);
     const row = element("article", "dash-paper-row");
-    row.append(element("p", "entry-meta", groupNames[p.group] + " · " + (b ? "已有导读" : briefsUnavailable ? "导读数据暂缺" : "待核原文")),
-      dashLink(b ? b.question : p.title, paperRouteLink(p), "entry-title"));
-    if (b) row.append(element("p", "entry-summary", b.takeaway));
-    row.append(element("p", "entry-byline", (b ? p.title + " · " : "") + dashboardMeta(p) + " · " + p.published));
+    const title = element("h3", "entry-heading");
+    title.append(dashLink(p.title, paperRouteLink(p), "entry-title"));
+    row.append(element("p", "entry-meta", groupNames[p.group] + " · " + (b ? "已有导读" : briefsUnavailable ? "导读数据暂缺" : "待核原文") + " · " + p.published),
+      title, dashboardCredits(p));
+    if (b) row.append(element("p", "guide-question", b.question), element("p", "entry-summary", b.takeaway));
     list.append(row);
   }
   if (!list.childElementCount) list.append(element("p", "dash-muted", "此范围内暂无论文。"));
@@ -306,9 +328,8 @@ function renderBrief(paper, brief) {
   const top = element("div", "brief-intro");
   top.dataset.part = "intro";
   const back = dashLink("返回研究总览", "#library", "brief-back");
-  top.append(back, element("p", "brief-kicker", groupNames[paper.group] + "　/　原文导读"),
-    element("h1", "", brief.question), element("p", "brief-paper-title", paper.title),
-    element("p", "entry-byline", dashboardMeta(paper) + "　·　" + brief.version));
+  top.append(back, element("p", "brief-kicker", [groupNames[paper.group], "原文导读", paper.published, brief.version].join(" · ")),
+    element("h1", "", paper.title), dashboardCredits(paper), element("h2", "guide-question", brief.question));
   const takeaway = element("p", "brief-takeaway", brief.takeaway);
   const decision = element("div", "reading-decision");
   decision.append(element("h2", "", "值得精读吗？"), element("p", "", brief.read_if));
