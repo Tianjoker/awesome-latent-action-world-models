@@ -115,13 +115,14 @@ class TestCatalogue(unittest.TestCase):
             self.assertEqual(status["latest_added_ids"], ["2502.01234", "2502.05678"])
             self.assertEqual(listed[-2]["added_at"], listed[-1]["added_at"])
 
-    def test_schedule_and_missed_runs_across_months(self):
-        status = {"last_checked_at": "2026-01-30T01:15:00Z", "schedule_anchor": "2026-01-30T01:15:00Z"}
-        self.assertFalse(collect.due(status, collect.stamp("2026-02-01T01:15:00Z")))
-        self.assertTrue(collect.due(status, collect.stamp("2026-02-02T01:15:00Z")))
-        self.assertTrue(collect.due(status, collect.stamp("2026-02-03T01:15:00Z")))
-        status["last_checked_at"] = "2026-02-03T01:15:00Z"
-        self.assertTrue(collect.due(status, collect.stamp("2026-02-05T01:15:00Z")))
+    def test_schedule_once_per_shanghai_calendar_day(self):
+        first = collect.stamp("2026-01-31T01:15:00Z")
+        self.assertTrue(collect.due({}, first))
+        status = {"last_checked_at": "2026-01-30T23:00:00Z"}
+        self.assertFalse(collect.due(status, first))  # Same local day across UTC midnight.
+        self.assertFalse(collect.due(status, collect.stamp("2026-01-31T15:59:59Z")))
+        self.assertTrue(collect.due(status, collect.stamp("2026-01-31T16:00:00Z")))  # Feb 1 in Shanghai.
+        self.assertTrue(collect.due(status, collect.stamp("2026-02-04T01:15:00Z")))
 
     def test_main_failure_and_partial_citation_resume(self):
         class Sources:
@@ -175,6 +176,8 @@ class TestCatalogue(unittest.TestCase):
                 with self.assertRaises(type(sources.broken)):
                     collect.update(root, sources, now + timedelta(days=3))
             self.assertEqual(before, {p: p.read_bytes() for p in before})
+            unchanged = json.loads((data / "status.json").read_text())
+            self.assertTrue(collect.due(unchanged, now + timedelta(days=3)))
             sources.broken = None
             sources.starts.clear()
             collect.update(root, sources, now + timedelta(days=9))
@@ -182,6 +185,7 @@ class TestCatalogue(unittest.TestCase):
             self.assertEqual(sources.starts[0], (collect.SEEDS[1], 0))
             self.assertIn((collect.SEEDS[0], 100), sources.starts)
             second = json.loads((data / "status.json").read_text())
+            self.assertFalse(collect.due(second, now + timedelta(days=9, hours=1)))
             self.assertEqual(second["latest_added_at"], first["latest_added_at"])
             self.assertEqual(second["latest_added_ids"], first["latest_added_ids"])
             self.assertEqual(json.loads((data / "papers.json").read_text())[0]["id"], "2410.12345")

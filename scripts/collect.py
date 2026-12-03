@@ -2,7 +2,7 @@
 """Discover latent-action research, update the shared catalogue, and render its README.
 
 Run "python3 scripts/collect.py update" from a checkout. "due" prints yes or no
-for the three-day Shanghai calendar. "render" dates manual additions and rebuilds the shared catalogue and README.
+for today's scheduled search in Shanghai. "render" dates manual additions and rebuilds the shared catalogue and README.
 To review a candidate, add a verified record to data/papers.json and run update,
 or mark its status "dismissed" in data/candidates.json to suppress it.
 """
@@ -428,13 +428,11 @@ def save_catalogue(root, papers, status, now, candidates):
 
 
 def due(status, now):
+    """Run the scheduled search once per Shanghai calendar day after a successful check."""
     if not status.get("last_checked_at"):
         return True
     last = stamp(status["last_checked_at"]).astimezone(SHANGHAI).date()
-    anchor = stamp(status.get("schedule_anchor") or status["last_checked_at"]).astimezone(SHANGHAI).date()
-    today = now.astimezone(SHANGHAI).date()
-    scheduled = today - timedelta(days=(today - anchor).days % 3)
-    return last < scheduled
+    return last < now.astimezone(SHANGHAI).date()
 
 
 def update(root, sources, now):
@@ -483,7 +481,6 @@ def update(root, sources, now):
                     audit[remaining] = {**audit.get(remaining, {}), "state": "retry"}
                 break
     merge(papers, candidates, [*fresh, *citations])
-    status["schedule_anchor"] = status.get("schedule_anchor") or status.get("last_checked_at") or iso(now)
     status["last_checked_at"] = iso(now)
     status["citation_sources"] = audit
     added = save_catalogue(root, papers, status, now, candidates)
