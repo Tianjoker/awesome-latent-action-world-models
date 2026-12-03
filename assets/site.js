@@ -3,12 +3,6 @@
 const groupNames = {
   all: "全部论文", world: "潜动作世界模型", representation: "潜动作表示学习", policy: "潜动作策略与控制",
 };
-const groupDescriptions = {
-  all: "",
-  world: "从观测中推断动作，用学到的动作预测未来状态或画面。",
-  representation: "研究动作编码保留了哪些运动信息，以及它如何区分主体运动与场景变化。",
-  policy: "用学到的动作做规划，或训练策略，让机器人根据观察和目标选择动作。",
-};
 const representations = { discrete: "离散动作", continuous: "连续动作", other: "其他或未注明" };
 const catalog = document.querySelector("#paper-list");
 const search = document.querySelector("#search");
@@ -30,8 +24,24 @@ let figures = {};
 let affiliations = {};
 let affiliationStatus = "正在读取署名单位";
 let latestIds = new Set();
-let group = "all";
-let latestOnly = false;
+const desk = document.querySelector("#library");
+const detail = document.querySelector("#paper-detail");
+const group = document.querySelector("#group");
+const codeOnly = document.querySelector("#code-only");
+const filterPanel = document.querySelector("#filter-panel");
+const backupMenu = document.querySelector("#reader-settings");
+const viewNames = { inbox: "收件箱", saved: "留待精读", all: "全部论文", latest: "最近收录" };
+const defaultSort = { inbox: "added", saved: "saved", all: "desc", latest: "added" };
+const storageKey = "lawm-reading-desk-v1";
+let readerState;
+let currentView = "inbox";
+let selectedId = null;
+let visiblePapers = [];
+let lastProcessed = null;
+let detailId = null;
+let listScroll = 0;
+let localOnly = false;
+let noticeTimer;
 let catalogReady = false;
 let paperLoadFailed = false;
 let starLoadState = "loading";
@@ -53,6 +63,8 @@ function link(label, href) {
   const anchor = element("a", "", label);
   if (typeof href === "string" && /^https?:\/\//i.test(href)) {
     anchor.href = href;
+    anchor.target = "_blank";
+    anchor.rel = "noopener noreferrer";
   }
   return anchor;
 }
@@ -115,137 +127,448 @@ function paperAffiliations(paper) {
   return block;
 }
 
-function paperCard(paper) {
-  const card = element("article", "paper");
-  card.dataset.paperId = paper.id;
-  const meta = element("div", "paper-meta");
-  const badge = element("span", "tag", groupNames[paper.group]);
-  badge.classList.add(paper.group);
-  const published = element("time", "", paper.published);
-  published.dateTime = paper.published;
-  published.title = "首次公开日期";
-  meta.append(badge, element("span", "", representations[paper.representation]), published);
-  if (paper.publication_status) meta.append(element("span", "", paper.publication_status));
+/** Validate the same format for local reading records and imported backups. */
+function parseState(json) {
+  const state = JSON.parse(json);
+  const record = value => value && typeof value === "object" && !Array.isArray(value);
+  const timestamp = value => typeof value === "string" && Number.isFinite(Date.parse(value));
+  if (state?.version !== 1 || !timestamp(state.since) || !record(state.processed) || !record(state.saved) ||
+      ![...Object.values(state.saved), ...Object.values(state.processed)].every(timestamp)) {
+    throw new Error("阅读记录格式不匹配");
+  }
+  return state;
+}
 
-  const title = element("h3");
+function storageWarning() {
+  localOnly = true;
+  const warning = document.querySelector("#storage-warning");
+  warning.textContent = "浏览器无法保存阅读记录。本次操作仅在当前页面有效，可从设置导出备份。";
+  warning.hidden = false;
+}
+
+function persistState() {
+  if (localOnly) return;
+  try { localStorage.setItem(storageKey, JSON.stringify(readerState)); }
+  catch { storageWarning(); }
+}
+
+function readStoredState() {
+  if (localOnly) return null;
+  try {
+    const raw = localStorage.getItem(storageKey);
+    return raw ? parseState(raw) : null;
+  } catch {
+    storageWarning();
+    return null;
+  }
+}
+
+function queueFor(name, paper) {
+  if (name === "inbox") return Date.parse(paper.added_at) >= Date.parse(readerState.since) && !readerState.processed[paper.id];
+  if (name === "saved") return Boolean(readerState.saved[paper.id]);
+  if (name === "latest") return latestIds.has(paper.id);
+  return true;
+}
+
+function matches(paper, terms) {
+  const models = paper.model_types || [];
+  const tags = paper.tags || [];
+  if ((group.value !== "all" && group.value !== paper.group) ||
+      (representation.value !== "all" && representation.value !== paper.representation) ||
+      (researchTag.value !== "all" && !tags.includes(researchTag.value)) ||
+      (modelType.value !== "all" && !models.includes(modelType.value)) ||
+      (codeOnly.checked && !paper.code)) return false;
+  if (!terms.length) return true;
+  const units = affiliations[paper.id]?.institutions || [];
+  const searchable = [paper.title, ...paper.authors, anonymousAuthors(paper.authors) ? "匿名投稿" : "",
+    paper.summary, paper.publication_status, groupNames[paper.group], ...models, ...tags,
+    ...units.flatMap(unit => [unit.name, unit.type]), representations[paper.representation],
+    paper.id, paper.arxiv, paper.doi].join(" ").toLowerCase();
+  return terms.every(term => searchable.includes(term));
+}
+
+function starValue(id) {
+  const repo = reposByPaper.get(id);
+  return repo && hasStars(repo) ? repo.stars : -1;
+}
+
+function comparePapers(a, b) {
+  let order = 0;
+  if (sort.value === "saved") order = Date.parse(readerState.saved[b.id]) - Date.parse(readerState.saved[a.id]);
+  if (sort.value === "added") order = Date.parse(b.added_at) - Date.parse(a.added_at);
+  if (sort.value === "stars") order = starValue(b.id) - starValue(a.id);
+  const byPublished = b.published.localeCompare(a.published);
+  return order || (sort.value === "asc" ? -byPublished : byPublished) || a.id.localeCompare(b.id);
+}
+
+function makeButton(label, action, css = "text-button") {
+  const button = element("button", css, label);
+  button.type = "button";
+  button.addEventListener("click", action);
+  return button;
+}
+
+function paperRow(paper) {
+  const row = makeButton("", () => openPaper(paper.id), "reader-row");
+  row.dataset.paperId = paper.id;
+  if (paper.id === selectedId) row.setAttribute("aria-current", "true");
+  const title = element("span", "row-title", paper.title);
   title.lang = "en";
-  title.append(link(paper.title, paper.source));
-  const anonymous = anonymousAuthors(paper.authors);
-  const byline = anonymous ? "匿名投稿" :
-    paper.authors.slice(0, 3).join(", ") + (paper.authors.length > 3 ? " 等" : "");
-  const authors = element("p", "authors", byline);
-  if (!anonymous) authors.title = paper.authors.join(", ");
-  const links = element("div", "paper-links");
-  const openReview = paper.openreview !== paper.source ? paper.openreview : null;
-  for (const [label, href] of [["论文原文", paper.source], ["OpenReview", openReview], ["代码", paper.code], ["项目主页", paper.project]]) {
-    if (!href) continue;
-    const anchor = link(label, href);
-    if (!anchor.hasAttribute("href")) continue;
-    anchor.setAttribute("aria-label", label + " · " + paper.title);
-    if (label === "代码") {
-      anchor.className = "paper-code";
-      showCodeStars(anchor, paper.id);
-    }
-    links.append(anchor);
+  const institutions = affiliations[paper.id]?.institutions || [];
+  const units = institutions.slice(0, 2).map(unit => unit.name).join(" · ") +
+    (institutions.length > 2 ? " +" + (institutions.length - 2) : "");
+  const meta = element("span", "row-meta");
+  const topic = element("span", "row-topic " + paper.group,
+    {world: "世界模型", representation: "表示学习", policy: "策略与控制"}[paper.group]);
+  const unit = element("span", "row-units", units || (anonymousAuthors(paper.authors) ? "匿名投稿" : affiliationStatus));
+  meta.append(topic, " · ", unit);
+  if (sort.value === "stars" && starValue(paper.id) >= 0) meta.append(" · ", element("span", "row-stars", starValue(paper.id) + " Stars"));
+  row.append(title, element("span", "row-summary", paper.summary), meta);
+  return row;
+}
+
+function filterChips() {
+  const chips = [];
+  for (const select of [group, researchTag, modelType, representation]) {
+    if (select.value === "all") continue;
+    chips.push(makeButton(select.selectedOptions[0].textContent + " ×", () => {
+      select.value = "all";
+      changeFilter();
+    }, "filter-chip"));
   }
-  const copy = element("div", "paper-copy");
-  copy.append(meta, title, authors, paperAffiliations(paper), element("p", "summary", paper.summary));
-  const labels = element("div", "paper-labels");
-  for (const [caption, values] of [["模型类型", paper.model_types], ["研究标签", paper.tags]]) {
-    if (!values?.length) continue;
-    const field = element("div", "paper-label-row");
-    field.append(element("span", "label-caption", caption), element("span", "", values.join(" · ")));
-    labels.append(field);
+  if (codeOnly.checked) chips.push(makeButton("有官方代码 ×", () => {
+    codeOnly.checked = false;
+    changeFilter();
+  }, "filter-chip"));
+  document.querySelector("#active-filters").replaceChildren(...chips);
+  return chips.length > 0 || Boolean(search.value.trim());
+}
+
+function emptyList(filtered) {
+  const title = filtered ? "没有符合筛选条件的论文" :
+    {inbox: "收件箱已清空", saved: "还没有留待精读的论文", latest: "本批暂无论文", all: "暂无论文"}[currentView];
+  const box = element("div", "feedback", title);
+  const nextView = currentView === "inbox" ? "saved" : "all";
+  box.append(makeButton(filtered ? "清除筛选" : "打开" + viewNames[nextView], () => {
+    if (filtered) { clearFilters(); changeFilter(); }
+    else switchView(nextView);
+  }));
+  return box;
+}
+
+function renderDetail() {
+  const paper = papersById.get(selectedId);
+  const actions = document.querySelector("#reader-actions");
+  actions.hidden = !paper;
+  if (!paper) {
+    detail.replaceChildren();
+    detailId = null;
+    return;
   }
-  if (labels.childElementCount) copy.append(labels);
-  copy.append(links);
-  card.append(copy);
-  attachFigure(card, paper);
-  return card;
+  if (detailId !== selectedId) {
+    detail.replaceChildren(renderPaperDetail(paper));
+    detail.scrollTop = 0;
+    detailId = selectedId;
+  }
+  const save = document.querySelector("#save-paper");
+  const saved = Boolean(readerState.saved[selectedId]);
+  save.setAttribute("aria-pressed", String(saved));
+  save.textContent = saved ? "已留待精读" : "留待精读";
+  const process = document.querySelector("#process-paper");
+  process.hidden = Date.parse(paper.added_at) < Date.parse(readerState.since);
+  process.disabled = Boolean(readerState.processed[selectedId]);
+  process.textContent = process.disabled ? "已处理" : "处理完，下一篇";
+  document.querySelector("#read-original").href = paper.source;
 }
 
-function clearControls() {
-  search.value = "";
-  representation.value = "all";
-  researchTag.value = "all";
-  modelType.value = "all";
-}
-
-function resetFilters() {
-  group = "all";
-  latestOnly = false;
-  clearControls();
-  render();
-  search.focus();
-}
-
-function render() {
-  if (!catalogReady) return;
+/** Keep the selected paper and scroll position through queue mutations and filtering. */
+function render(preferredIndex = 0) {
+  if (!catalogReady || desk.hidden) return;
+  if (catalog.clientHeight) listScroll = catalog.scrollTop;
   const terms = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
-  const selected = papers.filter(paper => {
-    if (group !== "all" && paper.group !== group) return false;
-    if (latestOnly && !latestIds.has(paper.id)) return false;
-    if (representation.value !== "all" && representation.value !== paper.representation) return false;
-    const models = paper.model_types || [];
-    const tags = paper.tags || [];
-    if (researchTag.value !== "all" && !tags.includes(researchTag.value)) return false;
-    if (modelType.value !== "all" && !models.includes(modelType.value)) return false;
-    if (!terms.length) return true;
-    const units = affiliations[paper.id]?.institutions || [];
-    const byline = anonymousAuthors(paper.authors) ? ["匿名投稿", ...paper.authors] : paper.authors;
-    const searchable = [paper.title, ...byline, paper.summary, paper.publication_status, groupNames[paper.group],
-      ...models, ...tags, ...units.flatMap(unit => [unit.name, unit.type]),
-      representations[paper.representation], paper.arxiv, paper.doi].join(" ").toLowerCase();
-    return terms.every(term => searchable.includes(term));
-  });
-  selected.sort((a, b) => {
-    const byDate = a.published.localeCompare(b.published);
-    return (sort.value === "asc" ? byDate : -byDate) || a.title.localeCompare(b.title);
-  });
-
-  const title = latestOnly ? "最近新增论文" : groupNames[group];
-  document.querySelector("#catalog-title").textContent = title;
-  document.querySelector("#result-count").textContent = selected.length + " 篇论文";
-  const description = document.querySelector("#group-description");
-  description.textContent = groupDescriptions[group];
-  description.hidden = !description.textContent;
-  for (const button of document.querySelectorAll("[data-group]")) {
-    button.setAttribute("aria-pressed", String(!latestOnly && button.dataset.group === group));
+  visiblePapers = papers.filter(paper => queueFor(currentView, paper) && matches(paper, terms)).sort(comparePapers);
+  if (!visiblePapers.some(paper => paper.id === selectedId)) {
+    selectedId = visiblePapers[Math.min(preferredIndex, visiblePapers.length - 1)]?.id ?? null;
   }
-  latestButton.setAttribute("aria-pressed", String(latestOnly));
-  latestButton.textContent = latestOnly ? "返回全部论文" : "查看本批新增";
-  if (selected.length) {
-    catalog.replaceChildren(...selected.map(paperCard));
-  } else {
-    const box = element("div", "feedback", "没有符合当前条件的论文。");
-    const reset = element("button", "text-button", "清除筛选");
-    reset.type = "button";
-    reset.addEventListener("click", resetFilters);
-    box.append(reset);
-    catalog.replaceChildren(box);
+  for (const item of desk.querySelectorAll("[data-view]")) {
+    item.setAttribute("aria-pressed", String(item.dataset.view === currentView));
+    item.querySelector("[data-count]").textContent = papers.filter(paper => queueFor(item.dataset.view, paper)).length;
   }
+  latestButton.setAttribute("aria-pressed", String(currentView === "latest"));
+  document.querySelector("#catalog-title").textContent = viewNames[currentView];
+  document.querySelector("#result-count").textContent = visiblePapers.length + " 篇";
+  const filtered = filterChips();
+  if (visiblePapers.length) catalog.replaceChildren(...visiblePapers.map(paperRow));
+  else catalog.replaceChildren(emptyList(filtered));
+  if (!selectedId) desk.classList.remove("detail-open");
+  catalog.scrollTop = listScroll;
+  renderDetail();
 }
 
-for (const button of document.querySelectorAll("[data-group]")) {
-  button.addEventListener("click", () => {
-    group = button.dataset.group;
-    latestOnly = false;
-    render();
-  });
+function clearFilters() {
+  search.value = "";
+  for (const select of [group, representation, modelType, researchTag]) select.value = "all";
+  codeOnly.checked = false;
 }
-latestButton.addEventListener("click", () => {
-  latestOnly = !latestOnly;
-  group = "all";
-  clearControls();
+
+function setSort(value) {
+  const savedOption = sort.querySelector('option[value="saved"]');
+  savedOption.disabled = savedOption.hidden = currentView !== "saved";
+  sort.value = value;
+  if (!sort.value || (value === "saved" && currentView !== "saved")) sort.value = defaultSort[currentView];
+}
+
+function changeFilter() {
+  desk.classList.remove("detail-open");
   render();
-  document.querySelector("#catalog-title").scrollIntoView({ block: "start" });
-});
-search.addEventListener("input", render);
-representation.addEventListener("change", render);
-researchTag.addEventListener("change", render);
-modelType.addEventListener("change", render);
-sort.addEventListener("change", render);
+  catalog.scrollTop = 0;
+  remember("replace", "#library");
+}
 
+function switchView(view) {
+  document.querySelector("#notice").hidden = true;
+  currentView = view;
+  selectedId = null;
+  clearFilters();
+  setSort(defaultSort[view]);
+  desk.classList.remove("detail-open");
+  render();
+  catalog.scrollTop = 0;
+  remember("push", "#library");
+}
+
+function openPaper(id, mode = "push") {
+  if (catalog.clientHeight) listScroll = catalog.scrollTop;
+  if (mode === "push") remember("replace", location.hash || "#library");
+  selectedId = id;
+  desk.classList.add("detail-open");
+  for (const row of catalog.querySelectorAll("[data-paper-id]")) {
+    if (row.dataset.paperId === id) row.setAttribute("aria-current", "true");
+    else row.removeAttribute("aria-current");
+  }
+  renderDetail();
+  remember(mode, "#/paper/" + encodeURIComponent(id));
+  if (matchMedia("(max-width: 959px)").matches) document.querySelector("#detail-back").focus({preventScroll: true});
+  else if (catalog.contains(document.activeElement)) currentRow()?.focus({preventScroll: true});
+}
+
+function closeDetail() {
+  if (!desk.classList.contains("detail-open")) return;
+  desk.classList.remove("detail-open");
+  catalog.scrollTop = listScroll;
+  remember("replace", "#library");
+  currentRow()?.focus({preventScroll: true});
+}
+
+function currentRow() {
+  return catalog.querySelector('[aria-current="true"]');
+}
+
+function notify(message, undo = false) {
+  const notice = document.querySelector("#notice");
+  document.querySelector("#notice-message").textContent = message;
+  notice.hidden = false;
+  document.querySelector("#undo").hidden = !undo;
+  clearTimeout(noticeTimer);
+  function dismiss() {
+    if (notice.matches(":focus-within, :hover")) noticeTimer = setTimeout(dismiss, 2000);
+    else notice.hidden = true;
+  }
+  noticeTimer = setTimeout(dismiss, undo ? 15000 : 3500);
+}
+
+function toggleSave() {
+  if (!selectedId) return;
+  readerState = readStoredState() || readerState;
+  const id = selectedId;
+  const index = visiblePapers.findIndex(paper => paper.id === id);
+  const wasSaved = Boolean(readerState.saved[id]);
+  if (wasSaved) delete readerState.saved[id];
+  else readerState.saved[id] = new Date().toISOString();
+  persistState();
+  render(index);
+  rememberSelection();
+  notify(wasSaved ? "已移出精读清单" : "已留待精读");
+  if (!selectedId) catalog.querySelector("button")?.focus({preventScroll: true});
+}
+
+function processPaper() {
+  const paper = papersById.get(selectedId);
+  if (!paper) return;
+  readerState = readStoredState() || readerState;
+  if (!queueFor("inbox", paper)) return;
+  const index = visiblePapers.findIndex(item => item.id === paper.id);
+  lastProcessed = {id: paper.id, timestamp: new Date().toISOString()};
+  readerState.processed[paper.id] = lastProcessed.timestamp;
+  persistState();
+  selectedId = visiblePapers[index + 1]?.id ?? visiblePapers[index - 1]?.id ?? null;
+  render(index);
+  rememberSelection();
+  currentRow()?.scrollIntoView({block: "nearest"});
+  notify("已处理这篇论文", true);
+  if (!selectedId) document.querySelector("#undo").focus({preventScroll: true});
+}
+
+function undoProcess() {
+  if (!lastProcessed) return;
+  readerState = readStoredState() || readerState;
+  const {id, timestamp} = lastProcessed;
+  if (readerState.processed[id] === timestamp) delete readerState.processed[id];
+  lastProcessed = null;
+  persistState();
+  selectedId = id;
+  render();
+  rememberSelection();
+  if (desk.classList.contains("detail-open") && !catalog.clientHeight) {
+    document.querySelector("#process-paper").focus({preventScroll: true});
+  } else currentRow()?.focus({preventScroll: true});
+  notify("已撤销处理");
+}
+
+function rememberSelection() {
+  const showPaper = selectedId && desk.classList.contains("detail-open");
+  remember("replace", showPaper ? "#/paper/" + encodeURIComponent(selectedId) : "#library");
+}
+
+/** Keep filters and selection in tab history. A shared URL carries only a public paper ID. */
+function remember(mode, hash) {
+  if (!catalogReady || desk.hidden) return;
+  const snapshot = {
+    view: currentView, id: selectedId, q: search.value, group: group.value, model: modelType.value,
+    tag: researchTag.value, repr: representation.value, code: codeOnly.checked, sort: sort.value,
+    scroll: catalog.clientHeight ? catalog.scrollTop : listScroll, open: desk.classList.contains("detail-open"),
+  };
+  history[mode === "push" ? "pushState" : "replaceState"]({desk: snapshot}, "", hash);
+}
+
+function restoreRoute() {
+  const board = location.hash === "#/leaderboard";
+  document.querySelector("#board-page").hidden = !board;
+  desk.hidden = board;
+  document.querySelector("#notice").hidden = true;
+  document.querySelector("#back-top").href = board ? "#/leaderboard" : "#library";
+  for (const [id, active] of [["#nav-board", board], ["#nav-library", !board]]) {
+    const nav = document.querySelector(id);
+    if (active) nav.setAttribute("aria-current", "page");
+    else nav.removeAttribute("aria-current");
+  }
+  document.title = board ? "Stars Leaderboard · 潜动作世界模型论文库" : "LAWM · 潜动作论文阅读台";
+  if (board) { renderRanking(); return; }
+  if (!catalogReady) return;
+  const rawId = location.hash.match(/^#\/paper\/([^/]+)$/)?.[1];
+  let id = null;
+  if (rawId) {
+    try { id = decodeURIComponent(rawId); }
+    catch { id = rawId; }
+  }
+  const state = history.state?.desk;
+  currentView = state?.view ?? (id ? "all" : "inbox");
+  clearFilters();
+  if (state) {
+    search.value = state.q;
+    group.value = state.group;
+    modelType.value = state.model;
+    researchTag.value = state.tag;
+    representation.value = state.repr;
+    codeOnly.checked = state.code;
+  }
+  setSort(state?.sort ?? defaultSort[currentView]);
+  selectedId = id || state?.id || null;
+  desk.classList.toggle("detail-open", Boolean(id || state?.open));
+  render();
+  listScroll = state?.scroll || 0;
+  catalog.scrollTop = listScroll;
+  if (id && !state && catalog.clientHeight) currentRow()?.scrollIntoView({block: "nearest"});
+  if (id && !papersById.has(id)) notify("此论文尚未收录");
+  if (id && selectedId !== id) rememberSelection();
+  else remember("replace", location.hash || "#library");
+}
+
+function installControls() {
+  document.addEventListener("click", event => {
+    for (const panel of [filterPanel, backupMenu]) {
+      if (panel.open && !panel.contains(event.target)) panel.open = false;
+    }
+  });
+  for (const tab of desk.querySelectorAll("[data-view]")) tab.addEventListener("click", () => switchView(tab.dataset.view));
+  latestButton.addEventListener("click", () => switchView("latest"));
+  for (const control of [group, modelType, representation, researchTag, sort, codeOnly]) control.addEventListener("change", changeFilter);
+  search.addEventListener("input", changeFilter);
+  document.querySelector("#save-paper").addEventListener("click", toggleSave);
+  document.querySelector("#process-paper").addEventListener("click", processPaper);
+  document.querySelector("#undo").addEventListener("click", undoProcess);
+  document.querySelector("#detail-back").addEventListener("click", closeDetail);
+  catalog.addEventListener("scrollend", rememberSelection);
+  document.addEventListener("keydown", event => {
+    if (desk.hidden || !catalogReady || event.altKey || event.metaKey || event.ctrlKey || event.defaultPrevented ||
+        document.querySelector("dialog[open]") || event.isComposing) return;
+    if (event.key === "Escape") {
+      if (filterPanel.open) { filterPanel.open = false; filterPanel.querySelector("summary").focus(); }
+      else if (backupMenu.open) { backupMenu.open = false; backupMenu.querySelector("summary").focus(); }
+      else if (event.target === search) { search.value = ""; changeFilter(); }
+      else closeDetail();
+      return;
+    }
+    if (event.target.closest("input,select,textarea,[contenteditable=true],summary") || backupMenu.open || filterPanel.open) return;
+    if (event.key === "/") {
+      event.preventDefault();
+      closeDetail();
+      search.focus();
+    } else if (event.key.toLowerCase() === "s" && !event.repeat) {
+      toggleSave();
+    } else if (["j", "k"].includes(event.key) && visiblePapers.length) {
+      event.preventDefault();
+      const index = visiblePapers.findIndex(paper => paper.id === selectedId);
+      const next = Math.max(0, Math.min(index + (event.key === "j" ? 1 : -1), visiblePapers.length - 1));
+      openPaper(visiblePapers[next].id, location.hash.startsWith("#/paper/") ? "replace" : "push");
+      currentRow()?.scrollIntoView({block: "nearest"});
+    }
+  });
+}
+
+function installBackup() {
+  document.querySelector("#export-state").addEventListener("click", () => {
+    if (!readerState) return;
+    readerState = readStoredState() || readerState;
+    const json = new Blob([JSON.stringify(readerState, null, 2)], {type: "application/json"});
+    const url = URL.createObjectURL(json);
+    const download = element("a");
+    download.href = url;
+    download.download = "lawm-reading-desk-" + new Date().toISOString().slice(0, 10) + ".json";
+    download.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  });
+  document.querySelector("#import-state").addEventListener("change", async event => {
+    if (!readerState) return;
+    const file = event.target.files[0];
+    if (!file) return;
+    event.target.value = "";
+    let restored;
+    try { restored = parseState(await file.text()); }
+    catch {
+      notify("无法读取备份，请选择从阅读台导出的JSON文件");
+      return;
+    }
+    const count = (state, key) => Object.keys(state[key]).length;
+    const summary = state => "起始批次 " + dateFormat.format(new Date(state.since)) +
+      "，已处理 " + count(state, "processed") + " 篇，留待精读 " + count(state, "saved") + " 篇";
+    if (!window.confirm("用备份覆盖本浏览器的阅读记录？\n当前：" + summary(readerState) + "\n备份：" + summary(restored))) return;
+    readerState = restored;
+    lastProcessed = null;
+    persistState();
+    render();
+    rememberSelection();
+    notify("已恢复阅读记录");
+  });
+  window.addEventListener("storage", event => {
+    if (event.key !== storageKey || !event.newValue || !catalogReady) return;
+    const latest = readStoredState();
+    if (!latest) return;
+    readerState = latest;
+    render();
+    rememberSelection();
+  });
+}
 // GitHub project Pages share their owner and repository with the public source URL.
 const owner = location.hostname.match(/^([a-z\d-]+)\.github\.io$/i);
 const repo = location.pathname.split("/").filter(Boolean)[0];
@@ -265,85 +588,52 @@ async function readData(path) {
   return response.json();
 }
 
+/** Load the directory and its optional metadata together so the initial queue is stable. */
 async function loadPapers() {
-  try {
-    papers = await readData("./data/papers.json");
-    papersById = new Map(papers.map(paper => [paper.id, paper]));
-    for (const [select, key] of [[researchTag, "tags"], [modelType, "model_types"]]) {
-      const values = [...new Set(papers.flatMap(paper => paper[key] || []))].sort((a, b) => a.localeCompare(b, "zh"));
-      for (const value of values) select.add(new Option(value, value));
-      select.parentElement.hidden = values.length === 0;
-    }
-    for (const count of document.querySelectorAll("[data-count]")) {
-      const key = count.dataset.count;
-      count.textContent = key === "all" ? papers.length : papers.filter(paper => paper.group === key).length;
-    }
-    catalogReady = true;
-    paperLoadFailed = false;
-    render();
-    document.querySelector("#paper-total").textContent = " / " + numbers.format(papers.length);
-    renderRanking();
-  } catch (error) {
-    console.error(error);
+  const files = ["papers", "status", "affiliations", "figures"];
+  const [list, status, units, images] = await Promise.allSettled(files.map(name => readData("./data/" + name + ".json")));
+  catalog.setAttribute("aria-busy", "false");
+  if (list.status === "rejected") {
     paperLoadFailed = true;
+    console.error(list.reason);
     renderRanking();
     document.querySelector("#result-count").textContent = "清单读取失败";
     const box = element("p", "feedback", "未能载入论文清单。");
-    const retry = element("button", "text-button", "重新载入");
-    retry.type = "button";
-    retry.addEventListener("click", loadPapers);
-    box.append(retry);
+    box.append(makeButton("重新载入", loadPapers));
     catalog.replaceChildren(box);
-  } finally {
-    catalog.setAttribute("aria-busy", "false");
+    return;
   }
-}
+  papers = list.value;
+  papersById = new Map(papers.map(paper => [paper.id, paper]));
+  affiliations = units.value || {};
+  affiliationStatus = units.status === "fulfilled" ? "论文署名单位待核实" : "署名单位暂时无法读取";
+  figures = images.value || {};
+  for (const [select, key] of [[researchTag, "tags"], [modelType, "model_types"]]) {
+    const values = [...new Set(papers.flatMap(paper => paper[key] || []))].sort((a, b) => a.localeCompare(b, "zh"));
+    for (const value of values) select.add(new Option(value, value));
+  }
 
-async function loadAffiliations() {
-  try {
-    affiliations = await readData("./data/affiliations.json");
-    affiliationStatus = "论文署名单位待核实";
-  } catch (error) {
-    affiliationStatus = "署名单位暂时无法读取";
-    console.info("署名单位清单未载入", error.message);
-  }
-  if (search.value.trim()) {
-    render();
-  } else {
-    for (const card of catalog.querySelectorAll(".paper")) {
-      card.querySelector(".affiliations").replaceWith(paperAffiliations(papersById.get(card.dataset.paperId)));
-    }
-  }
-}
-
-async function loadFigures() {
-  try {
-    figures = await readData("./data/figures.json");
-    for (const card of catalog.querySelectorAll(".paper")) {
-      attachFigure(card, papersById.get(card.dataset.paperId));
-    }
-    renderRanking();
-  } catch (error) {
-    console.info("论文图片清单未载入", error.message);
-  }
-}
-
-async function loadStatus() {
+  // Each catalogue entry carries its admission time, including papers added by manual review.
+  const times = papers.map(paper => Date.parse(paper.added_at)).filter(Number.isFinite);
+  const newest = times.length ? Math.max(...times) : null;
+  const latestAddedAt = newest === null ? null : new Date(newest).toISOString();
+  latestIds = new Set(papers.filter(paper => Date.parse(paper.added_at) === newest).map(paper => paper.id));
+  latestButton.hidden = !latestAddedAt;
+  if (latestAddedAt) latestButton.textContent = "最近收录 " + dateFormat.format(new Date(latestAddedAt)) + " · " + latestIds.size + " 篇";
+  const checkedAt = status.value?.last_checked_at;
   const checked = document.querySelector("#last-check");
-  const added = document.querySelector("#last-added");
-  try {
-    const status = await readData("./data/status.json");
-    checked.textContent = status.last_checked_at ? checkTimeFormat.format(new Date(status.last_checked_at)) : "尚未记录";
-    checked.title = "北京时间";
-    added.textContent = status.latest_added_at ? dateFormat.format(new Date(status.latest_added_at)) : "尚未记录";
-    latestIds = new Set(status.latest_added_ids);
-    latestButton.hidden = latestIds.size === 0;
-  } catch (error) {
-    console.error(error);
-    checked.textContent = added.textContent = "暂时无法读取";
+  checked.textContent = checkedAt ? dateFormat.format(new Date(checkedAt)) : "暂时无法读取";
+  if (checkedAt) checked.title = snapshotDate(checkedAt) + "（北京时间）";
+  readerState = readStoredState();
+  if (!readerState) {
+    readerState = {version: 1, since: latestAddedAt || new Date().toISOString(), processed: {}, saved: {}};
+    persistState();
   }
+  catalogReady = true;
+  paperLoadFailed = false;
+  document.querySelector("#paper-total").textContent = " / " + numbers.format(papers.length);
+  restoreRoute();
 }
-
 function hasStars(repo) {
   return repo.status !== "unavailable" && Number.isInteger(repo.stars) && repo.stars >= 0;
 }
@@ -385,16 +675,17 @@ async function loadStars() {
     });
     reposByPaper = new Map(rankedRepos.flatMap(repo => repo.paper_ids.map(id => [id, repo])));
     starLoadState = "ready";
-    for (const card of catalog.querySelectorAll(".paper")) {
-      const anchor = card.querySelector(".paper-code");
-      if (anchor) showCodeStars(anchor, card.dataset.paperId);
-    }
+
   } catch (error) {
     console.error("星数快照读取失败", error);
     starLoadState = "error";
   }
   renderStarOverview();
   renderRanking();
+  if (catalogReady && !desk.hidden) {
+    detailId = null;
+    render();
+  }
 }
 
 function renderStarOverview() {
@@ -409,29 +700,6 @@ function renderStarOverview() {
   for (const [id, value] of values) document.querySelector(id).textContent = ok ? value : "暂缺";
   document.querySelector("#star-checked").textContent = ok && starCheckedAt ?
     "星数同步于 " + snapshotDate(starCheckedAt) + "（北京时间）" : "暂无星数同步时间";
-  const panel = document.querySelector("#top-repos");
-  if (!measured.length) {
-    panel.replaceChildren(element("p", "panel-status", ok ? "尚无可比较的星数。" : "星数快照暂时无法读取。"));
-    return;
-  }
-  const top = element("ol", "top-repos");
-  for (const repo of measured.slice(0, 3)) {
-    const row = element("li");
-    const position = element("span", "preview-position", String(repo.rank).padStart(2, "0"));
-    position.setAttribute("aria-label", "第" + repo.rank + "名");
-    const name = link(repo.full_name, repo.html_url);
-    name.className = "preview-name";
-    const count = element("span", "preview-count", numbers.format(repo.stars));
-    if (repo.status === "stale") count.prepend(element("small", "", "上次记录 "));
-    const track = element("span", "preview-track");
-    track.setAttribute("aria-hidden", "true");
-    const bar = element("i");
-    bar.style.width = (measured[0].stars ? 100 * repo.stars / measured[0].stars : 0) + "%";
-    track.append(bar);
-    row.append(position, name, count, track);
-    top.append(row);
-  }
-  panel.replaceChildren(top);
 }
 
 function repositoryRow(repo) {
@@ -483,6 +751,7 @@ function repositoryRow(repo) {
 }
 
 function renderRanking() {
+  if (location.hash !== "#/leaderboard") return;
   const list = document.querySelector("#repo-list");
   const result = document.querySelector("#board-result");
   if (starLoadState !== "ready" || !catalogReady) {
@@ -526,31 +795,16 @@ function renderRanking() {
   list.replaceChildren(table);
 }
 
-function updateRoute() {
-  const board = location.hash === "#/leaderboard";
-  document.querySelector("#board-page").hidden = !board;
-  document.querySelector("#home-hero").hidden = board;
-  document.querySelector("#library").hidden = board;
-  document.querySelector("#nav-board").toggleAttribute("aria-current", board);
-  document.querySelector("#nav-library").toggleAttribute("aria-current", !board);
-  document.querySelector(board ? "#nav-board" : "#nav-library").setAttribute("aria-current", "page");
-  document.querySelector("#back-top").href = board ? "#/leaderboard" : "#top";
-  document.title = board ? "Stars Leaderboard · 潜动作世界模型论文库" : "Awesome Latent Action World Models · 潜动作世界模型论文库";
-  if (location.hash === "#library") document.querySelector("#library").scrollIntoView();
-  else if (board || location.hash === "#top") window.scrollTo(0, 0);
-}
-
 repoSearch.addEventListener("input", renderRanking);
 boardGroup.addEventListener("change", renderRanking);
-window.addEventListener("hashchange", updateRoute);
+window.addEventListener("popstate", restoreRoute);
 document.querySelector("#back-top").addEventListener("click", () => window.scrollTo(0, 0));
 document.querySelector(".skip-link").addEventListener("click", event => {
   event.preventDefault();
   document.querySelector("#main-content").focus();
 });
-updateRoute();
+installControls();
+installBackup();
+restoreRoute();
 loadStars();
 loadPapers();
-loadStatus();
-loadFigures();
-loadAffiliations();

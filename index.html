@@ -5,36 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#102e32">
   <meta name="description" content="按方法整理潜动作世界模型与相关研究，浏览论文原文、代码和中文方法简介。">
-  <title>Awesome Latent Action World Models · 潜动作世界模型论文库</title>
+  <title>LAWM · 潜动作论文阅读台</title>
   <link rel="stylesheet" href="./assets/site.css">
+  <script defer src="./assets/reader-detail.js"></script>
   <script defer src="./assets/site.js"></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main-content">跳到主要内容</a>
   <header class="topbar">
     <div class="wrap nav-inner">
-      <a class="brand" href="#top" aria-label="潜动作世界模型论文库首页"><span class="brand-mark" aria-hidden="true"><b></b><b></b><b></b></span><span class="brand-short" lang="en">LAWM</span><span class="brand-name">潜动作世界模型论文库</span></a>
+      <a class="brand" href="#library" aria-label="潜动作论文阅读台首页"><span class="brand-mark" aria-hidden="true"><b></b><b></b><b></b></span><span class="brand-short" lang="en">LAWM</span><span class="brand-name">潜动作论文阅读台</span></a>
       <nav aria-label="站点导航">
-        <a href="#library" id="nav-library">论文目录</a>
+        <a href="#library" id="nav-library" aria-current="page">阅读台</a>
         <a href="#/leaderboard" id="nav-board">Stars 榜单</a>
         <a data-repo-link hidden>GitHub<span class="out-arrow" aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </header>
   <main id="main-content" tabindex="-1">
-    <section class="hero" id="home-hero" aria-labelledby="hero-title">
-      <div class="wrap hero-inner">
-        <div class="hero-copy">
-          <h1 id="hero-title" lang="en">Latent Action<br><span>World Models</span></h1>
-          <p>从观测中学出动作，用动作预测未来。<br>按研究问题浏览论文，追踪公开代码与作者单位。</p>
-          <a class="hero-action" href="#library">浏览论文目录 <span aria-hidden="true">↓</span></a>
-        </div>
-        <section class="highlights" aria-labelledby="highlights-title">
-          <div class="highlights-head"><h2 id="highlights-title"><span class="star-icon" aria-hidden="true"></span>GitHub Stars</h2><a href="#/leaderboard">完整榜单 <span aria-hidden="true">→</span></a></div>
-          <div id="top-repos" aria-live="polite"><p class="panel-status">正在读取仓库星数</p></div>
-        </section>
-      </div>
-    </section>
     <section id="board-page" hidden aria-labelledby="board-title">
       <div class="hero board-hero">
         <div class="wrap hero-inner">
@@ -60,45 +48,63 @@
         <noscript><p>启用JavaScript即可查看榜单。<a href="./data/stars.json">打开星数快照</a></p></noscript>
       </section>
     </section>
-    <div class="wrap library" id="library">
-      <aside class="sidebar" aria-label="论文筛选与维护记录">
-        <section>
-          <h2 class="side-title" id="group-label">研究专题</h2>
-          <div class="group-buttons" role="group" aria-labelledby="group-label">
-            <button type="button" data-group="all" aria-pressed="true">全部论文<span data-count="all">…</span></button>
-            <button type="button" data-group="world" aria-pressed="false">潜动作世界模型<span data-count="world">…</span></button>
-            <button type="button" data-group="representation" aria-pressed="false">潜动作表示学习<span data-count="representation">…</span></button>
-            <button type="button" data-group="policy" aria-pressed="false">潜动作策略与控制<span data-count="policy">…</span></button>
+    <section class="reader" id="library" aria-label="论文阅读台">
+      <div class="reader-toolbar">
+        <div class="reader-switches" role="group" aria-label="阅读清单">
+          <button type="button" data-view="inbox" aria-pressed="true"><i class="tab-mark inbox-mark" aria-hidden="true"></i>收件箱 <span data-count="inbox">…</span></button>
+          <button type="button" data-view="saved" aria-pressed="false"><i class="tab-mark bookmark-mark" aria-hidden="true"></i>留待精读 <span data-count="saved">…</span></button>
+          <button type="button" data-view="all" aria-pressed="false"><i class="tab-mark library-mark" aria-hidden="true"></i>全部论文 <span data-count="all">…</span></button>
+        </div>
+        <label class="desk-search search">
+          <span class="sr-only">搜索论文、作者或署名单位</span><span class="magnifier" aria-hidden="true"></span>
+          <input id="search" type="search" placeholder="搜索论文、作者或单位" autocomplete="off" aria-keyshortcuts="/"><kbd aria-hidden="true">/</kbd>
+        </label>
+        <details class="desk-popover settings" id="reader-settings">
+          <summary aria-label="阅读记录设置" title="阅读记录设置"><span class="ellipsis-icon" aria-hidden="true">···</span></summary>
+          <div class="popover-body settings-body">
+            <strong>本机阅读记录</strong>
+            <button type="button" id="export-state">导出备份</button>
+            <label class="import-label">从备份恢复<input id="import-state" type="file" accept="application/json,.json"></label>
+          </div>
+        </details>
+      </div>
+      <div class="reader-filters">
+        <div class="batch-info"><button type="button" id="show-latest" aria-pressed="false">最近收录</button><span class="check-status">上次检索 <time id="last-check">读取中</time></span></div>
+        <div class="filter-controls">
+          <label class="select-wrap"><span class="sr-only">研究专题</span><select id="group"><option value="all">全部研究专题</option><option value="world">潜动作世界模型</option><option value="representation">潜动作表示学习</option><option value="policy">潜动作策略与控制</option></select></label>
+          <details class="desk-popover filter-popover" id="filter-panel">
+            <summary>筛选</summary>
+            <div class="popover-body filter-fields">
+              <label>模型类型<select id="model-type"><option value="all">全部模型类型</option></select></label>
+              <label>动作表示<select id="representation"><option value="all">全部动作表示</option><option value="discrete">离散动作</option><option value="continuous">连续动作</option><option value="other">其他或未注明</option></select></label>
+              <label>研究标签<select id="research-tag"><option value="all">全部研究标签</option></select></label>
+              <label class="check-field"><input id="code-only" type="checkbox">仅看有官方代码</label>
+            </div>
+          </details>
+          <label class="select-wrap"><span class="sr-only">排序</span><select id="sort"><option value="added">最新收录</option><option value="desc">最新公开</option><option value="asc">最早公开</option><option value="stars">GitHub Stars</option><option value="saved">最近保存</option></select></label>
+        </div>
+        <div id="active-filters" aria-label="已选筛选条件"></div>
+      </div>
+      <p id="storage-warning" role="status" hidden></p>
+      <div class="reader-panes">
+        <section class="reader-list-pane" aria-labelledby="catalog-title">
+          <header class="list-heading"><h1 id="catalog-title">收件箱</h1><span id="result-count" role="status">正在读取论文</span></header>
+          <div id="paper-list" aria-busy="true"></div>
+        </section>
+        <section class="reader-detail-pane" aria-label="选中论文">
+          <button type="button" id="detail-back" class="detail-back">‹ 返回列表</button>
+          <div id="paper-detail" tabindex="-1"></div>
+          <div id="reader-actions" class="reader-actions" hidden>
+            <a id="read-original" target="_blank" rel="noopener">读原文 <span aria-hidden="true">↗</span></a>
+            <button type="button" id="save-paper" aria-pressed="false">留待精读</button>
+            <button type="button" id="process-paper">处理完，下一篇</button>
           </div>
         </section>
-        <section class="updates">
-          <h2 class="side-title">更新记录</h2>
-          <dl>
-            <dt>最近成功检索</dt><dd id="last-check">载入中</dd>
-            <dt>最近新增论文</dt><dd id="last-added">载入中</dd>
-          </dl>
-          <button type="button" class="text-button" id="show-latest" aria-pressed="false" hidden>查看本批新增</button>
-        </section>
-      </aside>
-      <section class="catalog" aria-labelledby="catalog-title">
-        <div class="catalog-heading">
-          <h2 id="catalog-title">全部论文</h2>
-          <p id="result-count" role="status" aria-live="polite">正在读取论文清单</p>
-        </div>
-        <div class="tools">
-          <label class="search"><span class="sr-only">搜索论文、作者、署名单位或方法</span><span class="magnifier" aria-hidden="true"></span><input type="search" id="search" placeholder="搜索论文、作者或单位…" autocomplete="off"></label>
-          <label class="select-wrap"><span class="sr-only">按论文首次公开日期排序</span><select id="sort"><option value="desc">最新公开</option><option value="asc">最早公开</option></select></label>
-          <div class="facets">
-            <label class="select-wrap" hidden><span class="sr-only">筛选研究标签</span><select id="research-tag"><option value="all">全部研究标签</option></select></label>
-            <label class="select-wrap" hidden><span class="sr-only">筛选模型类型</span><select id="model-type"><option value="all">全部模型类型</option></select></label>
-            <label class="select-wrap"><span class="sr-only">筛选动作表示</span><select id="representation"><option value="all">全部动作表示</option><option value="discrete">离散动作</option><option value="continuous">连续动作</option><option value="other">其他或未注明</option></select></label>
-          </div>
-        </div>
-        <p id="group-description" class="group-description" hidden></p>
-        <div id="paper-list" aria-busy="true"></div>
-        <noscript><p>在线筛选需要启用JavaScript。<a href="./data/papers.json">打开完整论文清单</a></p></noscript>
-      </section>
-    </div>
+      </div>
+      <div id="notice" class="reader-notice" role="status" hidden><span id="notice-message"></span><button id="undo" type="button" hidden>撤销</button></div>
+      <noscript><p>启用JavaScript即可使用阅读台。<a href="./data/papers.json">打开论文清单</a></p></noscript>
+    </section>
+    <dialog id="figure-dialog" aria-label="方法图大图"><div class="figure-dialog-bar"><button id="close-figure" type="button" autofocus>关闭大图</button></div><img id="zoom-image" alt=""></dialog>
   </main>
   <footer><div class="wrap footer-inner"><span lang="en">Awesome Latent Action World Models</span><a data-contribute hidden>推荐论文</a><a id="back-top" href="#top">回到顶部</a></div></footer>
 </body>

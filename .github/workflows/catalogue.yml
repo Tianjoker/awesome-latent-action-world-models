@@ -89,7 +89,7 @@ jobs:
         run: |
           mkdir -p _site/data
           # A cached script from an older layout can omit fields from the current catalogue.
-          sed -E "s@(\./assets/site\.(js|css))\"@\1?v=${GITHUB_SHA}\"@g" index.html > _site/index.html
+          sed -E "s@(\./assets/[[:alnum:]_-]+\.(js|css))\"@\1?v=${GITHUB_SHA}\"@g" index.html > _site/index.html
           cp -R assets _site/
           cp data/papers.json data/status.json data/figures.json data/affiliations.json data/stars.json _site/data/
       - uses: actions/upload-pages-artifact@v3
