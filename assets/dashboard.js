@@ -162,6 +162,10 @@ function paperShowcase(paper, brief) {
   const section = element("section", "paper-showcase");
   section.setAttribute("aria-label", "论文导读");
   section.dataset.part = "intro";
+  const heading = element("header", "showcase-background");
+  heading.append(element("h3", "", "研究背景"));
+  if (brief.introduction_source) heading.append(link("读原文引言", brief.introduction_source));
+  section.append(heading);
   // An older cached brief still has an editor-reviewed question and method.
   const paragraphs = brief.introduction || [
     {question: brief.question, answer: brief.study.problem},
@@ -169,7 +173,7 @@ function paperShowcase(paper, brief) {
   ];
   for (const {question, answer} of paragraphs) {
     const block = element("section", "showcase-passage");
-    block.append(element("h3", "", question), element("p", "", answer));
+    block.append(element("h4", "", question), element("p", "", answer));
     section.append(block);
   }
   const context = element("dl", "showcase-context");

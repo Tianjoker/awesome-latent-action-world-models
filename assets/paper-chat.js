@@ -19,7 +19,8 @@ function chatSources(paper, brief, original) {
     return sources;
   }
   const introduction = (brief.introduction || []).map(row => row.question + "\n" + row.answer);
-  add("站内研究导读 · " + brief.version, brief.source, [brief.question, ...introduction, brief.takeaway, brief.cluster, brief.read_if, brief.read_next]);
+  add("引言导读 · " + brief.version, brief.introduction_source || brief.source, introduction);
+  add("站内研究导读 · " + brief.version, brief.source, [brief.question, brief.takeaway, brief.cluster, brief.read_if, brief.read_next]);
   add("方法与训练笔记", brief.method_source, [brief.method, ...Object.values(brief.study || {})]);
   for (const experiment of brief.experiments) {
     const values = experiment.series.map(row => row.label + " = " + row.value + " " + experiment.unit);

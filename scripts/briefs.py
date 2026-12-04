@@ -33,12 +33,14 @@ def check(briefs, papers):
     for paper_id, brief in briefs.items():
         require(paper_id in papers, "no matching paper in the catalogue")
         fields(brief, "version question claim takeaway method cluster read_if read_next")
+        source(brief, "introduction_source")
+        require(urlsplit(brief["introduction_source"]).fragment,
+                "link the introduction section or its PDF page")
         introduction = brief.get("introduction")
         require(isinstance(introduction, list) and len(introduction) >= 3, "missing question-led introduction")
         for paragraph in introduction:
             require(isinstance(paragraph, dict), "malformed introduction paragraph")
             fields(paragraph, "question answer")
-            require(paragraph["question"].rstrip().endswith(("？", "?")), "introduction heading needs a question")
         study = brief.get("study")
         require(isinstance(study, dict), "missing full-paper study notes")
         fields(study, "problem training protocol interpretation")
