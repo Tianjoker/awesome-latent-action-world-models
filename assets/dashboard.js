@@ -157,35 +157,22 @@ function relatedPaperLinks(paper, row) {
   return links;
 }
 
-/** The opening view keeps each result beside its own question, metric and source. */
+/** Present the paper's motivation and reasoning before its experimental evidence. */
 function paperShowcase(paper, brief) {
   const section = element("section", "paper-showcase");
-  section.setAttribute("aria-label", "论文速读");
-  section.append(element("p", "showcase-question", brief.question),
-    element("h3", "showcase-claim", brief.claim || brief.takeaway));
-
-  const findings = element("div", "showcase-findings");
-  for (const experiment of brief.experiments.slice(0, 2)) {
-    const item = element("section", "showcase-finding");
-    item.append(link(experiment.locator, experiment.source),
-      element("h4", "", experiment.title), element("p", "", experiment.analysis));
-    const values = element("details", "showcase-values");
-    const summary = element("summary", "", experiment.metric + " · 查看数值");
-    const numbers = element("dl");
-    for (const point of experiment.series) {
-      const unit = experiment.unit && experiment.unit !== "%" ? " " + experiment.unit : "";
-      numbers.append(element("dt", "", point.label), element("dd", "", chartLabel(point.value, experiment.unit) + unit));
-    }
-    values.append(summary, numbers);
-    item.append(values);
-    findings.append(item);
+  section.setAttribute("aria-label", "论文导读");
+  section.dataset.part = "intro";
+  // An older cached brief still has an editor-reviewed question and method.
+  const paragraphs = brief.introduction || [
+    {question: brief.question, answer: brief.study.problem},
+    {question: "作者如何处理这个问题？", answer: brief.method}
+  ];
+  for (const {question, answer} of paragraphs) {
+    const block = element("section", "showcase-passage");
+    block.append(element("h3", "", question), element("p", "", answer));
+    section.append(block);
   }
-  if (findings.childElementCount) section.append(findings);
-  else section.append(element("p", "brief-status", "原文实验待补。"));
-
   const context = element("dl", "showcase-context");
-  const limit = brief.experiments[0]?.limitation;
-  if (limit) context.append(element("dt", "", "结果边界"), element("dd", "", limit));
   const peer = brief.related[0];
   if (peer) {
     const comparison = element("dd");
@@ -238,7 +225,6 @@ function paperNotes(paper, brief, figure) {
   notes.tabIndex = -1;
   const study = brief.study || {};
   const problem = briefSection("研究问题与思路", brief.claim ? brief.takeaway : null);
-  problem.dataset.part = "intro";
   if (study.problem) problem.append(element("p", "", study.problem));
   if (study.hypothesis) problem.append(element("p", "", study.hypothesis));
   const method = briefSection("方法与训练", brief.method);

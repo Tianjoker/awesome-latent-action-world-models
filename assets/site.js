@@ -190,7 +190,7 @@ function matches(paper, terms) {
   if (!terms.length) return true;
   const units = affiliations[paper.id]?.institutions || [];
   const searchable = [paper.title, ...paper.authors, anonymousAuthors(paper.authors) ? "匿名投稿" : "",
-    paper.summary, briefsById.get(paper.id)?.claim, paper.publication_status, groupNames[paper.group], ...models, ...tags,
+    paper.summary, briefsById.get(paper.id)?.claim, briefsById.get(paper.id)?.question, paper.publication_status, groupNames[paper.group], ...models, ...tags,
     ...units.flatMap(unit => [unit.name, unit.type]), representations[paper.representation],
     paper.id, paper.arxiv, paper.doi].join(" ").toLowerCase();
   return terms.every(term => searchable.includes(term));
@@ -235,8 +235,8 @@ function paperRow(paper) {
   meta.append(topic, element("span", "row-author", byline));
   if (units || !anonymous) meta.append(element("span", "row-units", units || affiliationStatus));
   if (sort.value === "stars" && starValue(paper.id) >= 0) meta.append(element("span", "row-stars", starValue(paper.id) + " Stars"));
-  const claim = briefsById.get(paper.id)?.claim;
-  row.append(title, element("span", "row-summary", claim || paper.summary || "导读待补"), meta);
+  const question = briefsById.get(paper.id)?.question;
+  row.append(title, element("span", "row-summary", question || paper.summary || "导读待补"), meta);
   return row;
 }
 
