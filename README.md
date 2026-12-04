@@ -6,7 +6,7 @@
 
 ## 在论文库里选读
 
-[公开首页](https://tianjoker.github.io/awesome-latent-action-world-models/) 打开双栏论文库。左栏按原题选论文，也可以搜索作者或机构。右栏在原题下列出作者与署名单位，随后可查看方法图。已有原文笔记的论文在同一栏展开讲解，涵盖方法如何训练、推理时能看到什么，以及哪些实验能支持作者的判断。实验旁附论文图表出处，相关工作列出相同设定与关键差异。[打开DexLaWAM笔记](https://tianjoker.github.io/awesome-latent-action-world-models/#/paper/2612.00916)
+[公开首页](https://tianjoker.github.io/awesome-latent-action-world-models/) 打开双栏论文库。左栏按原题和一句研究发现扫读，也可以搜索作者或机构。选中论文后，右栏在题目下列出作者与署名单位。先看关键实验支持什么判断、与前作有何差别，再按精读建议回到原文图表。往下可查看训练过程、推理条件和完整实验分析。[打开DexLaWAM笔记](https://tianjoker.github.io/awesome-latent-action-world-models/#/paper/2612.00916)
 
 收件箱从首次访问时的最近一批收录开始。还可以按研究专题筛选，或切回全部论文。
 
@@ -188,7 +188,9 @@ python3 scripts/collect.py render
 
 每天北京时间09:15云端采集题录，10:15的原文复核任务整理新增导读并从历史队列继续回填。运行 `python3 scripts/briefs.py queue` 查看缺件与待复核的arXiv版本。按 `data/papers.json` 中稳定ID把核实后的条目加入 `data/briefs.json`。缺少全文依据时保留题录。更新已有导读前对照论文版本，保留读者收藏与笔记使用的ID。
 
-每篇笔记从读者能在半分钟内记住的结论切入。`study.problem` 写明具体任务与现有方法的困难，`training` 沿一个样本说明监督来自哪里、模型学什么，`protocol` 写实验用的数据、基线及指标，`interpretation` 说明实验支持哪条结论，并指出一种具体的局限。根据论文补充 `hypothesis`、`inference` 与 `follow_up`，交代方法假设、部署时的输入和一个可检验的追问。区分作者的观察与编辑推断，关键数字回查相应版本的原表。
+为每篇原文笔记填写 `claim`，用一句能独立阅读的中文写清最值得记住的发现。量化结果要带上任务或对照条件，区分整套方法相对基线的收益与单独组件的消融结果。只有定性证据时写具体观察。将最能支撑判断的实验列在 `experiments` 开头，把最能帮助理解本文差异的工作列在 `related` 开头。精读建议指向能核对判断的章节、图或表。
+
+`study.problem` 写明具体任务与现有方法的困难，`training` 沿一个样本说明监督来自哪里、模型学什么，`protocol` 写实验用的数据、基线及指标，`interpretation` 说明实验支持哪条结论，并指出一种具体的局限。根据论文补充 `hypothesis`、`inference` 与 `follow_up`，交代方法假设、部署时的输入和一个可检验的追问。区分作者的观察与编辑推断，关键数字回查相应版本的原表。
 
 研究簇定位至少对照两篇最接近的工作，给出关系和出处。只把同一协议下的数值绘成一组。能找到有解释力的作者实验图时，附图像地址、图号和具体看点。修订或移除图源前检查正式页面。运行 `python3 -B scripts/briefs.py check` 后提交。发布流程会校验记录结构和图表依赖，实验结论由原文复核者负责。
 

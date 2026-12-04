@@ -32,7 +32,7 @@ def check(briefs, papers):
 
     for paper_id, brief in briefs.items():
         require(paper_id in papers, "no matching paper in the catalogue")
-        fields(brief, "version question takeaway method cluster read_if read_next")
+        fields(brief, "version question claim takeaway method cluster read_if read_next")
         study = brief.get("study")
         require(isinstance(study, dict), "missing full-paper study notes")
         fields(study, "problem training protocol interpretation")

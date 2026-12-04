@@ -188,7 +188,7 @@ function matches(paper, terms) {
   if (!terms.length) return true;
   const units = affiliations[paper.id]?.institutions || [];
   const searchable = [paper.title, ...paper.authors, anonymousAuthors(paper.authors) ? "匿名投稿" : "",
-    paper.summary, paper.publication_status, groupNames[paper.group], ...models, ...tags,
+    paper.summary, briefsById.get(paper.id)?.claim, paper.publication_status, groupNames[paper.group], ...models, ...tags,
     ...units.flatMap(unit => [unit.name, unit.type]), representations[paper.representation],
     paper.id, paper.arxiv, paper.doi].join(" ").toLowerCase();
   return terms.every(term => searchable.includes(term));
@@ -227,14 +227,14 @@ function paperRow(paper) {
   const meta = element("span", "row-meta");
   const topic = element("span", "row-topic " + paper.group,
     {world: "世界模型", representation: "表示学习", policy: "策略与控制"}[paper.group]);
-  const unit = element("span", "row-units", units || (anonymousAuthors(paper.authors) ? "匿名投稿" : affiliationStatus));
-  meta.append(topic, unit);
-  if (sort.value === "stars" && starValue(paper.id) >= 0) meta.append(element("span", "row-stars", starValue(paper.id) + " Stars"));
-  if (briefsById.has(paper.id)) meta.append(element("span", "row-brief", "有笔记"));
   const authors = paper.authors;
-  const byline = authors.length && !anonymousAuthors(authors)
-    ? authors[0] + (authors.length > 1 ? " 等" : "") : authors.length ? "匿名投稿" : "作者待核实";
-  row.append(title, element("span", "row-summary", paper.summary), element("span", "row-meta", byline), meta);
+  const anonymous = authors.length > 0 && anonymousAuthors(authors);
+  const byline = anonymous ? "匿名投稿" : authors.length ? authors[0] + (authors.length > 1 ? " 等" : "") : "作者待核实";
+  meta.append(topic, element("span", "row-author", byline));
+  if (units || !anonymous) meta.append(element("span", "row-units", units || affiliationStatus));
+  if (sort.value === "stars" && starValue(paper.id) >= 0) meta.append(element("span", "row-stars", starValue(paper.id) + " Stars"));
+  const claim = briefsById.get(paper.id)?.claim;
+  row.append(title, element("span", "row-summary", claim || paper.summary || "导读待补"), meta);
   return row;
 }
 

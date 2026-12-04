@@ -1,0 +1,133 @@
+.reader-paper {
+  container-type: inline-size;
+}
+
+.reader-paper .detail-title {
+  max-width: 38em;
+  margin-block: .42rem .5rem;
+  font-size: clamp(1.45rem, 2vw, 2rem);
+  line-height: 1.13;
+}
+
+.reader-paper .paper-credits {
+  font-size: .81rem;
+  line-height: 1.45;
+}
+
+.paper-showcase {
+  margin-top: 1rem;
+  padding: 1rem 0 0;
+  border-top: 1px solid #b4c6b8;
+}
+
+.showcase-question {
+  color: #4f665a;
+  font-size: .88rem;
+  line-height: 1.55;
+}
+
+.showcase-claim {
+  margin: .25rem 0 .95rem;
+  max-width: 41em;
+  color: #173d30;
+  font: 660 clamp(1.1rem, 1.55vw, 1.42rem)/1.5 var(--sans, sans-serif);
+  text-wrap: pretty;
+}
+
+.showcase-findings {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  border-block: 1px solid #cad6c8;
+  background: #f2f5ed;
+}
+
+.showcase-finding {
+  min-width: 0;
+  padding: .8rem 1rem;
+}
+
+.showcase-finding + .showcase-finding {
+  border-inline-start: 1px solid #cad6c8;
+}
+
+.showcase-finding > a,
+.showcase-values > summary,
+.showcase-context dt {
+  font-size: .76rem;
+  font-weight: 650;
+  color: #42634f;
+  line-height: 1.5;
+}
+
+.showcase-finding > a,
+.showcase-context a {
+  color: #245b47;
+  text-underline-offset: .18em;
+}
+
+.showcase-finding h4 {
+  margin: .26rem 0;
+  color: #223f31;
+  font-size: .97rem;
+  line-height: 1.55;
+}
+
+.showcase-finding p,
+.showcase-context dd {
+  margin: 0;
+  color: #324a3e;
+  font-size: .89rem;
+  line-height: 1.65;
+}
+
+.showcase-values {
+  margin-top: .35rem;
+}
+
+.showcase-values > summary {
+  width: fit-content;
+  cursor: pointer;
+}
+
+.showcase-values dl {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: .18rem .65rem;
+  margin: .5rem 0 0;
+  padding-top: .45rem;
+  border-top: 1px solid #cad6c8;
+  font-size: .81rem;
+}
+
+.showcase-values dd {
+  margin: 0;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.showcase-context {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: .55rem 1rem;
+  margin: .9rem 0 0;
+  align-items: baseline;
+}
+
+.showcase-context dd p {
+  display: inline;
+  margin-inline-start: .5em;
+}
+
+.related-internal {
+  font-size: .81rem;
+}
+
+@container (max-width: 36rem) {
+  .showcase-finding + .showcase-finding {
+    border-inline-start: 0;
+    border-top: 1px solid #cad6c8;
+  }
+  .showcase-context {
+    gap: .65rem .55rem;
+  }
+}

@@ -140,6 +140,67 @@ function personalActions(paper, brief) {
   return panel;
 }
 
+/** Link a named comparison to its source and, when available, its catalogue entry. */
+function relatedPaperLinks(paper, row) {
+  const links = document.createDocumentFragment();
+  links.append(link(row.name, row.source));
+  const source = new URL(row.source);
+  const arxivId = source.hostname === "arxiv.org"
+    ? /^\/(?:abs|html|pdf)\/(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?\/?$/.exec(source.pathname)?.[1]
+    : null;
+  const peer = arxivId ? papersById.get(arxivId) : papers.find(item => item.source === row.source);
+  if (peer && peer.id !== paper.id) {
+    const internal = element("a", "related-internal", "站内导读");
+    internal.href = "#/paper/" + encodeURIComponent(peer.id);
+    links.append(" · ", internal);
+  }
+  return links;
+}
+
+/** The opening view keeps each result beside its own question, metric and source. */
+function paperShowcase(paper, brief) {
+  const section = element("section", "paper-showcase");
+  section.setAttribute("aria-label", "论文速读");
+  section.append(element("p", "showcase-question", brief.question),
+    element("h3", "showcase-claim", brief.claim || brief.takeaway));
+
+  const findings = element("div", "showcase-findings");
+  for (const experiment of brief.experiments.slice(0, 2)) {
+    const item = element("section", "showcase-finding");
+    item.append(link(experiment.locator, experiment.source),
+      element("h4", "", experiment.title), element("p", "", experiment.analysis));
+    const values = element("details", "showcase-values");
+    const summary = element("summary", "", experiment.metric + " · 查看数值");
+    const numbers = element("dl");
+    for (const point of experiment.series) {
+      const unit = experiment.unit && experiment.unit !== "%" ? " " + experiment.unit : "";
+      numbers.append(element("dt", "", point.label), element("dd", "", chartLabel(point.value, experiment.unit) + unit));
+    }
+    values.append(summary, numbers);
+    item.append(values);
+    findings.append(item);
+  }
+  if (findings.childElementCount) section.append(findings);
+  else section.append(element("p", "brief-status", "原文实验待补。"));
+
+  const context = element("dl", "showcase-context");
+  const limit = brief.experiments[0]?.limitation;
+  if (limit) context.append(element("dt", "", "结果边界"), element("dd", "", limit));
+  const peer = brief.related[0];
+  if (peer) {
+    const comparison = element("dd");
+    comparison.append(relatedPaperLinks(paper, peer), element("p", "", peer.relation));
+    context.append(element("dt", "", "相关工作"), comparison);
+  }
+  if (brief.read_next) {
+    const entry = element("dd", "", brief.read_next + " ");
+    entry.append(link("核对原文", brief.source));
+    context.append(element("dt", "", "精读入口"), entry);
+  }
+  section.append(context);
+  return section;
+}
+
 function evidencePanel(experiment) {
   const panel = element("article", "experiment");
   panel.append(element("h4", "", experiment.title), plotExperiment(experiment));
@@ -171,17 +232,18 @@ function evidencePanel(experiment) {
 }
 
 /** Attach the verified study notes to the selected paper, in reading order. */
-function paperNotes(paper, brief) {
+function paperNotes(paper, brief, figure) {
   const notes = element("div", "paper-notes");
   notes.id = "paper-notes";
   notes.tabIndex = -1;
   const study = brief.study || {};
-  const problem = briefSection("研究问题", brief.question);
+  const problem = briefSection("研究问题与思路", brief.claim ? brief.takeaway : null);
   problem.dataset.part = "intro";
   if (study.problem) problem.append(element("p", "", study.problem));
   if (study.hypothesis) problem.append(element("p", "", study.hypothesis));
   const method = briefSection("方法与训练", brief.method);
   method.dataset.part = "method";
+  if (figure) method.append(readerFigure(figure));
   for (const [title, text] of [["训练时", study.training], ["推理时", study.inference]]) {
     if (text) method.append(element("h4", "", title), element("p", "", text));
   }
@@ -195,17 +257,7 @@ function paperNotes(paper, brief) {
   const related = element("dl", "related-papers");
   for (const row of brief.related) {
     const name = element("dt");
-    name.append(link(row.name, row.source));
-    const source = new URL(row.source);
-    const arxivId = source.hostname === "arxiv.org"
-      ? /^\/(?:abs|html|pdf)\/(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?\/?$/.exec(source.pathname)?.[1]
-      : null;
-    const peer = arxivId ? papersById.get(arxivId) : papers.find(item => item.source === row.source);
-    if (peer && peer.id !== paper.id) {
-      const internal = element("a", "", "在论文库查看");
-      internal.href = "#/paper/" + encodeURIComponent(peer.id);
-      name.append(" · ", internal);
-    }
+    name.append(relatedPaperLinks(paper, row));
     related.append(name, element("dd", "", row.relation));
   }
   cluster.append(related);

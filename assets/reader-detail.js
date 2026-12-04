@@ -19,16 +19,15 @@ function renderPaperDetail(paper) {
   const brief = briefsById.get(paper.id);
   const sourceFigure = figures[paper.arxiv];
   const figure = sourceFigure && /^https:\/\//i.test(sourceFigure.url) ? sourceFigure : null;
-  const overview = element("section", "detail-section");
-  overview.append(element("h3", "", brief ? "核心思想" : "方法简介"),
-    element("p", "detail-summary", brief?.takeaway || paper.summary));
-  article.append(overview);
-  if (figure) article.append(readerFigure(figure));
   if (brief) {
-    article.append(paperNotes(paper, brief));
+    article.append(paperShowcase(paper, brief), paperNotes(paper, brief, figure));
   } else {
+    const overview = element("section", "detail-section");
+    overview.append(element("h3", "", "方法简介"), element("p", "detail-summary", paper.summary));
+    article.append(overview);
     const status = briefsUnavailable ? "详细笔记暂时无法载入。" : "原文笔记待补。";
     article.append(element("p", "brief-status", status));
+    if (figure) article.append(readerFigure(figure));
   }
 
   const labels = element("div", "detail-section paper-labels");
@@ -85,6 +84,7 @@ function readerFigure(figure) {
   zoom.setAttribute("aria-label", "放大方法图");
   zoom.title = "放大方法图";
   const image = element("img");
+  image.loading = "lazy";
   image.alt = figure.alt || "论文方法图";
   image.decoding = "async";
   image.referrerPolicy = "no-referrer";
