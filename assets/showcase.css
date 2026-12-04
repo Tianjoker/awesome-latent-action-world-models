@@ -2,6 +2,30 @@
   container-type: inline-size;
 }
 
+.paper-originals {
+  margin: 1rem 0 .5rem;
+  border-block: 1px solid #cad6c8;
+  padding: .65rem 0;
+}
+.paper-originals > summary {
+  cursor: pointer;
+  font-weight: 650;
+  color: #214d3d;
+}
+.paper-originals summary span,
+.original-version {
+  color: var(--muted);
+  font-size: .8rem;
+}
+.paper-originals summary span { margin-inline-start: .75em; font-weight: 400 }
+.original-heading { display: flex; align-items: baseline; gap: .8rem; margin: 1rem 0 .35rem }
+.original-heading h3 { margin: 0; font-size: 1.05rem }
+.original-heading a { font-size: .8rem }
+.original-text { max-width: 80ch; line-height: 1.68; overflow-wrap: anywhere; white-space: pre-line }
+ol.original-text { padding-inline-start: 1.45rem }
+.original-text li + li { margin-top: .55em }
+#ask-paper { border: 1px solid #a6beaf; color: var(--accent); background: transparent }
+
 .reader-paper .detail-title {
   max-width: 38em;
   margin-block: .42rem .5rem;

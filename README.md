@@ -186,6 +186,10 @@ python3 scripts/collect.py render
 
 ### 导读日更与历史回填
 
+右栏的 **作者原文** 可展开英文摘要和作者陈述贡献的原句。每部分都附出处。每日采集从原文回填新增论文，待核对项保留论文链接。维护者在装有 `lxml` 的Python环境运行 `python3 scripts/originals.py update` 更新 `data/originals.json`，随后运行 `python3 scripts/originals.py check`。
+
+阅读时点工具栏的 **问AI**，或选中正文后点 **问这段**。在API设置中填写支持浏览器跨域的HTTPS Chat Completions接口地址、模型名和自己的Key，可使用服务商的API基础路径或完整请求地址。发送前可展开查看材料；回答中的编号链接可回到对应出处。每篇论文独立保留本次打开期间的对话。刷新或关闭页面后，需重新输入Key。
+
 每天北京时间09:15云端采集题录，10:15的原文复核任务整理新增导读并从历史队列继续回填。运行 `python3 scripts/briefs.py queue` 查看缺件与待复核的arXiv版本。按 `data/papers.json` 中稳定ID把核实后的条目加入 `data/briefs.json`。缺少全文依据时保留题录。更新已有导读前对照论文版本，保留读者收藏与笔记使用的ID。
 
 为每篇原文笔记填写 `claim`，用一句能独立阅读的中文写清最值得记住的发现。量化结果要带上任务或对照条件，区分整套方法相对基线的收益与单独组件的消融结果。只有定性证据时写具体观察。将最能支撑判断的实验列在 `experiments` 开头，把最能帮助理解本文差异的工作列在 `related` 开头。精读建议指向能核对判断的章节、图或表。

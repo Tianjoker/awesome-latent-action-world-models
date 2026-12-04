@@ -79,6 +79,15 @@ jobs:
       - name: Check research briefs and chart evidence
         if: steps.decide.outputs.publish == 'true'
         run: python3 -B scripts/briefs.py check
+      - name: Update source abstracts and contributions
+        if: steps.decide.outputs.update == 'true'
+        run: |
+          python3 -m venv "${RUNNER_TEMP}/lawm-originals"
+          "${RUNNER_TEMP}/lawm-originals/bin/pip" install lxml
+          "${RUNNER_TEMP}/lawm-originals/bin/python" -B scripts/originals.py update
+      - name: Check original excerpts
+        if: steps.decide.outputs.publish == 'true'
+        run: python3 -B scripts/originals.py check
       - name: Save catalogue changes
         if: steps.decide.outputs.publish == 'true'
         run: |
@@ -95,7 +104,7 @@ jobs:
           sed -E "s@(\./assets/[[:alnum:]_-]+\.(js|css))\"@\1?v=${GITHUB_SHA}\"@g" index.html > _site/index.html
           cp -R assets _site/
           tar -xzf vendor/pdfjs-5.6.205.tar.gz -C _site/assets
-          cp data/papers.json data/status.json data/figures.json data/affiliations.json data/stars.json data/briefs.json _site/data/
+          cp data/papers.json data/status.json data/figures.json data/affiliations.json data/stars.json data/briefs.json data/originals.json _site/data/
       - uses: actions/upload-pages-artifact@v3
         if: steps.decide.outputs.publish == 'true'
         with:

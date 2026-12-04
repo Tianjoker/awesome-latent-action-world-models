@@ -20,6 +20,8 @@ const checkTimeFormat = new Intl.DateTimeFormat("zh-CN", {
 });
 let papers = [];
 let papersById = new Map();
+let originalsById = new Map();
+let originalsUnavailable = false;
 let figures = {};
 let affiliations = {};
 let affiliationStatus = "正在读取署名单位";
@@ -512,6 +514,14 @@ function installControls() {
   latestButton.addEventListener("click", () => switchView("latest"));
   for (const control of [group, modelType, representation, researchTag, sort, codeOnly]) control.addEventListener("change", changeFilter);
   search.addEventListener("input", changeFilter);
+  document.querySelector("#ask-paper").addEventListener("click", () => {
+    const chat = detail.querySelector("#paper-chat-panel");
+    if (chat) {
+      chat.open = true;
+      chat.scrollIntoView({block: "start"});
+      chat.querySelector("summary")?.focus({preventScroll: true});
+    }
+  });
   document.querySelector("#read-brief").addEventListener("click", event => {
     event.preventDefault();
     const notes = document.getElementById("paper-notes");
@@ -627,8 +637,8 @@ async function readData(path) {
 
 /** Load the directory and its optional metadata together so the initial queue is stable. */
 async function loadPapers() {
-  const files = ["papers", "status", "affiliations", "figures", "briefs"];
-  const [list, status, units, images, briefResult] = await Promise.allSettled(files.map(name => readData("./data/" + name + ".json")));
+  const files = ["papers", "status", "affiliations", "figures", "briefs", "originals"];
+  const [list, status, units, images, briefResult, originalResult] = await Promise.allSettled(files.map(name => readData("./data/" + name + ".json")));
   catalog.setAttribute("aria-busy", "false");
   if (list.status === "rejected") {
     paperLoadFailed = true;
@@ -642,6 +652,8 @@ async function loadPapers() {
   }
   briefsUnavailable = briefResult.status !== "fulfilled";
   briefsById = new Map(Object.entries(briefResult.value?.briefs || {}));
+  originalsUnavailable = originalResult.status !== "fulfilled";
+  originalsById = new Map(Object.entries(originalResult.value?.papers || {}));
   papers = list.value;
   papersById = new Map(papers.map(paper => [paper.id, paper]));
   affiliations = units.value || {};

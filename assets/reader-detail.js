@@ -19,16 +19,21 @@ function renderPaperDetail(paper) {
   const brief = briefsById.get(paper.id);
   const sourceFigure = figures[paper.arxiv];
   const figure = sourceFigure && /^https:\/\//i.test(sourceFigure.url) ? sourceFigure : null;
+  const original = originalsById.get(paper.id);
   if (brief) {
-    article.append(paperShowcase(paper, brief), paperNotes(paper, brief, figure));
+    article.append(paperShowcase(paper, brief));
   } else {
     const overview = element("section", "detail-section");
     overview.append(element("h3", "", "方法简介"), element("p", "detail-summary", paper.summary));
     article.append(overview);
     const status = briefsUnavailable ? "详细笔记暂时无法载入。" : "原文笔记待补。";
     article.append(element("p", "brief-status", status));
-    if (figure) article.append(readerFigure(figure));
   }
+  const chat = renderPaperChat(paper, brief, original);
+  chat.panel.id = "paper-chat-panel";
+  article.append(paperOriginals(paper, original), chat);
+  if (brief) article.append(paperNotes(paper, brief, figure));
+  else if (figure) article.append(readerFigure(figure));
 
   const labels = element("div", "detail-section paper-labels");
   for (const [caption, values] of [["模型类型", paper.model_types], ["动作表示", [representations[paper.representation]]], ["研究标签", paper.tags]]) {
@@ -58,6 +63,43 @@ function renderPaperDetail(paper) {
   questions.dataset.part = "notes";
   article.append(questions);
   return article;
+}
+
+/** Display the authors' wording from the cited version inside the selected paper. */
+function paperOriginals(paper, original) {
+  const panel = element("details", "paper-originals");
+  const toggle = element("summary", "", "作者原文");
+  toggle.append(element("span", "", "Abstract · Contributions"));
+  panel.append(toggle);
+  if (originalsUnavailable) {
+    panel.append(element("p", "", "原文数据暂时无法载入。"), link("打开论文", paper.source));
+    return panel;
+  }
+  const abstract = original?.abstract;
+  const contributions = original?.contributions;
+  const source = original?.source || paper.source;
+  const head = element("div", "original-heading");
+  head.append(element("h3", "", "Abstract"), link("摘要出处", abstract?.source || source));
+  panel.append(head);
+  const body = element("p", "original-text", abstract?.text || "摘要原文待核对。");
+  if (abstract?.text) body.lang = "en";
+  panel.append(body);
+  const heading = element("div", "original-heading");
+  heading.append(element("h3", "", "Contributions"));
+  if (contributions?.status === "passage") heading.append(element("small", "", "作者正文原段"));
+  heading.append(link("贡献出处", contributions?.source || source));
+  panel.append(heading);
+  if (contributions?.items?.length) {
+    const listed = contributions.status === "explicit" && contributions.items.length > 1;
+    const content = element(listed ? "ol" : "div", "original-text");
+    content.lang = "en";
+    for (const item of contributions.items) content.append(element(listed ? "li" : "p", "", item));
+    panel.append(content);
+  } else {
+    panel.append(element("p", "", "作者陈述贡献的原文待核对。"));
+  }
+  if (original?.version) panel.append(element("small", "original-version", original.version));
+  return panel;
 }
 
 /** A cited figure or affiliation can establish an HTML edition for the same arXiv ID. */

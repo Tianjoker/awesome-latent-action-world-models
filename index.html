@@ -10,6 +10,8 @@
   <script defer src="./assets/reader-detail.js"></script>
   <link rel="stylesheet" href="./assets/dashboard.css">
   <link rel="stylesheet" href="./assets/showcase.css">
+  <link rel="stylesheet" href="./assets/paper-chat.css">
+  <script defer src="./assets/paper-chat.js"></script>
   <script defer src="./assets/dashboard.js"></script>
   <script defer src="./assets/site.js"></script>
 </head>
@@ -100,6 +102,7 @@
           <div id="paper-detail" tabindex="-1"></div>
           <div id="reader-actions" class="reader-actions" hidden>
             <a id="read-brief" href="#paper-notes" hidden>读笔记</a>
+            <button type="button" id="ask-paper" aria-controls="paper-chat-panel">问AI</button>
             <a id="read-fulltext">站内读全文</a>
             <a id="read-original" target="_blank" rel="noopener">读原文 <span aria-hidden="true">↗</span></a>
             <button type="button" id="save-paper" aria-pressed="false">留待精读</button>
