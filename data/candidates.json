@@ -1874,9 +1874,9 @@
   },
   {
     "title": "Decodable, Not Transferable: Latent Actions Across Worlds",
-    "arxiv": null,
+    "arxiv": "2612.06101",
     "doi": null,
-    "source": "https://openreview.net/forum?id=xm1HUPnL4w",
+    "source": "https://arxiv.org/abs/2612.06101",
     "published": null,
     "status": "pending",
     "reason": "PTA官方接收目录已列出论文与作者，首次公开日期和原文方法待核对。"
@@ -2807,6 +2807,30 @@
     "doi": "10.1109/icra57385.2026.11696671",
     "source": "https://doi.org/10.1109/icra57385.2026.11696671",
     "published": "2026-06-01",
+    "status": "pending"
+  },
+  {
+    "title": "Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control",
+    "arxiv": "2612.05318",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.05318",
+    "published": "2026-12-03",
+    "status": "pending"
+  },
+  {
+    "title": "Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models",
+    "arxiv": "2612.06153",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.06153",
+    "published": "2026-12-03",
+    "status": "pending"
+  },
+  {
+    "title": "WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning",
+    "arxiv": "2612.06185",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.06185",
+    "published": "2026-12-03",
     "status": "pending"
   }
 ]
