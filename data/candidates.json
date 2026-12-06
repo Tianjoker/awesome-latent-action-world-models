@@ -2802,10 +2802,10 @@
     "status": "pending"
   },
   {
-    "title": "Amplify: Actionless Motion Priors for Robot Learning from Videos",
-    "arxiv": null,
+    "title": "AMPLIFY: Actionless Motion Priors for Robot Learning from Videos",
+    "arxiv": "2506.14198",
     "doi": "10.1109/icra57385.2026.11696671",
-    "source": "https://doi.org/10.1109/icra57385.2026.11696671",
+    "source": "https://arxiv.org/abs/2506.14198",
     "published": "2026-06-01",
     "status": "pending"
   },
@@ -2831,6 +2831,126 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2612.06185",
     "published": "2026-12-03",
+    "status": "pending"
+  },
+  {
+    "title": "Unified World Models: Coupling Video and Action Diffusion for Pretraining on Large Robotic Datasets",
+    "arxiv": "2504.02792",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2504.02792",
+    "published": "2025-04-03",
+    "status": "pending"
+  },
+  {
+    "title": "AgiBot World Colosseo: A Large-scale Manipulation Platform for Scalable and Intelligent Embodied Systems",
+    "arxiv": "2503.06669",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2503.06669",
+    "published": "2025-03-09",
+    "status": "pending"
+  },
+  {
+    "title": "LeVERB: Humanoid Whole-Body Control with Latent Vision-Language Instruction",
+    "arxiv": "2506.13751",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2506.13751",
+    "published": "2025-06-16",
+    "status": "pending"
+  },
+  {
+    "title": "Video Prediction Policy: A Generalist Robot Policy with Predictive Visual Representations",
+    "arxiv": "2412.14803",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2412.14803",
+    "published": "2024-12-19",
+    "status": "pending"
+  },
+  {
+    "title": "Latent Action Diffusion for Cross-Embodiment Manipulation",
+    "arxiv": "2506.14608",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2506.14608",
+    "published": "2025-06-17",
+    "status": "pending"
+  },
+  {
+    "title": "PlaySlot: Learning Inverse Latent Dynamics for Controllable Object-Centric Video Prediction and Planning",
+    "arxiv": "2502.07600",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2502.07600",
+    "published": "2025-02-11",
+    "status": "pending"
+  },
+  {
+    "title": "Object-Centric Latent Action Learning",
+    "arxiv": "2502.09680",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2502.09680",
+    "published": "2025-02-13",
+    "status": "pending"
+  },
+  {
+    "title": "EgoVLA: Learning Vision-Language-Action Models from Egocentric Human Videos",
+    "arxiv": "2507.12440",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2507.12440",
+    "published": "2025-07-16",
+    "status": "pending"
+  },
+  {
+    "title": "Boosting Action-Information via a Variational Bottleneck on Unlabelled Robot Videos",
+    "arxiv": "2508.08743",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2508.08743",
+    "published": "2025-08-12",
+    "status": "pending"
+  },
+  {
+    "title": "WorldEval: World Model as Real-World Robot Policies Evaluator",
+    "arxiv": "2505.19017",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2505.19017",
+    "published": "2025-05-25",
+    "status": "pending"
+  },
+  {
+    "title": "villa-X: Enhancing Latent Action Modeling in Vision-Language-Action Models",
+    "arxiv": "2507.23682",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2507.23682",
+    "published": "2025-07-31",
+    "status": "pending"
+  },
+  {
+    "title": "Beckmann World Models: Direct Terminal-Map Learning for One-Step Action-Conditioned Prediction",
+    "arxiv": "2610.26903",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.26903",
+    "published": "2026-10-16",
+    "status": "pending"
+  },
+  {
+    "title": "LatentVLA: Efficient Vision-Language Models for Autonomous Driving via Latent Action Prediction",
+    "arxiv": null,
+    "doi": "10.48550/arxiv.2601.05611",
+    "source": "https://doi.org/10.48550/arxiv.2601.05611",
+    "published": null,
+    "status": "pending"
+  },
+  {
+    "title": "LexiconVLA: Learning Reusable Atomic Action Codebooks for Unseen Tasks",
+    "arxiv": null,
+    "doi": "10.48550/arxiv.2609.36774",
+    "source": "https://doi.org/10.48550/arxiv.2609.36774",
+    "published": null,
+    "status": "pending"
+  },
+  {
+    "title": "Seeing Space and Motion: Enhancing Latent Actions with Spatial and Dynamic Awareness for VLA",
+    "arxiv": null,
+    "doi": "10.48550/arxiv.2509.26251",
+    "source": "https://doi.org/10.48550/arxiv.2509.26251",
+    "published": null,
     "status": "pending"
   }
 ]
