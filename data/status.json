@@ -1,5 +1,5 @@
 {
-  "last_checked_at": "2026-12-06T08:55:57Z",
+  "last_checked_at": "2026-12-07T09:53:50Z",
   "latest_added_at": "2026-12-02T09:28:39Z",
   "latest_added_ids": [
     "2612.00978",
@@ -11,19 +11,19 @@
   ],
   "citation_sources": {
     "2402.15391": {
-      "last_attempt_at": "2026-12-06T08:55:57Z",
-      "offset": 300,
+      "last_attempt_at": "2026-12-07T09:53:50Z",
+      "offset": 500,
       "state": "retry"
     },
     "2503.18938": {
       "last_success_at": "2026-12-06T08:55:57Z",
       "last_attempt_at": "2026-12-06T08:55:57Z",
-      "state": "ok"
+      "state": "retry"
     },
     "2410.11758": {
       "last_success_at": "2026-12-06T08:55:57Z",
       "last_attempt_at": "2026-12-06T08:55:57Z",
-      "state": "ok"
+      "state": "retry"
     }
   }
 }

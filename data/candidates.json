@@ -2952,5 +2952,85 @@
     "source": "https://doi.org/10.48550/arxiv.2509.26251",
     "published": null,
     "status": "pending"
+  },
+  {
+    "title": "Isaac 0.5: Percepts Scale Control",
+    "arxiv": "2612.07098",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.07098",
+    "published": "2026-12-03",
+    "status": "pending"
+  },
+  {
+    "title": "DOLA: Latent Action Representation Learning from Delta Observations",
+    "arxiv": "2612.06391",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.06391",
+    "published": "2026-12-03",
+    "status": "pending"
+  },
+  {
+    "title": "MaD-WAM: Unified Masked Discrete World-Action Modeling",
+    "arxiv": "2612.07090",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.07090",
+    "published": "2026-12-04",
+    "status": "pending"
+  },
+  {
+    "title": "StaDy: Factorizing the World into Static and Dynamic via Likelihood Matching",
+    "arxiv": "2612.07632",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.07632",
+    "published": "2026-12-04",
+    "status": "pending"
+  },
+  {
+    "title": "Invariance Is Not Enough: Action-Grounding for Distractor-Robust Planning with JEPA World Models",
+    "arxiv": "2612.07779",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.07779",
+    "published": "2026-12-04",
+    "status": "pending"
+  },
+  {
+    "title": "OneWorld: Learning Consistent Physics Across Actions in World Models",
+    "arxiv": "2609.30946",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.30946",
+    "published": "2026-09-25",
+    "status": "pending"
+  },
+  {
+    "title": "DLAM: Distributional Latent Actions with Temporal Constraints",
+    "arxiv": "2607.27138",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2607.27138",
+    "published": "2026-07-29",
+    "status": "pending"
+  },
+  {
+    "title": "KineBench: Benchmarking Embodied World Models via IDM-Free Kinematic Grounding",
+    "arxiv": "2607.19876",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2607.19876",
+    "published": "2026-07-22",
+    "status": "pending"
+  },
+  {
+    "title": "ACID: Action Consistency via Inverse Dynamics for Planning with World Models",
+    "arxiv": "2607.02403",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2607.02403",
+    "published": "2026-07-02",
+    "status": "pending"
+  },
+  {
+    "title": "Action-Controlled Scale-Wise Flow Matching for Embodied World Models",
+    "arxiv": null,
+    "doi": "10.1109/tpami.2026.3727986",
+    "source": "https://doi.org/10.1109/tpami.2026.3727986",
+    "published": "2026-08-26",
+    "status": "pending"
   }
 ]
