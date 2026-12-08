@@ -3021,5 +3021,21 @@
     "source": "https://doi.org/10.1109/tpami.2026.3727986",
     "published": "2026-08-26",
     "status": "pending"
+  },
+  {
+    "title": "Curating Synthetic Robot Data via Replay Consistency in Learned Dynamics",
+    "arxiv": "2612.08489",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.08489",
+    "published": "2026-12-05",
+    "status": "pending"
+  },
+  {
+    "title": "RAPID-WAM: Rethinking the World-Action Interface for Compact Action Decoding",
+    "arxiv": "2612.08628",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.08628",
+    "published": "2026-12-05",
+    "status": "pending"
   }
 ]
