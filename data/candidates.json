@@ -2948,15 +2948,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2612.07098",
     "published": "2026-12-03",
-    "status": "pending"
-  },
-  {
-    "title": "DOLA: Latent Action Representation Learning from Delta Observations",
-    "arxiv": "2612.06391",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.06391",
-    "published": "2026-12-03",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "原文§3.4的视频监督预测可见语义状态，目标构造未公开；§3.5的离散与连续动作均由遥操作监督，文中尚无从录像提取潜动作的证据。"
   },
   {
     "title": "MaD-WAM: Unified Masked Discrete World-Action Modeling",
@@ -2964,15 +2957,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2612.07090",
     "published": "2026-12-04",
-    "status": "pending"
-  },
-  {
-    "title": "StaDy: Factorizing the World into Static and Dynamic via Likelihood Matching",
-    "arxiv": "2612.07632",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.07632",
-    "published": "2026-12-04",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "原文§3.1将真实控制的各维度均匀分箱，用离散指令训练遮盖补全。视频量化器压缩的是画面。"
   },
   {
     "title": "Invariance Is Not Enough: Action-Grounding for Distractor-Robust Planning with JEPA World Models",
@@ -2980,7 +2966,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2612.07779",
     "published": "2026-12-04",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "原文§3.3从相邻状态特征之差回归已执行的显式控制，训练结束后移除该回归头。规划仍使用原本的动作与JEPA状态空间。"
   },
   {
     "title": "OneWorld: Learning Consistent Physics Across Actions in World Models",
@@ -2988,7 +2975,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2609.30946",
     "published": "2026-09-25",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "原文§3.2–3.3用已知动作和对应未来视频推断物理机制，比较同一场景不同干预的动力学一致性。潜变量描述环境机制，控制量是外部输入。"
   },
   {
     "title": "DLAM: Distributional Latent Actions with Temporal Constraints",

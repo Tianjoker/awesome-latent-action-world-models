@@ -16,7 +16,7 @@
 
 <!-- papers:start -->
 
-### 潜动作世界模型（37）
+### 潜动作世界模型（36）
 
 - 2026-11-25 · [Co-World Model for Human-Video-to-Robot Transfer via Co-Constructed Shared Latent Dynamics](<https://arxiv.org/abs/2611.34302>)
 - 2026-11-23 · [World Models as Native Latent Action Models](<https://arxiv.org/abs/2611.30898>) · [Project](<https://pawteam-eai.github.io/native-lam/>)
@@ -40,7 +40,6 @@
 - 2026-10-07 · [Cross-Embodiment Robot Foundation World Models with Latent Actions](<https://arxiv.org/abs/2610.10846>) · [Code](<https://github.com/qingh097/Latent_action_world_model>) · [Project](<https://lacwm.github.io/>)
 - 2026-10-03 · [OpenNWM: A Generalist Navigation World Model with Latent Action Pretraining](<https://arxiv.org/abs/2611.01844>) · [Code](<https://github.com/OpenSpace-Lab/OpenNWM>) · [Project](<https://openspace-lab.github.io/OpenNWM/>) · [OpenReview](<https://openreview.net/forum?id=4tCVBxWBY4>)
 - 2026-10-03 · [DreamX: Video Diffusion Model is a Universal Latent Action Learner](<https://arxiv.org/abs/2611.05377>) · [Project](<https://cvlab-kaist.github.io/DreamX/>) · [OpenReview](<https://openreview.net/forum?id=7DH2mj6meg>)
-- 2026-10-03 · [DOLA: Latent Action Pretraining from Delta Observations](<https://openreview.net/forum?id=ae5C6HTb8Q>) · [Project](<https://dola-anon.github.io>) · 匿名投稿
 - 2026-10-03 · [FOCWM: Factorized Object-Centric World Model for Latent-Action Dynamics](<https://openreview.net/forum?id=zfaD5BrWmv>) · 匿名投稿
 - 2026-10-03 · [SpatialLAM: Latent Actions Need Spatial Structure](<https://openreview.net/forum?id=hLTtjANO5B>) · 匿名投稿
 - 2026-10-03 · [CARVE: Learning Latent Actions under Cross-View Visual Heterogeneity](<https://openreview.net/forum?id=1bjuVsKVni>) · 匿名投稿
@@ -56,7 +55,7 @@
 - 2022-03-03 · [Playable Environments: Video Manipulation in Space and Time](<https://arxiv.org/abs/2203.01914>) · [Code](<https://github.com/willi-menapace/PlayableEnvironments>) · [Project](<https://willi-menapace.github.io/playable-environments-website/>)
 - 2021-01-28 · [Playable Video Generation](<https://arxiv.org/abs/2101.12195>) · [Code](<https://github.com/willi-menapace/PlayableVideoGeneration>) · [Project](<https://willi-menapace.github.io/playable-video-generation-website/>)
 
-### 潜动作表示学习（30）
+### 潜动作表示学习（32）
 
 - 2026-12-03 · [Decodable, Not Transferable: Latent Actions Across Worlds](<https://arxiv.org/abs/2612.06101>) · [Code](<https://github.com/Sland0r/decodable-not-transferable-across-worlds>) · [Project](<https://sland0r.github.io/decodable-not-transferable/>) · [OpenReview](<https://openreview.net/forum?id=xm1HUPnL4w>) · NeurIPS 2026 PTA Workshop 接收
 - 2026-11-26 · [MotionMEM: Self-Supervised Motion Tokens as Memory for Vision-Language-Action Policies](<https://arxiv.org/abs/2611.36715>) · [Project](<https://hongzefu.github.io/motionmem>)
@@ -73,11 +72,13 @@
 - 2026-10-15 · [What Should Robot Policies Learn to Predict? Rethinking Supervision Targets in Vision-Language-Action Learning](<https://arxiv.org/abs/2610.21915>)
 - 2026-10-07 · [TERRA: Learning Transportable Latent Actions through Temporal Effect Representation and Relational Alignment](<https://arxiv.org/abs/2610.09509>)
 - 2026-10-03 · [ViDAL: A Visual Dynamics-Grounded Action Latent Space for Vision-Language-Action Models](<https://arxiv.org/abs/2610.08150>) · [OpenReview](<https://openreview.net/forum?id=BFHfRuzkh6>)
+- 2026-10-03 · [DOLA: Latent Action Representation Learning from Delta Observations](<https://arxiv.org/abs/2612.06391>) · [Project](<https://dola-ssl.github.io/>) · [OpenReview](<https://openreview.net/forum?id=ae5C6HTb8Q>)
 - 2026-10-03 · [CLASS: Clustered Latent Actions Separated from Body and Scene for Action Generation](<https://openreview.net/forum?id=dFxJh93AKz>) · 匿名投稿
 - 2026-10-03 · [Joint Multi-View Latent Actions for Robust Vision-Language-Action Learning](<https://openreview.net/forum?id=gI40n3fdJ6>) · 匿名投稿
 - 2026-10-03 · [Adaptive Long-Horizon Latent Action Model](<https://openreview.net/forum?id=5lMzKrlqSk>) · 已撤回投稿
 - 2026-10-03 · [DivLAM: Latent Action Discovery in World Models through Demonstrator Diversity](<https://openreview.net/forum?id=Y5QfeiFBvu>) · 已撤回投稿
 - 2026-10-03 · [LA-Control: A Control-Oriented Latent Action Model for Autonomous Driving](<https://openreview.net/forum?id=0DG07qsmPs>) · 已撤回投稿
+- 2026-09-25 · [StaDy: Factorizing the World into Static and Dynamic via Likelihood Matching](<https://arxiv.org/abs/2612.07632>) · [Code](<https://github.com/CompVis/StaDy>) · [Project](<https://compvis.github.io/StaDy/>) · [OpenReview](<https://openreview.net/forum?id=qBH3DcGnNL>) · NeurIPS 2026 接收
 - 2026-09-24 · [BeyondRetarget: Learning Executable Humanoid Motions Directly from Monocular Video](<https://arxiv.org/abs/2609.29850>)
 - 2026-09-20 · [Algebraic Consistency Alone Does Not Certify Temporal Structure in Latent Action Models](<https://arxiv.org/abs/2609.23478>)
 - 2026-09-18 · [GALA: Geometry-Aware Latent Action Modeling for Vision-Language-Action Model Pretraining across Embodiments](<https://arxiv.org/abs/2609.21948>) · [Code](<https://github.com/PuzhenYuan/GALA>) · [Project](<https://puzhenyuan.github.io/GALA-website/>)
@@ -89,8 +90,9 @@
 - 2025-05-08 · [CLAM: Continuous Latent Action Models for Robot Learning from Unlabeled Demonstrations](<https://arxiv.org/abs/2505.04999>) · [Code](<https://github.com/clamrobot/clam>) · [Project](<https://clamrobot.github.io/>)
 - 2025-02-01 · [Latent Action Learning Requires Supervision in the Presence of Distractors](<https://arxiv.org/abs/2502.00379>) · [Code](<https://github.com/dunnolab/laom>) · [Project](<https://laom.dunnolab.ai/>)
 
-### 潜动作策略与控制（52）
+### 潜动作策略与控制（53）
 
+- 2026-12-04 · [Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation](<https://arxiv.org/abs/2612.06836>)
 - 2026-12-02 · [MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision](<https://arxiv.org/abs/2612.03426>) · [Project](<https://thu-wangmx.github.io/MemE-WAM/>)
 - 2026-12-01 · [Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents](<https://arxiv.org/abs/2612.00978>) · [Project](<https://huggingface.co/collections/kairos-agi/kairos32>)
 - 2026-12-01 · [DexLaWAM: Geometry-Grounded Latent World Action Model for Dexterous Manipulation](<https://arxiv.org/abs/2612.00916>)
@@ -158,7 +160,7 @@ arXiv请求超时后会重试一次，遇到HTTP 403则停止本轮请求。检�
 
 GitHub Actions计划每天北京时间09:15检索论文。当天已成功检索时，定时任务会跳过采集和发布。任务读取arXiv的标题和摘要，用动作推断与未来预测等表述搜寻名称不同的工作。Semantic Scholar补充代表论文的后续引用，限流后保留进度供后续重试。可选的仓库Secret `S2_API_KEY` 用于提高该来源的请求配额。
 
-近期论文从2026年8月1日起回溯，另保留此前收录的经典工作。日期使用arXiv首版或已核实的OpenReview公开日期，同一篇论文取较早者。公开投稿保留相应状态，撤回会议投稿也单独标注。匿名稿显示作者单位尚未公开，具名论文暂缺机构证据时显示待核实。单位可以引自论文首页、结构化作者栏或作者项目页的署名，致谢和资助单位不计入。
+近期论文从2026年8月1日起回溯，另保留此前收录的经典工作。日期使用arXiv首版或已核实的OpenReview公开日期，同一篇论文取较早者。若会议官网有更早且可核实的公开记录，在 `published_source` 保存对应页面，后续arXiv修订沿用首次公开日期。公开投稿保留相应状态，撤回会议投稿也单独标注。匿名稿显示作者单位尚未公开，具名论文暂缺机构证据时显示待核实。单位可以引自论文首页、结构化作者栏或作者项目页的署名，致谢和资助单位不计入。
 
 脚本从arXiv摘要识别作者如何从观测学习动作，以及后续模型如何使用这些动作。两者均有依据时才自动收录。只有DOI的引用条目和方法尚待核实的论文进入 [待核对清单](data/candidates.json)。复核时回到论文原文，确认符合条件的工作再补入正式清单。贡献者也可按既有字段编辑清单并提交PR。确认无关的候选可将 `status` 设为 `dismissed`。arXiv修订版沿用已有条目，保留人工整理的方法说明与官方链接。网页的最近检索时间记录arXiv主源成功时间。
 

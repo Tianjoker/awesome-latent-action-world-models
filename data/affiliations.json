@@ -1841,5 +1841,52 @@
       }
     ],
     "source": "https://arxiv.org/html/2612.03426v1"
+  },
+  "or-ae5C6HTb8Q": {
+    "source": "https://arxiv.org/html/2612.06391v1",
+    "institutions": [
+      {
+        "name": "New York University",
+        "type": "大学"
+      },
+      {
+        "name": "Princeton University",
+        "type": "大学"
+      },
+      {
+        "name": "AMI Labs",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.07632": {
+    "institutions": [
+      {
+        "name": "LMU Munich",
+        "type": "大学"
+      },
+      {
+        "name": "Munich Center for Machine Learning (MCML)",
+        "type": "研究机构"
+      }
+    ],
+    "source": "https://compvis.github.io/StaDy/"
+  },
+  "2612.06836": {
+    "institutions": [
+      {
+        "name": "Ocean University of China",
+        "type": "大学"
+      },
+      {
+        "name": "University of Science and Technology of China",
+        "type": "大学"
+      },
+      {
+        "name": "five-ages",
+        "type": "其他"
+      }
+    ],
+    "source": "https://arxiv.org/pdf/2612.06836v1#page=1"
   }
 }

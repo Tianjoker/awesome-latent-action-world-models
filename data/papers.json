@@ -3056,29 +3056,39 @@
   },
   {
     "id": "or-ae5C6HTb8Q",
-    "title": "DOLA: Latent Action Pretraining from Delta Observations",
-    "authors": [],
+    "title": "DOLA: Latent Action Representation Learning from Delta Observations",
+    "authors": [
+      "Zichen Jeff Cui",
+      "Gaoyue Zhou",
+      "Pierrick Rugery",
+      "Hengkai Pan",
+      "Bowen Tan",
+      "Yann LeCun",
+      "Lerrel Pinto"
+    ],
     "published": "2026-10-03",
-    "source": "https://openreview.net/forum?id=ae5C6HTb8Q",
-    "arxiv": null,
+    "source": "https://arxiv.org/abs/2612.06391",
+    "arxiv": "2612.06391",
     "doi": null,
-    "group": "world",
-    "representation": "other",
+    "group": "representation",
+    "representation": "continuous",
     "model_types": [
       "潜动作特征世界模型",
       "动作编码器"
     ],
     "tags": [
       "跨具身迁移",
-      "多步预测"
+      "多步预测",
+      "JEPA特征预测"
     ],
-    "summary": "DOLA从相邻观测特征的差值推断潜动作，再用它预测后续多个时刻的特征；机器人用少量标定动作就能执行视频中的轨迹。",
+    "summary": "DOLA用相邻画面的视觉特征差推断连续潜动作，以多步特征预测训练表示，再用已知控制指令校准动作。作者分别检验潜码能否读出真动作、能否迁到另一台机器人。",
     "code": null,
-    "project": "https://dola-anon.github.io",
-    "publication_status": "匿名投稿",
+    "project": "https://dola-ssl.github.io/",
     "openreview": "https://openreview.net/forum?id=ae5C6HTb8Q",
     "openreview_date": "2026-10-03",
-    "added_at": "2026-12-01T11:29:33Z"
+    "added_at": "2026-12-01T11:29:33Z",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-03T18:59:00Z"
   },
   {
     "id": "or-dFxJh93AKz",
@@ -3798,6 +3808,72 @@
     ],
     "tags": [
       "多步预测"
+    ]
+  },
+  {
+    "id": "2612.07632",
+    "title": "StaDy: Factorizing the World into Static and Dynamic via Likelihood Matching",
+    "authors": [
+      "Frank Fundel",
+      "Thomas Ressler-Antal",
+      "Malek Ben Alaya",
+      "Stefan Andreas Baumann",
+      "Björn Ommer"
+    ],
+    "published": "2026-09-25",
+    "published_source": "https://neurips.cc/virtual/2026/poster/149420",
+    "group": "representation",
+    "representation": "continuous",
+    "summary": "StaDy从一对视频帧学习连续潜动作。训练时，对比解码器只看动作码和完全不给条件时的预测，惩罚动作码泄露的目标外观，再把同一段运动迁到其他对象上检验。",
+    "source": "https://arxiv.org/abs/2612.07632",
+    "arxiv": "2612.07632",
+    "doi": null,
+    "code": "https://github.com/CompVis/StaDy",
+    "project": "https://compvis.github.io/StaDy/",
+    "openreview": "https://openreview.net/forum?id=qBH3DcGnNL",
+    "publication_status": "NeurIPS 2026 接收",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-04T15:18:30Z",
+    "model_types": [
+      "动作编码器"
+    ],
+    "tags": [
+      "运动解耦",
+      "跨场景动作迁移"
+    ],
+    "added_at": "2026-12-08T02:52:00Z",
+    "openreview_date": "2026-11-18"
+  },
+  {
+    "id": "2612.06836",
+    "title": "Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation",
+    "authors": [
+      "Shuaiyang Xie",
+      "Jingyi Zhang",
+      "Yuxi Wang",
+      "He Guan",
+      "Xiuze Xia",
+      "Mingren Jia",
+      "Junyu Dong"
+    ],
+    "published": "2026-12-04",
+    "group": "policy",
+    "representation": "discrete",
+    "summary": "Φ-WAM从视频帧对学习离散转移码，再用指令预测转移码，推演动作段末端的视觉特征。门控按预测的可信程度调节其对控制的影响。",
+    "source": "https://arxiv.org/abs/2612.06836",
+    "arxiv": "2612.06836",
+    "doi": null,
+    "project": null,
+    "code": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-04T04:13:08Z",
+    "added_at": "2026-12-08T02:52:00Z",
+    "model_types": [
+      "策略模型",
+      "潜动作特征世界模型"
+    ],
+    "tags": [
+      "规划控制"
     ]
   }
 ]

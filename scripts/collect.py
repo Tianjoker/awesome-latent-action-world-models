@@ -300,7 +300,12 @@ def revise(existing, item):
         existing["source"] = item["source"]
         if existing.get("publication_status") in ("匿名投稿", "公开投稿"):
             existing.pop("publication_status")
-    for name in ("title", "authors", "published", "arxiv", "doi", "arxiv_version", "revised_at"):
+    if item.get("published"):
+        if not existing.get("published_source") or item["published"] < existing["published"]:
+            existing["published"] = item["published"]
+            if existing.get("published_source"):
+                existing["published_source"] = item["source"]
+    for name in ("title", "authors", "arxiv", "doi", "arxiv_version", "revised_at"):
         if item.get(name):
             existing[name] = item[name]
     if existing.get("openreview_date"):

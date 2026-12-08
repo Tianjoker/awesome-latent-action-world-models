@@ -1,8 +1,8 @@
 {
   "or-ae5C6HTb8Q": {
-    "url": "https://dola-anon.github.io/static/images/method.png",
+    "url": "https://arxiv.org/html/2612.06391v1/dola_method.png",
     "alt": "DOLA的双向逆动力学模型根据观测变化推断潜动作，因果前向模型用潜动作预测后续状态。有动作标注时，线性预测头也参与训练。",
-    "source": "https://dola-anon.github.io/static/images/method.pdf"
+    "source": "https://arxiv.org/html/2612.06391v1#S2.F2"
   },
   "2611.32226": {
     "url": "https://arxiv.org/html/2611.32226v1/method_new.png",
@@ -518,5 +518,15 @@
     "url": "https://arxiv.org/html/2612.03426v1/sec/fig/method.png",
     "source": "https://arxiv.org/html/2612.03426v1#S2.F2",
     "alt": "图2。左侧训练阶段用过去及未来的潜动作监督历史表征，右侧执行阶段只保留多尺度视觉记忆与动作生成。"
+  },
+  "2612.07632": {
+    "url": "https://arxiv.org/html/2612.07632v1/figures/method.png",
+    "source": "https://arxiv.org/html/2612.07632v1#S3.F2",
+    "alt": "图2比较标准潜动作重建与StaDy。新增约束比较无起始画面时，给动作码和不给动作码的两次目标预测。"
+  },
+  "2612.06836": {
+    "url": "https://arxiv.org/html/2612.06836v1/framework.png",
+    "source": "https://arxiv.org/html/2612.06836v1#S1.F2",
+    "alt": "图2。左侧从视频帧对学习转移码，右侧按可信程度将预测的未来特征补入当前观测，再产生动作。"
   }
 }

@@ -12,10 +12,10 @@ import sys
 import time
 from http.client import IncompleteRead
 from urllib.error import URLError
-from urllib.parse import urlencode, urlsplit
+from urllib.parse import parse_qs, urlencode, urlsplit
 from urllib.request import Request, urlopen
 
-from collect import ROOT, atomic_write, read_json
+from collect import ROOT, atomic_write, canonical_arxiv, read_json
 
 DATA = ROOT / "data"
 OUTPUT = DATA / "originals.json"
@@ -164,7 +164,14 @@ def check(papers, records):
             url = urlsplit(source)
             if url.scheme != 'https' or url.hostname not in ('arxiv.org', 'openreview.net'):
                 raise ValueError(f"{key}: invalid manuscript source {source}")
-            if key.removeprefix('or-') not in source:
+            paper = papers[key]
+            if url.hostname == 'arxiv.org':
+                expected = paper.get('arxiv')
+                actual = canonical_arxiv(url.path)
+            else:
+                expected = parse_qs(urlsplit(paper.get('openreview') or paper.get('source', '')).query).get('id')
+                actual = parse_qs(url.query).get('id')
+            if not expected or actual != expected:
                 raise ValueError(f"{key}: source identifies another paper")
         items, status = contributions['items'], contributions['status']
         if (not isinstance(items, list) or not all(isinstance(x, str) and x.strip() for x in items)

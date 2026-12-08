@@ -1834,21 +1834,21 @@
       }
     },
     "or-ae5C6HTb8Q": {
-      "version": "OpenReview公开稿",
-      "source": "https://openreview.net/pdf?id=ae5C6HTb8Q",
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.06391v1",
       "abstract": {
-        "text": "Latent action models aim to learn action representations from video, enabling visuomotor learning beyond action-labeled demonstrations. Since actions cause state changes, their representations should reflect the visual changes they produce. We present DOLA (Delta-Observation Latent Actions), which builds this prior into a jointly learned visual encoder and inverse dynamics model: latent actions are constructed from differences between consecutive observation embeddings, with autoregressive forward prediction and action grounding shaping the representation. We then evaluate latent action models as action representation learners using two standard measures: linear probing of frozen representations, and downstream task performance of policies trained in latent action space. On simulated benchmarks, DOLA achieves the lowest linear probe error on three manipulation benchmarks, and strong downstream policy performance across all four environments, using less than 7% of the parameters of the strongest baseline. Trained on unpaired demonstrations from two robot embodiments, DOLA learns shared action structure that supports cross-embodiment open-loop trajectory transfer. On a real Franka arm, a single model trained on random task-agnostic calibration data enables zero-shot execution of generated video plans across diverse manipulation tasks, including language-conditioned object pickup in clutter. Videos are available at https://dola-anon.github.io.",
-        "source": "https://openreview.net/pdf?id=ae5C6HTb8Q#page=1"
+        "text": "Latent action models aim to learn action representations from video, enabling visuomotor learning beyond action-labeled demonstrations. Since actions cause state changes, their representations should reflect the visual changes they produce. We present DOLA (Delta-Observation Latent Actions), which builds this prior into a jointly learned visual encoder and inverse dynamics model: latent actions are constructed from differences between consecutive observation embeddings, with autoregressive forward prediction and action grounding shaping the representation. We then evaluate latent action models as action representation learners using two standard measures: linear probing of frozen representations, and downstream task performance of policies trained in latent action space. On simulated benchmarks, DOLA achieves the lowest linear probe error on three manipulation benchmarks, and strong downstream policy performance across all four environments, using less than 7% of the parameters of the strongest baseline. Trained on unpaired demonstrations from two robot embodiments, DOLA learns shared action structure that supports cross-embodiment transfer. On a real Franka arm, a single model trained on random task-agnostic calibration data enables zero-shot execution of generated video plans across diverse manipulation tasks, including language-conditioned object pickup in clutter. Videos are available at this https URL",
+        "source": "https://arxiv.org/abs/2612.06391v1"
       },
       "contributions": {
         "items": [
-          "We introduce DOLA, a JEPA-style LAM that explicitly encodes visual change into the inverse dynamics model, and a unified protocol that evaluates latent actions by linear probing and downstream policy learning with a fixed ground-truth action budget.",
-          "DOLA achieves the lowest linear probe error on three of the four sim benchmarks (Table 2) and the strongest latent policy performance (Table 3), at a fraction of the size of prior LAMs.",
-          "DOLA enables the transfer of cross-embodiment actions through a shared latent action space learned from unpaired data across two different robots (Section 3.4).",
-          "DOLA enables executing zero-shot video plans from an off-the-shelf video generator on a real Franka robot, using task-agnostic random calibration data (Section 3.5).",
-          "We ablate each component of DOLA and report its performance impact."
+          "We introduce Dola, a JEPA-style LAM that explicitly encodes visual change into the inverse dynamics model, and a unified protocol that evaluates latent actions by linear probing and downstream policy learning with a fixed ground-truth action budget.",
+          "Dola achieves the lowest linear probe error on three of the four sim benchmarks (Table 2) and the strongest latent policy performance (Table 3), at a fraction of the size of prior LAMs.",
+          "Dola enables the transfer of cross-embodiment actions through a shared latent action space learned from unpaired data across two different robots (Section 3.4).",
+          "Dola enables executing zero-shot video plans from an off-the-shelf video generator on a real Franka robot, using task-agnostic random calibration data (Section 3.5).",
+          "We ablate each component of Dola and report its performance impact."
         ],
-        "source": "https://openreview.net/pdf?id=ae5C6HTb8Q#page=2",
+        "source": "https://arxiv.org/html/2612.06391v1#S1.I1",
         "status": "explicit"
       }
     },
@@ -1999,6 +1999,40 @@
           "High Performance and Inference Efficiency. Extensive experiments establish state-of-the-art performance among WAMs on RMBench and RoboMME, and demonstrate strong real-world performance. Furthermore, MemE-WAM achieves substantially lower inference latency than LingBot-VA, with a 2.8× speedup that further increases to 4.0× when both use the same inference optimizations."
         ],
         "source": "https://arxiv.org/html/2612.03426v1#S1.I1",
+        "status": "explicit"
+      }
+    },
+    "2612.07632": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.07632v1",
+      "abstract": {
+        "text": "Latent action models (LAMs) aim to learn compact representations of state transitions directly from visual observations, but they suffer from a fundamental ambiguity: the latent code can encode target-state information rather than true dynamics. Existing approaches address this issue through restrictive bottlenecks, which reduce leakage at the cost of limiting expressivity. We propose StaDy, a regularization framework that encourages latent codes to retain useful dynamics while reducing target information beyond that inherent in the dynamics. Concretely, we introduce a likelihood-matching objective that aligns the decoder's predictions conditioned solely on the latent variable with its unconditional predictions. This discourages target memorization without a restrictive latent bottleneck. A controlled synthetic environment with known motion-transfer targets demonstrates that StaDy separates dynamics from static content. We further show that these benefits translate to diverse open-world videos, where StaDy supports substantially larger latent bottlenecks that improve motion understanding and transfer while limiting leakage more effectively than an unregularized baseline.",
+        "source": "https://arxiv.org/abs/2612.07632v1"
+      },
+      "contributions": {
+        "items": [
+          "We identify target-state leakage as a capacity-dependent failure mode of latent action models and show why bottleneck-based mitigation imposes an inherent trade-off between disentanglement and expressivity.",
+          "We propose StaDy, a likelihood-matching regularizer that discourages target memorization while preserving useful dynamics without a restrictive latent bottleneck.",
+          "We demonstrate that larger latent spaces improve downstream motion representations on diverse open-world video while limiting the accompanying growth in appearance leakage."
+        ],
+        "source": "https://arxiv.org/html/2612.07632v1#S1.I1",
+        "status": "explicit"
+      }
+    },
+    "2612.06836": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.06836v1",
+      "abstract": {
+        "text": "World Action Models (WAMs) have demonstrated the effectiveness of future scene prediction for robotic manipulation. However, existing WAMs predict either pixel-level futures or generic latent representations, both of which may contain control-irrelevant information, such as background and illumination changes. Moreover, predicted futures may deviate from actual outcomes under occlusion, contact ambiguity, and distribution shifts, potentially misleading action generation. We argue that effective robotic foresight requires addressing both what to predict and how predicted futures should influence action generation. To this end, we propose $\\Phi$-WAM, a latent world action model that integrates control-relevant future prediction with evidence-calibrated action generation. Specifically, a vision-language model predicts control-relevant latent transition specifications from current observations and language instructions, guiding a latent world model to predict future representations aligned with the next action chunk without RGB reconstruction. An evidence-calibrated action module preserves current-observation representations as the primary control pathway while selectively incorporating predicted future evidence through a consistency-supervised residual gate. Experiments on LIBERO, LIBERO-Plus Long, and real-world manipulation tasks demonstrate strong in-distribution performance and out-of-distribution generalization, with particularly clear gains under distribution shifts and challenging long-horizon, contact-sensitive manipulation.",
+        "source": "https://arxiv.org/abs/2612.06836v1"
+      },
+      "contributions": {
+        "items": [
+          "We propose Φ-WAM, a latent world action model that leverages control-relevant latent transition specifications for action-chunk-aligned future prediction in latent representation space.",
+          "We introduce an evidence-calibrated action module that selectively incorporates predicted future representations through a consistency-supervised residual gate.",
+          "Extensive simulation and real-world experiments demonstrate strong manipulation performance and generalization, supported by ablations of the proposed components."
+        ],
+        "source": "https://arxiv.org/html/2612.06836v1#S1.I1",
         "status": "explicit"
       }
     }

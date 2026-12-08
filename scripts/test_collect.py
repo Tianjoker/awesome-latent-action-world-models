@@ -25,6 +25,14 @@ def article(aid="2410.12345", title="Example", abstract=METHOD):
 
 
 class TestCatalogue(unittest.TestCase):
+    def test_preprint_preserves_documented_conference_release(self):
+        preprint = article()
+        paper = dict(preprint, id=preprint["arxiv"], published="2024-09-12",
+                     published_source="https://neurips.cc/virtual/2024/poster/example")
+        collect.merge([paper], [], [preprint])
+        self.assertEqual(paper["published"], "2024-09-12")
+        self.assertIn("neurips.cc", paper["published_source"])
+
     def test_identity_review_and_revision(self):
         papers, queue = [], []
         unverified = article("2410.11222", "For review", "We discuss prior approaches.")
