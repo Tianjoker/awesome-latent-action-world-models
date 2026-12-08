@@ -56,8 +56,9 @@
 - 2022-03-03 · [Playable Environments: Video Manipulation in Space and Time](<https://arxiv.org/abs/2203.01914>) · [Code](<https://github.com/willi-menapace/PlayableEnvironments>) · [Project](<https://willi-menapace.github.io/playable-environments-website/>)
 - 2021-01-28 · [Playable Video Generation](<https://arxiv.org/abs/2101.12195>) · [Code](<https://github.com/willi-menapace/PlayableVideoGeneration>) · [Project](<https://willi-menapace.github.io/playable-video-generation-website/>)
 
-### 潜动作表示学习（29）
+### 潜动作表示学习（30）
 
+- 2026-12-03 · [Decodable, Not Transferable: Latent Actions Across Worlds](<https://arxiv.org/abs/2612.06101>) · [Code](<https://github.com/Sland0r/decodable-not-transferable-across-worlds>) · [Project](<https://sland0r.github.io/decodable-not-transferable/>) · [OpenReview](<https://openreview.net/forum?id=xm1HUPnL4w>) · NeurIPS 2026 PTA Workshop 接收
 - 2026-11-26 · [MotionMEM: Self-Supervised Motion Tokens as Memory for Vision-Language-Action Policies](<https://arxiv.org/abs/2611.36715>) · [Project](<https://hongzefu.github.io/motionmem>)
 - 2026-11-24 · [Relation Before Action: Explicit Relation Modeling for Latent Action Pretraining](<https://arxiv.org/abs/2611.32226>)
 - 2026-11-24 · [Learning Agent States for Latent Action Modeling](<https://arxiv.org/abs/2611.32017>) · [Code](<https://github.com/Mid-Push/Agent-State-LAM>)
@@ -88,14 +89,15 @@
 - 2025-05-08 · [CLAM: Continuous Latent Action Models for Robot Learning from Unlabeled Demonstrations](<https://arxiv.org/abs/2505.04999>) · [Code](<https://github.com/clamrobot/clam>) · [Project](<https://clamrobot.github.io/>)
 - 2025-02-01 · [Latent Action Learning Requires Supervision in the Presence of Distractors](<https://arxiv.org/abs/2502.00379>) · [Code](<https://github.com/dunnolab/laom>) · [Project](<https://laom.dunnolab.ai/>)
 
-### 潜动作策略与控制（51）
+### 潜动作策略与控制（52）
 
+- 2026-12-02 · [MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision](<https://arxiv.org/abs/2612.03426>) · [Project](<https://thu-wangmx.github.io/MemE-WAM/>)
 - 2026-12-01 · [Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents](<https://arxiv.org/abs/2612.00978>) · [Project](<https://huggingface.co/collections/kairos-agi/kairos32>)
 - 2026-12-01 · [DexLaWAM: Geometry-Grounded Latent World Action Model for Dexterous Manipulation](<https://arxiv.org/abs/2612.00916>)
 - 2026-11-30 · [FreeAct: Demonstration-Free Robot Adaptation via Action-Grounded Generated Videos](<https://arxiv.org/abs/2611.40406>) · [Code](<https://github.com/Mo-ZheHan/FreeAct>) · [Project](<https://freeact.pages.dev>)
 - 2026-11-25 · [FreshVLA: Frequency-Regularized Time Scale Hierarchical Latent Actions for Vision-Language-Action Models](<https://arxiv.org/abs/2611.33635>) · [Project](<https://freshvla.github.io/>)
 - 2026-11-25 · [ELMO: Emergent Representations In Imitation Learning Via Dynamic Hierarchical Action Chunking](<https://arxiv.org/abs/2611.34741>) · [Project](<https://uoft-isl.github.io/elmo.github.io/>)
-- 2026-11-24 · [LeanWAM: Learning Latent World Action Models from Frozen Video Models](<https://arxiv.org/abs/2611.31740>)
+- 2026-11-24 · [LeanWAM: Learning Latent World Action Models from Frozen Video Models](<https://arxiv.org/abs/2611.31740>) · [Project](<https://shaolonl-16.github.io/leanwam/>)
 - 2026-11-23 · [DexLatentWorld: 3D Cross-Embodiment Latent Action World Models for Zero-Shot Robotic Manipulation](<https://arxiv.org/abs/2611.30907>) · [Code](<https://github.com/VinayMohan0409/DexLatentWorld>) · [Project](<https://vinaymohan0409.github.io/DexLatentWorld/>)
 - 2026-11-22 · [What Should World Models Plan Over? Learning Geometry-Aligned Representations of Body Motion](<https://arxiv.org/abs/2611.29759>)
 - 2026-11-21 · [NAT: Scaling Causal Neural Action Tokenizers Across Embodiments](<https://arxiv.org/abs/2611.28873>)
@@ -192,7 +194,7 @@ python3 scripts/collect.py render
 
 每天北京时间09:15云端采集题录，10:15的原文复核任务整理新增导读并从历史队列继续回填。运行 `python3 scripts/briefs.py queue` 查看缺件与待复核的arXiv版本。按 `data/papers.json` 中稳定ID把核实后的条目加入 `data/briefs.json`。缺少全文依据时保留题录。更新已有导读前对照论文版本，保留读者收藏与笔记使用的ID。
 
-每篇笔记的 `question` 用于左栏扫读。逐段阅读该版本完整Introduction，将章节锚点或PDF起始页写入 `introduction_source`。在 `introduction` 写至少三个相互承接的中文段落。第一段交代引言开场的任务背景，以及读者理解它所需的已有做法。沿作者实际的论证顺序讲清哪个现象或不足引出了本文的问题，作者为什么采纳这一思路。段落标题可用具体问句或小标题。引言暂缺时留待核实。另在 `claim` 写一句有证据的研究发现。量化结果要带上任务或对照条件，区分整套方法相对基线的收益与单独组件的消融结果。只有定性证据时写具体观察。将最能支撑判断的实验列在 `experiments` 开头，把最能帮助理解本文差异的工作列在 `related` 开头。精读建议指向能核对判断的章节、图或表。
+每篇笔记的 `question` 用于左栏扫读。逐段阅读该版本完整Introduction，将章节锚点或PDF起始页写入 `introduction_source`。在 `introduction` 写至少三个相互承接的中文段落。第一段交代引言开场的任务背景，以及读者理解它所需的已有做法。沿作者实际的论证顺序讲清哪个现象或不足引出了本文的问题，作者为什么采纳这一思路。段数随论文的论证而定。后一段承接前一段留下的疑问。若作者先肯定已有方法，就讲清它解决了哪一步，再用原文的任务或例子解释剩下的困难。若是评测论文，就交代作者为什么需要这组对照。开头保留理解问题所需的背景，性能数字随实验条件放在实验段。引言暂缺时留待核实。另在 `claim` 写一句有证据的研究发现。量化结果要带上任务或对照条件，区分整套方法相对基线的收益与单独组件的消融结果。只有定性证据时写具体观察。将最能支撑判断的实验列在 `experiments` 开头，把最能帮助理解本文差异的工作列在 `related` 开头。精读建议指向能核对判断的章节、图或表。
 
 `study.problem` 写明具体任务与现有方法的困难，`training` 沿一个样本说明监督来自哪里、模型学什么，`protocol` 写实验用的数据、基线及指标，`interpretation` 说明实验支持哪条结论，并指出一种具体的局限。根据论文补充 `hypothesis`、`inference` 与 `follow_up`，交代方法假设、部署时的输入和一个可检验的追问。区分作者的观察与编辑推断，关键数字回查相应版本的原表。
 

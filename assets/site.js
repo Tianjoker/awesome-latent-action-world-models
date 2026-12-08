@@ -72,7 +72,7 @@ function link(label, href) {
 }
 
 function attachFigure(card, paper) {
-  const figure = figures[paper.arxiv];
+  const figure = figures[paper.id];
   if (!figure || !/^https:\/\//i.test(figure.url)) return;
   const preview = link("", figure.source || paper.source);
   preview.className = "paper-figure";
@@ -784,7 +784,7 @@ function repositoryRow(repo) {
     copy.append(entry);
   }
   projectLayout.append(copy);
-  const illustrated = linkedPapers.find(paper => figures[paper.arxiv]);
+  const illustrated = linkedPapers.find(paper => figures[paper.id]);
   if (illustrated) attachFigure(projectLayout, illustrated);
   project.append(projectLayout);
   const topics = element("td", "rank-topics");

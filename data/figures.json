@@ -1,4 +1,9 @@
 {
+  "or-ae5C6HTb8Q": {
+    "url": "https://dola-anon.github.io/static/images/method.png",
+    "alt": "DOLA的双向逆动力学模型根据观测变化推断潜动作，因果前向模型用潜动作预测后续状态。有动作标注时，线性预测头也参与训练。",
+    "source": "https://dola-anon.github.io/static/images/method.pdf"
+  },
   "2611.32226": {
     "url": "https://arxiv.org/html/2611.32226v1/method_new.png",
     "alt": "RELACT先比较画面前后各个场景元素的关系，再根据关系变化推断潜动作并预测未来特征。",
@@ -508,5 +513,10 @@
     "url": "https://arxiv.org/html/2610.30044v1/prism-uploads/pipeline_0915_yzh.png",
     "alt": "SP-HLM由稀疏姿态生成全身运动，用运动编码器提取潜命令，再由跟踪策略执行。",
     "source": "https://arxiv.org/html/2610.30044v1#S3.F2"
+  },
+  "2612.03426": {
+    "url": "https://arxiv.org/html/2612.03426v1/sec/fig/method.png",
+    "source": "https://arxiv.org/html/2612.03426v1#S2.F2",
+    "alt": "图2。左侧训练阶段用过去及未来的潜动作监督历史表征，右侧执行阶段只保留多尺度视觉记忆与动作生成。"
   }
 }

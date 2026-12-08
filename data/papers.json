@@ -2865,7 +2865,7 @@
     "summary": "LeanWAM将两次观测之间的变化压缩成一组预测符号，让其驱动冻结的视频生成器，再把这些符号和生成器特征蒸馏给机器人策略。",
     "representation": "other",
     "code": null,
-    "project": null,
+    "project": "https://shaolonl-16.github.io/leanwam/",
     "added_at": "2026-12-01T11:29:33Z"
   },
   {
@@ -3730,5 +3730,74 @@
     "code": null,
     "project": "https://sp-hlm.github.io/",
     "added_at": "2026-12-02T09:28:39Z"
+  },
+  {
+    "id": "2612.06101",
+    "title": "Decodable, Not Transferable: Latent Actions Across Worlds",
+    "authors": [
+      "Alessio Colombo",
+      "May Lee",
+      "Elyanne Oey",
+      "Isabelle A. Kampono",
+      "Stipe Frkovic",
+      "Dheeraj Varghese",
+      "Cees G. M. Snoek"
+    ],
+    "published": "2026-12-03",
+    "group": "representation",
+    "representation": "continuous",
+    "summary": "同一个按键换到另一款游戏，潜动作里还能读出它吗？作者固定AdaWorld和Olaf-World的编码器，用193款游戏区分同游戏解码与跨游戏迁移。",
+    "source": "https://arxiv.org/abs/2612.06101",
+    "arxiv": "2612.06101",
+    "doi": null,
+    "code": "https://github.com/Sland0r/decodable-not-transferable-across-worlds",
+    "project": "https://sland0r.github.io/decodable-not-transferable/",
+    "openreview": "https://openreview.net/forum?id=xm1HUPnL4w",
+    "publication_status": "NeurIPS 2026 PTA Workshop 接收",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-03T17:21:00Z",
+    "model_types": [
+      "评测研究",
+      "动作编码器"
+    ],
+    "tags": [
+      "跨场景动作迁移",
+      "运动解耦"
+    ],
+    "added_at": "2026-12-06T12:05:22Z"
+  },
+  {
+    "id": "2612.03426",
+    "title": "MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision",
+    "authors": [
+      "Mingxin Wang",
+      "Enyi Wang",
+      "Yikun Wang",
+      "Haoning Wu",
+      "Chuxi Xu",
+      "Bowen Jing",
+      "Bin Qian",
+      "Yingdong Hu",
+      "Yan Wang",
+      "Houde Liu"
+    ],
+    "published": "2026-12-02",
+    "group": "policy",
+    "representation": "continuous",
+    "summary": "MemE-WAM用冻结的DreamDojo从观测帧间提取潜动作。训练时要求压缩后的视觉记忆能恢复过去的变化、预测接下来的变化，机器人执行时只需读取记忆生成控制指令。",
+    "source": "https://arxiv.org/abs/2612.03426",
+    "arxiv": "2612.03426",
+    "doi": null,
+    "code": null,
+    "project": "https://thu-wangmx.github.io/MemE-WAM/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-02T08:55:40Z",
+    "added_at": "2026-12-06T12:05:22Z",
+    "model_types": [
+      "策略模型"
+    ],
+    "tags": [
+      "多步预测"
+    ]
   }
 ]

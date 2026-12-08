@@ -1807,5 +1807,39 @@
       }
     ],
     "source": "https://arxiv.org/pdf/2610.30044"
+  },
+  "2612.06101": {
+    "institutions": [
+      {
+        "name": "University of Amsterdam",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.06101v1"
+  },
+  "2612.03426": {
+    "institutions": [
+      {
+        "name": "Tsinghua University",
+        "type": "大学"
+      },
+      {
+        "name": "Spirit AI",
+        "type": "企业"
+      },
+      {
+        "name": "University of Science and Technology of China",
+        "type": "大学"
+      },
+      {
+        "name": "Shanghai Jiao Tong University",
+        "type": "大学"
+      },
+      {
+        "name": "University of Manchester",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.03426v1"
   }
 }

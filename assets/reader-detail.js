@@ -17,7 +17,7 @@ function renderPaperDetail(paper) {
   article.append(meta, title, paperCredits(paper));
 
   const brief = briefsById.get(paper.id);
-  const sourceFigure = figures[paper.arxiv];
+  const sourceFigure = figures[paper.id];
   const figure = sourceFigure && /^https:\/\//i.test(sourceFigure.url) ? sourceFigure : null;
   const original = originalsById.get(paper.id);
   if (brief) {

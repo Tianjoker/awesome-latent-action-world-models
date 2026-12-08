@@ -1969,6 +1969,38 @@
         "source": "https://openreview.net/pdf?id=zfaD5BrWmv#page=2",
         "status": "explicit"
       }
+    },
+    "2612.06101": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.06101v1",
+      "abstract": {
+        "text": "Latent action models aim to make unlabeled video useful for learning controllable world models by inferring latent actions from visual transitions. For these latents to serve as reusable action representations, however, their semantics must remain consistent across changes in visual context and environment. We ask what action-related structure can be identified in pretrained latent action model representations, and whether this structure can support action prediction in known and unknown environments. We answer it as three nested questions: (i) how is action information (controller labels) encoded in the latents, (ii) is it decodable into actions inside a seen environment, and (iii) does the same decoder transfer to an environment never seen during probe fitting? We evaluate two recent latent action models, AdaWorld and Olaf-World, on a 193-game Stable Retro corpus and a subset of Open Pixels2Play. We find that action labels can be predicted from the latents, but the signal is weakly linearly separable and entangled with game-related variation. There is a substantial drop in action prediction performance on unseen environments compared to known environments, mostly for nonlinear probes. Moreover, a generic video tokenizer carries the strongest within-game action signal of any representation we test, suggesting that such decodability may reflect generic visual dynamics rather than an action-specific inductive bias of latent action models.",
+        "source": "https://arxiv.org/html/2612.06101v1#abstract1"
+      },
+      "contributions": {
+        "items": [
+          "Cross-environment consistency is particularly important if latent actions are to serve as reusable action primitives, but we do not find this property. To our knowledge, we provide the first systematic evaluation of whether learned latent-action representations preserve a consistent latent action mapping across a diverse collection of game environments."
+        ],
+        "source": "https://arxiv.org/html/2612.06101v1#S1.p4.1",
+        "status": "passage"
+      }
+    },
+    "2612.03426": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.03426v1",
+      "abstract": {
+        "text": "World action models (WAMs) have demonstrated promising capabilities in robotic manipulation, yet their limited access to historical observations hinders performance on memory-dependent tasks. Retaining extensive history incurs substantial computational costs, while aggressive compression risks discarding crucial temporal dynamics and fine-grained spatial details. To address these challenges, we propose MemE-WAM, a memory-efficient world action model that combines multiscale visual context with latent transition (LT) supervision. Our multiscale representation preserves recent observations at higher spatiotemporal resolutions while progressively compressing distant history, enabling efficient long-term context modeling. Crucially, rather than jointly generating latent actions for policy inference, we employ a training-only latent-action expert to predict past and future transitions, shaping compressed historical representations to retain task-relevant spatiotemporal information without additional inference-time computation. Extensive experiments demonstrate strong performance on RMBench (87.0%), RoboMME (69.5%), and real-world manipulation tasks. For action-chunk inference, MemE-WAM achieves a 2.8× speedup over LingBot-VA by default and a 4.0× speedup when both models use the same optimizations. These results highlight the effectiveness of LT-supervised multiscale memory for efficient long-horizon robotic manipulation. Project website: https://thu-wangmx.github.io/MemE-WAM/.",
+        "source": "https://arxiv.org/html/2612.03426v1#abstract1"
+      },
+      "contributions": {
+        "items": [
+          "Memory-Efficient Multiscale Context. We introduce a multiscale spatiotemporal context representation that combines fine-grained anchors with progressively compressed historical context, extending temporal coverage under a limited visual token budget.",
+          "Training-Only Latent Transition Supervision. We propose training-only latent transition supervision over both past and future observations to jointly optimize history compression and deep visual representations for policy learning, without additional inference cost.",
+          "High Performance and Inference Efficiency. Extensive experiments establish state-of-the-art performance among WAMs on RMBench and RoboMME, and demonstrate strong real-world performance. Furthermore, MemE-WAM achieves substantially lower inference latency than LingBot-VA, with a 2.8× speedup that further increases to 4.0× when both use the same inference optimizations."
+        ],
+        "source": "https://arxiv.org/html/2612.03426v1#S1.I1",
+        "status": "explicit"
+      }
     }
   }
 }
