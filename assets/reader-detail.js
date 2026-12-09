@@ -20,12 +20,13 @@ function renderPaperDetail(paper) {
   const sourceFigure = figures[paper.id];
   const figure = sourceFigure && /^https:\/\//i.test(sourceFigure.url) ? sourceFigure : null;
   const original = originalsById.get(paper.id);
+  const overview = element("section", "core-method");
+  overview.append(element("h3", "", "核心方法"), element("p", "", paper.summary));
+  if (brief) overview.append(link("原文方法", brief.method_source));
+  article.append(overview);
   if (brief) {
     article.append(paperShowcase(paper, brief));
   } else {
-    const overview = element("section", "detail-section");
-    overview.append(element("h3", "", "方法简介"), element("p", "detail-summary", paper.summary));
-    article.append(overview);
     const status = briefsUnavailable ? "详细笔记暂时无法载入。" : "原文笔记待补。";
     article.append(element("p", "brief-status", status));
   }
@@ -36,7 +37,7 @@ function renderPaperDetail(paper) {
   else if (figure) article.append(readerFigure(figure));
 
   const labels = element("div", "detail-section paper-labels");
-  for (const [caption, values] of [["模型类型", paper.model_types], ["动作表示", [representations[paper.representation]]], ["研究标签", paper.tags]]) {
+  for (const [caption, values] of [["模型类型", paper.model_types], [paper.group === "code" ? "状态表示" : "动作表示", [representations[paper.representation]]], ["研究标签", paper.tags]]) {
     if (!values?.length) continue;
     const row = element("div", "paper-label-row");
     row.append(element("span", "label-caption", caption), element("span", "", values.join(" · ")));

@@ -35,7 +35,7 @@ NS = {"a": "http://www.w3.org/2005/Atom", "o": "http://a9.com/-/spec/opensearch/
 ARXIV_ID = re.compile(r"(?:\d{4}\.\d{4,5}|[a-z-]+(?:\.[a-z]+)?/\d{7})(?:v(\d+))?$", re.I)
 DATE_FORMAT = "%Y%m%d%H%M"
 PAPER_FIELDS = ("title", "authors", "published", "source", "arxiv", "doi")
-GROUPS = {"world": "潜动作世界模型", "representation": "潜动作表示学习", "policy": "潜动作策略与控制"}
+GROUPS = {"world": "潜动作世界模型", "representation": "潜动作表示学习", "policy": "潜动作策略与控制", "code": "Code World Models"}
 
 # Search both explicit terms and combinations describing a differently named method.
 def terms(*phrases):
@@ -51,7 +51,8 @@ METHOD = terms("inverse dynamics", "action token", "action tokens", "latent cont
 APPLICATION = terms("world model", "world models", "video prediction", "video generation",
                     "visual dynamics", "robot policy", "policy pretraining", "future observations",
                     "action transfer", "imitation learning", "robot manipulation")
-QUERY = f"({EXPLICIT} OR ({METHOD} AND {APPLICATION})) AND (cat:cs.* OR cat:stat.ML OR cat:eess.IV)"
+CODE_WORLD = terms("code world model", "code world models", "executable world state", "programmable world model", "code-driven generative rendering")
+QUERY = f"({EXPLICIT} OR {CODE_WORLD} OR ({METHOD} AND {APPLICATION})) AND (cat:cs.* OR cat:stat.ML OR cat:eess.IV)"
 
 # Only auto-publish when the authors describe both learning an action AND using it.
 # Other wording and conflicting accounts go into the review queue.

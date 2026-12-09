@@ -34,7 +34,7 @@
         <div class="wrap hero-inner">
           <div class="hero-copy">
             <h1 id="board-title" lang="en">Stars <span>Leaderboard</span></h1>
-            <p>按GitHub星数查看潜动作研究的公开代码。<br>同一仓库合并排行，保留每篇关联论文。</p>
+            <p>按GitHub星数查看各研究专题的公开代码。<br>同一仓库合并排行，保留每篇关联论文。</p>
           </div>
           <div class="board-metrics">
             <div><span>已记录星数合计</span><strong id="star-total">…</strong></div>
@@ -47,7 +47,7 @@
         <div class="board-heading"><h2 id="ranking-title">仓库排名</h2><p id="star-checked">正在读取同步时间</p></div>
         <div class="tools board-tools">
           <label class="search"><span class="sr-only">搜索仓库或论文</span><span class="magnifier" aria-hidden="true"></span><input type="search" id="repo-search" placeholder="搜索仓库或论文…" autocomplete="off"></label>
-          <label class="select-wrap"><span class="sr-only">按研究专题筛选仓库</span><select id="board-group"><option value="all">全部研究专题</option><option value="world">潜动作世界模型</option><option value="representation">潜动作表示学习</option><option value="policy">潜动作策略与控制</option></select></label>
+          <label class="select-wrap"><span class="sr-only">按研究专题筛选仓库</span><select id="board-group"><option value="all">全部研究专题</option><option value="world">潜动作世界模型</option><option value="representation">潜动作表示学习</option><option value="policy">潜动作策略与控制</option><option value="code">Code World Models</option></select></label>
         </div>
         <p class="board-result" id="board-result" role="status"></p>
         <div id="repo-list" aria-busy="true"></div>
@@ -77,12 +77,12 @@
       <div class="reader-filters">
         <div class="batch-info"><button type="button" id="show-latest" aria-pressed="false">最近收录</button><span class="check-status">上次检索 <time id="last-check">读取中</time></span></div>
         <div class="filter-controls">
-          <label class="select-wrap"><span class="sr-only">研究专题</span><select id="group"><option value="all">全部研究专题</option><option value="world">潜动作世界模型</option><option value="representation">潜动作表示学习</option><option value="policy">潜动作策略与控制</option></select></label>
+          <label class="select-wrap"><span class="sr-only">研究专题</span><select id="group"><option value="all">全部研究专题</option><option value="world">潜动作世界模型</option><option value="representation">潜动作表示学习</option><option value="policy">潜动作策略与控制</option><option value="code">Code World Models</option></select></label>
           <details class="desk-popover filter-popover" id="filter-panel">
             <summary>筛选</summary>
             <div class="popover-body filter-fields">
               <label>模型类型<select id="model-type"><option value="all">全部模型类型</option></select></label>
-              <label>动作表示<select id="representation"><option value="all">全部动作表示</option><option value="discrete">离散动作</option><option value="continuous">连续动作</option><option value="other">其他或未注明</option></select></label>
+              <label>表示形式<select id="representation"><option value="all">全部表示形式</option><option value="discrete">离散动作</option><option value="continuous">连续动作</option><option value="program">可执行世界状态</option><option value="other">其他或未注明</option></select></label>
               <label>研究标签<select id="research-tag"><option value="all">全部研究标签</option></select></label>
               <label class="check-field"><input id="code-only" type="checkbox">仅看有官方代码</label>
             </div>

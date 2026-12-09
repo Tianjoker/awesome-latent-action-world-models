@@ -23,7 +23,7 @@ function chatSources(paper, brief, original) {
   add("站内研究导读 · " + brief.version, brief.source, [brief.question, brief.takeaway, brief.cluster, brief.read_if, brief.read_next]);
   add("方法与训练笔记", brief.method_source, [brief.method, ...Object.values(brief.study || {})]);
   for (const experiment of brief.experiments) {
-    const values = experiment.series.map(row => row.label + " = " + row.value + " " + experiment.unit);
+    const values = (experiment.series || []).map(row => row.label + " = " + row.value + " " + experiment.unit);
     add(experiment.locator, experiment.source, [experiment.title, experiment.metric, ...values, experiment.analysis, experiment.limitation, experiment.figure?.caption]);
   }
   for (const peer of brief.related) add(peer.name, peer.source, [peer.relation]);

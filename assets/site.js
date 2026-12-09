@@ -1,9 +1,9 @@
 "use strict";
 
 const groupNames = {
-  all: "全部论文", world: "潜动作世界模型", representation: "潜动作表示学习", policy: "潜动作策略与控制",
+  all: "全部论文", world: "潜动作世界模型", representation: "潜动作表示学习", policy: "潜动作策略与控制", code: "Code World Models",
 };
-const representations = { discrete: "离散动作", continuous: "连续动作", other: "其他或未注明" };
+const representations = { discrete: "离散动作", continuous: "连续动作", program: "可执行世界状态", other: "其他或未注明" };
 const catalog = document.querySelector("#paper-list");
 const search = document.querySelector("#search");
 const representation = document.querySelector("#representation");
@@ -228,7 +228,7 @@ function paperRow(paper) {
     (institutions.length > 2 ? " +" + (institutions.length - 2) : "");
   const meta = element("span", "row-meta");
   const topic = element("span", "row-topic " + paper.group,
-    {world: "世界模型", representation: "表示学习", policy: "策略与控制"}[paper.group]);
+    {world: "世界模型", representation: "表示学习", policy: "策略与控制", code: "代码世界模型"}[paper.group]);
   const authors = paper.authors;
   const anonymous = authors.length > 0 && anonymousAuthors(authors);
   const byline = anonymous ? "匿名投稿" : authors.length ? authors[0] + (authors.length > 1 ? " 等" : "") : "作者待核实";
@@ -337,7 +337,7 @@ function changeFilter() {
   desk.classList.remove("detail-open");
   render();
   catalog.scrollTop = 0;
-  remember("replace", "#/catalogue");
+  remember("replace", currentView === "all" && group.value === "code" ? "#/topic/code" : "#/catalogue");
 }
 
 function switchView(view) {
@@ -491,6 +491,7 @@ function restoreRoute() {
     representation.value = state.repr;
     codeOnly.checked = state.code;
   }
+  if (location.hash === "#/topic/code") group.value = "code";
   setSort(state?.sort ?? defaultSort[currentView]);
   selectedId = id || state?.id || null;
   desk.classList.toggle("detail-open", Boolean(id || state?.open));

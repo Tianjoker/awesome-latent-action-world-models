@@ -129,6 +129,10 @@ async function start() {
   } else if (article.openreview) {
     const forum = new URL(article.openreview).searchParams.get("id");
     await openPdf({url:"https://openreview.net/pdf?id=" + encodeURIComponent(forum)});
+  } else if (article.pdf && /^https:\/\//i.test(article.pdf)) {
+    await openPdf({url: article.pdf});
+  } else if (/^https:\/\/.+\.pdf(?:[?#]|$)/i.test(article.source)) {
+    await openPdf({url: article.source});
   } else status("请选择这篇论文的PDF，或打开官方原文。");
 }
 start().catch(error => status(error.message));

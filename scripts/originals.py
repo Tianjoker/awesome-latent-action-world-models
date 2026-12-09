@@ -97,6 +97,8 @@ def identity(paper, brief):
         suffix = f"v{v}" if v else ""
         return ("arXiv " + (suffix or aid), f"https://arxiv.org/html/{aid}{suffix}",
                 f"https://arxiv.org/abs/{aid}{suffix}")
+    if not paper.get("openreview") and urlsplit(paper["source"]).hostname != "openreview.net":
+        return ((brief or {}).get("version") or "作者技术报告", paper.get("pdf") or paper["source"], paper["source"])
     forum = paper.get("openreview") or paper["source"]
     return ((brief or {}).get("version") or "OpenReview公开稿",
             forum.replace("/forum?", "/pdf?"), forum)
@@ -116,7 +118,7 @@ def update(papers, briefs, records):
             "abstract": {"text": "", "source": landing},
             "contributions": {"items": [], "source": full, "status": "unavailable"}
         }
-        if not record['abstract']['text']:
+        if not record['abstract']['text'] and (paper.get("arxiv") or urlsplit(landing).hostname == "openreview.net"):
             try:
                 if paper.get("arxiv"):
                     text = official_abstract(download(landing), paper["arxiv"])
@@ -162,9 +164,14 @@ def check(papers, records):
             raise ValueError(f"{key}: malformed version or abstract")
         for source in [record['source'], abstract['source'], contributions['source']]:
             url = urlsplit(source)
+            paper = papers[key]
+            if (url.scheme == 'https' and not paper.get('arxiv') and not paper.get('openreview')
+                    and url.hostname not in ('arxiv.org', 'openreview.net')
+                    and any(url._replace(fragment='') == urlsplit(known)._replace(fragment='')
+                            for known in [paper['source'], paper.get('pdf')] if known)):
+                continue
             if url.scheme != 'https' or url.hostname not in ('arxiv.org', 'openreview.net'):
                 raise ValueError(f"{key}: invalid manuscript source {source}")
-            paper = papers[key]
             if url.hostname == 'arxiv.org':
                 expected = paper.get('arxiv')
                 actual = canonical_arxiv(url.path)

@@ -38,6 +38,11 @@ ol.original-text { padding-inline-start: 1.45rem }
   line-height: 1.45;
 }
 
+.core-method { margin-top: 1.1rem; max-width: 49rem; }
+.core-method h3 { font-size: 1rem; margin: 0 0 .35rem; }
+.core-method p { line-height: 1.7; margin: 0; }
+.core-method a { font-size: .83rem; }
+
 .paper-showcase {
   margin-top: 1rem;
   padding: 1rem 0 0;

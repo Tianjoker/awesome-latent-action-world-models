@@ -194,7 +194,9 @@ function paperShowcase(paper, brief) {
 
 function evidencePanel(experiment) {
   const panel = element("article", "experiment");
-  panel.append(element("h4", "", experiment.title), plotExperiment(experiment));
+  panel.append(element("h4", "", experiment.title));
+  if (experiment.kind === "qualitative") panel.append(link(experiment.locator, experiment.source));
+  else panel.append(plotExperiment(experiment));
   if (experiment.figure) {
     const original = experiment.figure;
     const figure = element("figure", "experiment-original");

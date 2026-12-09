@@ -528,5 +528,505 @@
     "url": "https://arxiv.org/html/2612.06836v1/framework.png",
     "source": "https://arxiv.org/html/2612.06836v1#S1.F2",
     "alt": "图2。左侧从视频帧对学习转移码，右侧按可信程度将预测的未来特征补入当前观测，再产生动作。"
+  },
+  "2610.02205": {
+    "url": "https://arxiv.org/html/2610.02205v2/figures/pipeline.png",
+    "source": "https://arxiv.org/html/2610.02205v2#S3.F2",
+    "alt": "Overview of the world generation pipeline. World synthesis generates replayable trajectories, control compilation produces synchronized conditioning inputs across viewpoints and representations, and the final process validates and exports videos with structured annotations."
+  },
+  "2610.04432": {
+    "url": "https://arxiv.org/html/2610.04432v3/video2world.png",
+    "source": "https://arxiv.org/html/2610.04432v3#S3.F2",
+    "alt": "Overview of Video2World. A coding agent constructs the scene and robot behavior in a sandbox, using video inspection, simulator APIs, asset resources, and execution feedback. Submitted reconstructions are evaluated against hidden scene geometry, demonstrated object motion, and task requirements. Evaluation separately measures geometric fidelity, dynamic fidelity of object motion, and functional correctness under physical execution."
+  },
+  "2610.15166": {
+    "url": "https://arxiv.org/html/2610.15166v2/data.png",
+    "source": "https://arxiv.org/html/2610.15166v2#S2.F1",
+    "alt": "Data construction pipeline of ExeWorldBench. T1 filters real mechanical mechanisms, T2 composes multi-stage systems from atomic components, and T3 constructs component- and goal-constrained synthesis tasks with feasibility verification."
+  },
+  "2611.09894": {
+    "url": "https://arxiv.org/html/2611.09894v2/Video-Coder-Teaser-import.png",
+    "source": "https://arxiv.org/html/2611.09894v2#S0.F1",
+    "alt": "Overview of our proposed Video-Coder. Unlike direct video generation, Video-Coder writes and executes code to build a 3D scene and renders a draft video, which guides the downstream video generator with explicit structure and motion signals."
+  },
+  "2611.16217": {
+    "url": "https://arxiv.org/html/2611.16217v2/Figure_pipeline-compress.png",
+    "source": "https://arxiv.org/html/2611.16217v2#S3.F3",
+    "alt": "Overview of our proposed (Top) WorldDraft benchmark and (Bottom) WorldDraft-Primer strategy."
+  },
+  "2611.34457": {
+    "url": "https://arxiv.org/html/2611.34457v1/fig4.png",
+    "source": "https://arxiv.org/html/2611.34457v1#S3.F4",
+    "alt": "Checklist-guided evaluation on the bakery case. A case-specific checklist is generated and verified from the proxy, text, two image references, and two voice references, then used to score the Wan-3.0 video. Six of the 32 criterion-level assessments are illustrated with visual evidence, including the baker’s parcel gesture and the violinist’s clothing change across cuts. The full checklist yields Q=0.833Q=0.833. All 12 critical Preserve criteria pass, giving ρ=12/12=1\\rho=12/12=1 and Strict S=Q​ρ2=0.833S=Q\\rho^{2}=0.833."
+  },
+  "2611.39699": {
+    "url": "https://arxiv.org/html/2611.39699v1/pipeline.png",
+    "source": "https://arxiv.org/html/2611.39699v1#S2.F2",
+    "alt": "Overview of CineCoder. Curated Trajectories: Multi-shot real dramas are converted into verified 3D scene scripts for supervised fine-tuning. Inner Loop: Given a story prompt, the agent executes code in the 3D environment and iteratively revises its script using diagnostic feedback. Agentic RL: Across parallel rollouts, the agent samples GG trajectories, evaluates them in the 3D environment, and updates its policy via GRPO using simulator rewards. Controlled Rendering: The 3D preview video, user prompt, and identity reference images are fed into DiT model to generate multi-shot video."
+  },
+  "2612.02018": {
+    "url": "https://arxiv.org/html/2612.02018v2/PrevisWorld-overview.png",
+    "source": "https://arxiv.org/html/2612.02018v2#S1.F1",
+    "alt": "Overview of PrevisWorld. Source curation defines T2C, I2C, and V2C tasks. A 19-dimensional rubric framework covering static, dynamic, and physical criteria guides time-scoped checkpoints (CPs), with L3 standards adapted to L1–L2. Agents construct editable Blender scenes and proxy videos at the requested levels; each proxy independently conditions generation with the original creative goal. Stage I evaluates proxy correctness. Stage II measures proxy fidelity, instruction following, and perceptual realism. Blind end-to-end evaluation compares proxy-conditioned and text-only Native videos against the original request. The inputs illustrate different tasks; the three rows show L1 Blockout, L2 Structured, and L3 Detailed proxies and generated frames from one V2C task (GPT-6 Astra →\\rightarrow Seedance 2.5, t=16t=16 s). Generation prompts vary by level; these pairs illustrate the workflow."
+  },
+  "2612.08539": {
+    "url": "https://arxiv.org/html/2612.08539v1/construction_pipline.png",
+    "source": "https://arxiv.org/html/2612.08539v1#S3.F2",
+    "alt": "GameRecon-Bench construction, reconstruction, and evaluation workflow. Left: reusable game adaptation and evaluation construction produce interactive reference environments, public task packages, and hidden evaluation suites. Middle: agents explore reference games through black-box interaction and construct playable replicas. Right: runtime, visual, and source-code evidence is aggregated through function-aware semantic trees to produce separate IL and ER scores."
+  },
+  "2612.00957": {
+    "url": "https://arxiv.org/html/2612.00957v1/metrics.png",
+    "source": "https://arxiv.org/html/2612.00957v1#S3.F2",
+    "alt": "Evaluation protocol of RoboSimReady. Each row represents a track and each card a metric, grouped into six categories. Gate cards are pass/fail verdicts that decide whether a submission is simulation-ready and whether robots succeed in it. Score cards are reported on a 0–100 scale, or as raw values where marked reported, and do not determine pass/fail verdicts. Control cards show the expected failure."
+  },
+  "2608.25927": {
+    "url": "https://arxiv.org/html/2608.25927v1/code_world_model_pipeline.png",
+    "source": "https://arxiv.org/html/2608.25927v1#S1.F2",
+    "alt": " Pipeline of the proposed Code World Model. The coding agent serves as the brain of the world model, translating interaction intent into code that updates the world state. The updated world state is compiled in"
+  },
+  "2608.27168": {
+    "url": "https://arxiv.org/html/2608.27168v1/training.png",
+    "source": "https://arxiv.org/html/2608.27168v1#S5.F4",
+    "alt": " Generative world-rendering pipeline. User inputs are executed by the Game Engine, which produces synchronized white-box observations and camera trajectories. The Render Server initializes appearance from text "
+  },
+  "2609.10540": {
+    "url": "https://arxiv.org/html/2609.10540v2/framework.png",
+    "source": "https://arxiv.org/html/2609.10540v2#S4.F3",
+    "alt": " Architecture of the programmable world model. (1) Agent-orchestrated world programming starts from natural-language specifications to instantiate an executable canonical world state, which is maintained and ad"
+  },
+  "2609.25652": {
+    "url": "https://arxiv.org/html/2609.25652v1/data.png",
+    "source": "https://arxiv.org/html/2609.25652v1#S3.F2",
+    "alt": " Data Collection Pipeline. An automated gameplay agent collects keyboard and mouse inputs, gameplay recordings, and temporally aligned state information across three games, followed by filtering, synchronizatio"
+  },
+  "2609.26458": {
+    "url": "https://arxiv.org/html/2609.26458v1/method.png",
+    "source": "https://arxiv.org/html/2609.26458v1#S3.F2",
+    "alt": " Method Overview. Left: The pipeline of our CoDeR. The God of Concepts conveys its intent to the Creator. The Creator (LLM) orchestrates the entire world, while the Executors (coding agents) implement the white"
+  },
+  "2610.01614": {
+    "url": "https://arxiv.org/html/2610.01614v1/pipeline.png",
+    "source": "https://arxiv.org/html/2610.01614v1#S3.F2",
+    "alt": " Pipeline of Oneira for one segment. Given the input image and a goal, the coding agent AA reads the world state table and plans each action PkP_{k}. The engine EE writes each planned action into the table and "
+  },
+  "2610.12374": {
+    "url": "https://arxiv.org/html/2610.12374v2/interaction-loop.png",
+    "source": "https://arxiv.org/html/2610.12374v2#S1.F1",
+    "alt": " \\captionleadfontInteraction and rendering in a code world (Eqs. 1 and 2). The agent submits actions and receives generated observations. The engine maintains scene state and exports structured conditions, here"
+  },
+  "2610.17630": {
+    "url": "https://arxiv.org/html/2610.17630v1/x2.png",
+    "source": "https://arxiv.org/html/2610.17630v1#S1.F2",
+    "alt": " VLM action-selection pipeline. For each candidate action, DR-WM predicts future observations and iteratively feeds them back into scene reconstruction and physics simulation. The VLM compares the resulting rol"
+  },
+  "2610.19726": {
+    "url": "https://arxiv.org/html/2610.19726v1/data_pipeline_overview.png",
+    "source": "https://arxiv.org/html/2610.19726v1#S3.F2",
+    "alt": " Data pipeline overview. Internally collected and generated egocentric videos and open-source datasets undergo automated media checks, model-assisted semantic filtering, temporal segmentation, and captioning. O"
+  },
+  "2610.21283": {
+    "url": "https://arxiv.org/html/2610.21283v1/figures/mallea-qualitative-results.png",
+    "source": "https://arxiv.org/html/2610.21283v1#S3.F6",
+    "alt": " Qualitative results. Generated video frames (top) and corresponding display whitebox frames (bottom) for 12 scenes. Each sequence is sampled at 0%, 25%, 50%, 75%, and 100% of its frame span. Sampling is normal"
+  },
+  "2610.26811": {
+    "url": "https://arxiv.org/html/2610.26811v1/new-teaser.png",
+    "source": "https://arxiv.org/html/2610.26811v1#S0.F1",
+    "alt": " State World Models with Stateful Harness. The same initial frame and action can lead to different outcomes under different world states. The harness executes predefined rules to determine the event before a fr"
+  },
+  "2610.27999": {
+    "url": "https://arxiv.org/html/2610.27999v1/data_v8.png",
+    "source": "https://arxiv.org/html/2610.27999v1#S2.F3",
+    "alt": " UE5 paired training data. (a) Each clip is captured twice in Unreal Engine 5 under the same camera and frame index: once as a low-poly structure render (BBox) that preserves scene layout and motion, and once a"
+  },
+  "2610.28630": {
+    "url": "https://arxiv.org/html/2610.28630v1/method.png",
+    "source": "https://arxiv.org/html/2610.28630v1#S3.F1",
+    "alt": " \\texorpdfstring\\pdfxformDSolarRenderer reads any structural video through the native reference pathway of a frozen DiT. The sequence of the single-stream DiT holds text, the optional first frame II, structural"
+  },
+  "2610.31466": {
+    "url": "https://arxiv.org/html/2610.31466v3/fig-method_2.png",
+    "source": "https://arxiv.org/html/2610.31466v3#S3.F2",
+    "alt": " Overview of AnyGameRenderer. (a) Paired data from three sources. Agent-made games use multi-stream rendering, which pairs each game render with several aligned crude streams such as blockouts and semantic maps"
+  },
+  "2610.36371": {
+    "url": "https://arxiv.org/html/2610.36371v1/figure6.png",
+    "source": "https://arxiv.org/html/2610.36371v1#A1.F6",
+    "alt": " Video-to-Structure Annotation Pipeline."
+  },
+  "2610.40339": {
+    "url": "https://arxiv.org/html/2610.40339v2/data.png",
+    "source": "https://arxiv.org/html/2610.40339v2#S1.F2",
+    "alt": " Dataset Overview and Processing Pipeline. We construct 56.1 hours of data spanning 805 scenes and 178 characters from four complementary sources. Scene geometry and character skeletons are jointly encoded into"
+  },
+  "2610.40607": {
+    "url": "https://arxiv.org/html/2610.40607v2/interaction-loop.png",
+    "source": "https://arxiv.org/html/2610.40607v2#A1.F9",
+    "alt": " FWM’s Closed-Loop and Maintainable Architecture. Code or a coding agent revises rules R→R′R\\to R^{\\prime} and reference swaps customize assets without retraining; online play separates drift-free engine state "
+  },
+  "2608.27549": {
+    "url": "https://arxiv.org/html/2608.27549v2/representation-wjl.png",
+    "source": "https://arxiv.org/html/2608.27549v2#S2.F1",
+    "alt": " Comparison among different physical world representations. Pixels preserve rich visual detail but lack explicit structure, leaving the underlying causes of observations ambiguous; 3D representations capture ge"
+  },
+  "2608.14490": {
+    "url": "https://arxiv.org/html/2608.14490v2/fig_loop_v4_print.png",
+    "source": "https://arxiv.org/html/2608.14490v2#Sx1.F1",
+    "alt": " The Twin loop, illustrated with states from the level ft09. Left of the scored boundary, every step is unscored. The agent appends each real transition to the log 𝒟\\mathcal{D} and rewrites the twin until Valid"
+  },
+  "2609.39140": {
+    "url": "https://arxiv.org/html/2609.39140v1/schema_method.png",
+    "source": "https://arxiv.org/html/2609.39140v1#S3.F2",
+    "alt": " Overview of Schema. The LLM agent expresses its understanding as an executable program PP in a persistent workspace. The harness checks PP against recorded interactions and searches within it using goals and p"
+  },
+  "2610.00834": {
+    "url": "https://arxiv.org/html/2610.00834v1/figures/fig2_arch.png",
+    "source": "https://arxiv.org/html/2610.00834v1#S2.F2",
+    "alt": " System architecture. The agent starts in a dedicated workspace, while the launch CLI retains host filesystem access; commit.py is the sole authorized channel for game actions and grades usable predictions afte"
+  },
+  "2609.35047": {
+    "url": "https://arxiv.org/html/2609.35047v1/fig1_residual.png",
+    "source": "https://arxiv.org/html/2609.35047v1#S1.F1",
+    "alt": " Learning missing physics as code. Top: in Bridge, lifting one block of a glued pair also lifts its partner, which a base simulator without glue does not predict; the agent writes the glue into a simulator prog"
+  },
+  "2610.13172": {
+    "url": "https://arxiv.org/html/2610.13172v1/pipeline.png",
+    "source": "https://arxiv.org/html/2610.13172v1#S3.F1",
+    "alt": " Overview of RoleWorld. A teacher LLM induces role prototypes, transition rules, and an actor skill from source trajectories. These remain fixed in the target world, where the actor refines role estimates onlin"
+  },
+  "2610.40503": {
+    "url": "https://arxiv.org/html/2610.40503v2/figure1-preprint.png",
+    "source": "https://arxiv.org/html/2610.40503v2#S1.F1",
+    "alt": " AWM’s three-stage pipeline: interactive exploration builds a provisional executable model, algebraic transformations reveal and simplify its structure, and Lean 4 formalization enables certified proofs of reac"
+  },
+  "2610.02331": {
+    "url": "https://arxiv.org/html/2610.02331v1/igmworld_pipeline.png",
+    "source": "https://arxiv.org/html/2610.02331v1#S1.F1",
+    "alt": " Overview of IGMWorld. A world-editing agent modifies a scaffold mod repository from a natural-language request and produces an edited world, which is evaluated for executability, state and behavioral correctne"
+  },
+  "2610.32433": {
+    "url": "https://arxiv.org/html/2610.32433v2/figures/analysis/billiards-before.png",
+    "source": "https://arxiv.org/html/2610.32433v2#A2.F10",
+    "alt": " A rule change in Billiards. Frames at 0.0, 4.0, 7.9, 11.9, 15.9, and 19.8 s of the same instance before and after the rule change; the overlays are part of the rendered frames."
+  },
+  "2610.19234": {
+    "url": "https://arxiv.org/html/2610.19234v1/pipeline_teaser.png",
+    "source": "https://arxiv.org/html/2610.19234v1#S3.F2",
+    "alt": " Illustration of RVPA framework. (A) Given a task description and unlabeled examples, the VLM constructs and selects reusable state-reading and planning programs using label-free feedback. (B) These programs ar"
+  },
+  "2610.11794": {
+    "url": "https://arxiv.org/html/2610.11794v1/codeasmodel-rulebook-mini.png",
+    "source": "https://arxiv.org/html/2610.11794v1#S0.F1",
+    "alt": " From a rulebook to an executable world model. Numbered rules map to corresponding branches of a simplified transition function. A planner uses the model to predict a route that changes the badge’s pattern and "
+  },
+  "2610.38468": {
+    "url": "https://arxiv.org/html/2610.38468v1/fig_system_architecture.png",
+    "source": "https://arxiv.org/html/2610.38468v1#S4.F2",
+    "alt": " Multi-tier architecture of CineU, comprising specialized agents, system middleware, and simulation backend. The orchestration agent decomposes briefs and manages cascaded asset retrieval. Specialized agents co"
+  },
+  "2608.05891": {
+    "url": "https://arxiv.org/html/2608.05891v1/appdeltaworld.png",
+    "source": "https://arxiv.org/html/2608.05891v1#Sx1.F2",
+    "alt": " Overview of AppDeltaWorld: (A) original mobile pages are reconstructed as HTML to train the world model; (B) transition-grounded memory retrieves an action-reachable Level-1 HTML reference that guides hybrid d"
+  },
+  "2610.17651": {
+    "url": "https://arxiv.org/html/2610.17651v1/overview_code2worlds2.png",
+    "source": "https://arxiv.org/html/2610.17651v1#S1.F2",
+    "alt": " Overview of Code2Worlds-2. Two modules are appended to the original Code2Worlds pipeline to produce a simulator-compatible, interactable 4D world, and the illustrated scenes span five domains."
+  },
+  "2610.05033": {
+    "url": "https://arxiv.org/html/2610.05033v1/teaser.png",
+    "source": "https://arxiv.org/html/2610.05033v1#S0.F1",
+    "alt": " Overview of the gaming world scenarios generated by Code2Games."
+  },
+  "2610.31834": {
+    "url": "https://arxiv.org/html/2610.31834v1/Framework.png",
+    "source": "https://arxiv.org/html/2610.31834v1#S3.F2",
+    "alt": " WorldMirror framework. A coding agent maintains an editable world, invokes scene and object generation tools, and aligns camera, assets, and robot through assembly code. Rendered observations and execution fee"
+  },
+  "2610.34921": {
+    "url": "https://arxiv.org/html/2610.34921v1/baseline_t0.png",
+    "source": "https://arxiv.org/html/2610.34921v1#A2.F5",
+    "alt": " Throwing reference world and executable interventions. The frozen baseline and three altered inputs share the same camera and initial conditions for retained bodies. Each altered input removes the designated w"
+  },
+  "2611.35375": {
+    "url": "https://arxiv.org/html/2611.35375v1/method.png",
+    "source": "https://arxiv.org/html/2611.35375v1#S2.F3",
+    "alt": "从视频构建场景并通过程序查询的流程。"
+  },
+  "2611.34680": {
+    "url": "https://arxiv.org/html/2611.34680v1/methodv2.png",
+    "source": "https://arxiv.org/html/2611.34680v1#S3.F3",
+    "alt": "从能力探测到代理视频控制的编译流程。"
+  },
+  "2611.34671": {
+    "url": "https://arxiv.org/html/2611.34671v1/method.png",
+    "source": "https://arxiv.org/html/2611.34671v1#S2.F2",
+    "alt": "从真机重放到生成新演示的训练与采样流程。"
+  },
+  "2611.32445": {
+    "url": "https://arxiv.org/html/2611.32445v1/method_v4.png",
+    "source": "https://arxiv.org/html/2611.32445v1#S1.F2",
+    "alt": "可读写表面记忆与生成渲染器。"
+  },
+  "2611.28878": {
+    "url": "https://arxiv.org/html/2611.28878v1/method.png",
+    "source": "https://arxiv.org/html/2611.28878v1#S4.F3",
+    "alt": "三维记忆的写入、读取与视频生成。"
+  },
+  "2611.24869": {
+    "url": "https://arxiv.org/html/2611.24869v2/pipeline.png",
+    "source": "https://arxiv.org/html/2611.24869v2#S3.F2",
+    "alt": "规则图执行、实例绑定及视觉生成。"
+  },
+  "2611.22925": {
+    "url": "https://arxiv.org/html/2611.22925v2/data_pipeline.png",
+    "source": "https://arxiv.org/html/2611.22925v2#S3.F3",
+    "alt": "原文给出的程序代理与渲染接口。"
+  },
+  "2611.19247": {
+    "url": "https://arxiv.org/html/2611.19247v2/infer-pipeline.png",
+    "source": "https://arxiv.org/html/2611.19247v2#S4.F3",
+    "alt": "引擎控制与神经渲染的数据流。"
+  },
+  "2611.15602": {
+    "url": "https://arxiv.org/html/2611.15602v1/method.png",
+    "source": "https://arxiv.org/html/2611.15602v1#S3.F2",
+    "alt": "双视角共享代理、联合上下文及训练流程。"
+  },
+  "2612.08678": {
+    "url": "https://arxiv.org/html/2612.08678v1/fig1_architecture.svg",
+    "source": "https://arxiv.org/html/2612.08678v1#S2.F2",
+    "alt": "单目感知、编程重建及验证后逐步细化。"
+  },
+  "2612.02878": {
+    "url": "https://arxiv.org/html/2612.02878v1/framework.png",
+    "source": "https://arxiv.org/html/2612.02878v1#S2.F2",
+    "alt": "检索种子程序、运行CARLA再修订。"
+  },
+  "2612.10470": {
+    "url": "https://arxiv.org/html/2612.10470v1/fig_method_v4.png",
+    "source": "https://arxiv.org/html/2612.10470v1#S3.F2",
+    "alt": "从物体描述写出程序并用模拟反馈修正。"
+  },
+  "2611.34730": {
+    "url": "https://arxiv.org/html/2611.34730v1/fig_dataset.png",
+    "source": "https://arxiv.org/html/2611.34730v1#S3.F3",
+    "alt": "训练中不同材质及施力样本。"
+  },
+  "2611.34288": {
+    "url": "https://arxiv.org/html/2611.34288v1/pipeline_v69_rehearsal_control_en_20261113.png",
+    "source": "https://arxiv.org/html/2611.34288v1#S1.F2",
+    "alt": "三维排演、重投影和视频生成。"
+  },
+  "2611.32821": {
+    "url": "https://arxiv.org/html/2611.32821v1/physmend_repair_process_v9.png",
+    "source": "https://arxiv.org/html/2611.32821v1#S3.F3",
+    "alt": "定向修正仿真程序的过程。"
+  },
+  "2611.32786": {
+    "url": "https://arxiv.org/html/2611.32786v2/wpm_overview.png",
+    "source": "https://arxiv.org/html/2611.32786v2#S3.F4",
+    "alt": "初始几何、规则模拟和视频渲染。"
+  },
+  "2611.32483": {
+    "url": "https://arxiv.org/html/2611.32483v1/fig/Overview.png",
+    "source": "https://arxiv.org/html/2611.32483v1#S2.F2",
+    "alt": "候选计划经过程序和场景模型合并评分。"
+  },
+  "2611.30613": {
+    "url": "https://arxiv.org/html/2611.30613v2/fig2_framework.png",
+    "source": "https://arxiv.org/html/2611.30613v2#S3.F2",
+    "alt": "世界构建与每轮互动中的规划、核验和渲染。"
+  },
+  "2611.40749": {
+    "url": "https://arxiv.org/html/2611.40749v1/pic/workflow/tmp-workflow.png",
+    "source": "https://arxiv.org/html/2611.40749v1#S1.F2",
+    "alt": "当前世界程序与可复用经验构成两层修订。"
+  },
+  "2611.35062": {
+    "url": "https://arxiv.org/html/2611.35062v1/SWM_System_Overview.png",
+    "source": "https://arxiv.org/html/2611.35062v1#S2.F2",
+    "alt": "社会模拟、叙事选择与可执行控制。"
+  },
+  "2611.26994": {
+    "url": "https://arxiv.org/html/2611.26994v1/pipeline.png",
+    "source": "https://arxiv.org/html/2611.26994v1#S2.F2",
+    "alt": "用已知信息重建最小测量场景。"
+  },
+  "2611.36808": {
+    "url": "https://arxiv.org/html/2611.36808v1/fig_method_v10.png",
+    "source": "https://arxiv.org/html/2611.36808v1#S2.F2",
+    "alt": "先写任务世界、再写技能并验证预测。"
+  },
+  "2611.35702": {
+    "url": "https://arxiv.org/html/2611.35702v1/fig_method.png",
+    "source": "https://arxiv.org/html/2611.35702v1#S1.F2",
+    "alt": "游戏程序的构造与部署。"
+  },
+  "2611.41733": {
+    "url": "https://arxiv.org/html/2611.41733v1/fig-benchmark-protocol.svg",
+    "source": "https://arxiv.org/html/2611.41733v1#S2.F2",
+    "alt": "先游玩再复刻的评测协议。"
+  },
+  "2611.41314": {
+    "url": "https://arxiv.org/html/2611.41314v2/RIFT-picture.png",
+    "source": "https://arxiv.org/html/2611.41314v2#Sx1.F1",
+    "alt": "可运行重建程序的多引擎评测。"
+  },
+  "2611.41277": {
+    "url": "https://arxiv.org/html/2611.41277v1/fig3_method.png",
+    "source": "https://arxiv.org/html/2611.41277v1#S1.F2",
+    "alt": "几何流、独立参考素材与三维位置编码锚定。"
+  },
+  "2611.11344": {
+    "url": "https://arxiv.org/html/2611.11344v1/fig2_demo.png",
+    "source": "https://arxiv.org/html/2611.11344v1#S0.F2",
+    "alt": "迭代调用可执行空间状态并检查反馈。"
+  },
+  "2612.04169": {
+    "url": "https://arxiv.org/html/2612.04169v1/KVcache.png",
+    "source": "https://arxiv.org/html/2612.04169v1#S3.F3",
+    "alt": "DriveBlox把道路布局、每辆车的运动和观察车的轨迹写成可编辑代码，先渲染几何代理，再生成街景视频。每个对象只缓存看得最完整时的外观特征，重新出现时按它在新画面中的投影位置旋转位置编码，帮助渲染器找回同一辆车。"
+  },
+  "2612.01144": {
+    "url": "https://arxiv.org/html/2612.01144v2/overview.png",
+    "source": "https://arxiv.org/html/2612.01144v2#S1.F2",
+    "alt": "FastCWM让代码控制器每17帧提交一段增量程序，渲染器与同一段世界状态同步前进。训练时保留已验证的程序前缀，从首次失败处重采样后续路径，以物理执行和渲染结果为反馈，把修补轨迹蒸馏回单次生成的控制器。"
+  },
+  "2611.41729": {
+    "url": "https://arxiv.org/html/2611.41729v4/fig2_method.png",
+    "source": "https://arxiv.org/html/2611.41729v4#S2.F2",
+    "alt": "NavCWM用首视角观测重建可运行的导航场景，分别表示可走空间与可见外观。程序先检查场景连通性，让相机沿可行路线生成几何代理，再用代理约束冻结的视频模型。相同坐标还能用来建立可查询的三维空间记忆。"
+  },
+  "2611.40451": {
+    "url": "https://arxiv.org/html/2611.40451v1/pipeline_v2.png",
+    "source": "https://arxiv.org/html/2611.40451v1#S2.F3",
+    "alt": "StateStream把按时间到达的指令拆成有依赖关系的操作，在持续更新的程序里记录对象和已发生的事件。执行前从记录中取回相关对象的参考图，执行后从生成帧中核实变化，再把观察到的结果写回状态。"
+  },
+  "2611.38151": {
+    "url": "https://arxiv.org/html/2611.38151v1/images/fig3.jpg",
+    "source": "https://arxiv.org/html/2611.38151v1#S2.F3",
+    "alt": "VideoRSI让模型把镜头和物体运动写进共享时间轴上的四维场景程序，分别检查每一项约束。通过检查的自生成轨迹用于训练规划模型，程序给出的反馈也用于验证对编排流程的修改，最后按程序渲染控制信号生成视频。"
+  },
+  "2611.37932": {
+    "url": "https://arxiv.org/html/2611.37932v1/pipeline.png",
+    "source": "https://arxiv.org/html/2611.37932v1#S1.F2",
+    "alt": "Mundo从参考图像拟合对象和布局，让视觉检查修正场景程序，再把物体的外观与参与仿真的属性分开表示。修改场景后先执行物理引擎得到运动与代理帧，神经渲染器结合参考外观生成相应视频。"
+  },
+  "2611.37359": {
+    "url": "https://arxiv.org/html/2611.37359v1/framework.png",
+    "source": "https://arxiv.org/html/2611.37359v1#S3.F3",
+    "alt": "MemoRenderer把神经渲染器的外观记忆绑定到可执行场景的表面。静态物体用世界坐标，移动物体用自身坐标。相机再次看到某个表面时，按实例和表面位置检索历史特征，利用表面朝向筛选参考，避免让当前画面搜索整段历史。"
+  },
+  "2611.36327": {
+    "url": "https://arxiv.org/html/2611.36327v1/fig2.png",
+    "source": "https://arxiv.org/html/2611.36327v1#S2.F2",
+    "alt": "EnRealWorld将建造场景和检验场景交给不同代理。工程代理编写可运行的世界，研究代理自行设计干预并观察响应，把暴露的问题交回修订。验证过的修改经验还能在后续场景中复用。"
+  },
+  "2611.35782": {
+    "url": "https://arxiv.org/html/2611.35782v1/figures/fig_method_v8_times.png",
+    "source": "https://arxiv.org/html/2611.35782v1#S1.F2",
+    "alt": "MaLiang让程序逐帧写出整数画布，用离散编号标记角色部件和效果区域。轻量编码器把编号转成生成条件，实时学生模型据此补出纹理。修改局部编号即可改变某个动作或效果，同时保留其余区域的控制。"
+  },
+  "2612.08155": {
+    "url": "https://arxiv.org/html/2612.08155v1/system_overview.png",
+    "source": "https://arxiv.org/html/2612.08155v1#S2.F2",
+    "alt": "CS:WM用Rust引擎统一处理所有参与者的联合动作，每步只更新一份共享世界状态。带类型的接口将地图与实体状态投影到指定观察者视角，同一个视频Transformer从这些条件生成不同玩家的第一人称画面。"
+  },
+  "2612.02403": {
+    "url": "https://arxiv.org/html/2612.02403v1/dominocoder_overview.png",
+    "source": "https://arxiv.org/html/2612.02403v1#S3.F3",
+    "alt": "DominoPlanner学习把串联的物理事件拆成可执行工具调用。PhyHarness检查前一步输出能否作为下一步输入，将经过检查的数值轨迹或布局送入冻结的视频生成器。作者用成功与失败的成对方案训练规划器，再按需展开候选轨迹优化它。"
+  },
+  "2612.03471": {
+    "url": "https://arxiv.org/html/2612.03471v1/method_v7.png",
+    "source": "https://arxiv.org/html/2612.03471v1#S3.F2",
+    "alt": "PhysVideo先把运动要求写成场景程序并运行仿真，再从生成视频中独立跟踪物体，量测加速度、周期或回弹比。如果程序本身偏离目标就修改并重算，如果只有画面偏离仿真就重新渲染，给每段视频保留三组可核对的量值。"
+  },
+  "2612.06940": {
+    "url": "https://arxiv.org/html/2612.06940v1/workflow.png",
+    "source": "https://arxiv.org/html/2612.06940v1#S2.F2",
+    "alt": "CAP让多模态模型将可见对象及其状态变化编成程序，先画出二维或三维草稿，再把变动前后的草稿交给生成模型还原外观。机器人视频扩展从无描述录像提取程序运动轨迹，用草稿与原视频的配对来训练条件生成器。"
+  },
+  "2612.10326": {
+    "url": "https://arxiv.org/html/2612.10326v1/framework_overview.png",
+    "source": "https://arxiv.org/html/2612.10326v1#S0.F1",
+    "alt": "ST-CWM将对象、事件顺序和允许的时间窗写成同一份任务规则。搜索动作时逐步核对规则，执行时记录事件时钟；生成视频时只在可见表面对应的时空潜变量上施加条件，再用原规则核对成片中提示与响应是否同步。"
+  },
+  "2612.11222": {
+    "url": "https://arxiv.org/html/2612.11222v1/main_architecture.png",
+    "source": "https://arxiv.org/html/2612.11222v1#S2.F2",
+    "alt": "Seoul Drive Model用首尔的车道、信号和交通流测量初始化城市仿真。服务器代理编写并校正交通事件，周边车辆按各自的局部观察响应。渲染时从任一车辆观察共享状态，用同一份外观缓存对齐不同视角。"
+  },
+  "2612.11115": {
+    "url": "https://arxiv.org/html/2612.11115v1/scenefabric_overview.png",
+    "source": "https://arxiv.org/html/2612.11115v1#Sx2.F2",
+    "alt": "SceneFabric把语言要求编译成场景演化程序，显式写出事件触发条件、状态转移和终止条件。混合运行时从MuJoCo读出物理事件，执行语义规则后再发出控制动作；程序修订可以沿失败的执行轨迹回溯。"
+  },
+  "2612.10888": {
+    "url": "https://arxiv.org/html/2612.10888v1/fig2_overview_graphic.png",
+    "source": "https://arxiv.org/html/2612.10888v1#S3.F2",
+    "alt": "ProxyEditor只为需要修改的场景部分编写Three.js程序，用它描述动作时间、接触与目标几何。编码代理检查代理帧并修补，再让视频生成器读取局部结构和源片外观。渲染器只用时间编辑数据训练，还可测试未训练过的编辑类型。"
+  },
+  "2612.10094": {
+    "url": "https://arxiv.org/html/2612.10094v1/1_cropped.png",
+    "source": "https://arxiv.org/html/2612.10094v1#fig1",
+    "alt": "作者将交通编辑拆成干预策略与轨迹求解器。策略读取观测并提出编辑，求解器传播让行或跟驰等约束，仅改动受影响的参与者。训练奖励来自执行后的轨迹，合格方案最后才进入带多视角实例参考的视频渲染器。"
+  },
+  "2612.07890": {
+    "url": "https://arxiv.org/html/2612.07890v1/teaser.png",
+    "source": "https://arxiv.org/html/2612.07890v1#S0.F1",
+    "alt": "CodeV把导演指令编译成共享时间轴上的场景程序，让不同代理分别编排镜头与动作，执行后根据未满足的约束修补。视频生成器在不同几何精度的代理上学习跟随运动，并校正文本与代理内容的对应。"
+  },
+  "2612.05429": {
+    "url": "https://arxiv.org/html/2612.05429v2/s-game-architecture.png",
+    "source": "https://arxiv.org/html/2612.05429v2#S4.F13",
+    "alt": "Vidu S3-Game让编码代理生成可玩的游戏程序，并在互动中修改规则。键盘输入先交给引擎更新持久状态，低模RGB帧再驱动独立的流式视频模型。报告中角色对话与通用视频编辑属于另外两个分支。"
+  },
+  "2612.07016": {
+    "url": "https://arxiv.org/html/2612.07016v1/fig02-framework-v8-fe424eeddf08.png",
+    "source": "https://arxiv.org/html/2612.07016v1#S2.F3",
+    "alt": "EleNav用场景程序控制行人、轿门及机器人示范，训练融合视觉与激光雷达的动作片段策略。部署时通过短期行人预测与运动学推演检查候选动作，再执行符合通行和避让要求的方案。"
+  },
+  "2612.06486": {
+    "url": "https://arxiv.org/html/2612.06486v1/fig_teaser_wide.png",
+    "source": "https://arxiv.org/html/2612.06486v1#S0.F1",
+    "alt": "MemCWM利用代码世界给出的深度和相机，把当前像素投回保留的历史关键帧，只在同一表面确实可见时取回颜色。外观通过渲染器已有的参考图通道注入，重访门控让长期记忆集中在离开视野或远近发生明显变化的表面。"
+  },
+  "2612.05419": {
+    "url": "https://arxiv.org/html/2612.05419v1/pipeline_agentic_cond.png",
+    "source": "https://arxiv.org/html/2612.05419v1#S3.F2",
+    "alt": "InterPlay让代理先选出仿真器能够可靠描述的对象，重建并修订其物理场景，再执行Genesis生成轨迹。两阶段条件输入将这些对象锚定在轨迹上，未模拟的人体运动或光学效果则交给冻结的视频模型生成。"
+  },
+  "2612.11702": {
+    "url": "https://arxiv.org/html/2612.11702v1/data_pipeline.png",
+    "source": "https://arxiv.org/html/2612.11702v1#S3.F2",
+    "alt": "WorldRender把同一条相机轨迹对齐到多种几何精度的可执行Blender代理及真实感视频，保存同步深度与材质等几何信息。作者用这样的重访数据训练渲染器，按当前可见表面选取互补的过去视角，恢复离开视野后的外观。"
+  },
+  "2612.11280": {
+    "url": "https://arxiv.org/html/2612.11280v1/autosim_results_overview.png",
+    "source": "https://arxiv.org/html/2612.11280v1#S0.F1",
+    "alt": "AutoSim搜索能复现观测轨迹的完整仿真程序。编码代理执行候选，根据数据误差修改状态表示、物理机制或求解器，并保留版本历史。得到的模型可逐步运行，也可检查哪些边界条件或方程项支撑了预测。"
+  },
+  "2612.07009": {
+    "url": "https://arxiv.org/html/2612.07009v1/fig03_method.png",
+    "source": "https://arxiv.org/html/2612.07009v1#S1.F3",
+    "alt": "Onto在渲染前确定三维场景，让因果视频模型按场景深度跟随相机，同时把已生成的外观附着在静态表面或运动对象上。游戏逻辑与物理引擎可以更新同一几何，回访时渲染器从当前可见表面读取先前的颜色。"
+  },
+  "2612.02942": {
+    "url": "https://arxiv.org/html/2612.02942v1/method.png",
+    "source": "https://arxiv.org/html/2612.02942v1#S3.F2",
+    "alt": "UnboundRun用经检查的程序扩展跑酷赛道，游戏引擎执行操作并逐帧输出白模。渲染器依据引擎几何在历史缓存中找回当前表面此前可见的位置，只读取这些位置的特征，以两步采样生成对应风格的游戏画面。"
+  },
+  "2612.11686": {
+    "url": "https://arxiv.org/html/2612.11686v1/fig_workflow.png",
+    "source": "https://arxiv.org/html/2612.11686v1#S3.F4",
+    "alt": "WorldBind让代理在Blender编排可执行的四维场景，渲染随时间变化的控制视频。每份参考和控制帧都携带共享世界坐标，将移动的目标区域绑定到正确外观；训练仅用单目录像跨时间重投影构造监督。"
+  },
+  "2612.11071": {
+    "url": "https://arxiv.org/html/2612.11071v1/figure1_agent.png",
+    "source": "https://arxiv.org/html/2612.11071v1#S0.F1",
+    "alt": "LynnReal-Omni 2.0中的导演模型可调用代码工具构造白模三维代理，统一视频渲染器读取代理的镜头、运动与仿真时序，再按文本及外观参考生成画面。区域参考监督与训练混合用于减少白模材质泄漏，WorldDraft单独检查代码代理分支。"
   }
 }

@@ -12,7 +12,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-GROUPS = ("world", "representation", "policy")
+from collect import GROUPS
 
 
 def check(briefs, papers):
@@ -55,11 +55,15 @@ def check(briefs, papers):
             source(related)
         require(isinstance(brief.get("experiments"), list) and brief["experiments"], "missing experiment")
         for experiment in brief["experiments"]:
-            fields(experiment, "title metric unit locator analysis limitation")
+            fields(experiment, "title locator analysis limitation")
             source(experiment)
             rows = experiment.get("series")
-            require(isinstance(rows, list) and len(rows) >= 2, "chart needs comparable observations")
-            for row in rows:
+            if experiment.get("kind") == "qualitative":
+                require(rows is None, "qualitative evidence cannot contain chart data")
+            else:
+                fields(experiment, "metric unit")
+                require(isinstance(rows, list) and len(rows) >= 2, "chart needs comparable observations")
+            for row in rows or []:
                 fields(row, "label")
                 require(type(row.get("value")) in (int, float) and math.isfinite(row["value"]), "invalid chart value")
             if "figure" in experiment:
