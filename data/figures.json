@@ -1068,5 +1068,135 @@
     "url": "https://arxiv.org/html/2612.11880v1/edenlive-online-system.png",
     "source": "https://arxiv.org/html/2612.11880v1#S3.F2",
     "alt": "EdenLive让游戏引擎或场景程序维护世界状态并生成参考帧，用经对齐训练的视觉编码器传递运动与几何，首帧和文本指定最终外观。视频模型按短块因果生成；服务端重叠执行仿真、参考编码和下一块渲染，使用户操作能够持续进入程序。"
+  },
+  "2608.05747": {
+    "url": "https://arxiv.org/html/2608.05747v1/images/pipline.png",
+    "source": "https://arxiv.org/html/2608.05747v1#S3.F3",
+    "alt": "图3从场景、相机轨迹到标注，展示问题答案如何获得几何依据。"
+  },
+  "2608.13113": {
+    "url": "https://arxiv.org/html/2608.13113v1/teaser.png",
+    "source": "https://arxiv.org/html/2608.13113v1#S0.F1",
+    "alt": "图1把跨月采集与各类问题的取证区间对应起来。"
+  },
+  "2608.27529": {
+    "url": "https://arxiv.org/html/2608.27529v1/pipeline-5.png",
+    "source": "https://arxiv.org/html/2608.27529v1#S2.F3",
+    "alt": "图3展示11帧上下文、当前点图和相邻位姿如何共同输出全局重建。"
+  },
+  "2609.09145": {
+    "url": "https://arxiv.org/html/2609.09145v1/model_fig.png",
+    "source": "https://arxiv.org/html/2609.09145v1#S3.F3",
+    "alt": "图3将可见帧的外观描述与三维轨迹端点分开，标出块与块之间传递的内容。"
+  },
+  "2609.33616": {
+    "url": "https://arxiv.org/html/2609.33616v1/method1_v26.png",
+    "source": "https://arxiv.org/html/2609.33616v1#S3.F2",
+    "alt": "图2标出坐标问答预训练与后续带几何估计的推理训练如何连接。"
+  },
+  "2609.34148": {
+    "url": "https://arxiv.org/html/2609.34148v1/Spatial_Code_improved_compressed.png",
+    "source": "https://arxiv.org/html/2609.34148v1#S2.F2",
+    "alt": "图2展示对象掩码如何同度量深度在统一坐标系融合，以及最终写入提示的几何量。"
+  },
+  "2609.34630": {
+    "url": "https://arxiv.org/html/2609.34630v2/pipeline2.png",
+    "source": "https://arxiv.org/html/2609.34630v2#S4.F2",
+    "alt": "图2展示逐帧可见性判定，以及如何筛选已经移动且不在视野内的问答对象。"
+  },
+  "2609.38177": {
+    "url": "https://arxiv.org/html/2609.38177v1/ThinkingLLM_FIg1_3.png",
+    "source": "https://arxiv.org/html/2609.38177v1#S3.F1",
+    "alt": "图1从多视图输入追踪高斯摘要词元，同时标出用于训练的渲染与教师分支。"
+  },
+  "2609.34687": {
+    "url": "https://arxiv.org/html/2609.34687v1/constr_pipe.png",
+    "source": "https://arxiv.org/html/2609.34687v1#S3.F4",
+    "alt": "图4展示从房间轨迹生成先前视频、空间指令与导航回合的过程。"
+  },
+  "2609.39588": {
+    "url": "https://arxiv.org/html/2609.39588v1/imgs_final/dtw.png",
+    "source": "https://arxiv.org/html/2609.39588v1#S4.F5.sf3",
+    "alt": "图5c中，红色为视频定位轨迹，蓝色为地图候选路线，黑色连线表示动态时间规整建立的对应关系。"
+  },
+  "2610.08713": {
+    "url": "https://arxiv.org/html/2610.08713v1/pipeline_v3.png",
+    "source": "https://arxiv.org/html/2610.08713v1#S1.F2",
+    "alt": "每帧融合因果几何并决定是否回答。"
+  },
+  "2610.12282": {
+    "url": "https://arxiv.org/html/2610.12282v1/pipeline.png",
+    "source": "https://arxiv.org/html/2610.12282v1#S3.F2",
+    "alt": "同一空间地址保留多个观测状态，并稀疏读取。"
+  },
+  "2611.12011": {
+    "url": "https://arxiv.org/html/2611.12011v1/HIST3R_fig2_final_compressed.png",
+    "source": "https://arxiv.org/html/2611.12011v1#S3.F2",
+    "alt": "从历史估计方向与幅度后再更新三维状态。"
+  },
+  "2612.13697": {
+    "url": "https://arxiv.org/html/2612.13697v1/fig-02-method.png",
+    "source": "https://arxiv.org/html/2612.13697v1#S3.F2",
+    "alt": "GeoCompass将每个视图的相机编码或可学习相机查询与视觉token共同送入几何和语义分支。模型联合估计位姿与点图，并在训练问答时继续优化几何任务，同一模型可从RGB输入重建场景或回答空间关系。"
+  },
+  "2611.25865": {
+    "url": "https://arxiv.org/html/2611.25865v1/fig_architecture.png",
+    "source": "https://arxiv.org/html/2611.25865v1#S3.F3",
+    "alt": "ProSpace-VLM边接收图像边将流式重建器的相机与点图特征注入语言模型，在问题指定的空间条件成立时应答。训练和评测同时关注及时触发与正确沉默，能区分总爱回答和确实追踪到目标的模型。"
+  },
+  "2612.12180": {
+    "url": "https://arxiv.org/html/2612.12180v1/arch_v4.png",
+    "source": "https://arxiv.org/html/2612.12180v1#S4.F2",
+    "alt": "TAP3R让同一冻结的重建网络维护快慢两套状态。慢状态降低后续帧的写入幅度来保存全局参考，快状态适应近期运动，再把两者的位姿预测合成在线轨迹。"
+  },
+  "2611.39285": {
+    "url": "https://arxiv.org/html/2611.39285v1/nav3r_pipeline.png",
+    "source": "https://arxiv.org/html/2611.39285v1#S3.F2",
+    "alt": "Nav3R先把离线稀疏多视图的几何信息蒸馏给因果重建器，再结合在线深度更新有限大小的场景记忆。它筛掉不稳定候选，只将持续可见的目标线索交给冻结的MTU3D导航器。"
+  },
+  "2611.41145": {
+    "url": "https://arxiv.org/html/2611.41145v1/architecture_author.png",
+    "source": "https://arxiv.org/html/2611.41145v1#S3.F2",
+    "alt": "GT-VLM从冻结的几何骨干取出多层patch特征，经细化压缩形成局部token，另把相机与register特征变成全局token。两组表示同时交给语言模型，以空间问答监督训练读取方式。"
+  },
+  "2611.27915": {
+    "url": "https://arxiv.org/html/2611.27915v2/method_pipeline.png",
+    "source": "https://arxiv.org/html/2611.27915v2#S4.F3",
+    "alt": "StereoVLM在同步双目图像上显式学习像素对应与视差，并用当前相机标定将视差换算为公制深度。先训练点级几何，再延伸到物体级距离与尺度问答，分开检查立体观察与视差监督各自带来的改进。"
+  },
+  "2611.38360": {
+    "url": "https://arxiv.org/html/2611.38360v1/fig_pipeline_v19.png",
+    "source": "https://arxiv.org/html/2611.38360v1#S3.F2",
+    "alt": "作者先从视频重建场景，再把跨视图物体分割合并成带三维中心和尺寸的物体清单。冻结的视觉语言模型同时读取清单与视频作答，使用预测清单和真值清单的差距可定位上游感知瓶颈。"
+  },
+  "2612.07511": {
+    "url": "https://arxiv.org/html/2612.07511v1/spatialmem_pipeline_v46_scene_table.png",
+    "source": "https://arxiv.org/html/2612.07511v1#S2.F2",
+    "alt": "SpatialMem利用跨视图掩码拆开误合并的实例，通过视觉类别核验及碎块归并建立可复用的物体级三维记忆。固定几何程序和可训练问答读取器共享这份记忆，便于区分上游识别错误与下游推理错误。"
+  },
+  "2611.40532": {
+    "url": "https://arxiv.org/html/2611.40532v1/method_v2.png",
+    "source": "https://arxiv.org/html/2611.40532v1#S2.F2",
+    "alt": "WRAP把普通视频转成一组可寻址的物体点云，在图像上标出跨帧一致的身份。多模态模型先依据问题选择实体，再生成可执行程序，对其几何状态做测量或编辑。"
+  },
+  "2611.41695": {
+    "url": "https://arxiv.org/html/2611.41695v1/fig2-method.png",
+    "source": "https://arxiv.org/html/2611.41695v1#S2.F2",
+    "alt": "Dynamics-Claw从第一人称视频持续更新带时间范围的物体状态图。观察阶段把交互事件绑定到持久物体身份，答题阶段按问题调用图算子读取有效状态，避免把已过期的观察带进当前答案。"
+  },
+  "2609.04196": {
+    "url": "https://arxiv.org/html/2609.04196v1/framework_crop.png",
+    "source": "https://arxiv.org/html/2609.04196v1#S3.F3",
+    "alt": "F3 · 相机可控三维世界模型结构图"
+  },
+  "2610.29232": {
+    "url": "https://arxiv.org/html/2610.29232v1/ECCV-Figure_5.png",
+    "source": "https://arxiv.org/html/2610.29232v1#S3.F2",
+    "alt": "F2 · 工具辅助空间问答结构图"
+  },
+  "2611.40597": {
+    "url": "https://arxiv.org/html/2611.40597v1/framework.png",
+    "source": "https://arxiv.org/html/2611.40597v1#S3.F2",
+    "alt": "作者v1图2。图中CVGI对应观测写入，QHER对应提问后的历史读取，BDKM管理有预算约束的缓存。v2的图2同样区分这三个步骤。"
   }
 }

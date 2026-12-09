@@ -3868,6 +3868,629 @@
         "source": "https://arxiv.org/html/2612.13701v1#S1.I1",
         "status": "explicit"
       }
+    },
+    "2608.05747": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2608.05747v1",
+      "abstract": {
+        "text": "we introduce the Global-Spatial-Temporal Benchmark (GST-Bench), a VQA benchmark for global spatial…",
+        "source": "https://arxiv.org/abs/2608.05747v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce GST-Bench, a video-based VQA benchmark for evaluating global spatial awareness…"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2608.05747v1#S1.I1",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2608.13113": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2608.13113v1",
+      "abstract": {
+        "text": "We introduce EgoMonth, the first month-level egocentric video understanding benchmark. EgoMonth comprises…",
+        "source": "https://arxiv.org/abs/2608.13113v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "Dataset. We construct the first high-quality, month-level, egocentric, real-world multimodal long-video benchmark…"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2608.13113v1#S1.I1",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2608.27529": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2608.27529v1",
+      "abstract": {
+        "text": "Streaming 3D reconstruction from extremely long videos requires estimating camera motion and scene geometry online under bounded memory and computation. Early streaming models achieve causal, bounded-cost inference using finite context buffers or compact recurrent states, yet their estimates often deteriorate as sequences grow. Recent methods improve long-horizon stability by coupling short-range context with persistent or multi-level long-range memory. We pursue a different route: we keep the learned temporal state strictly local and formulate predictions whose targets remain independent of sequence length. We present ABot-Recon, a simple streaming model that caches KV features from only the preceding 11 frames. It predicts a point map in the current camera coordinate system together with an adjacent-frame relative pose. These predictions remain equivariant under changes of reference frame, and global poses and geometry are recovered through sequential composition. To reduce accumulated drift, a lightweight temporal refiner improves relative rotations using recent visual and motion context, while a composition-aware pose loss supervises multi-step pose composition. Extensive evaluations on challenging long-sequence benchmarks demonstrate the superior long-horizon performance of our local-context approach. On Oxford Spires, ABot-Recon achieves an ATE of 4.35 m and an RPE-R of $0.12^\\circ$, reducing both errors by approximately 40\\% relative to the best prior results.",
+        "source": "https://arxiv.org/abs/2608.27529v1"
+      },
+      "contributions": {
+        "items": [
+          "We establish a local-context formulation for ultra-long streaming 3D reconstruction, in which prediction targets remain local and their estimation ranges remain fixed as the sequence grows.",
+          "We introduce ABot-Recon, a streamlined streaming model that operates within a 12-frame temporal horizon, consisting of the current frame and KV features from the preceding 11 frames, and recovers global poses and geometry from reference-frame-consistent local predictions.",
+          "We stabilize long-horizon pose composition through a lightweight temporal rotation refiner and composition-aware pose supervision, achieving superior performance on challenging long-sequence benchmarks without persistent learned long-range memory."
+        ],
+        "source": "https://arxiv.org/html/2608.27529v1#S1.I1",
+        "status": "explicit"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "2609.09145": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2609.09145v1",
+      "abstract": {
+        "text": "We introduce Point4D, a feed-forward model for 4D reconstruction of long-range video…",
+        "source": "https://arxiv.org/abs/2609.09145v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We build a feed-forward pipeline for long-range 4D motion reconstruction, recovering per-point…"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2609.09145v1#S1.I1",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2609.33616": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2609.33616v1",
+      "abstract": {
+        "text": "We introduce SpatialSpeak, a two-stage framework that connects QA-native reconstruction pretraining with…",
+        "source": "https://arxiv.org/abs/2609.33616v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We establish that multi-view reconstruction pretraining substantially increases the benefit of explicit…"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2609.33616v1#S1.I1",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2609.34148": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2609.34148v1",
+      "abstract": {
+        "text": "We present Geometric Code, a perception-to-geometry pipeline that computes explicit spatial structure…",
+        "source": "https://arxiv.org/abs/2609.34148v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce Geometric Code, a training-free framework that augments VLM spatial reasoning…"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2609.34148v1#S1.I1",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2609.34630": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2609.34630v2",
+      "abstract": {
+        "text": "We introduce Beyond3D, the first VQA benchmark to isolate this ability in…",
+        "source": "https://arxiv.org/abs/2609.34630v2",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "A new problem. We formulate out-of-sight spatiotemporal reasoning: tracking the spatial state…"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2609.34630v2#S1.I1",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2609.38177": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2609.38177v1",
+      "abstract": {
+        "text": "Reasoning about the 3D world from multi-view images remains a fundamental challenge for Multimodal Large Language Models (MLLMs). While modern MLLMs handle single-image inputs effectively, they struggle to integrate evidence across viewpoints into a coherent 3D understanding. A growing body of work attempts to close this gap by injecting 3D awareness into MLLMs, either by boosting fine-grained pixel-level cross-view correspondence or by fusing features from 3D geometry foundation models, yet a substantial gap to human reasoning persists. In this work, we revisit human spatial reasoning, which suggests that rather than relying on fine-grained geometry cues, humans roughly identify common objects across views, infer the relative geometry between viewpoints, and assemble a coarse 3D layout of the scene. Inspired by this process, we introduce Imagine3D-LLM, an MLLM that learns to assemble a similar compact 3D representation of the scene and conditions its answer on this representation. Concretely, we append a small set of learnable summary tokens after the image tokens, decode them into a compact 3D Gaussian Splatting representation supervised by a photometric reconstruction loss, and train jointly with the standard next-token prediction objective. Notably, although only the summary tokens receive direct reconstruction supervision, this objective also induces stronger cross-frame correspondence within the LLM's underlying image features, suggesting that learning to reconstruct propagates 3D-aware signals throughout the model. As a result, Imagine3D-LLM consistently outperforms prior approaches across multiple spatial reasoning and 3D understanding benchmarks, suggesting that imagining the scene can be more effective than being told its pixel-wise geometry.",
+        "source": "https://arxiv.org/abs/2609.38177v1"
+      },
+      "contributions": {
+        "items": [
+          "Inspired by this human thinking process, we present Imagine3D-LLM, a framework that enables an MLLM to build an analogous compact 3D reconstruction of the scene before answering. To enable this, we introduce a compact set of learnable Gaussian summary tokens, which are appended to the sequence of image tokens fed into the LLM. From these tokens, we decode the parameters of 3D Gaussian Splatting (3DGS) [42] primitives, so that each Gaussian summary token corresponds to a small set of 3D Gaussians that together explain a portion of the scene."
+        ],
+        "source": "https://arxiv.org/html/2609.38177v1#S1.p4.1",
+        "status": "passage"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "2609.34687": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2609.34687v1",
+      "abstract": {
+        "text": "Spatial reasoning is fundamental to embodied agents, yet it remains unclear whether spatial understanding can be carried forward to guide sequential interactions. Existing spatial-reasoning benchmarks typically terminate at offline predictions, while navigation benchmarks evaluate spatial reasoning as part of instruction following and exploration. We introduce VCN-Bench, a \\textbf{V}ideo-\\textbf{C}ontextualized \\textbf{N}avigation benchmark for probing closed-loop spatial reasoning over prior visual experience in MLLMs. Given a prior video covering both the initial location and destination, the agent is tasked with reasoning out the instruction-specified target and navigating toward it with the inferred spatial context. Built on Matterport3D, VCN-Bench contains five instruction types, 100k training episodes, and 1,250 evaluation episodes. Navigation serves as the primary evaluation, while diagnostic goal identification helps distinguish destination-resolution errors from subsequent navigation failures. We further propose MV-DualVLN, a planning-oriented baseline that jointly leverages prior video and in-episode observations. Experiments reveal limited navigation performance, a substantial destination-resolution-to-navigation gap, and frequent navigation failures even after correct destination identification.",
+        "source": "https://arxiv.org/abs/2609.34687v1"
+      },
+      "contributions": {
+        "items": [
+          "We introduce VCN-Bench, a video-contextualized navigation benchmark with five instruction types for probing closed-loop spatial reasoning over prior visual experience in MLLMs.",
+          "We propose a navigation-centered evaluation protocol in which navigation serves as the primary task and goal identification provides a diagnostic probe for distinguishing destination-resolution errors from subsequent navigation failures.",
+          "We introduce MV-DualVLN as a reference baseline for VCN-Bench. Analyses reveal bottlenecks in both destination resolution and navigation, as well as a substantial gap between them."
+        ],
+        "source": "https://arxiv.org/html/2609.34687v1#S1.I1",
+        "status": "explicit"
+      },
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    "2609.39588": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2609.39588v1",
+      "abstract": {
+        "text": "We push the frontier of large-scale spatial intelligence in Vision-Language Models (VLMs) and introduce the first benchmark that probes geographical layout understanding from real-world videos, spanning up to 1km distances. Inspired by the cognitive science literature, we evaluate models against the hierarchical stages of human spatial awareness: anchoring via landmarks, connecting them through routes, and integrating these into global mental maps. Extensive experiments reveal a fundamental divergence in how current AI models process spatial information. Instead of utilising true path integration or forming geometric survey knowledge, we find that VLMs rely almost entirely on 2D visual recognition and text-matching to bypass complex spatial reasoning. The benchmark is publicly available at this https URL.",
+        "source": "https://arxiv.org/abs/2609.39588v1"
+      },
+      "contributions": {
+        "items": [
+          "We present KilometerVision, the first benchmark to comprehensively assess VLMs’ city-scale spatial intelligence from real-world videos. We take inspiration from the landmarks-route-map paradigm from the large-scale spatial cognitive literature [45, 10, 26] and define tasks in multiple-choice video QA format to comprehensively evaluate the existence of these three types of spatial constructs: landmarks (ability to identify and localise salient objects), routes (egocentric turn-by-turn representations linking two locations), and survey knowledge (allocentric maps integrating multiple routes) [51]; see Fig. 1 (right)."
+        ],
+        "source": "https://arxiv.org/html/2609.39588v1#S1.p3.1",
+        "status": "passage"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "2610.08713": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2610.08713v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Embodied agents must reason about 3D space while the video is still arriving, answering questions as soon as they have observed enough of the scene. VLMs that incorporate 3D geometric priors achieve strong spatial reasoning, but they operate offline, i.e., the full video must be available before they produce an answer. Streaming VLMs process frames causally and decide for themselves when to respond, yet they lack explicit 3D representations. We present SpaTime, a streaming VLM that fuses causal geometry tokens into the language model at every frame, using only the frames observed so far. To supervise when the model answers, we propose a response-time loss that maps per-frame response probabilities to a differentiable expected response time and penalizes the distance from the ground-truth frame. For evaluation, we construct StreamVSTI-Bench and StreamVSI-Bench, streaming adaptations of VSTI-Bench and VSI-Bench. On StreamVSTI-Bench, SpaTime reaches 49.2% overall accuracy and reduces the mean response-time error by 66% relative to the strongest streaming baseline.",
+        "source": "https://arxiv.org/abs/2610.08713v1"
+      },
+      "contributions": {
+        "status": "explicit",
+        "items": [
+          "We introduce SpaTime, a streaming VLM that fuses causal 3D geometry tokens into a language model without consulting future frames, at constant cost per frame.",
+          "We propose a response-time loss that supervises when the model answers, penalizing a predicted response time in proportion to its distance from the correct frame.",
+          "We develop a streaming conversion pipeline for spatial QA and use it to build two benchmarks, StreamVSTI-Bench and StreamVSI-Bench. Extensive experiments on both show that SpaTime outperforms streaming baselines and narrows the gap to offline spatial specialists."
+        ],
+        "source": "https://arxiv.org/html/2610.08713v1#S1.I1"
+      }
+    },
+    "2610.33558": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2610.33558v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "the number of required turns increases",
+        "source": "https://arxiv.org/abs/2610.33558v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "status": "passage",
+        "items": [
+          "lifts 2D groundings into a reconstructed metric 3D map"
+        ],
+        "source": "https://arxiv.org/html/2610.33558v1#S1.I1.i2.p1.1",
+        "excerpt": true
+      }
+    },
+    "2610.22356": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2610.22356v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Geometry thus enters attention as position rather than as fused reconstruction features.",
+        "source": "https://arxiv.org/abs/2610.22356v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "status": "passage",
+        "items": [
+          "stepwise targets derived from verified single-step relations"
+        ],
+        "source": "https://arxiv.org/html/2610.22356v1#S1.I1.i2.p1.1",
+        "excerpt": true
+      }
+    },
+    "2611.15680": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2611.15680v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "query a scene graph for spatial information",
+        "source": "https://arxiv.org/abs/2611.15680v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "status": "passage",
+        "items": [
+          "exposes a metric scene graph to the VLM"
+        ],
+        "source": "https://arxiv.org/html/2611.15680v1#S1.p5.1",
+        "excerpt": true
+      }
+    },
+    "2611.02026": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2611.02026v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "a shared, camera-anchored metric coordinate frame",
+        "source": "https://arxiv.org/abs/2611.02026v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "status": "passage",
+        "items": [
+          "jointly recovering object-level 3D bounding boxes from real multi-view observations"
+        ],
+        "source": "https://arxiv.org/html/2611.02026v1#S1.I1.i1.p1.1",
+        "excerpt": true
+      }
+    },
+    "2611.09816": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2611.09816v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "RGB-D videos with camera parameters",
+        "source": "https://arxiv.org/abs/2611.09816v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "status": "passage",
+        "items": [
+          "evidence-aware task execution over BEV-indexed metric scene memory"
+        ],
+        "source": "https://arxiv.org/html/2611.09816v1#S1.p6.1",
+        "excerpt": true
+      }
+    },
+    "2611.19803": {
+      "version": "arXiv v3",
+      "source": "https://arxiv.org/html/2611.19803v3",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "future-dynamics prediction beyond the observation boundary",
+        "source": "https://arxiv.org/abs/2611.19803v3",
+        "excerpt": true
+      },
+      "contributions": {
+        "status": "passage",
+        "items": [
+          "retrospective understanding and prospective reasoning through a shared evolving 4D state"
+        ],
+        "source": "https://arxiv.org/html/2611.19803v3#S1.I1.i1.p1.1",
+        "excerpt": true
+      }
+    },
+    "2610.12282": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2610.12282v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Streaming 3D reconstruction must preserve evidence from each frame while processing an expanding scene online. Spatial memory is a natural fit because it organizes history by reconstructed 3D location. Yet Point3R uses spatial proximity both to associate a new observation with an existing memory entry and to decide whether to fuse it, conflating co-location with state identity. Because pointers summarize image patches, nearby pointers may encode distinct surfaces, viewpoints, or visibility conditions; averaging them can destroy complementary evidence before later frames disambiguate it. We argue that location should determine address, not whether observations must merge. Slot3R realizes this principle as a training-free, set-associative retrofit that lets multiple states coexist at a shared address while keeping the pretrained Point3R backbone frozen. A bounded sparse readout further decouples persistent storage from per-frame decoder access. At 300-500 sampled frames, Slot3R reduces Point3R's point-cloud accuracy error (Acc) by 57.1%-63.1% on 7Scenes and 64.0%-72.0% on NeuralRGBD, lowers Sim(3)-aligned absolute trajectory error (ATE) on all three pose benchmarks, and remains competitive on video-depth estimation. It completes all evaluated settings from 600 to 1000 sampled frames at about 19 FPS under the same protocol, whereas Point3R and InfiniteVGGT run out of memory at 800 frames and beyond.",
+        "source": "https://arxiv.org/abs/2610.12282v1"
+      },
+      "contributions": {
+        "status": "explicit",
+        "items": [
+          "We reveal that conflating spatial proximity with state identity can cause premature information collapse in streaming spatial memory.",
+          "We introduce Slot3R, a training-free set-associative spatial memory that preserves distinct local states while selectively consolidating consistent observations.",
+          "We develop a bounded sparse spatial readout that decouples allocated persistent storage from per-frame access cost.",
+          "Without any additional training, Slot3R sets a new state of the art for long-sequence point-cloud reconstruction on 7Scenes, while scaling robustly to streams of up to 1000 frames."
+        ],
+        "source": "https://arxiv.org/html/2610.12282v1#S1.I1"
+      }
+    },
+    "2611.12011": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2611.12011v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Streaming 3D reconstruction with recurrent states enables long-video scene understanding under bounded memory, but turns reconstruction into a state-evolution problem: each incoming frame updates a compact scene memory on which all subsequent predictions depend, so unreliable updates overwrite historical context and accumulate into long-horizon geometric drift. We analyze CUT3R-style recurrent updates through a direction--magnitude decomposition, in which the magnitude sets the update gain, i.e., how strongly an observation is written into the state, and the direction encodes the geometric intent, i.e., where the update drives the state. This decomposition provides a unified view of CUT3R and its variants, revealing that existing training-free extensions perform magnitude-only control: they can attenuate an unreliable update but cannot correct its direction. We propose HIST3R, a training-free framework built on CUT3R that controls both components using history. HIST3R rectifies the update direction using locally consistent historical states, and modulates the update magnitude according to the visual discrepancy between the current observation and its history, suppressing redundant updates while preserving complementary evidence. Across camera pose estimation, 3D reconstruction, and video depth estimation, HIST3R consistently improves long-horizon performance while retaining the memory footprint and inference speed of CUT3R. With 1000 input frames, it reduces ATE by 23.87% on ScanNet and 33.65% on TUM-Dynamics relative to the strongest competing method; with 500 frames, it improves median reconstruction accuracy over the strongest CUT3R-based variant by 56.52% on 7-Scenes and 33.96% on NRGBD.",
+        "source": "https://arxiv.org/abs/2611.12011v1"
+      },
+      "contributions": {
+        "status": "explicit",
+        "items": [
+          "We introduce a direction–magnitude decomposition of recurrent state updates, which unifies CUT3R and its variants and reveals update direction as the missing control axis for long-horizon reliability.",
+          "We propose HIST3R, a training-free extension of CUT3R that rectifies geometric intent with historical recurrent states and modulates update gain with observation–history visual discrepancy, while preserving the memory footprint and inference speed of CUT3R.",
+          "We demonstrate consistent long-horizon improvements across camera pose estimation, 3D reconstruction, and video depth estimation. At 1000 input frames, HIST3R reduces ATE over the second-best method, TTSA3R, by 23.87% on ScanNet and 33.65% on TUM-Dynamics; at 500 frames, it improves median reconstruction accuracy over TTSA3R by 56.52% on 7-Scenes and 33.96% on NRGBD."
+        ],
+        "source": "https://arxiv.org/html/2611.12011v1#S1.I1"
+      }
+    },
+    "2611.00756": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/pdf/2611.00756v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Streaming 3D reconstruction models keep past video frames in a recurrent state, fast weights from test-time training, or a key-value (KV) cache. Each written frame shifts the coordinate frame of later cameras or occupies GPU memory. Training-free rules decide what to write from a signal of the current frame. How much they write accounts for their mean accuracy: spending the update budget of a gate at uniformly spaced frames, with no signal, matches nine published gates, and the budget bounds the drift of the state wherever the writes fall. We propose SceneBound, a training-free rule that writes a frame only when its predicted camera pose lies at least a fixed radius from every stored keyframe. Its keyframe count stays within a constant factor of the covering number of the visited poses, the fewest views that keep a keyframe near every camera, so the count grows with the places visited and stays flat when the camera returns. In large scenes, SceneBound closes a submap once decoding its first frame again reveals drift. SceneBound uses one radius across four released models and three memory types. In the recurrent state of CUT3R and the KV cache of StreamVGGT, it achieves the lowest mean trajectory error among the published training-free rules we evaluate, in one pass and over nine passes of a scene, where its keyframes grow by 3% to 6%.",
+        "source": "https://arxiv.org/abs/2611.00756v1"
+      },
+      "contributions": {
+        "status": "passage",
+        "items": [
+          "We propose SceneBound, a training-free rule that lets the scene set the amount"
+        ],
+        "source": "https://arxiv.org/pdf/2611.00756v1#page=2"
+      }
+    },
+    "2611.04221": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2611.04221v2",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Only 1.28 million adapter parameters are trained.",
+        "excerpt": true,
+        "source": "https://arxiv.org/abs/2611.04221v2"
+      },
+      "contributions": {
+        "items": [
+          "Joint state–memory adaptation on a frozen recurrent backbone."
+        ],
+        "excerpt": true,
+        "status": "explicit",
+        "source": "https://arxiv.org/html/2611.04221v2#S1.I1.i1.p1.1"
+      }
+    },
+    "2611.40597": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/pdf/2611.40597v2",
+      "abstract": {
+        "text": "question-conditioned retrieval at answer time",
+        "source": "https://arxiv.org/abs/2611.40597v2",
+        "excerpt": true
+      },
+      "contributions": {
+        "source": "https://arxiv.org/pdf/2611.40597v2#page=2",
+        "status": "passage",
+        "items": [
+          "We propose GeoRecall, coupling observation-time multilevel geometric interaction with answer-time historical evidence…"
+        ],
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2612.13697": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.13697v1",
+      "abstract": {
+        "text": "An image records a projection of a three-dimensional scene, so the apparent positions and sizes of objects depend jointly on scene structure and camera configuration. Viewing geometry therefore provides a common reference for reconstructing the scene and reasoning about its spatial relationships. We introduce GeoCompass, a camera-aware geometric vision-language model that makes this connection explicit by treating camera geometry as both an input modality and a prediction target. A dedicated camera encoder integrates supplied camera parameters into the multimodal representation, where camera tokens interact with geometric and semantic features through shared attention. Joint geometric and language learning couples camera estimation with depth and three-dimensional scene structure, retaining geometric supervision as the model learns to answer spatial questions. The same camera interface supports RGB-only inference through learned queries, allowing scene reconstruction and spatial reasoning directly from images. Experiments demonstrate improved geometric perception and spatial reasoning, with all public benchmark results obtained from RGB input alone. GeoCompass achieves the highest RE-VSI average among the evaluated models below 7B and the highest MindCube score among the compared methods. Our code, checkpoints, and data will be publicly available soon.",
+        "source": "https://arxiv.org/abs/2612.13697v1"
+      },
+      "contributions": {
+        "items": [
+          "We introduce GeoCompass, a camera-aware geometric VLM that connects scene estimation and spatial reasoning through viewing geometry, with a unified interface for observations with or without camera parameters.",
+          "We develop a joint learning formulation that couples reconstruction with camera estimation and retains geometric supervision during spatial instruction tuning, grounding spatial reasoning in scene geometry.",
+          "We introduce a real-world spatial understanding benchmark using device captures and online camera pose estimates, enabling evaluation of object relationships and physical properties under practical sensing conditions."
+        ],
+        "source": "https://arxiv.org/html/2612.13697v1#S1.I1",
+        "status": "explicit"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "2611.25865": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2611.25865v1",
+      "abstract": {
+        "text": "determines whether and when to respond as the stream unfolds",
+        "source": "https://arxiv.org/abs/2611.25865v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "Our contributions are (i) the formulation of proactive spatial reasoning, a task…"
+        ],
+        "source": "https://arxiv.org/html/2611.25865v1#S1.p8.1",
+        "status": "passage",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2612.12180": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.12180v1",
+      "abstract": {
+        "text": "slow and fast recurrent states",
+        "source": "https://arxiv.org/abs/2612.12180v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "Horizon-dependent write rates.…"
+        ],
+        "source": "https://arxiv.org/html/2612.12180v1#S1.I1",
+        "status": "passage",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2611.39285": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2611.39285v1",
+      "abstract": {
+        "text": "Embodied understanding and navigation require persistent spatial memory to identify observed objects and guide actions across changing viewpoints. Learned streaming reconstruction can maintain such memory, but its geometry must be accurate enough for downstream use, and persistent reconstruction errors and irrelevant geometry can disrupt policy decisions. We present Nav3R, which converts streaming scene reconstruction into controlled memory for embodied understanding and navigation. A separate geometric-hint branch conditions causal streaming reconstruction on depth, validity, and confidence; offline hints come from sparse-view priors, while online deployment uses sensor depth directly. Geometrically consistent updates are admitted to a bounded memory that protects goal evidence, a fine-tuned point backbone proposes verified goal clusters, and a gate inserts a cluster into the frozen MTU3D policy only when it is persistent and more confident than the policy's own candidates. On held-out HM3D and 27 external sequences, the six-channel reconstruction front end reduces all six aggregate errors. For Embodied Understanding, pre-registered confirmations on new episodes raise the category-level overlap between designated and observed goal surfaces by 2.66 points on fixed trajectories and by 3.69 points during active exploration. On all 1,000 HM3D ObjectNav-v2 validation episodes, Nav3R raises success at the standard 0.10 m criterion from 65.4% to 69.0% (+3.60 points, 95% CI [+1.71,+5.77]) and SPL by 1.47 points. Current-scene controls remove both gains. Direct accumulation of noise-free simulator depth, a privileged geometric reference, matches Nav3R in navigation (69.4%) but designates more goal surface, so Nav3R attains about half of the reference understanding gain. These results support current-scene geometry as useful memory for embodied understanding and navigation under a frozen policy.",
+        "source": "https://arxiv.org/abs/2611.39285v1"
+      },
+      "contributions": {
+        "items": [
+          "We develop a sparse-view guided streaming reconstruction pipeline that combines overlap-aware view selection, frozen sparse-view priors, and a separate depth/validity/confidence hint…"
+        ],
+        "source": "https://arxiv.org/html/2611.39285v1#S1.I1",
+        "status": "passage",
+        "excerpt": true
+      },
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    "2611.41145": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2611.41145v1",
+      "abstract": {
+        "text": "Vision-language models achieve strong semantic understanding but still struggle with spatial reasoning. Recent approaches address this gap by incorporating pretrained 3D geometric priors. We introduce GT-VLM, which organizes these priors to jointly expose local spatial structure and global scene context for reasoning. Our tokenizer integrates multi-level geometry through DPT refinement and a native-feature bypass to form spatially compressed local tokens, while separately adapting camera and register features into global tokens. Dedicated geometry inputs complement semantic vision through spatial alignment with RGB observations. We jointly train the tokenizer and language-model adapters through single-stage language supervision. GT-VLM demonstrates strong video and multi-view spatial reasoning, achieving the highest spatial and overall averages in our comparison: 62.87% and 66.00% across eight spatial and two general visual benchmarks. Its spatial average exceeds SenseNova-SI1.5 and GeoSR3D by 3.59 and 10.09 percentage points, respectively. Beyond question answering, the learned representation provides a stronger initialization for robotic manipulation. With a GROOT action head and the same benchmark-specific action post-training recipe, GT-VLM improves success over instruction-only finetuning by 0.50, 1.81, and 2.84 percentage points on LIBERO, LIBERO-Plus, and RoboTwin c2c, respectively.",
+        "source": "https://arxiv.org/abs/2611.41145v1"
+      },
+      "contributions": {
+        "items": [
+          "A local-global tokenizer for 3D priors. Our tokenizer organizes pretrained 3D priors into dedicated local and global inputs. DPT refinement and the native-feature bypass integrate features from multiple encoder depths into the local representation, while a separate adapter provides global scene information.",
+          "Stronger spatial reasoning through structured geometry. GT-VLM achieves an eight-benchmark spatial average of 62.87%, exceeding SenseNova-SI1.5 and GeoSR3D by 3.59 and 10.09 percentage points, respectively. Interface ablations further support the proposed geometry representation and input design.",
+          "A better initialization for action learning. Used to initialize GROOT policies, the same instruction-tuned checkpoint improves success over instruction-only finetuning by 0.50, 1.81, and 2.84 percentage points on LIBERO, LIBERO-Plus, and RoboTwin c2c with the same action post-training recipe."
+        ],
+        "source": "https://arxiv.org/html/2611.41145v1#S1.I1",
+        "status": "explicit"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "2611.27915": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2611.27915v2",
+      "abstract": {
+        "text": "directly from calibrated binocular observations",
+        "source": "https://arxiv.org/abs/2611.27915v2",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce StereoVLM, the first geometry-aware binocular VLM for metric 3D spatial…"
+        ],
+        "source": "https://arxiv.org/html/2611.27915v2#S1.I1",
+        "status": "passage",
+        "excerpt": true
+      },
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    "2611.38360": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2611.38360v1",
+      "abstract": {
+        "text": "Vision-language models (VLMs) still struggle to reason about space from video, misjudging distances, sizes and directions. Yet simply telling them where objects are can make a large difference. Given the video together with a text list of the objects in the scene and their ground-truth metric 3D boxes, Gemini 3.8 Flash answers correctly 94.8% of a sample of questions from the spatial benchmark VSI-Bench, compared with 68.6% from the video alone. This 26.2-point gain shows that the VLM can use 3D geometry to answer spatial questions much more accurately than it can infer that geometry from video. The challenge is to recover such a list from images. We therefore build an object-centric 3D representation with off-the-shelf reconstruction and segmentation models, once per scene and before any question is known. Given to the VLM alongside the original frames, it significantly improves accuracy on four spatial benchmarks, without fine-tuning any model. It also improves all five frontier VLMs we tested and provides larger gains than other 3D perception methods with the same VLM. In a controlled study, we introduce one type of error at a time into ground-truth lists to see which errors matter most to the VLM. Missing an object needed to answer a question costs the VLM two thirds of what the whole list adds. In contrast, adding unrelated objects barely affects its answers, although detection metrics count each of them as an error. Our results show that conventional detection metrics do not fully reflect what matters for VLM spatial reasoning. Covering every object a question may ask about matters more than avoiding unrelated detections.",
+        "source": "https://arxiv.org/abs/2611.38360v1"
+      },
+      "contributions": {
+        "items": [
+          "We show that frontier VLMs can reason accurately about 3D space when given explicit scene geometry. On a sample of VSI-Bench, five VLMs reach 85.5–95.5% accuracy with ground-truth object lists, without fine-tuning.",
+          "We build such lists from images alone, using off-the-shelf models. Our list significantly improves spatial reasoning on four benchmarks and provides larger gains than the evaluated 3D perception and prompting methods under the same VLM.",
+          "We study which errors in a 3D representation affect spatial reasoning. Our controlled experiments show that missing objects needed to answer a question is particularly costly, while conventional detection metrics often penalize errors that have little effect on the VLM.",
+          "We will release the source code, the lists of all evaluated scenes, the prompts and VLM answers, together with the error-injection code and the protocol fixed before the controlled study"
+        ],
+        "source": "https://arxiv.org/html/2611.38360v1#S1.I1",
+        "status": "explicit"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "2612.07511": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.07511v1",
+      "abstract": {
+        "text": "separates connected objects and consolidates fragmented instances",
+        "source": "https://arxiv.org/abs/2612.07511v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "Our contributions are threefold.…"
+        ],
+        "source": "https://arxiv.org/html/2612.07511v1#S1.p5.1",
+        "status": "passage",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2611.40532": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2611.40532v1",
+      "abstract": {
+        "text": "an addressable and executable 3D scene state for MLLMs",
+        "source": "https://arxiv.org/abs/2611.40532v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose WRAP, a spatial reasoning framework that connects video observations to…"
+        ],
+        "source": "https://arxiv.org/html/2611.40532v1#S1.I1",
+        "status": "passage",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2611.41695": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2611.41695v1",
+      "abstract": {
+        "text": "Understanding a physical scene from streaming egocentric video requires following how objects are handled, moved, and related to one another while the observer moves, often after the relevant objects have left view. Past observations may remain accurate records yet no longer describe the scene at the moment a question is asked. We introduce Dynamics-Claw, an agentic framework for streaming video understanding in the physical 4D world. Its core is an event-and-object-aware 4D state graph, in which persistent object identities link time-scoped spatial states, interaction events, and supporting evidence; the graph serves as structured context for the agent. A harness coordinates two loops around a frozen vision-language model: the observation loop binds interaction events to tracked objects and updates their states as the stream arrives, while the query loop lets the agent call graph operators to retrieve, compute, and verify the states required by each question. We evaluate Dynamics-Claw on UCS-Bench, OVO-S-Bench, and Beyond3D against streaming, spatial, and retrieval-based memories. It achieves the best overall accuracy on all three benchmarks, and ablations show that state-graph access, event processing, and graph-operator readout each contribute.",
+        "source": "https://arxiv.org/abs/2611.41695v1"
+      },
+      "contributions": {
+        "items": [
+          "We introduce Dynamics-Claw, an agentic framework for streaming video understanding in the physical 4D world. It answers spatiotemporal questions about object states, interactions, and spatial relations in evolving scenes, including when the relevant objects are no longer visible.",
+          "We design an event-and-object-aware 4D state graph shared by two loops. The observation loop binds interaction events to persistent objects and updates their time-scoped spatial states; the query loop provides the graph as structured context and its operators as tools, so that the agent selects, computes, and verifies states instead of reconstructing them from retrieved history.",
+          "We evaluate Dynamics-Claw on UCS-Bench, OVO-S-Bench, and Beyond3D against streaming, spatial, and retrieval-based memories. Dynamics-Claw achieves the best overall accuracy on all three benchmarks, and ablations show that state-graph access, event processing, and graph-operator readout each contribute to its performance."
+        ],
+        "source": "https://arxiv.org/html/2611.41695v1#S1.I1",
+        "status": "explicit"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "2612.01380": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/pdf/2612.01380v1",
+      "abstract": {
+        "text": "Open-vocabulary 3D visual grounding from streaming observations requires embodied agents to preserve visual and geometric evidence for queries about previously observed objects. Existing methods based on 3D Gaussian Splatting (3DGS) often precompute and store detailed semantic representations, increasing processing and storage costs as observations accumulate and risking a mismatch with the object granularity and spatial relations required by later queries. We propose OnQue, a novel agentic memory framework for efficient grounding using 3DGS. OnQue separates Persistent Spatial Memory (PSM) from Transient Semantic Structure (TSS), preserving scene geometry and appearance in an incrementally updated Gaussian map. For each query, we render relevant views to construct a Query-adaptive Agentic Graph (Q-Graph) containing only the required objects, parts, and spatial relations, without retaining original RGB observations in PSM. Within Q-Graph, the Node Agent associates candidate objects and parts with Gaussian regions, while the Edge Agent evaluates spatial relations using visual and geometric evidence to select targets from these candidates. The Review Agent checks the results against the original query and guides targeted revisions. After grounding, Q-Release discards Q-Graph while retaining PSM, improving storage efficiency by preventing query-specific semantic structures from accumulating. Using the same Gaussian map across methods, OnQue achieves higher grounding accuracy than streaming and offline 3DGS baselines, despite their precomputed or incrementally maintained semantic representations, while also requiring less processing time, persistent storage, and peak GPU memory usage.",
+        "source": "https://arxiv.org/abs/2612.01380v1"
+      },
+      "contributions": {
+        "source": "https://arxiv.org/pdf/2612.01380v1#page=2",
+        "status": "passage",
+        "items": [
+          "We propose OnQue, an agentic memory framework for streaming open-vocabulary 3D visual grounding."
+        ]
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "2609.04196": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2609.04196v1",
+      "abstract": {
+        "text": "We propose Puffin-World, a unified multimodal architecture that integrates physical understanding, spatial…",
+        "source": "https://arxiv.org/abs/2609.04196v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose Puffin-World, a unified multimodal model that formulates native 3D world…"
+        ],
+        "status": "explicit",
+        "source": "https://arxiv.org/html/2609.04196v1#S1",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2610.29232": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2610.29232v1",
+      "abstract": {
+        "text": "Vision-Language Models (VLMs) excel at 2D recognition but often fail to maintain…",
+        "source": "https://arxiv.org/abs/2610.29232v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce query-conditioned 3D acquisition and a compact symbolic interface that exposes…"
+        ],
+        "status": "explicit",
+        "source": "https://arxiv.org/html/2610.29232v1#S1",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
     }
   }
 }

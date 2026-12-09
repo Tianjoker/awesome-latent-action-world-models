@@ -1,7 +1,7 @@
 "use strict";
 
 const groupNames = {
-  all: "全部论文", world: "潜动作世界模型", representation: "潜动作表示学习", policy: "潜动作策略与控制", code: "Code World Models",
+  all: "全部论文", world: "潜动作世界模型", representation: "潜动作表示学习", policy: "潜动作策略与控制", code: "Code World Models", spatial: "空间重建与推理",
 };
 const representations = { discrete: "离散动作", continuous: "连续动作", program: "可执行世界状态", other: "其他或未注明" };
 const catalog = document.querySelector("#paper-list");
@@ -227,8 +227,11 @@ function paperRow(paper) {
   const units = institutions.slice(0, 2).map(unit => unit.name).join(" · ") +
     (institutions.length > 2 ? " +" + (institutions.length - 2) : "");
   const meta = element("span", "row-meta");
+  const scope = paper.group === "spatial" && group.value === "spatial"
+    ? paper.tags?.filter(tag => ["联合方法", "单环节方法", "专项评测"].includes(tag)).join(" · ")
+    : null;
   const topic = element("span", "row-topic " + paper.group,
-    {world: "世界模型", representation: "表示学习", policy: "策略与控制", code: "代码世界模型"}[paper.group]);
+    scope || {world: "世界模型", representation: "表示学习", policy: "策略与控制", code: "代码世界模型", spatial: "空间重建与推理"}[paper.group]);
   const authors = paper.authors;
   const anonymous = authors.length > 0 && anonymousAuthors(authors);
   const byline = anonymous ? "匿名投稿" : authors.length ? authors[0] + (authors.length > 1 ? " 等" : "") : "作者待核实";
@@ -310,7 +313,7 @@ function render(preferredIndex = 0) {
     item.querySelector("[data-count]").textContent = papers.filter(paper => queueFor(item.dataset.view, paper)).length;
   }
   latestButton.setAttribute("aria-pressed", String(currentView === "latest"));
-  document.querySelector("#catalog-title").textContent = viewNames[currentView];
+  document.querySelector("#catalog-title").textContent = currentView === "all" ? groupNames[group.value] : viewNames[currentView];
   document.querySelector("#result-count").textContent = visiblePapers.length + " 篇";
   const filtered = filterChips();
   if (visiblePapers.length) catalog.replaceChildren(...visiblePapers.map(paperRow));
@@ -333,11 +336,15 @@ function setSort(value) {
   if (!sort.value || (value === "saved" && currentView !== "saved")) sort.value = defaultSort[currentView];
 }
 
+function catalogueRoute() {
+  return currentView === "all" && group.value !== "all" ? "#/topic/" + group.value : "#/catalogue";
+}
+
 function changeFilter() {
   desk.classList.remove("detail-open");
   render();
   catalog.scrollTop = 0;
-  remember("replace", currentView === "all" && group.value === "code" ? "#/topic/code" : "#/catalogue");
+  remember("replace", catalogueRoute());
 }
 
 function switchView(view) {
@@ -371,7 +378,7 @@ function closeDetail() {
   if (!desk.classList.contains("detail-open")) return;
   desk.classList.remove("detail-open");
   catalog.scrollTop = listScroll;
-  remember("replace", "#/catalogue");
+  remember("replace", catalogueRoute());
   currentRow()?.focus({preventScroll: true});
 }
 
@@ -446,7 +453,7 @@ function undoProcess() {
 
 function rememberSelection() {
   const showPaper = selectedId && desk.classList.contains("detail-open");
-  remember("replace", showPaper ? "#/paper/" + encodeURIComponent(selectedId) : "#/catalogue");
+  remember("replace", showPaper ? "#/paper/" + encodeURIComponent(selectedId) : catalogueRoute());
 }
 
 /** Keep filters and selection in tab history. A shared URL carries only a public paper ID. */
@@ -491,7 +498,8 @@ function restoreRoute() {
     representation.value = state.repr;
     codeOnly.checked = state.code;
   }
-  if (location.hash === "#/topic/code") group.value = "code";
+  const topic = location.hash.match(/^#\/topic\/([a-z]+)$/)?.[1];
+  if (topic && Object.hasOwn(groupNames, topic)) group.value = topic;
   setSort(state?.sort ?? defaultSort[currentView]);
   selectedId = id || state?.id || null;
   desk.classList.toggle("detail-open", Boolean(id || state?.open));

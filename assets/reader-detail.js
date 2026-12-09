@@ -37,7 +37,9 @@ function renderPaperDetail(paper) {
   else if (figure) article.append(readerFigure(figure));
 
   const labels = element("div", "detail-section paper-labels");
-  for (const [caption, values] of [["模型类型", paper.model_types], [paper.group === "code" ? "状态表示" : "动作表示", [representations[paper.representation]]], ["研究标签", paper.tags]]) {
+  const representationLabel = paper.group === "spatial" ? "空间表示" : paper.group === "code" ? "状态表示" : "动作表示";
+  const representationValue = paper.group === "spatial" && paper.representation === "other" ? null : representations[paper.representation];
+  for (const [caption, values] of [["模型类型", paper.model_types], [representationLabel, representationValue ? [representationValue] : []], ["研究标签", paper.tags]]) {
     if (!values?.length) continue;
     const row = element("div", "paper-label-row");
     row.append(element("span", "label-caption", caption), element("span", "", values.join(" · ")));
@@ -80,14 +82,15 @@ function paperOriginals(paper, original) {
   const contributions = original?.contributions;
   const source = original?.source || paper.source;
   const head = element("div", "original-heading");
-  head.append(element("h3", "", "Abstract"), link("摘要出处", abstract?.source || source));
+  head.append(element("h3", "", abstract?.excerpt ? "Abstract · 节选" : "Abstract"), link("摘要出处", abstract?.source || source));
   panel.append(head);
-  const body = element("p", "original-text", abstract?.text || "摘要原文待核对。");
+  const body = element("p", "original-text", abstract?.text || (abstract?.sourceOnly ? "可在摘要出处阅读作者原文。" : "摘要原文待核对。"));
   if (abstract?.text) body.lang = "en";
   panel.append(body);
   const heading = element("div", "original-heading");
   heading.append(element("h3", "", "Contributions"));
-  if (contributions?.status === "passage") heading.append(element("small", "", "作者正文原段"));
+  if (contributions?.excerpt) heading.append(element("small", "", "作者原文节选"));
+  else if (contributions?.status === "passage") heading.append(element("small", "", "作者正文原段"));
   heading.append(link("贡献出处", contributions?.source || source));
   panel.append(heading);
   if (contributions?.items?.length) {
@@ -97,9 +100,10 @@ function paperOriginals(paper, original) {
     for (const item of contributions.items) content.append(element(listed ? "li" : "p", "", item));
     panel.append(content);
   } else {
-    panel.append(element("p", "", "作者陈述贡献的原文待核对。"));
+    panel.append(element("p", "", contributions?.sourceOnly ? "可在贡献出处阅读作者的论述。" : "作者陈述贡献的原文待核对。"));
   }
   if (original?.version) panel.append(element("small", "original-version", original.version));
+  if (original?.license) panel.append(link("原文许可", original.license));
   return panel;
 }
 

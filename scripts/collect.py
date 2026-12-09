@@ -35,7 +35,7 @@ NS = {"a": "http://www.w3.org/2005/Atom", "o": "http://a9.com/-/spec/opensearch/
 ARXIV_ID = re.compile(r"(?:\d{4}\.\d{4,5}|[a-z-]+(?:\.[a-z]+)?/\d{7})(?:v(\d+))?$", re.I)
 DATE_FORMAT = "%Y%m%d%H%M"
 PAPER_FIELDS = ("title", "authors", "published", "source", "arxiv", "doi")
-GROUPS = {"world": "潜动作世界模型", "representation": "潜动作表示学习", "policy": "潜动作策略与控制", "code": "Code World Models"}
+GROUPS = {"world": "潜动作世界模型", "representation": "潜动作表示学习", "policy": "潜动作策略与控制", "code": "Code World Models", "spatial": "空间重建与推理"}
 
 # Search both explicit terms and combinations describing a differently named method.
 def terms(*phrases):

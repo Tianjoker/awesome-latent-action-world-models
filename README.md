@@ -2,9 +2,11 @@
 
 [浏览论文网站](https://tianjoker.github.io/awesome-latent-action-world-models/) · [GitHub Stars 榜单](https://tianjoker.github.io/awesome-latent-action-world-models/#/leaderboard) · [推荐论文](https://github.com/Tianjoker/awesome-latent-action-world-models/issues/new)
 
-论文库跟踪潜动作与代码世界模型，按每篇论文主要回答的问题分专题。**潜动作世界模型** 关注用动作预测未来画面或状态。**潜动作表示学习** 关注动作如何学出来、保留了哪些运动信息。**潜动作策略与控制** 关注机器人如何利用这些表示做规划或选动作。 **Code World Models** 收录以程序维护世界状态的方法，以及专门检验状态执行、干预或渲染忠实度的评测。按首次公开日期从2026年8月1日回查。
+论文库跟踪潜动作、代码世界模型与视频空间理解，按每篇论文主要回答的问题分专题。**潜动作世界模型** 关注用动作预测未来画面或状态。**潜动作表示学习** 关注动作如何学出来、保留了哪些运动信息。**潜动作策略与控制** 关注机器人如何利用这些表示做规划或选动作。 **Code World Models** 收录以程序维护世界状态的方法，以及专门检验状态执行、干预或渲染忠实度的评测。按首次公开日期从2026年8月1日回查。
 
 [打开Code World Models专题](https://tianjoker.github.io/awesome-latent-action-world-models/#/topic/code)。选题从[参考目录](https://github.com/kj-chen666/Awesome-Code-World-Models)起步，交叉核对[可执行世界模型书目](https://github.com/yifliu3/awesome-code-world-models)和[另一份专题索引](https://github.com/FreedomIntelligence/Awesome-Code-World-Model)，以作者公开稿判断。程序应能执行世界规则、维护可编辑的状态，或生成随状态演进的渲染条件。专门评测这些环节的论文用「专题评测」标记，纯项目演示、通用代码测试与综述留在参考目录。此专题仅更新网站。
+
+[空间重建与推理专题](https://tianjoker.github.io/awesome-latent-action-world-models/#/topic/spatial) 从2026年8月1日回查公开视频与多视图研究。「联合方法」从视觉观测建立或提取几何信息，并在同一系统中用它回答空间问题，包括联合训练和外部几何工具两种做法。「单环节方法」聚焦几何重建或空间推理中的一项能力。「专项评测」提供检验这些能力的任务与评分规则，同一篇方法论文也可附此标签。逐篇说明模型能看到哪些帧、如何保存几何信息，以及实验如何检验空间理解。
 
 ## 在论文库里选读
 
@@ -260,6 +262,44 @@
 - 2026-08-26 · [Code World Model: Coding Agent as World Brain](<https://arxiv.org/abs/2608.25927>) · [Code](<https://github.com/buaacyw/code-world-model>) · [Project](<https://buaacyw.github.io/cwm/>)
 - 2026-08-14 · [Twin: Playing an Unknown Game with a Test-Time Digital Twin](<https://arxiv.org/abs/2608.14490>)
 - 2026-08-06 · [AppDeltaWorld: Transition-Grounded Delta Code World Model for Mobile GUI Agents](<https://arxiv.org/abs/2608.05891>)
+
+### 空间重建与推理（35）
+
+- 2026-12-08 · [GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning](<https://arxiv.org/abs/2612.13697>)
+- 2026-12-07 · [TAP3R: Temporal Annealing of Pacing for Recurrent 3D Reconstruction](<https://arxiv.org/abs/2612.12180>) · [Code](<https://github.com/SGEthan/tap3r>) · [Project](<https://sgethan.github.io/research/tap3r>)
+- 2026-12-04 · [SpatialMem: Object-Level 3D Memory Boosts Spatial Understanding from Monocular Videos](<https://arxiv.org/abs/2612.07511>)
+- 2026-12-01 · [OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding](<https://arxiv.org/abs/2612.01380>) · [Project](<https://cau-vilab.github.io/OnQue/>)
+- 2026-11-30 · [GeoRecall: Streaming Spatial Reasoning through Cross-Level Geometry and Historical Evidence Re-reading](<https://arxiv.org/abs/2611.40597>)
+- 2026-11-30 · [GT-VLM: Learning to Reason and Act with Geometry Tokens](<https://arxiv.org/abs/2611.41145>)
+- 2026-11-30 · [World As a Program: Programmable Spatial Reasoning for Multimodal LLMs](<https://arxiv.org/abs/2611.40532>) · [Project](<https://dreammr.github.io/WoRld-As-a-Program/>)
+- 2026-11-30 · [Dynamics-Claw: Harnessing Streaming Video in the Physical 4D World](<https://arxiv.org/abs/2611.41695>) · [Project](<https://dynamics-claw.pages.dev/>)
+- 2026-11-29 · [Nav3R: Streaming Scene Reconstruction for Embodied Understanding and Navigation](<https://arxiv.org/abs/2611.39285>) · [Code](<https://github.com/AIGeeksGroup/Nav3R>) · [Project](<https://aigeeksgroup.github.io/Nav3R/>)
+- 2026-11-27 · [Structured 3D Scene Representations Improve VLM Spatial Reasoning](<https://arxiv.org/abs/2611.38360>)
+- 2026-11-20 · [StereoVLM: Binocular Vision-Language Models for Metric 3D Spatial Reasoning](<https://arxiv.org/abs/2611.27915>)
+- 2026-11-19 · [Thinking in Streams: Proactive Spatial Reasoning with Vision-Language Models](<https://arxiv.org/abs/2611.25865>)
+- 2026-11-15 · [Pros4D: Modeling Evolving 4D Worlds in Latent Space for Dynamic Spatial Reasoning](<https://arxiv.org/abs/2611.19803>) · [Project](<https://pros4d.github.io/>)
+- 2026-11-11 · [SpaceMCP: Vision Language Model Spatial Reasoning via Model Context Protocol](<https://arxiv.org/abs/2611.15680>)
+- 2026-11-09 · [HIST3R: Decomposing and Rectifying State Updates with History for Streaming 3D Reconstruction](<https://arxiv.org/abs/2611.12011>) · [Project](<https://kennethyangg.github.io/HIST3R>)
+- 2026-11-06 · [BEV3SR: Evidence-Aware 3D Spatial Reasoning from Video](<https://arxiv.org/abs/2611.09816>)
+- 2026-11-03 · [Mamba3R: Fixed-Capacity Selective State Memory for Long-Sequence 3D Reconstruction](<https://arxiv.org/abs/2611.04221>)
+- 2026-11-01 · [Reconstruction as Spatial Evaluation: Diagnosing Cross-View Spatial Intelligence in Large Vision-Language Models](<https://arxiv.org/abs/2611.02026>)
+- 2026-10-31 · [SceneBound: How Much Should a Streaming 3D Reconstruction Model Remember?](<https://arxiv.org/abs/2611.00756>)
+- 2026-10-24 · [GeoLift: Grounding Video Spatial Reasoning in Explicit 3D Maps](<https://arxiv.org/abs/2610.33558>)
+- 2026-10-21 · [Think-Capture: Active 3D Geometry Acquisition for Spatial Reasoning in Vision-Language Models](<https://arxiv.org/abs/2610.29232>) · [Code](<https://github.com/819346675/Think-Capture>)
+- 2026-10-15 · [DK-VLM: Geometry as Position for Spatial Reasoning in Vision-Language Models](<https://arxiv.org/abs/2610.22356>) · [Code](<https://github.com/sumuru789/DK-VLM>) · [Project](<https://sumuru789.github.io/DK-VLM-website/>)
+- 2026-10-08 · [Slot3R: Set-Associative Spatial Memory for Streaming 3D Reconstruction](<https://arxiv.org/abs/2610.12282>) · [Code](<https://github.com/Westlake-AGI-Lab/Slot3R>) · [Project](<https://ashleyxyz.github.io/Slot-3R/>)
+- 2026-10-06 · [SpaTime: Streaming Vision-Language Models for Spatio-temporal Reasoning](<https://arxiv.org/abs/2610.08713>)
+- 2026-09-29 · [Imagine3D-LLM: Teaching MLLMs to Imagine 3D Scenes Before Answering](<https://arxiv.org/abs/2609.38177>) · [Project](<https://cvlab-kaist.github.io/Imagine3D-LLM/>) · [OpenReview](<https://openreview.net/forum?id=masWIidGAx>)
+- 2026-09-28 · [Geometric Encoding for Spatial Reasoning in Vision-Language Models](<https://arxiv.org/abs/2609.34148>)
+- 2026-09-28 · [Long Time No See: Benchmarking VLMs for Out-of-Sight Spatiotemporal Reasoning in Egocentric Videos](<https://arxiv.org/abs/2609.34630>) · [Code](<https://github.com/Beyond3D-bench/vlm-evaluation>) · [Project](<https://beyond3d-bench.github.io/website/>)
+- 2026-09-28 · [VCN-Bench: A Video-Contextualized Navigation Benchmark for Spatial Reasoning over Prior Visual Experience](<https://arxiv.org/abs/2609.34687>) · [Code](<https://github.com/siqiZ805/VCN-Bench>)
+- 2026-09-27 · [SpatialSpeak: QA-Native Reconstruction with Local and Global Context for Spatial Chain-of-Thought Reasoning](<https://arxiv.org/abs/2609.33616>) · [Project](<https://yangcaoai.github.io/SpatialSpeak/>)
+- 2026-09-08 · [Point4D: Long-range 4D Motion Reconstruction](<https://arxiv.org/abs/2609.09145>) · [Project](<https://point-4d.github.io>)
+- 2026-09-03 · [Puffin-World: Scaling a Unified Multimodal Model with Native 3D World States](<https://arxiv.org/abs/2609.04196>) · [Code](<https://github.com/KangLiao929/Puffin>) · [Project](<https://kangliao929.github.io/projects/puffin-world/>)
+- 2026-08-27 · [Revisiting Local Context for Long-Horizon Streaming 3D Reconstruction](<https://arxiv.org/abs/2608.27529>) · [Code](<https://github.com/amap-cvlab/ABot-Recon>) · [Project](<https://amap-cvlab.github.io/ABot-Recon-html/>)
+- 2026-08-24 · [KilometerVision: A New Frontier for Large-Scale Spatial Intelligence in VLMs](<https://arxiv.org/abs/2609.39588>) · [Project](<https://perception-test-challenge.github.io/kilometervision.html>)
+- 2026-08-13 · [EgoMonth: A Month-Level Egocentric Video Benchmark for Long-Term Spatiotemporal Memory](<https://arxiv.org/abs/2608.13113>)
+- 2026-08-06 · [GST-Bench: Can VLMs Develop Global Spatial Awareness from Video?](<https://arxiv.org/abs/2608.05747>) · [Project](<https://qwerirwq.github.io/GST-Bench/>)
 
 <!-- papers:end -->
 
