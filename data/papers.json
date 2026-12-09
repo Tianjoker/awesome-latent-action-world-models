@@ -3197,16 +3197,16 @@
       "Jiaming Liang",
       "Yuxin He",
       "Junyu Shi",
-      "Yong Sun",
-      "Danqi Yan",
       "Zhengjie Zhang",
-      "Linzhu Yue",
+      "Yong Sun",
       "Yiqin MA",
+      "Danqi Yan",
+      "Linzhu Yue",
       "Qiang Nie"
     ],
     "published": "2026-10-03",
-    "source": "https://openreview.net/forum?id=wxPDLIoEfR",
-    "arxiv": null,
+    "source": "https://arxiv.org/abs/2612.12818",
+    "arxiv": "2612.12818",
     "doi": null,
     "group": "policy",
     "representation": "other",
@@ -3217,13 +3217,16 @@
     "tags": [
       "规划控制"
     ],
-    "summary": "RoboAct-WorldVLA用视频动作编码器分离动作和外观，以学到的动作表示评估多个候选控制的后果，再由策略选择更符合任务的动作。底层VLA生成多个候选动作，世界模型分别推演，评估器重排后只执行被选中的一个。推理代价随候选数量增长。",
+    "summary": "RoboAct-WorldVLA先让已有策略提出多个候选动作块，再用世界模型预测各候选在RoboAct-CLIP动作空间里会产生怎样的变化。评价器结合语言目标与预测不确定性给候选排序，机器人只执行入选动作块的前段，再从新观测重新规划。",
     "code": null,
     "project": null,
-    "publication_status": "已撤回投稿",
+    "publication_status": "OpenReview投稿已撤回 · arXiv公开稿",
     "openreview": "https://openreview.net/forum?id=wxPDLIoEfR",
     "openreview_date": "2026-10-03",
-    "added_at": "2026-12-01T11:29:33Z"
+    "added_at": "2026-12-01T11:29:33Z",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-08T09:38:57Z",
+    "published_source": "https://openreview.net/forum?id=wxPDLIoEfR"
   },
   {
     "id": "or-gI40n3fdJ6",
@@ -4858,13 +4861,13 @@
     "published": "2026-10-19",
     "group": "code",
     "representation": "program",
-    "summary": "EdenLive让引擎持续运行世界，渲染器用经过参考与目标对齐训练的视觉编码器读取程序输出，结合目标首帧和文字决定外观。少步分块生成使用有界历史，服务端让仿真、编码与渲染依次流水执行。",
-    "source": "https://assets.vast-eden.ai/assets/edenlive/EdenLive-tech-report.pdf",
-    "arxiv": null,
+    "summary": "EdenLive让游戏引擎或场景程序维护世界状态并生成参考帧，用经对齐训练的视觉编码器传递运动与几何，首帧和文本指定最终外观。视频模型按短块因果生成；服务端重叠执行仿真、参考编码和下一块渲染，使用户操作能够持续进入程序。",
+    "source": "https://arxiv.org/abs/2612.11880",
+    "arxiv": "2612.11880",
     "doi": null,
     "code": "https://github.com/VAST-AI-Research/EdenLive",
     "project": "https://vast-eden.ai/?p=edenlive",
-    "arxiv_version": null,
+    "arxiv_version": 1,
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
       "核心方法",
@@ -4872,7 +4875,9 @@
     ],
     "tags": [
       "生成渲染"
-    ]
+    ],
+    "revised_at": "2026-12-07T18:59:42Z",
+    "published_source": "https://assets.vast-eden.ai/assets/edenlive/EdenLive-tech-report.pdf"
   },
   {
     "id": "2608.27549",
@@ -7335,5 +7340,197 @@
       "代码世界模型"
     ],
     "tags": []
+  },
+  {
+    "id": "2612.07906",
+    "published": "2026-12-04",
+    "group": "policy",
+    "representation": "continuous",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "分层控制",
+      "长时序任务"
+    ],
+    "source": "https://arxiv.org/abs/2612.07906",
+    "arxiv": "2612.07906",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-04T18:10:48Z",
+    "authors": [
+      "Ziheng Xu",
+      "Huaidong Zhang"
+    ],
+    "title": "TempoLAM: Stable Event Content and Adaptive Temporal Alignment for Long-Horizon Manipulation",
+    "summary": "TempoLAM从示范学习连续事件码，跨多个动作块保留当前操作意图，直到在线边界检测器判断事件结束。另一分支按实际时间间隔计算近期图像变化，结合已经发出的命令估计执行节奏。两种信号分别注入VLA的状态与动作词元，指导下一段控制。",
+    "added_at": "2026-12-09T09:29:13Z"
+  },
+  {
+    "id": "2612.13011",
+    "title": "MoBridge: Learning Transferable Latent Actions for Cross-Embodiment World Modeling",
+    "authors": [
+      "Henglei Lv",
+      "Bailin Deng",
+      "Xiaoqiang Liu",
+      "Yan Zhou",
+      "Pengfei Wan",
+      "Lin Gao"
+    ],
+    "published": "2026-12-08",
+    "source": "https://arxiv.org/abs/2612.13011",
+    "arxiv": "2612.13011",
+    "doi": null,
+    "group": "world",
+    "representation": "continuous",
+    "model_types": [
+      "潜动作视频世界模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "跨具身迁移",
+      "运动解耦"
+    ],
+    "summary": "MoBridge从操作视频中分别编码手臂动作与相机运动，用目标首帧、初始状态和机体类型解释来源运动。训练将视频重建和运动学重建结合，再从两段独立示范构造跨配对动作目标，使机器臂和人手能在不同外观下复现工具中心点相对运动。",
+    "code": "https://github.com/sagileo/MoBridge",
+    "project": "https://sagileo.github.io/MoBridge/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-08T11:51:03Z",
+    "added_at": "2026-12-09T09:29:13Z"
+  },
+  {
+    "id": "2612.10741",
+    "title": "WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention",
+    "authors": [
+      "Liang Heng",
+      "Boqian Li",
+      "Weiduo Yuan",
+      "Hongyi Jing",
+      "Songlin Wei",
+      "Jionghao Wang",
+      "Xiawei Liu",
+      "Muchen Xu",
+      "Haoyi Lin",
+      "Henghui Bao",
+      "Haonan Chang",
+      "Di Huang",
+      "Yue Wang"
+    ],
+    "published": "2026-12-07",
+    "source": "https://arxiv.org/abs/2612.10741",
+    "arxiv": "2612.10741",
+    "doi": null,
+    "group": "policy",
+    "representation": "continuous",
+    "model_types": [
+      "策略模型",
+      "潜动作视频世界模型"
+    ],
+    "tags": [
+      "跨具身迁移",
+      "规划控制"
+    ],
+    "summary": "WE-Dream用冻结的DreamDojo编码器把相邻两帧人类第一视角视频转换为连续潜动作，同时训练模型推演视频和预测这些码。再用G1示范适配全身动作接口，训练时交替使用两种注意力路径，部署时只生成动作段。",
+    "code": "https://github.com/YueWangWE/WE-Dream",
+    "project": "https://yuewangwe.github.io/WE-Dream/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-07T10:02:47Z",
+    "added_at": "2026-12-09T09:29:13Z"
+  },
+  {
+    "id": "2612.13168",
+    "title": "WorldRehearsal: A Training-Free Agent System for Control and Memory in Video World Models",
+    "authors": [
+      "Yangbo Bian",
+      "Donghai Hong",
+      "Jiayi Zhou",
+      "Yaodong Yang",
+      "Juntao Dai",
+      "Jiaming Ji",
+      "Boyuan Chen"
+    ],
+    "published": "2026-12-08",
+    "group": "code",
+    "representation": "program",
+    "summary": "WorldRehearsal在冻结视频模型之外维护一个可更新的局部三维世界。它把指令编成相机或角色的运动计划，在该世界中执行并渲染低细节参考帧。已有画面提供外观，历史检索提供重访证据，生成结果再更新下一步状态。",
+    "source": "https://arxiv.org/abs/2612.13168",
+    "arxiv": "2612.13168",
+    "doi": null,
+    "code": null,
+    "project": "https://worldrehearsal.github.io/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-08T13:27:38Z",
+    "added_at": "2026-12-09T09:29:13Z",
+    "model_types": [
+      "核心方法",
+      "可执行世界模型"
+    ],
+    "tags": [
+      "生成渲染",
+      "程序控制"
+    ]
+  },
+  {
+    "id": "2612.13621",
+    "title": "SimNet++: From Real Captures to Physically Interactive Worlds",
+    "authors": [
+      "Quan Meng",
+      "Snehal Jauhri",
+      "Angela Dai"
+    ],
+    "published": "2026-12-08",
+    "group": "code",
+    "representation": "program",
+    "summary": "SimNet++用多模态编码代理从多视图扫描编写可编辑的部件场景程序，为对象配置关节与物理属性。几何对齐先拟合位置和关节角度，仿真随后暴露穿透、失稳和运动干涉，再将修正后的程序用于物理互动。",
+    "source": "https://arxiv.org/abs/2612.13621",
+    "arxiv": "2612.13621",
+    "doi": null,
+    "code": null,
+    "project": "https://kaldir.vc.cit.tum.de/simnetpp",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-08T18:09:38Z",
+    "added_at": "2026-12-09T09:29:13Z",
+    "model_types": [
+      "核心方法",
+      "可执行世界模型"
+    ],
+    "tags": [
+      "真实到仿真"
+    ]
+  },
+  {
+    "id": "2612.13701",
+    "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
+    "authors": [
+      "Byungjun Kim",
+      "Hyunsoo Cha",
+      "Shengze Wang",
+      "Alex Trevithick",
+      "Shalini De Mello",
+      "Hanbyul Joo"
+    ],
+    "published": "2026-12-08",
+    "group": "code",
+    "representation": "program",
+    "summary": "Twin-in-the-Loop先用共享三维孪生体给出两人的视角，再由视频模型共同生成交互。几何解释器从结果中识别对象，并用对象坐标与深度反算新位姿，将变化写回孪生体。下一位观察者看到的代理图因此继承先前交互。",
+    "source": "https://arxiv.org/abs/2612.13701",
+    "arxiv": "2612.13701",
+    "doi": null,
+    "code": null,
+    "project": "https://twin-in-the-loop.github.io/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-08T18:59:59Z",
+    "added_at": "2026-12-09T09:29:13Z",
+    "model_types": [
+      "核心方法",
+      "可执行世界模型"
+    ],
+    "tags": [
+      "多智能体",
+      "生成渲染"
+    ]
   }
 ]

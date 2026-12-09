@@ -3007,7 +3007,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2612.08489",
     "published": "2026-12-05",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "Replay Consistency，第3节定义回放误差，第4节以逆动力学标注生成视频中的机器人控制，再用前向模型逐段回放，按预测和估计的机器人状态偏差筛轨迹。逆动力学输出有物理意义的控制伪标签，作者主要检验合成轨迹质量。https://arxiv.org/html/2612.08489v1#S3 https://arxiv.org/html/2612.08489v1#S4"
   },
   {
     "title": "RAPID-WAM: Rethinking the World-Action Interface for Compact Action Decoding",
@@ -3015,6 +3016,7 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2612.08628",
     "published": "2026-12-05",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "RAPID-WAM，第4节方法以任务条件化查询汇聚视频世界模型各层的视觉特征，动作头读取结果并生成机器人控制。这里学的是供动作解码的世界特征读出接口，论文未从观测转移学习并使用独立的潜动作表示。https://arxiv.org/html/2612.08628v1#S4"
   }
 ]

@@ -18,8 +18,9 @@
 
 <!-- papers:start -->
 
-### 潜动作世界模型（36）
+### 潜动作世界模型（37）
 
+- 2026-12-08 · [MoBridge: Learning Transferable Latent Actions for Cross-Embodiment World Modeling](<https://arxiv.org/abs/2612.13011>) · [Code](<https://github.com/sagileo/MoBridge>) · [Project](<https://sagileo.github.io/MoBridge/>)
 - 2026-11-25 · [Co-World Model for Human-Video-to-Robot Transfer via Co-Constructed Shared Latent Dynamics](<https://arxiv.org/abs/2611.34302>)
 - 2026-11-23 · [World Models as Native Latent Action Models](<https://arxiv.org/abs/2611.30898>) · [Project](<https://pawteam-eai.github.io/native-lam/>)
 - 2026-11-21 · [WorldWeave: Rethinking Embodied Navigation through Cross-Task World Modeling](<https://arxiv.org/abs/2611.28553>)
@@ -92,9 +93,11 @@
 - 2025-05-08 · [CLAM: Continuous Latent Action Models for Robot Learning from Unlabeled Demonstrations](<https://arxiv.org/abs/2505.04999>) · [Code](<https://github.com/clamrobot/clam>) · [Project](<https://clamrobot.github.io/>)
 - 2025-02-01 · [Latent Action Learning Requires Supervision in the Presence of Distractors](<https://arxiv.org/abs/2502.00379>) · [Code](<https://github.com/dunnolab/laom>) · [Project](<https://laom.dunnolab.ai/>)
 
-### 潜动作策略与控制（53）
+### 潜动作策略与控制（55）
 
+- 2026-12-07 · [WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention](<https://arxiv.org/abs/2612.10741>) · [Code](<https://github.com/YueWangWE/WE-Dream>) · [Project](<https://yuewangwe.github.io/WE-Dream/>)
 - 2026-12-04 · [Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation](<https://arxiv.org/abs/2612.06836>)
+- 2026-12-04 · [TempoLAM: Stable Event Content and Adaptive Temporal Alignment for Long-Horizon Manipulation](<https://arxiv.org/abs/2612.07906>)
 - 2026-12-02 · [MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision](<https://arxiv.org/abs/2612.03426>) · [Project](<https://thu-wangmx.github.io/MemE-WAM/>)
 - 2026-12-01 · [Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents](<https://arxiv.org/abs/2612.00978>) · [Project](<https://huggingface.co/collections/kairos-agi/kairos32>)
 - 2026-12-01 · [DexLaWAM: Geometry-Grounded Latent World Action Model for Dexterous Manipulation](<https://arxiv.org/abs/2612.00916>)
@@ -124,7 +127,7 @@
 - 2026-10-09 · [LAPT-Scale: Scaling Embodied Policies with Latent Action Pre-Training on Human Videos](<https://arxiv.org/abs/2610.13732>)
 - 2026-10-03 · [UniLAP: A Unified Latent Action Policy for Cross-Embodiment Manipulation](<https://arxiv.org/abs/2610.16969>) · [OpenReview](<https://openreview.net/forum?id=PaWTanwG91>)
 - 2026-10-03 · [Latent Action Policies from Suboptimal Data](<https://arxiv.org/abs/2611.24482>) · [OpenReview](<https://openreview.net/forum?id=Xci7UXKyyc>)
-- 2026-10-03 · [RoboAct-WorldVLA: Reinforcing Action Generation with a Latent Action-Understanding World Model](<https://openreview.net/forum?id=wxPDLIoEfR>) · 已撤回投稿
+- 2026-10-03 · [RoboAct-WorldVLA: Reinforcing Action Generation with a Latent Action-Understanding World Model](<https://arxiv.org/abs/2612.12818>) · [OpenReview](<https://openreview.net/forum?id=wxPDLIoEfR>) · OpenReview投稿已撤回 · arXiv公开稿
 - 2026-10-03 · [LaRA-WM: Test-Time Latent Action Refinement for Robotic Manipulation in Dynamic Environments](<https://openreview.net/forum?id=iNlg4MIed8>) · 已撤回投稿
 - 2026-10-03 · [SphLA: Spherical Latent Action Flow Matching for Humanoid Whole-Body Control](<https://openreview.net/forum?id=tlx2Fgld7U>) · 匿名投稿
 - 2026-10-02 · [World Action Learning via Interaction-Centric Spectral Latent Guidance](<https://arxiv.org/abs/2610.03607>) · [Code](<https://github.com/MIKUZ12/WING_code>) · [Project](<https://mikuz12.github.io/wing/>)
@@ -148,8 +151,11 @@
 - 2023-12-17 · [Learning to Act without Actions](<https://arxiv.org/abs/2312.10812>) · [Code](<https://github.com/schmidtdominik/LAPO>)
 - 2018-05-21 · [Imitating Latent Policies from Observation](<https://arxiv.org/abs/1805.07914>) · [Code](<https://github.com/ashedwards/ILPO>)
 
-### Code World Models（104）
+### Code World Models（107）
 
+- 2026-12-08 · [WorldRehearsal: A Training-Free Agent System for Control and Memory in Video World Models](<https://arxiv.org/abs/2612.13168>) · [Project](<https://worldrehearsal.github.io/>)
+- 2026-12-08 · [SimNet++: From Real Captures to Physically Interactive Worlds](<https://arxiv.org/abs/2612.13621>) · [Project](<https://kaldir.vc.cit.tum.de/simnetpp>)
+- 2026-12-08 · [Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models](<https://arxiv.org/abs/2612.13701>) · [Project](<https://twin-in-the-loop.github.io/>)
 - 2026-12-07 · [RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation](<https://arxiv.org/abs/2612.10470>) · [Code](<https://github.com/Adonis-galaxy/RoboCodeVerse>) · [Project](<https://adonis-galaxy.github.io/RoboCodeVerse/>)
 - 2026-12-07 · [From Editable Task Rules to Robot Videos: A Spatiotemporal Code World Model](<https://arxiv.org/abs/2612.10326>) · [Code](<https://github.com/AricLau07/ST-CWM-A-Spatiotemporal-Code-World-Mode>) · [Project](<https://ariclau07.github.io/ST-CWM/>)
 - 2026-12-07 · [Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds](<https://arxiv.org/abs/2612.11222>) · [Project](<https://seoul-drive-model.github.io/>)
@@ -227,7 +233,7 @@
 - 2026-10-20 · [Matrix-Game 4.0: Harnessing Video Models for Real-Time Playable Game Worlds](<https://arxiv.org/abs/2610.27999>) · [Code](<https://github.com/SkyworkAI/Matrix-Game>) · [Project](<https://matrix-game-v4-0.github.io/page/>)
 - 2026-10-20 · [SolarRenderer: Few-Step Generative Reference Rendering](<https://arxiv.org/abs/2610.28630>) · [Code](<https://github.com/Enderfga/SolarRenderer>) · [Project](<https://enderfga.cn/SolarRenderer>)
 - 2026-10-19 · [State World Models: Execute the Rules, Generate the Pixels](<https://arxiv.org/abs/2610.26811>) · [Code](<https://github.com/Zhangyr2022/StateWorldModel>) · [Project](<https://ivg-yanranzhang.github.io/StateWorldModel/>)
-- 2026-10-19 · [EdenLive: Real-Time Generative Rendering from Any Visual Reference](<https://assets.vast-eden.ai/assets/edenlive/EdenLive-tech-report.pdf>) · [Code](<https://github.com/VAST-AI-Research/EdenLive>) · [Project](<https://vast-eden.ai/?p=edenlive>)
+- 2026-10-19 · [EdenLive: Real-Time Generative Rendering from Any Visual Reference](<https://arxiv.org/abs/2612.11880>) · [Code](<https://github.com/VAST-AI-Research/EdenLive>) · [Project](<https://vast-eden.ai/?p=edenlive>)
 - 2026-10-15 · [Mallea: Building, Steering, and Memorizing Worlds with Coding Agent](<https://arxiv.org/abs/2610.21283>) · [Project](<https://lxycopper.github.io/Mallea>)
 - 2026-10-14 · [Generative World Simulation with DAO and JING](<https://arxiv.org/abs/2610.19726>) · [Project](<https://xgenlabs.ai/research/generative-world-simulation>)
 - 2026-10-13 · [A Declared World Model: Language Models Write the Rules of the Scene They are Shown](<https://www.preprints.org/manuscript/202610.1139/v1>)

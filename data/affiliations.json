@@ -3716,5 +3716,100 @@
       }
     ],
     "source": "https://arxiv.org/html/2612.11071v1"
+  },
+  "2612.07906": {
+    "institutions": [
+      {
+        "name": "South China University of Technology",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/pdf/2612.07906v1#page=1"
+  },
+  "or-wxPDLIoEfR": {
+    "institutions": [
+      {
+        "name": "The Hong Kong University of Science and Technology (Guangzhou)",
+        "type": "大学"
+      },
+      {
+        "name": "The Chinese University of Hong Kong",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/pdf/2612.12818v1#page=1"
+  },
+  "2612.13011": {
+    "institutions": [
+      {
+        "name": "Institute of Computing Technology, Chinese Academy of Sciences",
+        "type": "研究机构"
+      },
+      {
+        "name": "University of Chinese Academy of Sciences",
+        "type": "大学"
+      },
+      {
+        "name": "Cardiff University",
+        "type": "大学"
+      },
+      {
+        "name": "KlingAI Research",
+        "type": "企业"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.13011v1"
+  },
+  "2612.10741": {
+    "institutions": [
+      {
+        "name": "WorldEngine AI",
+        "type": "企业"
+      },
+      {
+        "name": "University of Southern California",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.10741v1"
+  },
+  "2612.13168": {
+    "institutions": [
+      {
+        "name": "Peking University",
+        "type": "大学"
+      },
+      {
+        "name": "Physis AI",
+        "type": "企业"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.13168v1"
+  },
+  "2612.13621": {
+    "institutions": [
+      {
+        "name": "Technical University of Munich",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.13621v1"
+  },
+  "2612.13701": {
+    "institutions": [
+      {
+        "name": "Seoul National University",
+        "type": "大学"
+      },
+      {
+        "name": "NVIDIA",
+        "type": "企业"
+      },
+      {
+        "name": "RLWRLD",
+        "type": "企业"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.13701v1"
   }
 }

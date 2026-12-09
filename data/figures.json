@@ -1028,5 +1028,45 @@
     "url": "https://arxiv.org/html/2612.11071v1/figure1_agent.png",
     "source": "https://arxiv.org/html/2612.11071v1#S0.F1",
     "alt": "LynnReal-Omni 2.0中的导演模型可调用代码工具构造白模三维代理，统一视频渲染器读取代理的镜头、运动与仿真时序，再按文本及外观参考生成画面。区域参考监督与训练混合用于减少白模材质泄漏，WorldDraft单独检查代码代理分支。"
+  },
+  "2612.07906": {
+    "url": "https://arxiv.org/html/2612.07906v1/method_overview.png",
+    "source": "https://arxiv.org/html/2612.07906v1#S3.F2",
+    "alt": "事件码只在检测到边界时更新。节奏条件由最近的画面变化与已执行命令计算，每次规划动作块时都会更新。"
+  },
+  "or-wxPDLIoEfR": {
+    "url": "https://arxiv.org/html/2612.12818v1/overview.png",
+    "source": "https://arxiv.org/html/2612.12818v1#S3.F1",
+    "alt": "图1从候选动作块出发，预测每个候选的终点动作特征和不确定性。评价器选出一个动作块，执行它的前段后重新规划。"
+  },
+  "2612.13011": {
+    "url": "https://arxiv.org/html/2612.13011v1/pipeline.png",
+    "source": "https://arxiv.org/html/2612.13011v1#S1.F2",
+    "alt": "图2。两组编码分别取身体运动和摄像机运动，目标侧的动作专家结合首帧与初始状态解释这些码。跨配对训练只对构造出的动作目标打分。"
+  },
+  "2612.10741": {
+    "url": "https://arxiv.org/html/2612.10741v1/architecture_v32.png",
+    "source": "https://arxiv.org/html/2612.10741v1#S1.F2",
+    "alt": "图2。从人的第一视角录像抽取动作教师目标，经过人形机器人示范适配，再以只生成动作的路径控制G1。"
+  },
+  "2612.13168": {
+    "url": "https://arxiv.org/html/2612.13168v1/figures/method_20261117/method.jpg",
+    "source": "https://arxiv.org/html/2612.13168v1#S2.F2",
+    "alt": "WorldRehearsal在冻结视频模型之外维护一个可更新的局部三维世界。它把指令编成相机或角色的运动计划，在该世界中执行并渲染低细节参考帧。已有画面提供外观，历史检索提供重访证据，生成结果再更新下一步状态。"
+  },
+  "2612.13621": {
+    "url": "https://arxiv.org/html/2612.13621v1/reconstructing_interactive_simulation_scenes_from_real_captures_fig.png",
+    "source": "https://arxiv.org/html/2612.13621v1#S2.F2",
+    "alt": "SimNet++用多模态编码代理从多视图扫描编写可编辑的部件场景程序，为对象配置关节与物理属性。几何对齐先拟合位置和关节角度，仿真随后暴露穿透、失稳和运动干涉，再将修正后的程序用于物理互动。"
+  },
+  "2612.13701": {
+    "url": "https://arxiv.org/html/2612.13701v1/fig2_method_v10.png",
+    "source": "https://arxiv.org/html/2612.13701v1#S1.F2",
+    "alt": "Twin-in-the-Loop先用共享三维孪生体给出两人的视角，再由视频模型共同生成交互。几何解释器从结果中识别对象，并用对象坐标与深度反算新位姿，将变化写回孪生体。下一位观察者看到的代理图因此继承先前交互。"
+  },
+  "report-edenlive": {
+    "url": "https://arxiv.org/html/2612.11880v1/edenlive-online-system.png",
+    "source": "https://arxiv.org/html/2612.11880v1#S3.F2",
+    "alt": "EdenLive让游戏引擎或场景程序维护世界状态并生成参考帧，用经对齐训练的视觉编码器传递运动与几何，首帧和文本指定最终外观。视频模型按短块因果生成；服务端重叠执行仿真、参考编码和下一块渲染，使用户操作能够持续进入程序。"
   }
 }
