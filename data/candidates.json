@@ -3018,5 +3018,101 @@
     "published": "2026-12-05",
     "status": "dismissed",
     "reason": "RAPID-WAM，第4节方法以任务条件化查询汇聚视频世界模型各层的视觉特征，动作头读取结果并生成机器人控制。这里学的是供动作解码的世界特征读出接口，论文未从观测转移学习并使用独立的潜动作表示。https://arxiv.org/html/2612.08628v1#S4"
+  },
+  {
+    "title": "Code World Models: Architectures, Capabilities, and Evaluation",
+    "arxiv": "2612.01249",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.01249",
+    "published": "2026-12-01",
+    "status": "pending"
+  },
+  {
+    "title": "TASC: Trajectory-Aware Spatiotemporally Coherent Scene Evolution in Plan-Conditioned Driving World Models",
+    "arxiv": "2612.08782",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.08782",
+    "published": "2026-12-05",
+    "status": "pending"
+  },
+  {
+    "title": "HiSAR: Hierarchical Patient State-Action Representations for Efficient EHR World Modeling",
+    "arxiv": "2612.09456",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.09456",
+    "published": "2026-12-06",
+    "status": "pending"
+  },
+  {
+    "title": "ConAct: Contact as Action for Multi-Fingered Robot Hand Policies from Human Videos",
+    "arxiv": "2612.09925",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.09925",
+    "published": "2026-12-06",
+    "status": "pending"
+  },
+  {
+    "title": "WorldBind: Binding Intent and Consequence for Vision-Language-Action Policies",
+    "arxiv": "2612.10297",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.10297",
+    "published": "2026-12-07",
+    "status": "pending"
+  },
+  {
+    "title": "Beyond Per-Step Accuracy: Diagnosing and Reducing Structured Pseudo-Label Errors in Label-Efficient Robot Visual Imitation",
+    "arxiv": "2612.10473",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.10473",
+    "published": "2026-12-07",
+    "status": "pending"
+  },
+  {
+    "title": "UniWAVE: Unifying World as Video for Embodied Intelligence",
+    "arxiv": "2612.11656",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.11656",
+    "published": "2026-12-07",
+    "status": "pending"
+  },
+  {
+    "title": "CoWorld: Expanding World Modeling to Diverse and Realistic Multi-Agent Environments",
+    "arxiv": "2612.11927",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.11927",
+    "published": "2026-12-07",
+    "status": "pending"
+  },
+  {
+    "title": "Safety-Aware Diffusion Policies via Denoising-Time CBF Filtering for Robotic Manipulation",
+    "arxiv": "2612.12245",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.12245",
+    "published": "2026-12-08",
+    "status": "pending"
+  },
+  {
+    "title": "RoT-WAM: Refinement of Transitions for World-Action Models",
+    "arxiv": "2612.11791",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.11791",
+    "published": "2026-11-22",
+    "status": "pending"
+  },
+  {
+    "title": "Control-centric Representation Learning using Action-free Datasets with Distinct Policies",
+    "arxiv": "2612.09957",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.09957",
+    "published": "2026-12-06",
+    "status": "pending"
+  },
+  {
+    "title": "CLAW: Learning Continuous Latent Action World Models via Adversarial Latent Regularization",
+    "arxiv": null,
+    "doi": "10.48550/arxiv.2606.04130",
+    "source": "https://doi.org/10.48550/arxiv.2606.04130",
+    "published": null,
+    "status": "pending"
   }
 ]

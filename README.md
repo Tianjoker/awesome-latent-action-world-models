@@ -98,7 +98,7 @@
 ### 潜动作策略与控制（55）
 
 - 2026-12-07 · [WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention](<https://arxiv.org/abs/2612.10741>) · [Code](<https://github.com/YueWangWE/WE-Dream>) · [Project](<https://yuewangwe.github.io/WE-Dream/>)
-- 2026-12-04 · [Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation](<https://arxiv.org/abs/2612.06836>)
+- 2026-12-04 · [$Φ$-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation](<https://arxiv.org/abs/2612.06836>)
 - 2026-12-04 · [TempoLAM: Stable Event Content and Adaptive Temporal Alignment for Long-Horizon Manipulation](<https://arxiv.org/abs/2612.07906>)
 - 2026-12-02 · [MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision](<https://arxiv.org/abs/2612.03426>) · [Project](<https://thu-wangmx.github.io/MemE-WAM/>)
 - 2026-12-01 · [Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents](<https://arxiv.org/abs/2612.00978>) · [Project](<https://huggingface.co/collections/kairos-agi/kairos32>)
@@ -177,7 +177,7 @@
 - 2026-12-03 · [Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming](<https://arxiv.org/abs/2612.05429>) · [Project](<https://vidu.com/vidu-stream>)
 - 2026-12-03 · [MemCWM: Memory for Revisits in Code World Models](<https://arxiv.org/abs/2612.06486>) · [Project](<https://leduy99.github.io/MemCWM/>)
 - 2026-12-03 · [InterPlay: Bridging Physical Simulation and Flexible Video Generation](<https://arxiv.org/abs/2612.05419>) · [Project](<https://genintel.github.io/InterPlay/>)
-- 2026-12-02 · [Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory](<https://arxiv.org/abs/2612.04169>) · [Project](<https://minseop-kwak.github.io/DriveBlox/>)
+- 2026-12-02 · [DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory](<https://arxiv.org/abs/2612.04169>) · [Project](<https://minseop-kwak.github.io/DriveBlox/>)
 - 2026-12-02 · [CS:WM: A Coactive Code World Model for Multi-Agent Environments](<https://arxiv.org/abs/2612.08155>)
 - 2026-12-02 · [Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics](<https://arxiv.org/abs/2612.03471>) · [Code](<https://github.com/LiXin97/PhysVideo>) · [Project](<https://lixin.ai/PhysVideo/>)
 - 2026-12-02 · [UnboundRun: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory](<https://arxiv.org/abs/2612.02942>) · [Code](<https://github.com/YeyingLab/UnboundRun>) · [Project](<https://yeyinglab.github.io/UnboundRun/>)
@@ -289,6 +289,7 @@
 - 2026-10-15 · [DK-VLM: Geometry as Position for Spatial Reasoning in Vision-Language Models](<https://arxiv.org/abs/2610.22356>) · [Code](<https://github.com/sumuru789/DK-VLM>) · [Project](<https://sumuru789.github.io/DK-VLM-website/>)
 - 2026-10-08 · [Slot3R: Set-Associative Spatial Memory for Streaming 3D Reconstruction](<https://arxiv.org/abs/2610.12282>) · [Code](<https://github.com/Westlake-AGI-Lab/Slot3R>) · [Project](<https://ashleyxyz.github.io/Slot-3R/>)
 - 2026-10-06 · [SpaTime: Streaming Vision-Language Models for Spatio-temporal Reasoning](<https://arxiv.org/abs/2610.08713>)
+- 2026-09-30 · [KilometerVision: A New Frontier for Large-Scale Spatial Intelligence in VLMs](<https://arxiv.org/abs/2609.39588>) · [Project](<https://perception-test-challenge.github.io/kilometervision.html>)
 - 2026-09-29 · [Imagine3D-LLM: Teaching MLLMs to Imagine 3D Scenes Before Answering](<https://arxiv.org/abs/2609.38177>) · [Project](<https://cvlab-kaist.github.io/Imagine3D-LLM/>) · [OpenReview](<https://openreview.net/forum?id=masWIidGAx>)
 - 2026-09-28 · [Geometric Encoding for Spatial Reasoning in Vision-Language Models](<https://arxiv.org/abs/2609.34148>)
 - 2026-09-28 · [Long Time No See: Benchmarking VLMs for Out-of-Sight Spatiotemporal Reasoning in Egocentric Videos](<https://arxiv.org/abs/2609.34630>) · [Code](<https://github.com/Beyond3D-bench/vlm-evaluation>) · [Project](<https://beyond3d-bench.github.io/website/>)
@@ -297,7 +298,6 @@
 - 2026-09-08 · [Point4D: Long-range 4D Motion Reconstruction](<https://arxiv.org/abs/2609.09145>) · [Project](<https://point-4d.github.io>)
 - 2026-09-03 · [Puffin-World: Scaling a Unified Multimodal Model with Native 3D World States](<https://arxiv.org/abs/2609.04196>) · [Code](<https://github.com/KangLiao929/Puffin>) · [Project](<https://kangliao929.github.io/projects/puffin-world/>)
 - 2026-08-27 · [Revisiting Local Context for Long-Horizon Streaming 3D Reconstruction](<https://arxiv.org/abs/2608.27529>) · [Code](<https://github.com/amap-cvlab/ABot-Recon>) · [Project](<https://amap-cvlab.github.io/ABot-Recon-html/>)
-- 2026-08-24 · [KilometerVision: A New Frontier for Large-Scale Spatial Intelligence in VLMs](<https://arxiv.org/abs/2609.39588>) · [Project](<https://perception-test-challenge.github.io/kilometervision.html>)
 - 2026-08-13 · [EgoMonth: A Month-Level Egocentric Video Benchmark for Long-Term Spatiotemporal Memory](<https://arxiv.org/abs/2608.13113>)
 - 2026-08-06 · [GST-Bench: Can VLMs Develop Global Spatial Awareness from Video?](<https://arxiv.org/abs/2608.05747>) · [Project](<https://qwerirwq.github.io/GST-Bench/>)
 

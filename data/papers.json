@@ -3849,7 +3849,7 @@
   },
   {
     "id": "2612.06836",
-    "title": "Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation",
+    "title": "$Φ$-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation",
     "authors": [
       "Shuaiyang Xie",
       "Jingyi Zhang",
@@ -6424,7 +6424,7 @@
   },
   {
     "id": "2612.04169",
-    "title": "Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
+    "title": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
     "authors": [
       "Min-Seop Kwak",
       "Hyelin Nam",
@@ -7861,7 +7861,7 @@
       "João Carreira",
       "Viorica Pătrăucean"
     ],
-    "published": "2026-08-24",
+    "published": "2026-09-30",
     "group": "spatial",
     "representation": "other",
     "summary": "作者用Google街景视觉定位估计第一人称步行视频中相机的地理坐标与朝向，对齐真实街道后设题。模型先识别地标，随后判断回访与转向，最后要在多个俯视路线中选出走过的一条。",
