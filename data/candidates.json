@@ -3114,5 +3114,21 @@
     "source": "https://doi.org/10.48550/arxiv.2606.04130",
     "published": null,
     "status": "pending"
+  },
+  {
+    "title": "Physical-Action Distillation: Learning VLA Policies from Heterogeneous Black-Box Teachers",
+    "arxiv": "2612.14407",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.14407",
+    "published": "2026-12-09",
+    "status": "pending"
+  },
+  {
+    "title": "InteractVLA: Self-Improving Autonomous Driving through Imagined Interaction",
+    "arxiv": "2612.14504",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.14504",
+    "published": "2026-12-09",
+    "status": "pending"
   }
 ]

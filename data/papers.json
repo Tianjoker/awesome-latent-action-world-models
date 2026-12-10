@@ -5869,8 +5869,8 @@
     "doi": null,
     "code": "https://github.com/Adonis-galaxy/RoboCodeVerse",
     "project": "https://adonis-galaxy.github.io/RoboCodeVerse/",
-    "arxiv_version": 1,
-    "revised_at": "2026-12-07T07:01:27Z",
+    "arxiv_version": 2,
+    "revised_at": "2026-12-08T22:06:58Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
       "核心方法",
@@ -7065,8 +7065,8 @@
     "doi": null,
     "code": null,
     "project": "https://vidu.com/vidu-stream",
-    "arxiv_version": 2,
-    "revised_at": "2026-12-07T13:19:03Z",
+    "arxiv_version": 3,
+    "revised_at": "2026-12-09T13:18:57Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
       "核心方法",
@@ -7212,8 +7212,8 @@
     "doi": null,
     "code": "https://github.com/SakanaAI/AutoSim",
     "project": null,
-    "arxiv_version": 1,
-    "revised_at": "2026-12-07T15:17:47Z",
+    "arxiv_version": 2,
+    "revised_at": "2026-12-09T00:43:16Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
       "核心方法",

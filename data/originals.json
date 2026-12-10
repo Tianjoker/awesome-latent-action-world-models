@@ -2996,11 +2996,11 @@
       }
     },
     "2612.10470": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2612.10470v1",
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.10470v2",
       "abstract": {
         "text": "Robots can learn manipulation in simulation, but articulated assets suitable for robotic interaction remain scarce. We present RoboCodeVerse, which generates simulation-ready articulated assets through 3D coding. A coding model writes each asset as a program, while a physics simulator verifies its operability and provides quantitative feedback for iterative refinement. Removing the simulator from the generation loop reduces the asset verification rate from 51.0% to 7.5%. Because each asset is a program with known parts and joints, it also provides supervision for robot learning. First, we train point-cloud manipulation policies using simulator-labeled grasps and part motions. As the asset library scales from 10 to 10,000 objects, success rates increase from 20.5% to 58.1% on held-out RoboCasa fixtures and from 3.1% to 50.6% on PartNet-Mobility objects. Under matched training budgets, policies trained on our assets match or outperform those trained on existing asset libraries and transfer zero-shot to a real robot. Second, we use the program-defined articulation and task regions to generate demonstrations with MimicGen for fine-tuning the vision-language-action model $\\pi_{0.5}$. Its success rate increases from 15.8% to 45.4% as the number of generated assets per task grows from 10 to 100. Across both settings, scaling the number of simulation-verified assets improves robot manipulation.",
-        "source": "https://arxiv.org/abs/2612.10470v1"
+        "source": "https://arxiv.org/abs/2612.10470v2"
       },
       "contributions": {
         "items": [
@@ -3008,7 +3008,7 @@
           "Object-level data scaling and quality. Scaling from 10 to 10,000 generated assets improves manipulation performance under a fixed training budget. At equal asset counts, our assets match or outperform Articraft and PartNet-Mobility on both held-out tests, and with 10,000 assets they outperform every library source.",
           "Scalable learning for robot policies. Our assets provide supervision for point-cloud policies and demonstrations for vision-language-action policies, improving generalization to unseen objects and supporting zero-shot sim-to-real transfer for point-cloud policies."
         ],
-        "source": "https://arxiv.org/html/2612.10470v1#S1.I1",
+        "source": "https://arxiv.org/html/2612.10470v2#S1.I1",
         "status": "explicit"
       }
     },
@@ -3602,11 +3602,11 @@
       }
     },
     "2612.05429": {
-      "version": "arXiv v2",
-      "source": "https://arxiv.org/html/2612.05429v2",
+      "version": "arXiv v3",
+      "source": "https://arxiv.org/html/2612.05429v3",
       "abstract": {
         "text": "We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Vidu S3-Avatar generates character videos from speech, text instructions, and visual references. Users can ask characters to move, handle objects, or change clothes and backgrounds during a stream. Vidu S3-Editing edits incoming video streams, covering clothing changes, style transfer, background replacement, subject replacement, local editing, and visual effects. Vidu S3-Game turns game descriptions into playable worlds: agents write and update the game code, while a streaming video model renders low-fidelity RGB gameplay in a chosen visual style. All three models support synchronized left- and right-eye views for spatial interaction. Starting December 7, 2026, the model weights will be available on Hugging Face (this https URL) and the code on GitHub (this https URL).",
-        "source": "https://arxiv.org/abs/2612.05429v2"
+        "source": "https://arxiv.org/abs/2612.05429v3"
       },
       "contributions": {
         "items": [
@@ -3615,9 +3615,9 @@
           "We introduce Vidu S3-Game, which combines agents that create and update playable games with a video model that renders low-fidelity RGB gameplay in real time.",
           "Our streaming inference optimizations enable all three S3 models to produce 1080p video in real time on consumer GPUs.",
           "We extend the spatial video pipeline from Vidu S2 to all three S3 models, including game rendering, to support synchronized left- and right-eye output for VR displays.",
-          "Vidu S3-Avatar ranks first overall on all seven tasks in our avatar benchmark. On the public editing benchmarks RefVIE-Bench and TryAny-Bench, Vidu S3-Editing earns the highest overall scores among the models we compare. In head-to-head tests on selected S3-Bench-Game cases, human raters prefer Vidu S3-Game to each of the seven baselines."
+          "Vidu S3-Avatar ranks first overall on all seven tasks in our avatar benchmark. On the public editing benchmarks RefVIE-Bench and TryAny-Bench, Vidu S3-Editing earns the highest overall scores among the models we compare. In head-to-head tests on S3-Bench-Game, human raters prefer Vidu S3-Game to each of the seven baselines."
         ],
-        "source": "https://arxiv.org/html/2612.05429v2#S1.I1",
+        "source": "https://arxiv.org/html/2612.05429v3#S1.I1",
         "status": "explicit"
       }
     },
