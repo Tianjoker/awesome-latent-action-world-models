@@ -5795,8 +5795,8 @@
     "doi": null,
     "code": null,
     "project": null,
-    "arxiv_version": 1,
-    "revised_at": "2026-12-05T08:13:00Z",
+    "arxiv_version": 2,
+    "revised_at": "2026-12-10T05:40:16Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
       "核心方法",
@@ -5940,8 +5940,8 @@
     "doi": null,
     "code": null,
     "project": null,
-    "arxiv_version": 1,
-    "revised_at": "2026-11-25T12:41:56Z",
+    "arxiv_version": 2,
+    "revised_at": "2026-12-10T02:30:37Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
       "核心方法",
@@ -7461,8 +7461,8 @@
     "doi": null,
     "code": null,
     "project": "https://worldrehearsal.github.io/",
-    "arxiv_version": 1,
-    "revised_at": "2026-12-08T13:27:38Z",
+    "arxiv_version": 2,
+    "revised_at": "2026-12-10T07:45:45Z",
     "added_at": "2026-12-09T09:29:13Z",
     "model_types": [
       "核心方法",

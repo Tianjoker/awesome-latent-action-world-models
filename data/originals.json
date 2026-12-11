@@ -2961,20 +2961,20 @@
       }
     },
     "2612.08678": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2612.08678v1",
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.08678v2",
       "abstract": {
         "text": "Reconstructing editable, physically grounded 4D multi-object interactions from a monocular video is vital for embodied simulation. Neural 4DGS pipelines (e.g., HAT-4D) lack watertight collision meshes and require manual clicks under heavy occlusion, whereas blind video-to-Blender agents (e.g., Mini-BVB) suffer depth-scale illusions, inter-object penetration, solid-object engulfment, and pale-contour washout. We present Harness4D, a two-stage agentic Real2Sim framework lifting a single RGB video into an editable 4D Blender scene with zero human clicks and zero multi-view GT at inference. In Stage I (Harness4D v2), a multimodal coding agent runs inside a closed-loop harness uniting honest 4D sensing (obs4d: VGGT-1B, SAM 2.1, CoTracker3 with depth erosion and explicit NaN occlusion ledgers), 12+4 event sampling, on-demand track4d, and a SHA-256-gated verifier (check4d) auditing Collection-grouped BVH collisions, 6-ray Jordan-Brouwer solid containment, real-RGB studio backgrounds, and CIE Lab contrast. In Stage II, frozen-parent branching pairs source-only refinement (FTCD) and ray-visibility occlusion memory (M) with regression-gated rollback (Meta-Harness) plus dedicated kernels for cutting, pressing, and bilateral grasping. Across 40 disjoint MVOIK-4D clips (Drive-20 and Core-20) and non-rigid suites, Harness4D v2 cuts inter-entity penetration from 78.23% to 9.48% (16/20 zero) and solid containment from 17.71% to 0.42% (19/20 zero) on Drive-20, lifting 4-view Masked PSNR by +0.69 dB, V-JEPA 2.1 to 0.9003, and Dual-VQA retention to 98.08%. On Core-20, it surpasses L4GM and Mini-BVB in Relation (6.96), Deform (7.91), FVD (441.1), and long-term memory (0.4756), while mechanism kernels cut fruit-flesh intersections (67 to 12/256) and native slice shrinkage (5.77% to 0.00002%).",
-        "source": "https://arxiv.org/abs/2612.08678v1"
+        "source": "https://arxiv.org/abs/2612.08678v2"
       },
       "contributions": {
         "items": [
-          "Closed-Loop 4D Harness (Harness4D v2): We combine honest metric 4D perception (obs4d: VGGT-1B, SAM 2.1, CoTracker3 with depth-edge erosion and NaN occlusion ledgers), 12+4 event sampling, on-demand track4d, and a SHA-256-gated full-timeline verifier (check4d) covering Collection-grouped BVH collisions, 6-ray Jordan–Brouwer solid-containment detection, real-RGB studio background consistency, and CIE Lab contour contrast.",
-          "Exposing 4D Real2Sim Metric Shortcuts: Full-cohort audits uncover three pitfalls: naive all-mesh BVH saturates at 95%​–​100% on static intra-object seams while missing solid-cylinder engulfment; unmasked PSNR on 90%-white backgrounds rewards undersized objects; and transparent RGBA previews create a silent rendering gap that depresses V-JEPA 2.1 (0.6933→0.9003 once closed in Harness4D v2).",
-          "Frozen-Parent Refinement & Mechanism Kernels: We introduce sealed-view branching (FTCD + occlusion memory M + source-only Meta-Harness rollback) plus dedicated geometric kernels for topological fruit cutting (G59--G62), deformable pressing (v4 / G63--G64), and bilateral grasping (G63--G65).",
-          "Rigorous Multi-Cohort Evaluation: Across 40 disjoint MVOIK-4D scenes (Drive-20 and Core-20) plus non-rigid suites, Harness4D achieves consistent gains in 3D geometry, temporal dynamics, VQA semantics, and physical validity, while candidly reporting negative results and failure boundaries."
+          "Inner-Loop 4D Synthesis Harness: We unite epistemic-aware 4D perception (obs4d: VGGT-1B, SAM 2.1, CoTracker3, and routed RMBG-1.4 non-studio foreground segmentation reaching 0.9583 IoU, with depth-edge erosion and explicit NaN occlusion ledgers), 12+4 event sampling, and on-demand region tracking with an entity-locked SHA-256 verifier (check4d) auditing Collection-grouped BVH collisions, 6-ray Jordan–Brouwer solid containment, real-RGB alignment, and CIE Lab contour contrast.",
+          "Exposing 4D Real2Sim Metric & Verifier Shortcuts: Full-cohort audits uncover four pitfalls: naive all-mesh BVH adds 447 static-seam false-alarm frames on Core-20 while missing solid-cylinder engulfment; single-group collapse hides multi-body collisions in 17/20 AHa-3D scenes; unmasked PSNR on 90%-white backgrounds rewards undersized meshes; and transparent (RGBA) self-checks create a modality gap depressing V-JEPA 2.1 (0.6933→0.9003 once closed).",
+          "Outer-Loop Meta-Harness & Contact Primitives: We design a zero-test-leakage frozen-parent governor (Meta-Harness, 98.15% decision-invariant across 729 hyperparameter configs) over shader-decoupled edits (FT*CD+M, holding background RGB drift at 0.34 vs. 25.29 under global exposure) and contact-manifold primitives for seam-rolling cuts (𝒦cut), compliant pressing (𝒦press), and bilateral grasping (𝒦grasp).",
+          "Comprehensive 5-Axis & Physics Evaluation: Across 40 disjoint MVOIK-4D scenes, decoupled 3-seed Qwen2.5-VL blind audits, cross-backbone (Astra/Sol) and cluttered-background stress tests, and 60-scene MuJoCo 3.3.7 rollouts, Harness4D advances 3D geometry, dynamics, VQA semantics, and topological validity while quantifying the kinematic-to-force-closure boundary."
         ],
-        "source": "https://arxiv.org/html/2612.08678v1#S1.I1",
+        "source": "https://arxiv.org/html/2612.08678v2#S1.I1",
         "status": "explicit"
       }
     },
@@ -3030,11 +3030,11 @@
       }
     },
     "2611.34288": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2611.34288v1",
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2611.34288v2",
       "abstract": {
         "text": "Embodied world models aim to predict future interactions that are both visually realistic and physically consistent. Yet explicit 3D motion prediction alone does not guarantee that object structure and contact relationships are preserved. Beyond motion prediction, 3D representations provide an explicit state space for imposing structural and physical constraints. Building on this insight, we introduce RehearsalWorld, an editable robot world model driven by 3D Interaction Rehearsal (3DIR). Given an initial RGB-D observation and robot actions, Interaction-Consistent Rehearsal (ICR) uses a pretrained 3D point-flow model as a motion prior. It refines the predicted trajectories through response-aware object grouping, persistent grasp memory, and contact structure refiner, preserving scene stability, object structure, and grasp attachments. Rehearsal-Aligned Video Generation (RAVG) then uses geometric projections of the rehearsal as temporal conditioning. We fine-tune a video generator on projection-video pairs to synthesize realistic interaction videos. Thanks to the decoupling of physical response from visual synthesis, RehearsalWorld also supports independent editing of material properties and camera viewpoints. Compared with PointWorld on real DROID grasping sequences, RehearsalWorld reduces gripper-relative offset by approximately 79% to 84% across deformable, articulated, and rigid objects and lowers reference motion error. For video prediction, it achieves a PSNR of 23.92 dB and an FVD of 149.",
-        "source": "https://arxiv.org/abs/2611.34288v1"
+        "source": "https://arxiv.org/abs/2611.34288v2"
       },
       "contributions": {
         "items": [
@@ -3042,7 +3042,7 @@
           "We propose ICR that refines 3D trajectories via persistent grasp memory and material-conditioned constraints, reducing slip and distortion.",
           "We evaluate 3D rehearsal on DROID and BEHAVIOR-1K and test whether gains in grasp preservation, object structure, and motion accuracy carry over to generated videos."
         ],
-        "source": "https://arxiv.org/html/2611.34288v1#S1.I1",
+        "source": "https://arxiv.org/html/2611.34288v2#S1.I1",
         "status": "explicit"
       }
     },

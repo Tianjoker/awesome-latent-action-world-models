@@ -1,5 +1,5 @@
 {
-  "last_checked_at": "2026-12-10T15:26:18Z",
+  "last_checked_at": "2026-12-11T16:28:56Z",
   "latest_added_at": "2026-12-09T11:38:48Z",
   "latest_added_ids": [
     "2608.05747",
@@ -40,7 +40,7 @@
   ],
   "citation_sources": {
     "2402.15391": {
-      "last_attempt_at": "2026-12-09T12:52:27Z",
+      "last_attempt_at": "2026-12-11T16:28:56Z",
       "offset": 500,
       "state": "retry"
     },

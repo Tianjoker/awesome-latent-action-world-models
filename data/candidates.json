@@ -3130,5 +3130,53 @@
     "source": "https://arxiv.org/abs/2612.14504",
     "published": "2026-12-09",
     "status": "pending"
+  },
+  {
+    "title": "Self-Supervised Camera-Controllable World Models with Latent Transform Attention",
+    "arxiv": "2612.15909",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.15909",
+    "published": "2026-12-09",
+    "status": "pending"
+  },
+  {
+    "title": "Latent Attention Models: Self-Supervised Representation Learning for Geometry Foundation Models",
+    "arxiv": "2612.15965",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.15965",
+    "published": "2026-12-10",
+    "status": "pending"
+  },
+  {
+    "title": "Learning Latent Skills for Hierarchical World Models",
+    "arxiv": "2612.16244",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.16244",
+    "published": "2026-12-10",
+    "status": "pending"
+  },
+  {
+    "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+    "arxiv": "2612.16918",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.16918",
+    "published": "2026-12-10",
+    "status": "pending"
+  },
+  {
+    "title": "Think Like Doctor Strange: Marginalizing over Imagined Futures in Latent World-Action Models",
+    "arxiv": "2612.16972",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.16972",
+    "published": "2026-12-10",
+    "status": "pending"
+  },
+  {
+    "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+    "arxiv": "2612.17181",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.17181",
+    "published": "2026-12-10",
+    "status": "pending"
   }
 ]
