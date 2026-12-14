@@ -263,8 +263,33 @@
 - 2026-08-14 · [Twin: Playing an Unknown Game with a Test-Time Digital Twin](<https://arxiv.org/abs/2608.14490>)
 - 2026-08-06 · [AppDeltaWorld: Transition-Grounded Delta Code World Model for Mobile GUI Agents](<https://arxiv.org/abs/2608.05891>)
 
-### 空间重建与推理（35）
+### 空间重建与推理（60）
 
+- 2026-12-11 · [From Tokens to Physical Evidence: Query-Aware Visual Compression for Efficient 3D-VLMs](<https://arxiv.org/abs/2612.18487>) · [Code](<https://github.com/qiaomu0516/Q3DPress>) · [Project](<https://qiaomu0516.github.io/Q3DPress/>)
+- 2026-12-11 · [LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence](<https://arxiv.org/abs/2612.18693>) · [Project](<https://youngbeomyoo.github.io/LiveSpace/>)
+- 2026-12-11 · [Dash3R: Learning and Evaluating In-the-wild Dashcam Odometry](<https://arxiv.org/abs/2612.18840>) · [Project](<https://dash3r-vo.github.io/>)
+- 2026-12-10 · [Latent Attention Models: Self-Supervised Representation Learning for Geometry Foundation Models](<https://arxiv.org/abs/2612.15965>) · [Project](<https://latent-attention.github.io>)
+- 2026-12-10 · [MirR3R: Enabling Mirror Reflection Understanding in Feed-Forward 3D Reconstruction](<https://arxiv.org/abs/2612.16139>) · [Project](<https://sa011.github.io/MirR3R/>)
+- 2026-12-10 · [Film2World: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning](<https://arxiv.org/abs/2612.16144>)
+- 2026-12-10 · [Do VLMs See Space Beyond Their Own Viewpoint?](<https://arxiv.org/abs/2612.16701>)
+- 2026-12-10 · [PersistentMem: Continual 3D Memory for Long-Horizon Video World Models](<https://arxiv.org/abs/2612.16990>)
+- 2026-12-10 · [Dwell3R: Streaming 4D Human-Scene Reconstruction with Persistent Spatiotemporal Memory](<https://arxiv.org/abs/2612.17158>) · [Code](<https://github.com/pradyumnaym/dwell3r>) · [Project](<https://pradyumnaym.github.io/dwell3r>)
+- 2026-12-10 · [Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding](<https://arxiv.org/abs/2612.17323>) · [Project](<https://insait-institute.github.io/EvidenceThinker/>)
+- 2026-12-10 · [Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval](<https://arxiv.org/abs/2612.17335>) · [Code](<https://github.com/cvlab-kaist/ReMemSplat>) · [Project](<https://cvlab-kaist.github.io/ReMemSplat>)
+- 2026-12-10 · [MAGE: Metric Agentic Geometry Estimation using Accidental Rulers](<https://arxiv.org/abs/2612.17342>) · [Project](<https://guangzhaohe.com/mage>)
+- 2026-12-09 · [RGB Anchors, Event Updates: High-Rate Streaming Metric Depth with Geometry Foundation Models](<https://arxiv.org/abs/2612.14208>)
+- 2026-12-09 · [Follow the BEEP: Belief over Entities for Embodied Spatial Perception](<https://arxiv.org/abs/2612.14252>)
+- 2026-12-09 · [LongTermSeg3D: Online Zero-Shot 3D Instance Segmentation with Long-Term Map Updating](<https://arxiv.org/abs/2612.14370>)
+- 2026-12-09 · [ASAP-3R: Towards Training-Free Extreme Sparsity in Geometric Foundation Models](<https://arxiv.org/abs/2612.14391>) · [Project](<https://asap3r.github.io/>)
+- 2026-12-09 · [SCALE: Correcting Scale Drift with Contamination-Agnostic Loop Closure in Geometric Foundation-Model SLAM](<https://arxiv.org/abs/2612.14392>)
+- 2026-12-09 · [Pictorial Bias in Two-View Feed-Forward 3D Reconstruction](<https://arxiv.org/abs/2612.14400>)
+- 2026-12-09 · [GazeMem: Gaze-Guided Object Memory for Long Egocentric Video Question Answering](<https://arxiv.org/abs/2612.14510>)
+- 2026-12-09 · [Learning from Competing Memories for Egocentric 3D Object Tracking](<https://arxiv.org/abs/2612.14935>)
+- 2026-12-09 · [Latent Geometry Compression for Spatially Intelligent Multimodal LLMs](<https://arxiv.org/abs/2612.15037>)
+- 2026-12-09 · [Adaptive Spatial Reasoning with Evolving Visual Expert Selection](<https://arxiv.org/abs/2612.15172>) · [Project](<https://move-mllm.github.io/>)
+- 2026-12-09 · [AgentReconArena: Benchmarking VLM Agents on 3D Reconstruction](<https://arxiv.org/abs/2612.15179>) · [Project](<https://agentreconarena.github.io/>)
+- 2026-12-09 · [Aion: Unified 4D Reconstruction, Tracking, and Forecasting in Continuous Time](<https://arxiv.org/abs/2612.15409>) · [Project](<https://aion-4d.github.io>)
+- 2026-12-09 · [DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion](<https://arxiv.org/abs/2612.15485>) · [Project](<https://cvlab-kaist.github.io/DiFF3R>)
 - 2026-12-08 · [GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning](<https://arxiv.org/abs/2612.13697>)
 - 2026-12-07 · [TAP3R: Temporal Annealing of Pacing for Recurrent 3D Reconstruction](<https://arxiv.org/abs/2612.12180>) · [Code](<https://github.com/SGEthan/tap3r>) · [Project](<https://sgethan.github.io/research/tap3r>)
 - 2026-12-04 · [SpatialMem: Object-Level 3D Memory Boosts Spatial Understanding from Monocular Videos](<https://arxiv.org/abs/2612.07511>)
@@ -314,6 +339,8 @@
 arXiv请求超时后会重试一次，遇到HTTP 403则停止本轮请求。检索延期时保留原论文目录及上次成功检索时间，继续刷新星数。下一次到期检查会补查遗漏的时段。
 
 GitHub Actions计划每天北京时间09:15检索论文。当天已成功检索时，定时任务会跳过采集和发布。任务读取arXiv的标题和摘要，用动作推断与未来预测等表述搜寻名称不同的工作。Semantic Scholar补充代表论文的后续引用，限流后保留进度供后续重试。可选的仓库Secret `S2_API_KEY` 用于提高该来源的请求配额。
+
+空间重建与推理每天单独检索，时间从上次成功检索前7天起算。检索将视频或多视图等观测条件与空间推理或几何重建任务配对，结果进入 [待核对清单](data/candidates.json)，标记为 `review_topic=spatial`。同时命中潜动作检索的新稿也先复核。按原文核对首次公开日期与实验后，再将符合条件的论文和导读一同发布。
 
 近期论文从2026年8月1日起回溯，另保留此前收录的经典工作。日期使用arXiv首版或已核实的OpenReview公开日期，同一篇论文取较早者。若会议官网有更早且可核实的公开记录，在 `published_source` 保存对应页面，后续arXiv修订沿用首次公开日期。公开投稿保留相应状态，撤回会议投稿也单独标注。匿名稿显示作者单位尚未公开，具名论文暂缺机构证据时显示待核实。单位可以引自论文首页、结构化作者栏或作者项目页的署名，致谢和资助单位不计入。
 

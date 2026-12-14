@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Discover latent-action research, update the shared catalogue, and render its README.
+"""Discover world-model and spatial research, update the shared catalogue, and render its README.
 
 Run "python3 scripts/collect.py update" from a checkout. "due" prints yes or no
 for today's scheduled search in Shanghai. "render" dates manual additions and rebuilds the shared catalogue and README.
@@ -53,6 +53,22 @@ APPLICATION = terms("world model", "world models", "video prediction", "video ge
                     "action transfer", "imitation learning", "robot manipulation")
 CODE_WORLD = terms("code world model", "code world models", "executable world state", "programmable world model", "code-driven generative rendering")
 QUERY = f"({EXPLICIT} OR {CODE_WORLD} OR ({METHOD} AND {APPLICATION})) AND (cat:cs.* OR cat:stat.ML OR cat:eess.IV)"
+
+# Pair each task with an observation or modeling context. A generic mention of spatial memory,
+# a video or a benchmark on its own should not place a paper in the review queue.
+SPATIAL_TASK = terms("spatial reasoning", "spatial understanding", "spatial intelligence",
+                     "spatial memory", "spatial question answering", "spatial QA",
+                     "3D question answering", "3D visual grounding", "3D scene understanding",
+                     "spatial awareness", "spatial perception", "spatial benchmark",
+                     "3D vision-language", "3D object tracking", "3D memory", "object memory")
+RECONSTRUCTION = terms("3D reconstruction", "4D reconstruction", "geometric reconstruction",
+                       "dense reconstruction", "geometry estimation", "scene reconstruction",
+                       "geometry foundation", "geometric foundation", "visual odometry", "3D instance segmentation")
+SPATIAL_CONTEXT = terms("video", "videos", "multi-view", "multiview", "cross-view",
+                        "egocentric", "streaming", "binocular", "RGB-D", "RGB views", "3D detection",
+                        "online", "recurrent", "incremental", "long-horizon", "feed-forward", "agentic")
+SPATIAL_QUERY = (f"(({SPATIAL_TASK} OR {RECONSTRUCTION}) AND {SPATIAL_CONTEXT}) "
+                 "AND (cat:cs.* OR cat:eess.IV)")
 
 # Only auto-publish when the authors describe both learning an action AND using it.
 # Other wording and conflicting accounts go into the review queue.
@@ -195,8 +211,11 @@ class Sources:
         while start <= now:
             stop = min(now, start + timedelta(days=30) - timedelta(minutes=1))
             date_range = f"submittedDate:[{start:{DATE_FORMAT}} TO {stop:{DATE_FORMAT}}]"
-            yield from self.arxiv_pages({"search_query": f"{QUERY} AND {date_range}",
-                                         "sortBy": "submittedDate", "sortOrder": "ascending"})
+            order = {"sortBy": "submittedDate", "sortOrder": "ascending"}
+            yield from self.arxiv_pages({**order, "search_query": f"{QUERY} AND {date_range}"})
+            for paper in self.arxiv_pages({**order, "search_query": f"{SPATIAL_QUERY} AND {date_range}"}):
+                paper["review_topic"] = "spatial"
+                yield paper
             start = (stop + timedelta(minutes=1)).replace(second=0, microsecond=0)
 
     def by_id(self, ids):
@@ -318,7 +337,8 @@ def merge(papers, candidates, entries):
     backlog = identity_index(candidates)
     # An editor may admit a queued article by adding its verified record to papers.json.
     added = [p["id"] for p in papers if lookup(backlog, p)]
-    for item in entries:
+    # A review match must reach the backlog before any duplicate can auto-publish.
+    for item in sorted(entries, key=lambda entry: not entry.get("review_topic")):
         existing = lookup(public, item)
         pending = lookup(backlog, item)
         if existing:
@@ -327,7 +347,9 @@ def merge(papers, candidates, entries):
             continue
         if pending and pending.get("status") == "dismissed":
             continue
-        annotation = classify(item.get("abstract", "")) if item.get("arxiv_version") else None
+        # Keep spatial candidates under editorial review on subsequent by-ID refreshes too.
+        topic = item.get("review_topic") or (pending and pending.get("review_topic"))
+        annotation = classify(item.get("abstract", "")) if item.get("arxiv_version") and not topic else None
         if not annotation:
             if pending:
                 if item.get("arxiv_version"):
@@ -341,6 +363,8 @@ def merge(papers, candidates, entries):
                 pending["status"] = "pending"
                 candidates.append(pending)
                 backlog.update(identity_index([pending]))
+            if topic:
+                pending["review_topic"] = topic
             continue
         record = {name: item.get(name) for name in PAPER_FIELDS}
         record.update(annotation, id=item["arxiv"],

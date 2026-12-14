@@ -4491,6 +4491,456 @@
         "excerpt": true
       },
       "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2612.17158": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.17158v1",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "abstract": {
+        "text": "their bodies occlude the surfaces they touch",
+        "source": "https://arxiv.org/abs/2612.17158v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "a 4D human–scene reconstruction system that couples it with gated per-human memories"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.17158v1#S1.I1.i2.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.17335": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.17335v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "generate redundant Gaussians in overlapping regions",
+        "source": "https://arxiv.org/abs/2612.17335v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "redundancy can be avoided by not regenerating Gaussians in well-reconstructed regions"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.17335v1#S1.p5.1",
+        "excerpt": true
+      }
+    },
+    "2612.16990": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.16990v2",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Maintaining spatial consistency remains challenging over long-horizons",
+        "source": "https://arxiv.org/abs/2612.16990v2",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce PersistentMem, a continual 3D memory framework for long-horizon video world models"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.16990v2#S1.I1.i1.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.14510": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.14510v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "locating relevant object observations within hours or days of video",
+        "source": "https://arxiv.org/abs/2612.14510v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce gaze-guided memory construction for long egocentric QA"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.14510v1#S1.I1.i1.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.17342": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.17342v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "often struggle to accurately estimate its metric scale",
+        "source": "https://arxiv.org/abs/2612.17342v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce a scalable agentic pipeline that identifies accidental rulers"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.17342v1#S1.I1.i1.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.14370": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.14370v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "objects can move or disappear",
+        "source": "https://arxiv.org/abs/2612.14370v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose multi-observation RGB-D verification to identify outdated instances during online mapping."
+        ],
+        "status": "passage",
+        "excerpt": true,
+        "source": "https://arxiv.org/html/2612.14370v1#S1.I1.i2.p1.1"
+      }
+    },
+    "2612.14935": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.14935v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "multiple competing association histories with independently evolving object memories",
+        "source": "https://arxiv.org/abs/2612.14935v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "a training strategy that supervises a shared association model across alternative memory states"
+        ],
+        "status": "passage",
+        "excerpt": true,
+        "source": "https://arxiv.org/html/2612.14935v1#S1.I1.i2.p1.1"
+      }
+    },
+    "2612.14391": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.14391v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "attention patterns are query-specific for geometric foundation models",
+        "source": "https://arxiv.org/abs/2612.14391v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "ranks the keys once per cluster of similar queries"
+        ],
+        "status": "passage",
+        "excerpt": true,
+        "source": "https://arxiv.org/html/2612.14391v1#S1.I1.i2.p1.1"
+      }
+    },
+    "2612.14392": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.14392v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "a principal trajectory error in simultaneous localization and mapping",
+        "source": "https://arxiv.org/abs/2612.14392v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "a closed-form scale correction over every loop candidate"
+        ],
+        "status": "passage",
+        "excerpt": true,
+        "source": "https://arxiv.org/html/2612.14392v1#S1.I1.i2.p1.1"
+      }
+    },
+    "2612.14208": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.14208v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "events to continuously maintain pretrained RGB metric geometry",
+        "source": "https://arxiv.org/abs/2612.14208v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "spatial event compensation and recurrent temporal updates"
+        ],
+        "status": "passage",
+        "excerpt": true,
+        "source": "https://arxiv.org/html/2612.14208v1#S1.I1.i2.p1.1"
+      }
+    },
+    "2612.14252": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.14252v2",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "a belief over its entities directly from RGB views",
+        "source": "https://arxiv.org/abs/2612.14252v2",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "trained on 3D annotations alone"
+        ],
+        "status": "passage",
+        "excerpt": true,
+        "source": "https://arxiv.org/html/2612.14252v2#S1.I1.i1.p1.1"
+      }
+    },
+    "2612.14400": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.14400v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "changing a scene's depth variation while keeping its reference image fixed",
+        "source": "https://arxiv.org/abs/2612.14400v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We measure depth and camera responses together"
+        ],
+        "status": "passage",
+        "excerpt": true,
+        "source": "https://arxiv.org/html/2612.14400v1#S1.p5.1"
+      }
+    },
+    "2612.15037": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.15037v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "a compact set of tokens that summarize the scene",
+        "source": "https://arxiv.org/abs/2612.15037v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "a lightweight geometry predictor receives only their hidden states"
+        ],
+        "status": "passage",
+        "excerpt": true,
+        "source": "https://arxiv.org/html/2612.15037v1#S1.p2.1"
+      }
+    },
+    "2612.15172": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.15172v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "adaptive selection and integration of complementary representations",
+        "source": "https://arxiv.org/abs/2612.15172v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "adaptive selection of complementary visual priors based on evolving LLM representations"
+        ],
+        "status": "passage",
+        "excerpt": true,
+        "source": "https://arxiv.org/html/2612.15172v1#S1.I1.i1.p1.1"
+      }
+    },
+    "2612.15179": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.15179v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "structured scenes of separate, editable objects",
+        "source": "https://arxiv.org/abs/2612.15179v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "a comprehensive benchmark for agentic 3D reconstruction on real captures"
+        ],
+        "status": "passage",
+        "excerpt": true,
+        "source": "https://arxiv.org/html/2612.15179v1#S1.I1.i1.p1.1"
+      }
+    },
+    "2612.15409": {
+      "source": "https://arxiv.org/html/2612.15409v1",
+      "version": "arXiv v1",
+      "abstract": {
+        "text": "a global, continuous-time 4D scene representation",
+        "source": "https://arxiv.org/abs/2612.15409v1",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "contributions": {
+        "items": [
+          "Aion encodes the frames and their timestamps once"
+        ],
+        "source": "https://arxiv.org/html/2612.15409v1#S1.p2.1",
+        "excerpt": true,
+        "status": "passage"
+      }
+    },
+    "2612.15485": {
+      "source": "https://arxiv.org/html/2612.15485v1",
+      "version": "arXiv v1",
+      "abstract": {
+        "text": "retrieving the occluded content from other views",
+        "source": "https://arxiv.org/abs/2612.15485v1",
+        "excerpt": true
+      },
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "contributions": {
+        "items": [
+          "We reformulate distractor-free 3D reconstruction as feature completion"
+        ],
+        "source": "https://arxiv.org/html/2612.15485v1#S1.I1.i1.p1.1",
+        "excerpt": true,
+        "status": "explicit"
+      }
+    },
+    "2612.16139": {
+      "source": "https://arxiv.org/html/2612.16139v1",
+      "version": "arXiv v1",
+      "abstract": {
+        "text": "the mirror surface, the virtual object behind it",
+        "source": "https://arxiv.org/abs/2612.16139v1",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "contributions": {
+        "items": [
+          "Two-pass fine-tuning method, MirR3R"
+        ],
+        "source": "https://arxiv.org/html/2612.16139v1#S1.I1.i1.p1.1",
+        "excerpt": true,
+        "status": "explicit"
+      }
+    },
+    "2612.16144": {
+      "source": "https://arxiv.org/pdf/2612.16144v1",
+      "version": "arXiv v1",
+      "abstract": {
+        "text": "semantic world modeling and geometric reconstruction guide each other",
+        "source": "https://arxiv.org/abs/2612.16144v1",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "contributions": {
+        "items": [
+          "a shared world of scene geometry, human motion, and cameras"
+        ],
+        "source": "https://arxiv.org/pdf/2612.16144v1#page=1",
+        "excerpt": true,
+        "status": "explicit"
+      }
+    },
+    "2612.15965": {
+      "source": "https://arxiv.org/html/2612.15965v1",
+      "version": "arXiv v1",
+      "abstract": {
+        "text": "asymmetric latent spaces between inverse and forward dynamics models",
+        "source": "https://arxiv.org/abs/2612.15965v1",
+        "excerpt": true
+      },
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "contributions": {
+        "items": [
+          "a spatiotemporal array of latent tokens"
+        ],
+        "source": "https://arxiv.org/html/2612.15965v1#S1.p2.1",
+        "excerpt": true,
+        "status": "passage"
+      }
+    },
+    "2612.18693": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.18693v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "retrieves relevant temporal windows and spatial memory readouts",
+        "source": "https://arxiv.org/abs/2612.18693v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We develop a causal memory that preserves spatial information across changing viewpoints"
+        ],
+        "source": "https://arxiv.org/html/2612.18693v1#S1.I1.i1.p1.1",
+        "excerpt": true,
+        "status": "explicit"
+      }
+    },
+    "2612.17323": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.17323v1",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "abstract": {
+        "text": "the VLM answers the question based on both the video",
+        "source": "https://arxiv.org/abs/2612.17323v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "connects task-driven 3D evidence grounding with evidence-conditioned spatial reasoning"
+        ],
+        "source": "https://arxiv.org/html/2612.17323v1#S1.I1.i1.p1.1",
+        "excerpt": true,
+        "status": "explicit"
+      }
+    },
+    "2612.18487": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.18487v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "organizes spatially aligned observations into physical-evidence groups",
+        "source": "https://arxiv.org/abs/2612.18487v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "preserve what the query needs in physical space before removing apparent redundancy"
+        ],
+        "source": "https://arxiv.org/html/2612.18487v1#Sx1.I1.i1.p1.1",
+        "excerpt": true,
+        "status": "explicit"
+      }
+    },
+    "2612.16701": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.16701v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "making judgments relative to a specific frame of reference",
+        "source": "https://arxiv.org/abs/2612.16701v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "with a particular focus on part-centered spatial reasoning under independent head rotations"
+        ],
+        "source": "https://arxiv.org/html/2612.16701v1#S1.I1.i1.p1.1",
+        "excerpt": true,
+        "status": "explicit"
+      }
+    },
+    "2612.18840": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.18840v1",
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "abstract": {
+        "text": "trained jointly on pose-labeled driving data and 24M unlabeled dashcam clips",
+        "source": "https://arxiv.org/abs/2612.18840v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "uses latent-action world modeling on unlabeled video"
+        ],
+        "source": "https://arxiv.org/html/2612.18840v1#S1.I1.i1.p1.1",
+        "excerpt": true,
+        "status": "explicit"
+      }
     }
   }
 }

@@ -4402,5 +4402,345 @@
         "type": "大学"
       }
     ]
+  },
+  "2612.17158": {
+    "source": "https://arxiv.org/html/2612.17158v1",
+    "institutions": [
+      {
+        "name": "University of Tübingen",
+        "type": "大学"
+      },
+      {
+        "name": "Tübingen AI Center",
+        "type": "研究机构"
+      },
+      {
+        "name": "Max Planck Institute for Informatics",
+        "type": "研究机构"
+      },
+      {
+        "name": "Impossible Inc.",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.17335": {
+    "source": "https://arxiv.org/html/2612.17335v1",
+    "institutions": [
+      {
+        "name": "KAIST AI",
+        "type": "大学"
+      },
+      {
+        "name": "ETH AI Center, ETH Zürich",
+        "type": "大学"
+      },
+      {
+        "name": "Sony Group Corporation",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.16990": {
+    "source": "https://arxiv.org/html/2612.16990v2",
+    "institutions": [
+      {
+        "name": "Nanjing University",
+        "type": "大学"
+      },
+      {
+        "name": "Mogo Ace",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.14510": {
+    "source": "https://arxiv.org/html/2612.14510v1",
+    "institutions": [
+      {
+        "name": "Carnegie Mellon University",
+        "type": "大学"
+      },
+      {
+        "name": "Cornell University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.17342": {
+    "source": "https://arxiv.org/html/2612.17342v1",
+    "institutions": [
+      {
+        "name": "Google DeepMind",
+        "type": "企业"
+      },
+      {
+        "name": "Cornell University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.14370": {
+    "institutions": [
+      {
+        "name": "Southeast University",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.14370v1"
+  },
+  "2612.14935": {
+    "institutions": [
+      {
+        "name": "University of Edinburgh",
+        "type": "大学"
+      },
+      {
+        "name": "Max Planck Institute for Informatics, SIC",
+        "type": "研究机构"
+      },
+      {
+        "name": "Saarland University, SIC",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.14935v1"
+  },
+  "2612.14391": {
+    "institutions": [
+      {
+        "name": "University of Michigan",
+        "type": "大学"
+      },
+      {
+        "name": "Carnegie Mellon University",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.14391v1"
+  },
+  "2612.14208": {
+    "institutions": [
+      {
+        "name": "University of Hong Kong",
+        "type": "大学"
+      },
+      {
+        "name": "Southern University of Science and Technology",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.14208v1"
+  },
+  "2612.14252": {
+    "institutions": [
+      {
+        "name": "Yale University",
+        "type": "大学"
+      },
+      {
+        "name": "Google",
+        "type": "企业"
+      },
+      {
+        "name": "Carnegie Mellon University",
+        "type": "大学"
+      },
+      {
+        "name": "KAIST",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.14252v2"
+  },
+  "2612.14400": {
+    "institutions": [
+      {
+        "name": "Duke University",
+        "type": "大学"
+      },
+      {
+        "name": "George Washington University",
+        "type": "大学"
+      },
+      {
+        "name": "Imperial College London",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.14400v1"
+  },
+  "2612.15037": {
+    "institutions": [
+      {
+        "name": "Samsung AI Cambridge",
+        "type": "企业"
+      },
+      {
+        "name": "University of Modena and Reggio Emilia",
+        "type": "大学"
+      },
+      {
+        "name": "Queen Mary University of London",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.15037v1"
+  },
+  "2612.15172": {
+    "institutions": [
+      {
+        "name": "University of Edinburgh",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.15172v1"
+  },
+  "2612.15179": {
+    "institutions": [
+      {
+        "name": "Technical University of Munich",
+        "type": "大学"
+      },
+      {
+        "name": "AUDI AG",
+        "type": "企业"
+      },
+      {
+        "name": "University of Virginia",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.15179v1"
+  },
+  "2612.15409": {
+    "source": "https://arxiv.org/pdf/2612.15409v1#page=1",
+    "institutions": [
+      {
+        "name": "Wayve",
+        "type": "企业"
+      },
+      {
+        "name": "Simon Fraser University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.15485": {
+    "source": "https://arxiv.org/pdf/2612.15485v1#page=1",
+    "institutions": [
+      {
+        "name": "KAIST",
+        "type": "大学"
+      },
+      {
+        "name": "POSTECH",
+        "type": "大学"
+      },
+      {
+        "name": "Samsung",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.16139": {
+    "source": "https://arxiv.org/pdf/2612.16139v1#page=1",
+    "institutions": [
+      {
+        "name": "Stony Brook University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.16144": {
+    "source": "https://arxiv.org/pdf/2612.16144v1#page=1",
+    "institutions": [
+      {
+        "name": "Massachusetts Institute of Technology",
+        "type": "大学"
+      },
+      {
+        "name": "Google",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.15965": {
+    "source": "https://arxiv.org/pdf/2612.15965v1#page=1",
+    "institutions": [
+      {
+        "name": "Wayve",
+        "type": "企业"
+      },
+      {
+        "name": "Simon Fraser University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.18693": {
+    "institutions": [
+      {
+        "name": "Yonsei University",
+        "type": "大学"
+      },
+      {
+        "name": "Adobe Research",
+        "type": "企业"
+      }
+    ],
+    "source": "https://arxiv.org/pdf/2612.18693v1#page=1"
+  },
+  "2612.17323": {
+    "institutions": [
+      {
+        "name": "INSAIT, Sofia University St. Kliment Ohridski",
+        "type": "大学"
+      },
+      {
+        "name": "Stanford University",
+        "type": "大学"
+      },
+      {
+        "name": "vivo Mobile Communication Co., Ltd.",
+        "type": "企业"
+      },
+      {
+        "name": "King Abdullah University of Science and Technology (KAUST)",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/pdf/2612.17323v1#page=1"
+  },
+  "2612.18487": {
+    "institutions": [
+      {
+        "name": "Dalian University of Technology",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/pdf/2612.18487v1#page=1"
+  },
+  "2612.16701": {
+    "institutions": [
+      {
+        "name": "University of Padova",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/pdf/2612.16701v1#page=1"
+  },
+  "2612.18840": {
+    "institutions": [
+      {
+        "name": "Wayve",
+        "type": "企业"
+      },
+      {
+        "name": "Simon Fraser University",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/pdf/2612.18840v1#page=1"
   }
 }

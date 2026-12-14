@@ -9,6 +9,7 @@ import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import patch
 from urllib.error import HTTPError, URLError
 
 import collect
@@ -25,6 +26,44 @@ def article(aid="2410.12345", title="Example", abstract=METHOD):
 
 
 class TestCatalogue(unittest.TestCase):
+    def test_spatial_search_uses_same_dates_and_requires_review(self):
+        sources = collect.Sources()
+        start = collect.stamp("2026-12-09T10:00:00Z")
+        end = collect.stamp("2026-12-14T01:15:00Z")
+        spatial = article("2612.18693", "LiveSpace", "Online spatial memory for streaming video.")
+        with patch.object(sources, "arxiv_pages", side_effect=[[article()], [spatial]]) as pages:
+            found = list(sources.search(start, end))
+        original, extra = [call.args[0]["search_query"] for call in pages.call_args_list]
+        window = " AND submittedDate:[202612090000 TO 202612140115]"
+        self.assertEqual(original, collect.QUERY + window)
+        self.assertTrue(extra.endswith(window))
+        for phrase in ("spatial memory", "spatial reasoning", "spatial question answering",
+                       "spatial benchmark", "multi-view", "streaming", "3D reconstruction",
+                       "geometry foundation", "visual odometry", "3D vision-language", "object memory"):
+            self.assertIn(f'abs:"{phrase}"', extra)
+            self.assertIn(f'ti:"{phrase}"', extra)
+
+        papers, queue = [], []
+        self.assertEqual(collect.merge(papers, queue, found), ["2410.12345"])
+        self.assertEqual(queue[0]["review_topic"], "spatial")
+        revision = article("2612.18693", "LiveSpace revised")
+        self.assertEqual(collect.merge(papers, queue, [revision]), [])
+        self.assertEqual(len(queue), 1)
+        self.assertEqual(queue[0]["title"], revision["title"])
+        papers.append(dict(revision, id=revision["arxiv"], group="spatial"))
+        collect.merge(papers, queue, [revision])
+        self.assertEqual(queue, [])
+        self.assertEqual(papers[-1]["group"], "spatial")
+
+    def test_spatial_review_precedes_automatic_publication_on_overlap(self):
+        automatic = article()
+        spatial = dict(automatic, review_topic="spatial")
+        for entries in ([automatic, spatial], [spatial, automatic]):
+            papers, queue = [], []
+            self.assertEqual(collect.merge(papers, queue, entries), [])
+            self.assertEqual(papers, [])
+            self.assertEqual([item["review_topic"] for item in queue], ["spatial"])
+
     def test_preprint_preserves_documented_conference_release(self):
         preprint = article()
         paper = dict(preprint, id=preprint["arxiv"], published="2024-09-12",

@@ -8710,5 +8710,832 @@
       "工具辅助"
     ],
     "added_at": "2026-12-09T11:38:48Z"
+  },
+  {
+    "id": "2612.14208",
+    "title": "RGB Anchors, Event Updates: High-Rate Streaming Metric Depth with Geometry Foundation Models",
+    "authors": [
+      "Tianbo Liu",
+      "Tao Wan",
+      "Muxin Liu",
+      "Xiaojun Qi"
+    ],
+    "published": "2026-12-09",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "作者用RGB帧建立带真实距离尺度的几何特征，再用事件相机持续记录的亮度变化补齐帧间运动。慢分支在关键帧到来时更新几何基准，快分支只改动缓存的多尺度特征。两条分支共用深度解码器，帧间查询可以省去RGB编码。",
+    "source": "https://arxiv.org/abs/2612.14208",
+    "arxiv": "2612.14208",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-09T02:42:08Z",
+    "model_types": [
+      "事件辅助流式深度估计"
+    ],
+    "tags": [
+      "单环节方法",
+      "流式视频",
+      "事件相机",
+      "度量深度"
+    ],
+    "added_at": "2026-12-14T12:24:41Z"
+  },
+  {
+    "id": "2612.14252",
+    "title": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception",
+    "authors": [
+      "Daniel Wang",
+      "Lan Wang",
+      "Yu-Jhe Li",
+      "Ayush Jain",
+      "Phillip Lee",
+      "Ruxiao Duan",
+      "Patrick Rim",
+      "Jui-Hsin Lai",
+      "Leonidas Guibas",
+      "Alex Wong",
+      "Ming-Hsuan Yang"
+    ],
+    "published": "2026-12-09",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "BEEP用已观察的RGB视图预测物体、房间或相机的三维属性分布。冻结的视觉语言模型按问题查询这些实体，用估计位置决定往哪里看，再根据不确定程度选择继续探索或作答。",
+    "source": "https://arxiv.org/abs/2612.14252",
+    "arxiv": "2612.14252",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 2,
+    "revised_at": "2026-12-11T01:43:49Z",
+    "model_types": [
+      "三维实体概率模型"
+    ],
+    "tags": [
+      "联合方法",
+      "专项评测",
+      "主动探索",
+      "空间问答"
+    ],
+    "added_at": "2026-12-14T12:24:41Z"
+  },
+  {
+    "id": "2612.14370",
+    "title": "LongTermSeg3D: Online Zero-Shot 3D Instance Segmentation with Long-Term Map Updating",
+    "authors": [
+      "Xinyang Zhu",
+      "Bo Feng",
+      "Li Yao",
+      "Yuanyang Zhang"
+    ],
+    "published": "2026-12-09",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "LongTermSeg3D把每个物体占用的体素记在一张共享三维地图上。新观测的颜色或深度与旧地图冲突时，系统先跟踪这个物体，等后续多帧确认它已经移走，再清除它独占的体素，保留与其他物体共用的部分。",
+    "source": "https://arxiv.org/abs/2612.14370",
+    "arxiv": "2612.14370",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-09T05:34:28Z",
+    "model_types": [
+      "在线三维实例分割"
+    ],
+    "tags": [
+      "单环节方法",
+      "流式三维建图",
+      "物体身份",
+      "场景变化"
+    ],
+    "added_at": "2026-12-14T12:24:41Z"
+  },
+  {
+    "id": "2612.14391",
+    "title": "ASAP-3R: Towards Training-Free Extreme Sparsity in Geometric Foundation Models",
+    "authors": [
+      "Ryan Lu",
+      "Yuchen Zhang",
+      "Jianing Yang",
+      "Wenshan Wang",
+      "Joyce Chai",
+      "Sebastian Scherer"
+    ],
+    "published": "2026-12-09",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "ASAP-3R将几何模型中相似的查询向量聚类，每组只用中心向量检索一次跨视角匹配。每个查询再看一小批均匀采样的图块，按它们代表的图块数修正权重，在保留关键对应点的同时估计其余区域的整体影响。",
+    "source": "https://arxiv.org/abs/2612.14391",
+    "arxiv": "2612.14391",
+    "doi": null,
+    "code": null,
+    "project": "https://asap3r.github.io/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-09T05:51:09Z",
+    "model_types": [
+      "稀疏多视图重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "多视图重建",
+      "稀疏注意力"
+    ],
+    "added_at": "2026-12-14T12:24:41Z"
+  },
+  {
+    "id": "2612.14392",
+    "title": "SCALE: Correcting Scale Drift with Contamination-Agnostic Loop Closure in Geometric Foundation-Model SLAM",
+    "authors": [
+      "Chungjae Choe",
+      "Jungho Lee",
+      "Seokjun Lee",
+      "NakMyoung Sung",
+      "Changick Kim"
+    ],
+    "published": "2026-12-09",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "SCALE将长视频分块建图，把视觉相似地点提供的尺度与位姿约束分开处理。先用候选回环的尺度比统一各段地图的大小，再让符合修正轨迹的候选参与位姿优化。若优化结果偏离过远，系统就保留只校正尺度的轨迹。",
+    "source": "https://arxiv.org/abs/2612.14392",
+    "arxiv": "2612.14392",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-09T05:51:30Z",
+    "model_types": [
+      "分块三维建图"
+    ],
+    "tags": [
+      "单环节方法",
+      "相机位姿",
+      "尺度漂移",
+      "回环检测"
+    ],
+    "added_at": "2026-12-14T12:24:41Z"
+  },
+  {
+    "id": "2612.14400",
+    "title": "Pictorial Bias in Two-View Feed-Forward 3D Reconstruction",
+    "authors": [
+      "Yuhe Hu",
+      "Aizierjiang Aiersilan",
+      "Shao-Jun Xia",
+      "Qingpo Wuwu"
+    ],
+    "published": "2026-12-09",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "作者用同一张RGB-D图构造起伏程度不同的场景，保持参考视图完全相同，再渲染侧视图。通过测量预测深度对真实起伏变化的响应，分辨模型更依赖单张图的透视线索，还是两张图之间的视差。",
+    "source": "https://arxiv.org/abs/2612.14400",
+    "arxiv": "2612.14400",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-09T06:01:14Z",
+    "model_types": [
+      "多视图几何诊断"
+    ],
+    "tags": [
+      "专项评测",
+      "视差",
+      "深度估计"
+    ],
+    "added_at": "2026-12-14T12:24:41Z"
+  },
+  {
+    "id": "2612.14510",
+    "title": "GazeMem: Gaze-Guided Object Memory for Long Egocentric Video Question Answering",
+    "authors": [
+      "Seungjoo Lee",
+      "Ashee B. Bansaal",
+      "Mayank Goel",
+      "Justin Chan"
+    ],
+    "published": "2026-12-09",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "GazeMem按注视停留时间挑出值得记住的物体，从注视时刻向前后追踪。系统把放置位置与物体外观写入可检索记录，提问时再把相关记录交给原有视频问答模型。",
+    "source": "https://arxiv.org/abs/2612.14510",
+    "arxiv": "2612.14510",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-09T07:50:11Z",
+    "model_types": [
+      "注视引导的物体记忆"
+    ],
+    "tags": [
+      "单环节方法",
+      "空间问答",
+      "物体级记忆"
+    ],
+    "added_at": "2026-12-14T12:24:41Z"
+  },
+  {
+    "id": "2612.14935",
+    "title": "Learning from Competing Memories for Egocentric 3D Object Tracking",
+    "authors": [
+      "Zhipeng Du",
+      "Jan Eric Lenssen",
+      "Hakan Bilen"
+    ],
+    "published": "2026-12-09",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "CoMem为同一段第一人称视频保留几套不同的物体匹配记录，每套各自更新三维位置与外观记忆。新画面到来后，评分器检查每套记录中容易混淆的物体，再比较不同记录对同一次观察的解释，让后续证据有机会纠正之前的误配。",
+    "source": "https://arxiv.org/abs/2612.14935",
+    "arxiv": "2612.14935",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-09T13:07:16Z",
+    "model_types": [
+      "第一人称三维物体跟踪"
+    ],
+    "tags": [
+      "单环节方法",
+      "物体身份",
+      "长期记忆",
+      "第一人称视频"
+    ],
+    "added_at": "2026-12-14T12:24:41Z"
+  },
+  {
+    "id": "2612.15037",
+    "title": "Latent Geometry Compression for Spatially Intelligent Multimodal LLMs",
+    "authors": [
+      "Davide Caffagni",
+      "Adrian Bulat",
+      "Alberto Baldrati",
+      "Ioannis Maniadis Metaxas",
+      "Lorenzo Baraldi",
+      "Marcella Cornia",
+      "Georgios Tzimiropoulos"
+    ],
+    "published": "2026-12-09",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "GeoZip在视频和问题之后插入一组可学习的几何token。训练时，预测器只能读这组token，目标是恢复冻结的VGGT从所有视图提取的稠密特征。答题时移除教师和预测器，语言模型靠自身保留的场景表示进行推理。",
+    "source": "https://arxiv.org/abs/2612.15037",
+    "arxiv": "2612.15037",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-09T14:12:08Z",
+    "model_types": [
+      "几何表征蒸馏"
+    ],
+    "tags": [
+      "联合方法",
+      "多视图问答",
+      "几何蒸馏"
+    ],
+    "added_at": "2026-12-14T12:24:41Z"
+  },
+  {
+    "id": "2612.15172",
+    "title": "Adaptive Spatial Reasoning with Evolving Visual Expert Selection",
+    "authors": [
+      "Yu Cheng",
+      "Zhipeng Du",
+      "Hakan Bilen"
+    ],
+    "published": "2026-12-09",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "MoVE-MLLM用同一组RGB视图提取几何、语义等多种特征。语言模型在不同层读取当前推理状态，为每张图挑选视觉专家，再用门控把所选特征写回原视觉位置，保留原来的视觉序列长度。",
+    "source": "https://arxiv.org/abs/2612.15172",
+    "arxiv": "2612.15172",
+    "doi": null,
+    "code": null,
+    "project": "https://move-mllm.github.io/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-09T15:40:40Z",
+    "model_types": [
+      "多视觉专家模型"
+    ],
+    "tags": [
+      "联合方法",
+      "多视图问答",
+      "动态路由"
+    ],
+    "added_at": "2026-12-14T12:24:41Z"
+  },
+  {
+    "id": "2612.15179",
+    "title": "AgentReconArena: Benchmarking VLM Agents on 3D Reconstruction",
+    "authors": [
+      "Haoxuan Li",
+      "Ziya Erkoç",
+      "Sebastian Schwarz",
+      "Lei Li",
+      "Angela Dai",
+      "Matthias Nießner"
+    ],
+    "published": "2026-12-09",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "AgentReconArena给智能体带相机参数的真实室内照片，要求它在Blender里逐件还原场景。作者用独立视角和扫描真值核对几何与外观，另测物体是否齐全、摆放是否准确以及物理上能否稳定放置。",
+    "source": "https://arxiv.org/abs/2612.15179",
+    "arxiv": "2612.15179",
+    "doi": null,
+    "code": null,
+    "project": "https://agentreconarena.github.io/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-09T15:45:46Z",
+    "model_types": [
+      "结构化重建评测"
+    ],
+    "tags": [
+      "专项评测",
+      "可编辑场景",
+      "多视图重建"
+    ],
+    "added_at": "2026-12-14T12:24:41Z"
+  },
+  {
+    "id": "2612.15409",
+    "source": "https://arxiv.org/abs/2612.15409",
+    "title": "Aion: Unified 4D Reconstruction, Tracking, and Forecasting in Continuous Time",
+    "authors": [
+      "Samuel Li",
+      "Jiezhi Yang",
+      "Pujith Kachana",
+      "Zhengqing Wang",
+      "Saurabh Nair",
+      "Prajwal Chidananda",
+      "Yasutaka Furukawa",
+      "Matthew Brown"
+    ],
+    "published": "2026-12-09",
+    "revised_at": "2026-12-09T18:15:00Z",
+    "arxiv": "2612.15409",
+    "arxiv_version": 1,
+    "code": null,
+    "doi": null,
+    "project": "https://aion-4d.github.io",
+    "group": "spatial",
+    "representation": "other",
+    "model_types": [
+      "连续时间四维几何模型"
+    ],
+    "tags": [
+      "单环节方法",
+      "四维运动重建",
+      "深度与相机位姿",
+      "轨迹预测"
+    ],
+    "summary": "Aion把一段带时间戳的视频一次编码成四维场景。给定源帧中一个像素和目标时刻，解码器预测同一物理点到那时的三维位置。改变查询时间就能切换深度估计、跟踪与未来轨迹预测。",
+    "added_at": "2026-12-14T12:24:41Z"
+  },
+  {
+    "id": "2612.15485",
+    "source": "https://arxiv.org/abs/2612.15485",
+    "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+    "authors": [
+      "Yeji Choi",
+      "Paul Hyunbin Cho",
+      "Claire Kim",
+      "Jaewon Min",
+      "Jin Hyeon Kim",
+      "Jihye Park",
+      "Hyunhee Park",
+      "Park Min Kyu",
+      "Hyungju Chun",
+      "Jeany Son",
+      "Seungryong Kim"
+    ],
+    "published": "2026-12-09",
+    "revised_at": "2026-12-09T18:58:13Z",
+    "arxiv": "2612.15485",
+    "arxiv_version": 1,
+    "code": null,
+    "doi": null,
+    "project": "https://cvlab-kaist.github.io/DiFF3R",
+    "group": "spatial",
+    "representation": "other",
+    "model_types": [
+      "多视图几何特征补全"
+    ],
+    "tags": [
+      "单环节方法",
+      "多视图",
+      "遮挡补全",
+      "静态场景重建"
+    ],
+    "summary": "DiFF3R冻结Depth Anything 3，在中间特征上学习从含遮挡的多视图观测恢复干净场景。模型从其他视角找回被挡住的表面，对已经稳定的局部特征提前停止更新，推理时无需手工标出遮挡物。",
+    "added_at": "2026-12-14T12:24:41Z"
+  },
+  {
+    "id": "2612.15965",
+    "source": "https://arxiv.org/abs/2612.15965",
+    "title": "Latent Attention Models: Self-Supervised Representation Learning for Geometry Foundation Models",
+    "authors": [
+      "Zhengqing Wang",
+      "Samuel Li",
+      "Pujith Kachana",
+      "Jiahui Huang",
+      "Fuyang Zhang",
+      "Jiezhi Yang",
+      "Daniel Rebain",
+      "Prajwal Chidananda",
+      "Saurabh Nair",
+      "Matthew Brown",
+      "Yasutaka Furukawa"
+    ],
+    "published": "2026-12-10",
+    "revised_at": "2026-12-10T01:22:06Z",
+    "arxiv": "2612.15965",
+    "arxiv_version": 1,
+    "code": null,
+    "doi": null,
+    "project": "https://latent-attention.github.io",
+    "group": "spatial",
+    "representation": "other",
+    "model_types": [
+      "自监督时空对应表征"
+    ],
+    "tags": [
+      "单环节方法",
+      "几何特征",
+      "深度与相机位姿",
+      "稠密运动"
+    ],
+    "summary": "Latent Attention Models把每帧的变化编码为空间网格。潜在特征只生成注意力查询，所有源位置共享同一个键向量并加上二维位置编码，颜色只从邻帧读取。模型靠学习各处该从哪里取信息来重建目标帧。",
+    "added_at": "2026-12-14T12:24:41Z"
+  },
+  {
+    "id": "2612.16139",
+    "source": "https://arxiv.org/abs/2612.16139",
+    "title": "MirR3R: Enabling Mirror Reflection Understanding in Feed-Forward 3D Reconstruction",
+    "authors": [
+      "Sk. Sabit Bin Mosaddek",
+      "Jai Nilesh Vasi",
+      "Akshat Dave"
+    ],
+    "published": "2026-12-10",
+    "revised_at": "2026-12-10T05:16:59Z",
+    "arxiv": "2612.16139",
+    "arxiv_version": 1,
+    "code": null,
+    "doi": null,
+    "project": "https://sa011.github.io/MirR3R/",
+    "group": "spatial",
+    "representation": "other",
+    "model_types": [
+      "镜面感知几何重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "专项评测",
+      "多视图",
+      "镜面重建"
+    ],
+    "summary": "MirR3R让同一个几何模型处理两遍图像。原图给出镜后虚像的位置，遮住镜面的图像给出镜面本身的位置。再沿估计的镜平面反射虚像点，就能把镜中物体放回真实房间。",
+    "added_at": "2026-12-14T12:24:41Z"
+  },
+  {
+    "id": "2612.16144",
+    "source": "https://arxiv.org/abs/2612.16144",
+    "title": "Film2World: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning",
+    "authors": [
+      "Yijiang Liu",
+      "Jie Fan",
+      "Takehiko Nagakura"
+    ],
+    "published": "2026-12-10",
+    "revised_at": "2026-12-10T05:21:30Z",
+    "arxiv": "2612.16144",
+    "arxiv_version": 1,
+    "code": null,
+    "doi": null,
+    "project": null,
+    "group": "spatial",
+    "representation": "other",
+    "model_types": [
+      "语义引导的跨镜头重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "多视图",
+      "相机位姿",
+      "跨镜头配准"
+    ],
+    "summary": "Film2World先用视觉语言模型搭出能渲染的场景草图，借反复出现的物体把分散镜头配准，再用墙面等结构的方向约束相机。后续修改只调整几何测量尚未确定的参数，最后把各镜头的点云合入共同场景。",
+    "added_at": "2026-12-14T12:24:41Z"
+  },
+  {
+    "id": "2612.16701",
+    "title": "Do VLMs See Space Beyond Their Own Viewpoint?",
+    "authors": [
+      "Jing Mi",
+      "Sara Buttau",
+      "Marco Fiorucci",
+      "Alberto Testolin",
+      "Lamberto Ballan"
+    ],
+    "published": "2026-12-10",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "ORBIT-3D让玩偶的头和身体独立转动，固定场景与问题，再把相机移到不同位置逐张提问。以观察者为参照的答案要随视角更新，以玩偶身体或头部为参照的答案则应保持正确，由此检验模型究竟沿用了谁的方向。",
+    "source": "https://arxiv.org/abs/2612.16701",
+    "arxiv": "2612.16701",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-10T13:01:40Z",
+    "model_types": [
+      "多视角参考系推理评测"
+    ],
+    "tags": [
+      "专项评测",
+      "参考系变换",
+      "跨视图一致性"
+    ],
+    "added_at": "2026-12-14T12:24:41Z"
+  },
+  {
+    "id": "2612.16990",
+    "title": "PersistentMem: Continual 3D Memory for Long-Horizon Video World Models",
+    "authors": [
+      "Jiaxing Yu",
+      "Dongyang Ren",
+      "Yishuo Xu",
+      "Xiaoyu Zhan",
+      "Dongjie Fu",
+      "Xiaohong Zhang",
+      "Yuanqi Li",
+      "Jie Guo",
+      "Yanwen Guo"
+    ],
+    "published": "2026-12-10",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "PersistentMem把每段生成视频还原为带深度的关键帧，跨片段对齐后独立保存。镜头回到旧位置时，模型按新轨迹检索相关视图，临时重建局部场景，渲染出下一段视频的参考画面。",
+    "source": "https://arxiv.org/abs/2612.16990",
+    "arxiv": "2612.16990",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 2,
+    "revised_at": "2026-12-11T05:44:25Z",
+    "model_types": [
+      "三维记忆视频世界模型"
+    ],
+    "tags": [
+      "单环节方法",
+      "空间记忆",
+      "视角回访"
+    ],
+    "added_at": "2026-12-14T12:24:41Z"
+  },
+  {
+    "id": "2612.17158",
+    "title": "Dwell3R: Streaming 4D Human-Scene Reconstruction with Persistent Spatiotemporal Memory",
+    "authors": [
+      "Pradyumna YM",
+      "Yuxuan Xue",
+      "Xianghui Xie",
+      "István Sárándi",
+      "Gerard Pons-Moll"
+    ],
+    "published": "2026-12-10",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "Dwell3R把视频中见过的表面存进三维网格，给每个人保留一份姿态记忆。身体上的采样点查询附近表面的位置与法线，用来校正人与环境接触时的姿态。",
+    "source": "https://arxiv.org/abs/2612.17158",
+    "arxiv": "2612.17158",
+    "doi": null,
+    "code": "https://github.com/pradyumnaym/dwell3r",
+    "project": "https://pradyumnaym.github.io/dwell3r",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-10T17:29:13Z",
+    "model_types": [
+      "流式人景联合重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "专项评测",
+      "人景交互",
+      "四维重建"
+    ],
+    "added_at": "2026-12-14T12:24:41Z"
+  },
+  {
+    "id": "2612.17323",
+    "title": "Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding",
+    "authors": [
+      "Deheng Zhang",
+      "Letian Shi",
+      "Sayan Deb Sarkar",
+      "Runyi Yang",
+      "Yuqian Fu",
+      "Lei Sun",
+      "Kanzhi Wu",
+      "Luc Van Gool",
+      "Ajad Chhatkuli",
+      "Danda Pani Paudel"
+    ],
+    "published": "2026-12-10",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "模型先按问题在各帧预测物体身份和有向三维框，借助VGGT估计的位姿，把同一物体在不同视角下的框合到首帧坐标系。答题模型再结合原视频与这些框，学习计算距离、比较方向并给出答案。",
+    "source": "https://arxiv.org/abs/2612.17323",
+    "arxiv": "2612.17323",
+    "doi": null,
+    "code": null,
+    "project": "https://insait-institute.github.io/EvidenceThinker/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-10T18:58:24Z",
+    "model_types": [
+      "三维证据监督视觉语言模型"
+    ],
+    "tags": [
+      "联合方法",
+      "空间问答",
+      "跨视图一致性",
+      "三维物体定位"
+    ],
+    "added_at": "2026-12-14T12:24:41Z"
+  },
+  {
+    "id": "2612.17335",
+    "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+    "authors": [
+      "Honggyu An",
+      "Mungyeom Kim",
+      "Minkyeong Jeon",
+      "Jisang Han",
+      "Jaewoo Jung",
+      "Sunghwan Hong",
+      "Takuya Narihira",
+      "Kazumi Fukuda",
+      "Donghwan Shin",
+      "Yuki Mitsufuji",
+      "Seungryong Kim"
+    ],
+    "published": "2026-12-10",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "ReMemSplat先把历史高斯投到当前视角，找出尚未覆盖的区域，再为这些区域分配重建查询。新片段从旧图像特征中检索上下文，减少同一表面反复重建造成的重影。",
+    "source": "https://arxiv.org/abs/2612.17335",
+    "arxiv": "2612.17335",
+    "doi": null,
+    "code": "https://github.com/cvlab-kaist/ReMemSplat",
+    "project": "https://cvlab-kaist.github.io/ReMemSplat",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-10T18:59:32Z",
+    "model_types": [
+      "流式三维高斯重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "新视角合成",
+      "流式视频"
+    ],
+    "added_at": "2026-12-14T12:24:41Z"
+  },
+  {
+    "id": "2612.17342",
+    "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+    "authors": [
+      "Guangzhao He",
+      "Linyi Jin",
+      "Pratul P. Srinivasan",
+      "Hadar Averbuch-Elor",
+      "Wei-Chiu Ma",
+      "George Kopanas",
+      "Noah Snavely",
+      "Aleksander Holynski",
+      "Jonathan T. Barron",
+      "Philipp Henzler",
+      "Dor Verbin"
+    ],
+    "published": "2026-12-10",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "MAGE让视觉语言模型在画面里寻找尺寸可查的实物，把物体端点投回相对三维空间。系统结合真实尺寸的分布，估计整个场景的米制尺度，挑出置信度高的样本训练深度模型。",
+    "source": "https://arxiv.org/abs/2612.17342",
+    "arxiv": "2612.17342",
+    "doi": null,
+    "code": null,
+    "project": "https://guangzhaohe.com/mage",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-10T18:59:54Z",
+    "model_types": [
+      "度量几何估计"
+    ],
+    "tags": [
+      "单环节方法",
+      "度量深度",
+      "尺度估计"
+    ],
+    "added_at": "2026-12-14T12:24:41Z"
+  },
+  {
+    "id": "2612.18487",
+    "title": "From Tokens to Physical Evidence: Query-Aware Visual Compression for Efficient 3D-VLMs",
+    "authors": [
+      "Mu Qiao",
+      "Jie Yin",
+      "Yunzhi Zhuge",
+      "Lu Zhang",
+      "Huchuan Lu"
+    ],
+    "published": "2026-12-11",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "Q3DPress把不同视角下指向同一块空间的视觉词元归为一组，估算删掉整组对当前问题的影响。保留下来的每组融合成一个带空间位置的词元，再根据三维距离和语义相似度去重，避免把相隔很远的同类物体合并。",
+    "source": "https://arxiv.org/abs/2612.18487",
+    "arxiv": "2612.18487",
+    "doi": null,
+    "code": "https://github.com/qiaomu0516/Q3DPress",
+    "project": "https://qiaomu0516.github.io/Q3DPress/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-11T13:26:13Z",
+    "model_types": [
+      "按问题压缩多视图视觉词元"
+    ],
+    "tags": [
+      "单环节方法",
+      "多视图",
+      "视觉词元压缩"
+    ],
+    "added_at": "2026-12-14T12:24:41Z"
+  },
+  {
+    "id": "2612.18693",
+    "title": "LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence",
+    "authors": [
+      "Youngbeom Yoo",
+      "Seoung Wug Oh",
+      "Seon Joo Kim"
+    ],
+    "published": "2026-12-11",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "LiveSpace边看单目视频边把物体位置和相机轨迹记在同一个坐标系里，同时为每秒的画面建立索引。问题到来后，冻结的Qwen3.5-9B选择需要回看的片段，按需读取物体方位或俯视图，再用有限的上下文作答。",
+    "source": "https://arxiv.org/abs/2612.18693",
+    "arxiv": "2612.18693",
+    "doi": null,
+    "code": null,
+    "project": "https://youngbeomyoo.github.io/LiveSpace/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-11T15:32:14Z",
+    "model_types": [
+      "流式空间记忆与问答"
+    ],
+    "tags": [
+      "联合方法",
+      "流式视频",
+      "空间问答",
+      "物体级记忆"
+    ],
+    "added_at": "2026-12-14T12:24:41Z"
+  },
+  {
+    "id": "2612.18840",
+    "title": "Dash3R: Learning and Evaluating In-the-wild Dashcam Odometry",
+    "authors": [
+      "Pujith Kachana",
+      "Samuel Li",
+      "Juan Jose Tarrio",
+      "Zhengqing Wang",
+      "Flavian Pegado",
+      "Jiezhi Yang",
+      "Thomas Kollar",
+      "Prajwal Chidananda",
+      "Saurabh Nair",
+      "Yasutaka Furukawa",
+      "Matthew Brown"
+    ],
+    "published": "2026-12-11",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "Dash3R从逐帧位姿词元中压出潜动作，让世界模型结合当前帧特征预测下一帧的DINOv3特征。预测误差沿潜动作更新位姿表示，使2400万段无标注行车视频也能参与里程计训练。推理时保留位姿和尺度预测，输出相机运动轨迹。",
+    "source": "https://arxiv.org/abs/2612.18840",
+    "arxiv": "2612.18840",
+    "doi": null,
+    "code": null,
+    "project": "https://dash3r-vo.github.io/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-11T17:06:57Z",
+    "model_types": [
+      "潜动作辅助单目视觉里程计"
+    ],
+    "tags": [
+      "单环节方法",
+      "专项评测",
+      "潜动作世界模型",
+      "相机位姿"
+    ],
+    "added_at": "2026-12-14T12:24:41Z"
   }
 ]
