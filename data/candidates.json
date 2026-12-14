@@ -3170,5 +3170,496 @@
     "source": "https://arxiv.org/abs/2612.17181",
     "published": "2026-12-10",
     "status": "pending"
+  },
+  {
+    "title": "EgoMax3D: Evidence-Guided Correction of High-Uncertainty Joints for Egocentric Full-Body 3D Reconstruction",
+    "arxiv": "2612.09386",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.09386",
+    "published": "2026-12-06",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Self-Refining Scene Memory toward Open-World Robot Autonomy",
+    "arxiv": "2612.09451",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.09451",
+    "published": "2026-12-06",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "From Unified Scene Tokens to Adaptive Gaussians for Compact 3D Reconstruction and Understanding",
+    "arxiv": "2612.09495",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.09495",
+    "published": "2026-12-06",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "ParS3R: Feed-Forward Part-Aware Hierarchical Semantic 3D Scene Reconstruction",
+    "arxiv": "2612.09524",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.09524",
+    "published": "2026-12-06",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "A Crop Is a Camera Change: Auditing Preprocessing-Induced Geometry Drift in Feed-Forward 3D Reconstruction",
+    "arxiv": "2612.09540",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.09540",
+    "published": "2026-12-06",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "SParseToBody: Automated Loco-Manipulation Generation via Agentic Sparse Whole-Body Control",
+    "arxiv": "2612.09664",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.09664",
+    "published": "2026-12-06",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Decoupling Spatial Memory in Navigation World Models",
+    "arxiv": "2612.09794",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.09794",
+    "published": "2026-12-06",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "3D Consistency Tokens: Explicit Geometric Anchors for Feedforward 3D Gaussian Splatting",
+    "arxiv": "2612.09874",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.09874",
+    "published": "2026-12-06",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Uncertainty-Aware 3D Reconstruction of Planetary Surfaces from Descent-Phase Imagery",
+    "arxiv": "2612.09997",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.09997",
+    "published": "2026-12-06",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Catching and Repairing Parallax Blindness in Feed-Forward 3D Reconstruction",
+    "arxiv": "2612.10095",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.10095",
+    "published": "2026-12-06",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Light Shouldn't Distort Geometry in Feed-Forward 3D Reconstruction",
+    "arxiv": "2612.10200",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.10200",
+    "published": "2026-12-07",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "T-LRM: teporal-aware LRM for multi-view dynamic scene reconstruction",
+    "arxiv": "2612.10215",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.10215",
+    "published": "2026-12-07",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "CrossSeg3D: Segment 3D Instances Online across Embodiments via Nonlinear Spatiotemporal State Estimation",
+    "arxiv": "2612.10305",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.10305",
+    "published": "2026-12-07",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "LE-Filter: Reimagining 3D Point Cloud Denoising through Bijective Latent Evolution",
+    "arxiv": "2612.10681",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.10681",
+    "published": "2026-12-07",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "DMVA-GS: Depth-guided Generalizable 3D Gaussian Splatting with Multi-scale Voxel Attention Fusion",
+    "arxiv": "2612.10864",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.10864",
+    "published": "2026-12-07",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Structure-from-Motion by Looping a Feedforward Transformer",
+    "arxiv": "2612.10865",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.10865",
+    "published": "2026-12-07",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction",
+    "arxiv": "2612.10899",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.10899",
+    "published": "2026-12-07",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination",
+    "arxiv": "2612.10940",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.10940",
+    "published": "2026-12-07",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "FM-RAG Fusion: Globally Consistent Open-Vocabulary Hierarchical Spatial Memory for Online Robots",
+    "arxiv": "2612.11304",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.11304",
+    "published": "2026-12-07",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Decomposing Language Priors and Visual Contributions in 3DQA: Where Do Answers Come From?",
+    "arxiv": "2612.11495",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.11495",
+    "published": "2026-12-07",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Surface-Structured Deformation Graphs for Dynamic 3D Gaussian Splatting in Colonoscopy",
+    "arxiv": "2612.11546",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.11546",
+    "published": "2026-12-07",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation",
+    "arxiv": "2612.11564",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.11564",
+    "published": "2026-12-07",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation",
+    "arxiv": "2612.11628",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.11628",
+    "published": "2026-12-07",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "LoopViM: Looped Visual Memory Transformer",
+    "arxiv": "2612.11715",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.11715",
+    "published": "2026-12-07",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "PhysQuant: A Study of Quantitative Physical Understanding, Control, and Planning in Vision-Language-Action Models",
+    "arxiv": "2612.11964",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.11964",
+    "published": "2026-12-07",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "AGT: Amodal 4D Reconstruction from Obstructed Driving Videos",
+    "arxiv": "2612.12136",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.12136",
+    "published": "2026-12-07",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Atlas: Autoregressive View Synthesis from Reconstruction to Generation",
+    "arxiv": "2612.12474",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.12474",
+    "published": "2026-12-08",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Looped Foundation Transformer for Video Geometry",
+    "arxiv": "2612.12494",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.12494",
+    "published": "2026-12-08",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Journey Dataset: Connecting Scenes and Motion Along a 400km Walk",
+    "arxiv": "2612.12714",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.12714",
+    "published": "2026-12-08",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "PreFlight: Agent Review and Inference-Time Guidance for Frozen Vision-Language-Action Policies",
+    "arxiv": "2612.12919",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.12919",
+    "published": "2026-12-08",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "WildTrack3D: Metric 3D Tracking in the Wild",
+    "arxiv": "2612.12963",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.12963",
+    "published": "2026-12-08",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Retrospection, Inspection and Prospection: Holistic Temporal Modeling for Vision-and-Language Navigation",
+    "arxiv": "2612.13021",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.13021",
+    "published": "2026-12-08",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "RayMem: Ray-Indexed Memory for Consistent Video World Models",
+    "arxiv": "2612.13043",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.13043",
+    "published": "2026-12-08",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "OASIS: Multi-Modal Oblique-to-Aerial Synthesis via Latent Spatial Priors in VLMs",
+    "arxiv": "2612.13200",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.13200",
+    "published": "2026-12-08",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Dr.Agent: Agentic Scene Reconstruction Using Differentiable Rendering",
+    "arxiv": "2612.14084",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.14084",
+    "published": "2026-12-08",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Gaia-VLA: A Geometric Spatial-Adaptive Vision-Language-Action Model",
+    "arxiv": "2612.14139",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.14139",
+    "published": "2026-12-09",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Loom: Leveraging In-situ Smart Speakers for Scalable Neural Floorplan Inference",
+    "arxiv": "2612.14390",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.14390",
+    "published": "2026-12-09",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "MapLift: Multi-View Pointmap Prediction from Orthorectified Satellite Imagery",
+    "arxiv": "2612.14409",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.14409",
+    "published": "2026-12-09",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Mono4D: Lifting Single-Image 3D Gaussian Reconstruction to Coherent 4D Scenes from Monocular Videos",
+    "arxiv": "2612.14568",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.14568",
+    "published": "2026-12-09",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Chord: Unifying Gaussian Splat and Point Cloud Pretraining via Semantics and Instance Grouping",
+    "arxiv": "2612.15166",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.15166",
+    "published": "2026-12-09",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
+    "arxiv": "2612.15486",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.15486",
+    "published": "2026-12-09",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Vfly: Learning Visual Dynamics for Drone Flight",
+    "arxiv": "2612.16377",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.16377",
+    "published": "2026-12-10",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "TimeResGS: Temporally Resamplable 4D Gaussian Splatting for Volumetric Video",
+    "arxiv": "2612.16838",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.16838",
+    "published": "2026-12-10",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Scenic: Real-Time Open-Set 3D Scene Graphs from Overhead UAVs",
+    "arxiv": "2612.16950",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.16950",
+    "published": "2026-12-10",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
+    "arxiv": "2612.17206",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.17206",
+    "published": "2026-12-10",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents",
+    "arxiv": "2612.17240",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.17240",
+    "published": "2026-12-10",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "GHOST: Geometric Human Out-of-sync Spatio-Temporal Reconstruction",
+    "arxiv": "2612.17681",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.17681",
+    "published": "2026-12-10",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "VGTT: Feed-Forward Visual Geometry Token Transmission for 6G Immersive Communication",
+    "arxiv": "2612.18012",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.18012",
+    "published": "2026-12-11",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "RPGNav: Reference-Route Progress Guidance for Online Topological Vision-Language Navigation",
+    "arxiv": "2612.18229",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.18229",
+    "published": "2026-12-11",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "RISC-3D: Reconstructing Interactive 3D Scenes from Real-World Captures",
+    "arxiv": "2612.18343",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.18343",
+    "published": "2026-12-11",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models",
+    "arxiv": "2612.18862",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.18862",
+    "published": "2026-12-11",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "LAXE: Learning a Unified Latent Action Space across Embodiments",
+    "arxiv": "2612.17745",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.17745",
+    "published": "2026-12-10",
+    "status": "pending"
+  },
+  {
+    "title": "A Generalist via Latent Actions for Real-World Robot Manipulation",
+    "arxiv": "2612.18079",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.18079",
+    "published": "2026-12-11",
+    "status": "pending"
+  },
+  {
+    "title": "FIND: Boosting Gloss-Free Sign Language Translation with Fine-Grained Action Descriptions",
+    "arxiv": "2612.18503",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.18503",
+    "published": "2026-12-11",
+    "status": "pending"
+  },
+  {
+    "title": "Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation",
+    "arxiv": "2612.19032",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.19032",
+    "published": "2026-12-11",
+    "status": "pending"
   }
 ]
