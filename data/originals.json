@@ -753,19 +753,19 @@
       }
     },
     "2610.18855": {
-      "version": "arXiv v2",
-      "source": "https://arxiv.org/html/2610.18855v2",
+      "version": "arXiv v3",
+      "source": "https://arxiv.org/html/2610.18855v3",
       "abstract": {
-        "text": "Contact-rich manipulation requires robots to coordinate not only where to move, but also how contact and force should evolve throughout an interaction. Yet most robot policies represent actions primarily as motion trajectories, using tactile signals as inputs or auxiliary prediction targets without explicitly encoding contact dynamics in the action representation. We propose ILA (Interaction Latents as Actions), which uses decodable interaction latents that jointly capture the evolution of motion, contact, and force application as policy action units, providing a shared representation for action generation, evaluation, and offline improvement. We learn these latents through visually conditioned joint action-tactile reconstruction with a time-conditioned implicit decoder. Using them as flow-matching generation targets supports post-training of pretrained vision-language-action models (VLAs) and world action models (WAMs), as well as training flow-matching policies from scratch. A shared decoder maps generated latents to executable actions. For offline improvement, we learn a tactile-conditioned expert reference model from interaction latents encoded from expert demonstrations. The resulting expert-consistency rewards guide weighted learning from successful rollouts, while observation-compatible expert references guide correction of low-reward predictions from failed rollouts. Across three policy families, ILA improves success rates averaged over four real-world tasks by 21.0-36.5 percentage points relative to tactile-conditioned direct-action baselines. Ablations highlight the benefit of encoding contact evolution in action targets beyond tactile conditioning, while the same latent space supports expert-guided offline improvement. Project website: this https URL.",
-        "source": "https://arxiv.org/abs/2610.18855v2"
+        "text": "Contact-rich manipulation requires robots to coordinate not only where to move, but also how contact and force should evolve throughout an interaction. Yet most robot policies represent actions primarily as motion trajectories, using tactile signals as inputs or auxiliary prediction targets without explicitly encoding contact dynamics in the action representation. We propose ILA (Interaction Latents as Actions), which uses decodable interaction latents that jointly capture the evolution of motion, contact, and force application as policy action units, providing a shared representation for action generation, evaluation, and offline improvement. We learn these latents through visually conditioned joint action-tactile reconstruction with a time-conditioned implicit decoder. Using them as flow-matching generation targets supports post-training of pretrained vision-language-action models (VLAs) and world action models (WAMs), as well as training flow-matching policies from scratch. A shared decoder maps generated latents to executable actions. For offline improvement, we learn a tactile-conditioned expert reference model from interaction latents encoded from expert demonstrations. The resulting expert-consistency rewards guide weighted learning from successful rollouts, while observation-compatible expert references guide correction of low-reward predictions from failed rollouts. Across three policy families, ILA improves success rates averaged over four real-world tasks by 21.0-36.5 percentage points relative to tactile-conditioned direct-action baselines. Controlled comparisons support joint motion-contact encoding, with further evidence of representation transfer on new tasks, policy gains in simulation, and expert-guided offline improvement. Project website: this https URL.",
+        "source": "https://arxiv.org/abs/2610.18855v3"
       },
       "contributions": {
         "items": [
           "Interaction latents as policy actions. We introduce a decodable action representation that jointly captures motion, contact, and force evolution, and use it as a common generation target across VLA, WAM, and flow-matching policies.",
           "Interaction-space evaluation and offline improvement. We use expert demonstrations to define tactile-conditioned expert-consistency rewards in the same latent space, combining reward-weighted learning from successful rollouts with observation-compatible expert correction of failed interactions.",
-          "Real-world evaluation across policy architectures. Experiments on four contact-rich tasks show consistent gains from ILA across three policy families, together with motion–contact representation analyses and expert-guided offline improvement."
+          "Systematic evaluation of interaction latent actions. Experiments across three policy families on four real-world tasks, together with a six-task simulation benchmark, demonstrate the effectiveness of ILA. Ablations, representation analyses, transfer experiments,and offline improvement studies support interaction latents for policy learning and improvement."
         ],
-        "source": "https://arxiv.org/html/2610.18855v2#S1.I1",
+        "source": "https://arxiv.org/html/2610.18855v3#S1.I1",
         "status": "explicit"
       }
     },
@@ -3303,11 +3303,11 @@
       }
     },
     "2612.01144": {
-      "version": "arXiv v2",
-      "source": "https://arxiv.org/html/2612.01144v2",
+      "version": "arXiv v3",
+      "source": "https://arxiv.org/html/2612.01144v3",
       "abstract": {
         "text": "Code world models combine executable scene programs with video diffusion for physically structured simulation, yet existing pipelines compile full scripts before offline rendering. Consequently, mid-stream user edits take minutes and force full prefix recomputation, while open-loop execution prevents the code policy from learning from rendered frames. We introduce FastCWM, a chunk-synchronized code world model that allows users to steer a simulation in seconds without re-rendering prefix history and learns from its own rendered feedback. At each $17$-frame causal chunk, a code agent emits compact state-transition patches $\\Delta c_t$ over explicit $3$D proxies, while a $4$-step streaming renderer synthesizes matching video frames over a sliding key-value cache so edits branch immediately from cached memory. One-to-one chunk alignment further enables render-in-the-loop learning during offline training, where physical and visual verifiers localize errors to individual patches and resample suffixes from cached states before distilling repairs into single-pass inference. Evaluated on our FastCWM-Bench suite across five rigid-body and articulated domains plus a held-out split, FastCWM runs at $0.38\\times$ real-time playback pacing ($1.85$ s per $0.71$ s chunk on five H$100$ GPUs) while keeping interactive edit latency to $3.73$ s ($4.3$ s warm start) and reaching $83.1\\%$ task success. We plan to release the model weights and source code.",
-        "source": "https://arxiv.org/abs/2612.01144v2"
+        "source": "https://arxiv.org/abs/2612.01144v3"
       },
       "contributions": {
         "items": [
@@ -3315,7 +3315,7 @@
           "Render-in-the-Loop Policy Learning. Chunk-aligned physical and visual verification localizes suffix resampling to failing patches and distills repairs into single-pass policy inference.",
           "Benchmark and Controlled Evaluation. We establish FastCWM-Bench with a held-out split, paired counterfactual branches, simulator ground-truth kinematics, and controlled single-variable ablations."
         ],
-        "source": "https://arxiv.org/html/2612.01144v2#S1.I2",
+        "source": "https://arxiv.org/html/2612.01144v3#S1.I2",
         "status": "explicit"
       }
     },

@@ -3630,5 +3630,351 @@
     "source": "https://arxiv.org/abs/2612.20857",
     "published": "2026-12-13",
     "status": "pending"
+  },
+  {
+    "title": "High-Speed Human Reconstruction with Events and Frames",
+    "arxiv": "2612.20969",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.20969",
+    "published": "2026-12-13",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "SensitiveSplat: Feed-Forward Controllable 3D Gaussian Splatting via Rendering Sensitivity and Self Distillation",
+    "arxiv": "2612.21270",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.21270",
+    "published": "2026-12-14",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "OS-Omni: Optimal Selection of Geometric Features for Unsupervised Omnidirectional Stereo Matching",
+    "arxiv": "2612.21741",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.21741",
+    "published": "2026-12-14",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Spatial learning for visually impaired students based on rapid 3D reconstruction",
+    "arxiv": "2612.21798",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.21798",
+    "published": "2026-12-14",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "VGGM-Nexus: Unified Visual Geometry-Grounded Model",
+    "arxiv": "2612.22103",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.22103",
+    "published": "2026-12-14",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "GeoPilot: Pretrained Geometry Transformers as Endpoint Predictors for Iterative 3D Reconstruction",
+    "arxiv": "2612.22227",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.22227",
+    "published": "2026-12-14",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Beyond Observed Surfaces: Grounding Complete Object Geometry in 4D Scene Reconstruction",
+    "arxiv": "2612.22443",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.22443",
+    "published": "2026-12-14",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+    "arxiv": "2612.22924",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.22924",
+    "published": "2026-12-14",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
+    "arxiv": "2612.22925",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.22925",
+    "published": "2026-12-14",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+    "arxiv": "2612.22951",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.22951",
+    "published": "2026-12-14",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Don't Shoot from One End: A Preplay Planner for Frozen JEPA World Models",
+    "arxiv": "2612.21260",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.21260",
+    "published": "2026-12-14",
+    "status": "pending"
+  },
+  {
+    "title": "ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling",
+    "arxiv": "2612.22746",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.22746",
+    "published": "2026-12-14",
+    "status": "pending"
+  },
+  {
+    "title": "PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation",
+    "arxiv": "2612.22936",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.22936",
+    "published": "2026-12-14",
+    "status": "pending"
+  },
+  {
+    "title": "Not All Actions Are Equal: Rethinking Conditioning for Dexterous World Model",
+    "arxiv": "2606.27325",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2606.27325",
+    "published": "2026-06-25",
+    "status": "pending"
+  },
+  {
+    "title": "Turning Video Models into Generalist Robot Policies",
+    "arxiv": "2605.27817",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2605.27817",
+    "published": "2026-05-27",
+    "status": "pending"
+  },
+  {
+    "title": "HaM-World: Soft-Hamiltonian World Models with Selective Memory for Planning",
+    "arxiv": "2605.05951",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2605.05951",
+    "published": "2026-05-07",
+    "status": "pending"
+  },
+  {
+    "title": "ASH: Agents that Self-Hone in Long-Horizon Worlds",
+    "arxiv": "2605.14211",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2605.14211",
+    "published": "2026-05-14",
+    "status": "pending"
+  },
+  {
+    "title": "PROWL: Prioritized Regret-Driven Optimization for World Model Learning",
+    "arxiv": "2605.18803",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2605.18803",
+    "published": "2026-05-11",
+    "status": "pending"
+  },
+  {
+    "title": "Genie 4D: Semantic-Prior-Guided 4D Dynamic Scene Reconstruction",
+    "arxiv": "2604.09877",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2604.09877",
+    "published": "2026-04-10",
+    "status": "pending"
+  },
+  {
+    "title": "StableIDM: Stabilizing Inverse Dynamics Model against Manipulator Truncation via Spatio-Temporal Refinement",
+    "arxiv": "2604.17887",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2604.17887",
+    "published": "2026-04-20",
+    "status": "pending"
+  },
+  {
+    "title": "Causal World Modeling for Robot Control",
+    "arxiv": "2601.21998",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2601.21998",
+    "published": "2026-01-29",
+    "status": "pending"
+  },
+  {
+    "title": "World Models for Learning Dexterous Hand-Object Interactions from Human Videos",
+    "arxiv": "2512.13644",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2512.13644",
+    "published": "2025-12-15",
+    "status": "pending"
+  },
+  {
+    "title": "PointWorld: Scaling 3D World Models for In-The-Wild Robotic Manipulation",
+    "arxiv": "2601.03782",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2601.03782",
+    "published": "2026-01-07",
+    "status": "pending"
+  },
+  {
+    "title": "Learning Robust Visuomotor Policies via Dynamics Alignment",
+    "arxiv": "2510.27114",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2510.27114",
+    "published": "2025-10-31",
+    "status": "pending"
+  },
+  {
+    "title": "Game-TARS: Pretrained Foundation Models for Scalable Generalist Multimodal Game Agents",
+    "arxiv": "2510.23691",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2510.23691",
+    "published": "2025-10-27",
+    "status": "pending"
+  },
+  {
+    "title": "Precise Action-to-Video Generation Through Visual Action Prompts",
+    "arxiv": "2508.13104",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2508.13104",
+    "published": "2025-08-18",
+    "status": "pending"
+  },
+  {
+    "title": "WoW: Towards a World omniscient World model Through Embodied Interaction",
+    "arxiv": "2509.22642",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2509.22642",
+    "published": "2025-09-26",
+    "status": "pending"
+  },
+  {
+    "title": "Latent Policy Steering with Embodiment-Agnostic Pretrained World Models",
+    "arxiv": "2507.13340",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2507.13340",
+    "published": "2025-07-17",
+    "status": "pending"
+  },
+  {
+    "title": "Surgical Vision World Model",
+    "arxiv": "2503.02904",
+    "doi": "10.1007/978-3-032-08009-7_1",
+    "source": "https://arxiv.org/abs/2503.02904",
+    "published": "2025-03-03",
+    "status": "pending"
+  },
+  {
+    "title": "Medical World Model: Generative Simulation of Tumor Evolution for Treatment Planning",
+    "arxiv": "2506.02327",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2506.02327",
+    "published": "2025-06-02",
+    "status": "pending"
+  },
+  {
+    "title": "Unified Video Action Model",
+    "arxiv": "2503.00200",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2503.00200",
+    "published": "2025-02-28",
+    "status": "pending"
+  },
+  {
+    "title": "Latent Diffusion Planning for Imitation Learning",
+    "arxiv": "2504.16925",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2504.16925",
+    "published": "2025-04-23",
+    "status": "pending"
+  },
+  {
+    "title": "Inter-environmental world modeling for continuous and compositional dynamics",
+    "arxiv": "2503.09911",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2503.09911",
+    "published": "2025-03-13",
+    "status": "pending"
+  },
+  {
+    "title": "MineWorld: a Real-Time and Open-Source Interactive World Model on Minecraft",
+    "arxiv": "2504.08388",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2504.08388",
+    "published": "2025-04-11",
+    "status": "pending"
+  },
+  {
+    "title": "ProphetDWM: A Driving World Model for Rolling Out Future Actions and Videos",
+    "arxiv": "2505.18650",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2505.18650",
+    "published": "2025-05-24",
+    "status": "pending"
+  },
+  {
+    "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+    "arxiv": "2506.09985",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2506.09985",
+    "published": "2025-06-11",
+    "status": "pending"
+  },
+  {
+    "title": "Controlling Large Language Model with Latent Actions",
+    "arxiv": "2503.21383",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2503.21383",
+    "published": "2025-03-27",
+    "status": "pending"
+  },
+  {
+    "title": "Adapting a World Model for Trajectory Following in a 3D Game",
+    "arxiv": "2504.12299",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2504.12299",
+    "published": "2025-04-16",
+    "status": "pending"
+  },
+  {
+    "title": "IGOR: Image-GOal Representations are the Atomic Control Units for Foundation Models in Embodied AI",
+    "arxiv": "2411.00785",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2411.00785",
+    "published": "2024-10-17",
+    "status": "pending"
+  },
+  {
+    "title": "DynaMo: In-Domain Dynamics Pretraining for Visuo-Motor Control",
+    "arxiv": "2409.12192",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2409.12192",
+    "published": "2024-09-18",
+    "status": "pending"
+  },
+  {
+    "title": "NOLO: Navigate Only Look Once",
+    "arxiv": "2408.01384",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2408.01384",
+    "published": "2024-08-02",
+    "status": "pending"
+  },
+  {
+    "title": "Unifying Latent Action and Latent State Pre-training for Policy Learning from Videos",
+    "arxiv": null,
+    "doi": "10.1145/3757377.3763966",
+    "source": "https://doi.org/10.1145/3757377.3763966",
+    "published": "2025-12-14",
+    "status": "pending"
   }
 ]

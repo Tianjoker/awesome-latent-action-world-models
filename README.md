@@ -133,7 +133,7 @@
 - 2026-10-15 · [TS-WAM: Temporal Latent Actions and World-Action Coupling for Vision-Language Robot Control](<https://arxiv.org/abs/2610.21922>)
 - 2026-10-14 · [VITAL: Visually Grounded Action Tokens for One-Step Driving Planning](<https://arxiv.org/abs/2610.20604>) · [Code](<https://github.com/worldbench/VITAL>) · [Project](<https://worldbench.github.io/vital>)
 - 2026-10-14 · [EgoJEPA: Beyond Retargeting for Dexterous Manipulation from Egocentric Videos](<https://arxiv.org/abs/2610.20904>)
-- 2026-10-13 · [Interaction Latents as Actions for Contact-Rich Manipulation](<https://arxiv.org/abs/2610.18855>) · [Project](<https://mrsecant.github.io/ILA/>)
+- 2026-10-13 · [ILA: Interaction Latents as Actions for Contact-Rich Manipulation](<https://arxiv.org/abs/2610.18855>) · [Project](<https://mrsecant.github.io/ILA/>)
 - 2026-10-09 · [LAPT-Scale: Scaling Embodied Policies with Latent Action Pre-Training on Human Videos](<https://arxiv.org/abs/2610.13732>)
 - 2026-10-03 · [UniLAP: A Unified Latent Action Policy for Cross-Embodiment Manipulation](<https://arxiv.org/abs/2610.16969>) · [OpenReview](<https://openreview.net/forum?id=PaWTanwG91>)
 - 2026-10-03 · [Latent Action Policies from Suboptimal Data](<https://arxiv.org/abs/2611.24482>) · [OpenReview](<https://openreview.net/forum?id=Xci7UXKyyc>)
