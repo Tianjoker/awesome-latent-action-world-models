@@ -2379,18 +2379,21 @@
       }
     },
     "2610.26811": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2610.26811v1",
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2610.26811v2",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
       "abstract": {
-        "text": "Existing world models can generate action-conditioned video from a single image. Many focus on camera movement, allowing users to explore the generated scene. However, navigation alone does not ensure that an action follows persistent rules when its outcome depends on state that is invisible in the current frame. We present Stateful Harness, a framework that separates world evolution from video rendering to support stateful and rule-governed interaction. It maintains an evolving world state under specified rules, renders each resulting event with a frozen video model, and uses the generated clip to update the world state for the next turn. At each turn, the harness resolves the action selected by the user and compiles the resulting event into an instruction, while a preview clip from an editable 3D scene provides spatial and camera guidance. To evaluate rule compliance, we build WorldState-Bench, a benchmark of 50 counterfactual twin pairs that share an initial frame and action but differ in hidden state and required outcome. Under rule-only prompting, the best of the 11 evaluated video backends produces the required endings for both cases in 32% of pairs. For MiniMax-H3, specifying the required endings raises this rate from 32% to 64%, while the full harness reaches 92% with the same frozen model. These results support separating rule execution from video rendering for world interactions with hidden state.",
-        "source": "https://arxiv.org/abs/2610.26811v1"
+        "text": "Existing world models can generate action-conditioned videos from a single image",
+        "source": "https://arxiv.org/abs/2610.26811v2",
+        "excerpt": true
       },
       "contributions": {
+        "status": "passage",
         "items": [
-          "We present Stateful Harness, a framework that separates world evolution from video rendering to support stateful interaction under specified rules (Figure 1). It maintains an evolving world state under specified rules, renders each resulting event with a frozen video model, and uses the generated clip to update the world state for the next turn. Given a world description and an initial image, a coding agent defines the world state, available actions, and executable rules, while an editable 3D scene represents the spatial layout. The rules remain fixed as the world state evolves through user actions. At each turn, the user observes the current scene and selects an action, which the runtime resolves against the current state before rendering. The resolved event is compiled into a VisualScript instruction, and a preview clip from the updated 3D scene provides spatial and camera guidance. A frozen video model renders the event from these inputs and a visual anchor drawn from the initial image or preceding clip. A vision language model then interprets the generated clip and proposes updates to the semantic and spatial state based on the observed events. The runtime incorporates updates compatible with the fixed rules, and the resulting state determines the consequences of subsequent actions. Together, rule execution, video generation, and visual observation form a closed loop that yields state world models."
+          "a turn-based framework that separates world evolution from video rendering"
         ],
-        "source": "https://arxiv.org/html/2610.26811v1#S1.p3.1",
-        "status": "passage"
+        "source": "https://arxiv.org/html/2610.26811v2#S1.p3.1",
+        "excerpt": true
       }
     },
     "2610.27999": {
@@ -2996,20 +2999,21 @@
       }
     },
     "2612.10470": {
-      "version": "arXiv v2",
-      "source": "https://arxiv.org/html/2612.10470v2",
+      "version": "arXiv v3",
+      "source": "https://arxiv.org/html/2612.10470v3",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
       "abstract": {
-        "text": "Robots can learn manipulation in simulation, but articulated assets suitable for robotic interaction remain scarce. We present RoboCodeVerse, which generates simulation-ready articulated assets through 3D coding. A coding model writes each asset as a program, while a physics simulator verifies its operability and provides quantitative feedback for iterative refinement. Removing the simulator from the generation loop reduces the asset verification rate from 51.0% to 7.5%. Because each asset is a program with known parts and joints, it also provides supervision for robot learning. First, we train point-cloud manipulation policies using simulator-labeled grasps and part motions. As the asset library scales from 10 to 10,000 objects, success rates increase from 20.5% to 58.1% on held-out RoboCasa fixtures and from 3.1% to 50.6% on PartNet-Mobility objects. Under matched training budgets, policies trained on our assets match or outperform those trained on existing asset libraries and transfer zero-shot to a real robot. Second, we use the program-defined articulation and task regions to generate demonstrations with MimicGen for fine-tuning the vision-language-action model $\\pi_{0.5}$. Its success rate increases from 15.8% to 45.4% as the number of generated assets per task grows from 10 to 100. Across both settings, scaling the number of simulation-verified assets improves robot manipulation.",
-        "source": "https://arxiv.org/abs/2612.10470v2"
+        "text": "articulated assets suitable for robotic interaction remain scarce",
+        "source": "https://arxiv.org/abs/2612.10470v3",
+        "excerpt": true
       },
       "contributions": {
+        "status": "passage",
         "items": [
-          "Physics-in-the-loop 3D coding. We introduce RoboCodeVerse, which generates articulated assets as code with a physics simulator in the loop. Placing the simulator in the loop raises the asset verification rate from 7.5 % to 51.0 %.",
-          "Object-level data scaling and quality. Scaling from 10 to 10,000 generated assets improves manipulation performance under a fixed training budget. At equal asset counts, our assets match or outperform Articraft and PartNet-Mobility on both held-out tests, and with 10,000 assets they outperform every library source.",
-          "Scalable learning for robot policies. Our assets provide supervision for point-cloud policies and demonstrations for vision-language-action policies, improving generalization to unseen objects and supporting zero-shot sim-to-real transfer for point-cloud policies."
+          "We introduce RoboCodeVerse, which generates articulated assets as code with a physics simulator in the loop."
         ],
-        "source": "https://arxiv.org/html/2612.10470v2#S1.I1",
-        "status": "explicit"
+        "source": "https://arxiv.org/html/2612.10470v3#S1.I1.i1.p1.1",
+        "excerpt": true
       }
     },
     "2611.34730": {
@@ -3130,20 +3134,21 @@
       }
     },
     "2611.35062": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2611.35062v1",
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2611.35062v2",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
       "abstract": {
-        "text": "We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time. We present Zoooo-WM, a step toward this vision built around three key capabilities: long-horizon social evolution, explicit state control, and multi-agent interaction. These capabilities support continuously unfolding social histories from which meaningful stories can be discovered, experienced from different perspectives, and shaped through user participation. By bringing emergent storytelling, cinematic visual quality, and playability together, Zoooo-WM supports character-driven story development and visualization for filmmaking, evolving social encounters and controllable experiences for games, and interactive cinema in which audiences can enter a story and influence its course.",
-        "source": "https://arxiv.org/abs/2611.35062v1"
+        "text": "social world models that sustain persistent, evolving virtual societies",
+        "source": "https://arxiv.org/abs/2611.35062v2",
+        "excerpt": true
       },
       "contributions": {
+        "status": "passage",
         "items": [
-          "Long-horizon social simulation and narrative discovery. We support long-horizon social evolution through an autonomous agent community that continually generates new events and storylines through interaction. A Story Agent selects and distills compelling developments from this ongoing simulation into coherent narratives, choosing viewpoints for their presentation while the underlying community continues to evolve beyond any individual story.",
-          "Explicit, executable world control through coding-agent orchestration. We realize explicit state control by translating social state, narrative intent, and user interventions into executable structure. This grounds user participation in concrete world changes and supports state persistence, direct control, and story branching.",
-          "Integrated cinematic and playable experiences built with pretrained generative models. We connect multi-agent interaction with executable control and pretrained cinematic rendering, turning exchanges among characters with distinct goals and perspectives into stories that users can watch and influence. This integration supports cinematic and playable experiences for filmmaking, games, and interactive cinema."
+          "a social world model that connects persistent social simulation"
         ],
-        "source": "https://arxiv.org/html/2611.35062v1#S1.I1",
-        "status": "explicit"
+        "source": "https://arxiv.org/html/2611.35062v2#S1.p4.1",
+        "excerpt": true
       }
     },
     "2611.27336": {
@@ -3689,18 +3694,21 @@
       }
     },
     "2612.11280": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2612.11280v1",
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.11280v2",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
       "abstract": {
-        "text": "Science often advances when theory and measurement disagree. That theory, as a mathematical model or a computer simulation, has historically been written by hand. Machine learning can now fit data automatically, but the result is often a black box that predicts without providing a clear, physical explanation. Here we show that simulation programs can instead be learned from data. We introduce programmatic regression, the search for complete programs that reproduce data, and AutoSim, a system in which coding agents write, execute, and iteratively revise such programs against measurements. Among the compared learned methods, AutoSim achieves the lowest median terminal prediction error on 9 of 20 physical datasets. A manual audit of three generated solvers identified the physical terms and numerical schemes they implement, showing that programs produced by AutoSim can be executed, read, and edited like hand-written simulation software. In formative interviews, 13 scientists emphasized that trusting such models requires checking physical plausibility alongside accuracy, tracking changes across versions, and testing on independent data. Together, these results show that programmatic regression opens a direct path from scientific data to automated, testable physical understanding.",
-        "source": "https://arxiv.org/abs/2612.11280v1"
+        "text": "Science often advances when theory and measurement disagree.",
+        "source": "https://arxiv.org/abs/2612.11280v2",
+        "excerpt": true
       },
       "contributions": {
         "status": "passage",
-        "source": "https://arxiv.org/html/2612.11280v1#S1.p6.1",
         "items": [
-          "We present AutoSim, an agentic system that automates the iterative development loop for numerical simulation programs (Fig. 1a). Coding agents inspect data, propose a change to a program, execute it, and study where simulation and measurement diverge. An external evaluator executes each program and computes its scores on validation data during search and on test data after search. Every program version and an analysis of it is kept in a branching record, so the search can return to an earlier idea and a human expert can follow the trajectory of how programs were reached. Unlike AlphaEvolve and ShinkaEvolve (Novikov et al., 2025; Lange et al., 2026), which keep and revise programs according to their scores, AutoSim agents inspect data and simulations, record analyses and choose which program to revise."
-        ]
+          "an agentic system that automates the iterative development loop for numerical simulation programs"
+        ],
+        "source": "https://arxiv.org/html/2612.11280v2#S1.p6.1",
+        "excerpt": true
       }
     },
     "2612.07009": {
@@ -3823,18 +3831,21 @@
       }
     },
     "2612.13168": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2612.13168v1",
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.13168v2",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
       "abstract": {
-        "text": "World models aim to simulate environments that respond to actions and remain coherent over time. Yet pretrained video models face a trade-off between visual fidelity and their ability to follow instructions reliably and preserve scene consistency over long interactions. We introduce WorldRehearsal, a training-free agent system that separates world reasoning and memory from visual generation. The system harness interprets instructions, plans motion, and maintains a persistent world state, while a frozen video model synthesizes visual observations. Visual references and prompts convey the agent's plans and memory to the generator, whose outputs inform subsequent interactions. Across five backbones, WorldRehearsal achieves average improvements of 31.84 pts in navigation and 36.92 pts in scene revisits, while largely preserving average image quality. These results demonstrate its ability to enhance control and memory across diverse pretrained world models without additional training.",
-        "source": "https://arxiv.org/abs/2612.13168v1"
+        "text": "simulate environments that respond to actions and remain coherent over time",
+        "source": "https://arxiv.org/abs/2612.13168v2",
+        "excerpt": true
       },
       "contributions": {
         "status": "passage",
-        "source": "https://arxiv.org/html/2612.13168v1#S1.p7.1",
         "items": [
-          "In response, we introduce WorldRehearsal, an agent system that steers a pretrained video world model through its reference-to-video interface. The agent maintains a structured world state and persistent memory, while the world model generates visual observations. Through their ongoing interaction, the agent guides generation and incorporates new observations to update its world state and memory. Unlike approaches that train specialized control or memory modules, WorldRehearsal operates entirely at inference time without updating model parameters. The system can be adapted to different world models that support reference-to-video generation, improving control and long-term memory while retaining their pretrained generative capabilities."
-        ]
+          "an agent system that steers a pretrained video world model"
+        ],
+        "source": "https://arxiv.org/html/2612.13168v2#S1.p7.1",
+        "excerpt": true
       }
     },
     "2612.13621": {
@@ -4940,6 +4951,438 @@
         "source": "https://arxiv.org/html/2612.18840v1#S1.I1.i1.p1.1",
         "excerpt": true,
         "status": "explicit"
+      }
+    },
+    "2612.20859": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.20859v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "complex geometric calculations directly to MLLMs",
+        "source": "https://arxiv.org/abs/2612.20859v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose a multimodal agent framework tailored for spatial reasoning."
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.20859v1#Sx1.I1.i1.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.19776": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.19776v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "effective spatial understanding requires sufficient evidence across viewpoints",
+        "source": "https://arxiv.org/abs/2612.19776v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce Spatial-VCD, which retains keyframes as full observations"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.19776v1#Sx1.I1.i1.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.19952": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.19952v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "When a detector misses an object on a return visit",
+        "source": "https://arxiv.org/abs/2612.19952v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce a revision rule for objects detected in only one view."
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.19952v1#S1.I1.i1.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.19402": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.19402v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "regressing dense pointmaps from images",
+        "source": "https://arxiv.org/abs/2612.19402v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We develop a novel EDF-based pose optimization to efficiently align the scaled 3D keyframe pointmaps"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.19402v1#S1.I1.i2.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.19032": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.19032v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "visual instruction following does not directly translate into effective closed-loop robot control",
+        "source": "https://arxiv.org/abs/2612.19032v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "decoupling visual planning from robot execution"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.19032v1#S1.I1.i2.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.10865": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.10865v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Feedforward 3D reconstruction models predict cameras and geometry in a single pass",
+        "source": "https://arxiv.org/abs/2612.10865v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "turns pretrained feedforward models into looped latent optimizers"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.10865v1#S1.p7.1",
+        "excerpt": true
+      }
+    },
+    "2612.12494": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.12494v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "We focus on video reconstruction",
+        "source": "https://arxiv.org/abs/2612.12494v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "The second looped stage jointly refines visual features and camera estimates through explicit camera feedback"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.12494v1#S1.p5.1",
+        "excerpt": true
+      }
+    },
+    "2612.10095": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.10095v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "when their learned prior conflicts with parallax, they follow the prior",
+        "source": "https://arxiv.org/abs/2612.10095v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce twin sequences, a controlled test of whether FF models use parallax."
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.10095v1#S1.I1.i1.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.09540": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.09540v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "cropping a photo changes its geometry",
+        "source": "https://arxiv.org/abs/2612.09540v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "An audit that fairly measures how image preprocessing changes the output of 3D reconstruction models."
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.09540v1#S1.I1.i1.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.10200": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.10200v1",
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "abstract": {
+        "text": "varying illumination across views severely distorts the 3D geometry",
+        "source": "https://arxiv.org/abs/2612.10200v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "mixed illumination diverts global attention from cross-view correspondences"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.10200v1#S1.I1.i2.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.20218": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.20218v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "that turn alone rules out some answers",
+        "source": "https://arxiv.org/abs/2612.20218v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "A construction test for the action-only shortcut."
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.20218v1#S1.I1.i1.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.19475": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.19475v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "providing an editable geometric plan",
+        "source": "https://arxiv.org/abs/2612.19475v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "decodes robot actions solely from that latent"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.19475v1#S1.I1.i1.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.20272": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.20272v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Temporal abstraction can mitigate these errors",
+        "source": "https://arxiv.org/abs/2612.20272v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "a high-level world model used to plan subgoals for a value-based model-free RL policy"
+        ],
+        "source": "https://arxiv.org/html/2612.20272v1#S1.p3.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.15909": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.15909v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "a latent action only relates a pair of views",
+        "source": "https://arxiv.org/abs/2612.15909v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "LTA learns compositional, order-dependent latent actions from unlabeled video"
+        ],
+        "source": "https://arxiv.org/html/2612.15909v1#S1.I1.i2.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.16972": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.16972v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "a latent WAM that marginalizes over multiple latent futures for action prediction",
+        "source": "https://arxiv.org/abs/2612.16972v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "unifies latent action learning and future prediction"
+        ],
+        "source": "https://arxiv.org/html/2612.16972v1#S1.p7.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.16918": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.16918v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "learning latent actions from unlabeled Internet videos",
+        "source": "https://arxiv.org/abs/2612.16918v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "a degeneration-guided framework built around a first-scale action bottleneck"
+        ],
+        "source": "https://arxiv.org/html/2612.16918v1#S1.I1.i2.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.17745": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.17745v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "a cross-embodiment latent action space",
+        "source": "https://arxiv.org/abs/2612.17745v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce a framework that learns a unified latent action space across embodiments"
+        ],
+        "source": "https://arxiv.org/html/2612.17745v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.18079": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.18079v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "pretrained on 14.1k hours of heterogeneous videos using latent action supervision",
+        "source": "https://arxiv.org/abs/2612.18079v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "a scalable unsupervised latent action learning framework"
+        ],
+        "source": "https://arxiv.org/html/2612.18079v1#S1.p5.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.16244": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.16244v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "latent actions capture local visual transitions",
+        "source": "https://arxiv.org/abs/2612.16244v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "a latent skill model that jointly learns skill representations and segmentation"
+        ],
+        "source": "https://arxiv.org/html/2612.16244v1#S1.I2.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.20739": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.20739v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "continuous world state evolution even when the world is unobserved.",
+        "source": "https://arxiv.org/abs/2612.20739v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "status": "passage",
+        "items": [
+          "programmatic evolution, state-to-appearance conditioning, and dual-level feedback"
+        ],
+        "source": "https://arxiv.org/html/2612.20739v1#S1.I1.i2.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.16566": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.16566v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Converting real monocular videos into physically grounded simulations",
+        "source": "https://arxiv.org/abs/2612.16566v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "status": "passage",
+        "items": [
+          "We formulate monocular video-to-simulation as per-video reconstruction algorithm search"
+        ],
+        "source": "https://arxiv.org/html/2612.16566v1#S1.I1.i1.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.15307": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.15307v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "a persistent interactive world requires unifying spatial structure",
+        "source": "https://arxiv.org/abs/2612.15307v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "status": "passage",
+        "items": [
+          "An executable white-box Agentic World Model with live in-process editing"
+        ],
+        "source": "https://arxiv.org/html/2612.15307v1#S1.I1.i2.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.17071": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.17071v2",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Controllable video generation synthesizes high-fidelity driving views",
+        "source": "https://arxiv.org/abs/2612.17071v2",
+        "excerpt": true
+      },
+      "contributions": {
+        "status": "passage",
+        "items": [
+          "couples executable traffic state and controllable multi-view"
+        ],
+        "source": "https://arxiv.org/html/2612.17071v2#S1.I1.i1.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.09464": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.09464v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "First-order symbolic world models enable robots to plan over long horizons",
+        "source": "https://arxiv.org/abs/2612.09464v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "status": "passage",
+        "items": [
+          "uses RGB-D observations and high-level skills identified only by their IDs"
+        ],
+        "source": "https://arxiv.org/html/2612.09464v1#S1.p4.1",
+        "excerpt": true
       }
     }
   }

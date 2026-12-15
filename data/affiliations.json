@@ -2902,7 +2902,7 @@
         "type": "企业"
       }
     ],
-    "source": "https://arxiv.org/pdf/2612.10470v1#page=1"
+    "source": "https://arxiv.org/html/2612.10470v3"
   },
   "2611.34730": {
     "institutions": [
@@ -4742,5 +4742,381 @@
       }
     ],
     "source": "https://arxiv.org/pdf/2612.18840v1#page=1"
+  },
+  "2612.20859": {
+    "source": "https://arxiv.org/html/2612.20859v1",
+    "institutions": [
+      {
+        "name": "Zhejiang University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.19776": {
+    "source": "https://arxiv.org/html/2612.19776v1",
+    "institutions": [
+      {
+        "name": "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences",
+        "type": "研究机构"
+      },
+      {
+        "name": "Pengcheng Laboratory",
+        "type": "研究机构"
+      },
+      {
+        "name": "Harbin Institute of Technology, Shenzhen",
+        "type": "大学"
+      },
+      {
+        "name": "Meituan",
+        "type": "企业"
+      },
+      {
+        "name": "University of Chinese Academy of Sciences",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.19952": {
+    "source": "https://arxiv.org/html/2612.19952v1",
+    "institutions": [
+      {
+        "name": "Aerospace Information Research Institute, Chinese Academy of Sciences",
+        "type": "研究机构"
+      },
+      {
+        "name": "University of Chinese Academy of Sciences",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.19402": {
+    "source": "https://arxiv.org/html/2612.19402v1",
+    "institutions": [
+      {
+        "name": "University of Delaware",
+        "type": "大学"
+      },
+      {
+        "name": "The George Washington University",
+        "type": "大学"
+      },
+      {
+        "name": "Toyota Motor Corporation",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.19032": {
+    "source": "https://arxiv.org/html/2612.19032v1",
+    "institutions": [
+      {
+        "name": "ByteDance Seed",
+        "type": "企业"
+      },
+      {
+        "name": "Tsinghua University",
+        "type": "大学"
+      },
+      {
+        "name": "Peking University",
+        "type": "大学"
+      },
+      {
+        "name": "The Chinese University of Hong Kong",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.10865": {
+    "source": "https://arxiv.org/html/2612.10865v1",
+    "institutions": [
+      {
+        "name": "Meta Reality Labs",
+        "type": "企业"
+      },
+      {
+        "name": "Carnegie Mellon University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.12494": {
+    "source": "https://arxiv.org/html/2612.12494v1",
+    "institutions": [
+      {
+        "name": "Horizon Robotics",
+        "type": "企业"
+      },
+      {
+        "name": "IAI, Hefei Comprehensive National Science Center",
+        "type": "研究机构"
+      }
+    ]
+  },
+  "2612.10095": {
+    "source": "https://arxiv.org/pdf/2612.10095v1#page=1",
+    "institutions": [
+      {
+        "name": "Indiana University Bloomington",
+        "type": "大学"
+      },
+      {
+        "name": "Hamad Bin Khalifa University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.09540": {
+    "source": "https://arxiv.org/html/2612.09540v1",
+    "institutions": [
+      {
+        "name": "Beijing University of Posts and Telecommunications",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.10200": {
+    "source": "https://arxiv.org/html/2612.10200v1",
+    "institutions": [
+      {
+        "name": "Emory University",
+        "type": "大学"
+      },
+      {
+        "name": "Yonsei University",
+        "type": "大学"
+      },
+      {
+        "name": "NVIDIA",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.20218": {
+    "source": "https://arxiv.org/html/2612.20218v1",
+    "institutions": [
+      {
+        "name": "University of Texas at San Antonio",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.19475": {
+    "source": "https://arxiv.org/html/2612.19475v1",
+    "institutions": [
+      {
+        "name": "Stanford University",
+        "type": "大学"
+      },
+      {
+        "name": "National University of Singapore",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.20272": {
+    "source": "https://arxiv.org/html/2612.20272v1",
+    "institutions": [
+      {
+        "name": "Brown University",
+        "type": "大学"
+      },
+      {
+        "name": "Amazon",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.15909": {
+    "source": "https://arxiv.org/html/2612.15909v1",
+    "institutions": [
+      {
+        "name": "Seoul National University",
+        "type": "大学"
+      },
+      {
+        "name": "Massachusetts Institute of Technology",
+        "type": "大学"
+      },
+      {
+        "name": "KAIST",
+        "type": "大学"
+      },
+      {
+        "name": "Reactor",
+        "type": "企业"
+      },
+      {
+        "name": "University of Amsterdam",
+        "type": "大学"
+      },
+      {
+        "name": "Elorian AI",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.16972": {
+    "source": "https://arxiv.org/html/2612.16972v1",
+    "institutions": [
+      {
+        "name": "Hong Kong Baptist University",
+        "type": "大学"
+      },
+      {
+        "name": "Beijing University of Posts and Telecommunications",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.16918": {
+    "source": "https://arxiv.org/html/2612.16918v1",
+    "institutions": [
+      {
+        "name": "Harbin Institute of Technology",
+        "type": "大学"
+      },
+      {
+        "name": "Nanyang Technological University",
+        "type": "大学"
+      },
+      {
+        "name": "Shandong University",
+        "type": "大学"
+      },
+      {
+        "name": "Raytron Technology",
+        "type": "企业"
+      },
+      {
+        "name": "Tsinghua University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.17745": {
+    "source": "https://arxiv.org/html/2612.17745v1",
+    "institutions": [
+      {
+        "name": "University of California, Irvine",
+        "type": "大学"
+      },
+      {
+        "name": "Meta",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.18079": {
+    "source": "https://arxiv.org/html/2612.18079v1",
+    "institutions": [
+      {
+        "name": "Seoul National University",
+        "type": "大学"
+      },
+      {
+        "name": "Physical Intelligence Lab, LG AI Research",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.16244": {
+    "source": "https://arxiv.org/html/2612.16244v1",
+    "institutions": [
+      {
+        "name": "Peking University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.20739": {
+    "source": "https://arxiv.org/html/2612.20739v1",
+    "institutions": [
+      {
+        "name": "Zhejiang University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.16566": {
+    "source": "https://arxiv.org/html/2612.16566v1",
+    "institutions": [
+      {
+        "name": "University of Bristol",
+        "type": "大学"
+      },
+      {
+        "name": "University of Oxford",
+        "type": "大学"
+      },
+      {
+        "name": "University of Valencia",
+        "type": "大学"
+      },
+      {
+        "name": "Valencian Foundation for Excellence in Research",
+        "type": "研究机构"
+      }
+    ]
+  },
+  "2612.15307": {
+    "source": "https://arxiv.org/html/2612.15307v1",
+    "institutions": [
+      {
+        "name": "Tsinghua University",
+        "type": "大学"
+      },
+      {
+        "name": "Manifold AI",
+        "type": "企业"
+      },
+      {
+        "name": "Zhongguancun Academy",
+        "type": "研究机构"
+      },
+      {
+        "name": "Harbin Institute of Technology",
+        "type": "大学"
+      },
+      {
+        "name": "Zhejiang University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.17071": {
+    "source": "https://arxiv.org/html/2612.17071v2",
+    "institutions": [
+      {
+        "name": "Peking University",
+        "type": "大学"
+      },
+      {
+        "name": "Beijing University of Posts and Telecommunications",
+        "type": "大学"
+      },
+      {
+        "name": "Sichuan University",
+        "type": "大学"
+      },
+      {
+        "name": "University of Michigan",
+        "type": "大学"
+      },
+      {
+        "name": "NVIDIA",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.09464": {
+    "source": "https://arxiv.org/html/2612.09464v1",
+    "institutions": [
+      {
+        "name": "Worcester Polytechnic Institute",
+        "type": "大学"
+      }
+    ]
   }
 }

@@ -3132,38 +3132,6 @@
     "status": "pending"
   },
   {
-    "title": "Self-Supervised Camera-Controllable World Models with Latent Transform Attention",
-    "arxiv": "2612.15909",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.15909",
-    "published": "2026-12-09",
-    "status": "pending"
-  },
-  {
-    "title": "Learning Latent Skills for Hierarchical World Models",
-    "arxiv": "2612.16244",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.16244",
-    "published": "2026-12-10",
-    "status": "pending"
-  },
-  {
-    "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
-    "arxiv": "2612.16918",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.16918",
-    "published": "2026-12-10",
-    "status": "pending"
-  },
-  {
-    "title": "Think Like Doctor Strange: Marginalizing over Imagined Futures in Latent World-Action Models",
-    "arxiv": "2612.16972",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.16972",
-    "published": "2026-12-10",
-    "status": "pending"
-  },
-  {
     "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
     "arxiv": "2612.17181",
     "doi": null,
@@ -3208,15 +3176,6 @@
     "review_topic": "spatial"
   },
   {
-    "title": "A Crop Is a Camera Change: Auditing Preprocessing-Induced Geometry Drift in Feed-Forward 3D Reconstruction",
-    "arxiv": "2612.09540",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.09540",
-    "published": "2026-12-06",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
     "title": "SParseToBody: Automated Loco-Manipulation Generation via Agentic Sparse Whole-Body Control",
     "arxiv": "2612.09664",
     "doi": null,
@@ -3253,24 +3212,6 @@
     "review_topic": "spatial"
   },
   {
-    "title": "Catching and Repairing Parallax Blindness in Feed-Forward 3D Reconstruction",
-    "arxiv": "2612.10095",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.10095",
-    "published": "2026-12-06",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "Light Shouldn't Distort Geometry in Feed-Forward 3D Reconstruction",
-    "arxiv": "2612.10200",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.10200",
-    "published": "2026-12-07",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
     "title": "T-LRM: teporal-aware LRM for multi-view dynamic scene reconstruction",
     "arxiv": "2612.10215",
     "doi": null,
@@ -3302,15 +3243,6 @@
     "arxiv": "2612.10864",
     "doi": null,
     "source": "https://arxiv.org/abs/2612.10864",
-    "published": "2026-12-07",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "Structure-from-Motion by Looping a Feedforward Transformer",
-    "arxiv": "2612.10865",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.10865",
     "published": "2026-12-07",
     "status": "pending",
     "review_topic": "spatial"
@@ -3410,15 +3342,6 @@
     "arxiv": "2612.12474",
     "doi": null,
     "source": "https://arxiv.org/abs/2612.12474",
-    "published": "2026-12-08",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "Looped Foundation Transformer for Video Geometry",
-    "arxiv": "2612.12494",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.12494",
     "published": "2026-12-08",
     "status": "pending",
     "review_topic": "spatial"
@@ -3631,22 +3554,6 @@
     "review_topic": "spatial"
   },
   {
-    "title": "LAXE: Learning a Unified Latent Action Space across Embodiments",
-    "arxiv": "2612.17745",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.17745",
-    "published": "2026-12-10",
-    "status": "pending"
-  },
-  {
-    "title": "A Generalist via Latent Actions for Real-World Robot Manipulation",
-    "arxiv": "2612.18079",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.18079",
-    "published": "2026-12-11",
-    "status": "pending"
-  },
-  {
     "title": "FIND: Boosting Gloss-Free Sign Language Translation with Fine-Grained Action Descriptions",
     "arxiv": "2612.18503",
     "doi": null,
@@ -3655,11 +3562,73 @@
     "status": "pending"
   },
   {
-    "title": "Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation",
-    "arxiv": "2612.19032",
+    "title": "TokCap: All-in-Tokens Real-Time World-Grounded Video Motion Capture",
+    "arxiv": "2612.19271",
     "doi": null,
-    "source": "https://arxiv.org/abs/2612.19032",
+    "source": "https://arxiv.org/abs/2612.19271",
     "published": "2026-12-11",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "MTC 2.0: An Immersive Data Collection System for Humanoid Tasks in Cluttered Spaces",
+    "arxiv": "2612.19352",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.19352",
+    "published": "2026-12-11",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "AnyGSLoc: Primitive-Decoupled Visual Localization from Prebuilt Gaussian Scenes",
+    "arxiv": "2612.19983",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.19983",
+    "published": "2026-12-12",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce LiDAR",
+    "arxiv": "2612.20292",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.20292",
+    "published": "2026-12-12",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Nav-RUA: A Robot-Use Agent for Generalized Navigation Tasks",
+    "arxiv": "2612.20497",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.20497",
+    "published": "2026-12-13",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "VoxWeave: Watertight Mesh Reconstruction via Differentiable Parametric Surfaces",
+    "arxiv": "2612.20533",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.20533",
+    "published": "2026-12-13",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "JEPAGeneralist: Generalizing Action-Conditioned Latent World Models with Video Model Rewards",
+    "arxiv": "2612.19163",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.19163",
+    "published": "2026-12-08",
+    "status": "pending"
+  },
+  {
+    "title": "AVATAR: Accelerating Flow-Based Action Policies via Adaptive Velocity Allocation across Trajectory and Refinement",
+    "arxiv": "2612.20857",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.20857",
+    "published": "2026-12-13",
     "status": "pending"
   }
 ]

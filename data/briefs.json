@@ -13508,8 +13508,8 @@
       ]
     },
     "2610.26811": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2610.26811v1",
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2610.26811v2",
       "question": "首帧和动作完全相同，隐藏状态不同，画面会给出两种结局吗？",
       "claim": "视频模型既要推断规则的结果，又要把结果画对，两种失败在最终画面中很难区分。",
       "takeaway": "同一冻结MiniMax-H3骨干只读规则时两端都符合要求的比例为32%，提示里写明结局后为64%，使用完整执行流程达到92%。",
@@ -13517,8 +13517,8 @@
       "cluster": "可执行世界模型",
       "read_if": "首帧和动作完全相同，隐藏状态不同，画面会给出两种结局吗，可先对照作者的状态表示和实验条件。",
       "read_next": "先读方法中状态与画面的接口，再看附录表4。PairFollow要求同一对的两个结局都正确。完整系统的指令由程序编译，结果同时反映指令与参考条件的作用。",
-      "method_source": "https://arxiv.org/html/2610.26811v1#S3",
-      "introduction_source": "https://arxiv.org/html/2610.26811v1#S1",
+      "method_source": "https://arxiv.org/html/2610.26811v2#S3",
+      "introduction_source": "https://arxiv.org/html/2610.26811v2#S1",
       "introduction": [
         {
           "question": "首帧和动作完全相同，隐藏状态不同，画面会给出两种结局吗？",
@@ -13542,8 +13542,8 @@
       "experiments": [
         {
           "title": "给出正确结局是否已经足够？",
-          "source": "https://arxiv.org/html/2610.26811v1#A4.T4",
-          "locator": "附录表4",
+          "source": "https://arxiv.org/html/2610.26811v2#S5.T1",
+          "locator": "表1 · WorldState-Bench的50对反事实场景",
           "analysis": "同一冻结MiniMax-H3骨干只读规则时两端都符合要求的比例为32%，提示里写明结局后为64%，使用完整执行流程达到92%。",
           "limitation": "PairFollow要求同一对的两个结局都正确。完整系统的指令由程序编译，结果同时反映指令与参考条件的作用。",
           "metric": "双结局通过率",
@@ -16029,18 +16029,18 @@
       "read_next": "先沿引言理解研究问题，再读表1所列对照。对比独立生成与联合生成的消融，分清代理和双视角通信各自的贡献。"
     },
     "2612.08678": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2612.08678v1",
+      "version": "arXiv v3",
+      "source": "https://arxiv.org/html/2612.08678v3",
       "question": "为何从一个视角复现了视频，模型里两个物体还可能重叠？",
       "claim": "完整方法在16个片段测得零组间穿透，重建阶段增加可检查的深度与几何约束后，穿透明显减少。",
       "takeaway": "先对场景运行碰撞和实心包含检查，再按交互类型改进关键局部。每个分支与固定父版本比较，出现退化时可以回退。",
       "method": "Harness4D从单目交互视频抽取深度、实例与点轨迹，给遮挡位置显式标记未知，再让智能体写Blender程序重建物体和运动。程序执行后检验物体穿插、实体包含及轮廓可见性，按失败位置修正。后续按抓取或切割等交互细化，出现回退就保留父版本。",
-      "method_source": "https://arxiv.org/html/2612.08678v1#S3",
-      "introduction_source": "https://arxiv.org/html/2612.08678v1#S1",
+      "method_source": "https://arxiv.org/html/2612.08678v3#S3",
+      "introduction_source": "https://arxiv.org/html/2612.08678v3#S1",
       "introduction": [
         {
           "question": "为何从一个视角复现了视频，模型里两个物体还可能重叠？",
-          "answer": "二维重投影相似时，多个深度解都能解释同一画面。物体被手遮挡后，跟踪器还容易补出错误边界，生成的三维模型便会互相穿过。"
+          "answer": "从单目视频重建可交互的环境时，机械爪和物体的图像可以完美重合，三维模型中的夹爪却可能穿过物体。要让机器人在重建环境里练习抓取，需要分辨真实接触与这种投影巧合。"
         },
         {
           "question": "哪些观测可以可靠地交给写代码的智能体？",
@@ -16078,27 +16078,27 @@
           "title": "场景程序中不同物体互相穿入的比例",
           "metric": "组间穿透率，越低越好",
           "unit": "%",
-          "locator": "S3.T2",
-          "source": "https://arxiv.org/html/2612.08678v1#S3.T2",
+          "locator": "表2 · Drive-20",
+          "source": "https://arxiv.org/html/2612.08678v3#S3.T2",
           "series": [
             {
               "label": "Mini-BVB",
               "value": 78.23
             },
             {
-              "label": "Harness4D v1",
+              "label": "RGBA验证",
               "value": 11.15
             },
             {
-              "label": "Harness4D v2",
+              "label": "完整方法",
               "value": 9.48
             }
           ],
-          "analysis": "完整方法在16个片段测得零组间穿透，重建阶段增加可检查的深度与几何约束后，穿透明显减少。",
+          "analysis": "基础方法的组间穿透率为78.23%。使用RGBA验证后降至11.15%，完整方法再降至9.48%。完整流程在20段中有16段没有组间穿透。",
           "limitation": "这组数据共有20段。作者报告前景掩码内PSNR上升0.69 dB，未加掩码时反降0.56 dB，画面指标应分开读。",
           "figure": {
-            "url": "https://arxiv.org/html/2612.08678v1/fig3_drive20_metrics.svg",
-            "source": "https://arxiv.org/html/2612.08678v1#S3.F3",
+            "url": "https://arxiv.org/html/2612.08678v3/fig3_drive20_metrics.svg",
+            "source": "https://arxiv.org/html/2612.08678v3#S3.F3",
             "caption": "Drive-20的几何与图像指标对照。"
           }
         }
@@ -16185,14 +16185,14 @@
       "read_next": "先沿引言理解研究问题，再读fig1所列对照。先看场景能否编译，再检查交通关系是否与输入匹配。"
     },
     "2612.10470": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2612.10470v1",
+      "version": "arXiv v3",
+      "source": "https://arxiv.org/html/2612.10470v3",
       "question": "一个可渲染的抽屉模型，是否真的能拉开？",
       "claim": "纳入实际操作验证后最终交付率提升43.5个百分点。验证在生成过程中提供针对性修订信号。",
       "takeaway": "程序里的可操作状态既能被验证，也能提供监督。作者另在留出物体上测策略，检验更多程序资产是否提高泛化。",
       "method": "RoboCodeVerse让模型写出带关节和抓取区域的物体程序，用物理模拟器真正执行操作，检查夹爪能否进入、部件能否沿指定关节运动。失败诊断反馈给编程模型逐轮修订，通过检查的资产同时提供接触与部件运动监督，可生成机器人操作演示。",
-      "method_source": "https://arxiv.org/html/2612.10470v1#S3",
-      "introduction_source": "https://arxiv.org/html/2612.10470v1#S1",
+      "method_source": "https://arxiv.org/html/2612.10470v3#S3",
+      "introduction_source": "https://arxiv.org/html/2612.10470v3#S1",
       "introduction": [
         {
           "question": "一个可渲染的抽屉模型，是否真的能拉开？",
@@ -16234,8 +16234,8 @@
           "title": "相同对象描述交给两种生成流程",
           "metric": "合格资产最终交付率",
           "unit": "%",
-          "locator": "S4.T1",
-          "source": "https://arxiv.org/html/2612.10470v1#S4.T1",
+          "locator": "表1",
+          "source": "https://arxiv.org/html/2612.10470v3#S4.T1",
           "series": [
             {
               "label": "关闭模拟反馈",
@@ -16249,8 +16249,8 @@
           "analysis": "纳入实际操作验证后最终交付率提升43.5个百分点。验证在生成过程中提供针对性修订信号。",
           "limitation": "这是200份资产描述上的交付指标，真实机器人操作和策略泛化由另设的实验检验。",
           "figure": {
-            "url": "https://arxiv.org/html/2612.10470v1/fig_gates.svg",
-            "source": "https://arxiv.org/html/2612.10470v1#S4.F3",
+            "url": "https://arxiv.org/html/2612.10470v3/fig_gates.svg",
+            "source": "https://arxiv.org/html/2612.10470v3#S4.F3",
             "caption": "静态检查与实际执行检查揭露的不同故障。"
           }
         }
@@ -16337,14 +16337,14 @@
       "read_next": "先沿引言理解研究问题，再读表1所列对照。检查速度增量传递给错误物体时会留下什么可见迹象。"
     },
     "2611.34288": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2611.34288v1",
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2611.34288v2",
       "question": "预测点的位置就能预测抓取吗？",
       "claim": "只拟合刚体形状仍可能整块物体滑走，加入持续抓取与接触约束后偏移降至12.1毫米。",
       "takeaway": "材料干预改变三维约束，视角干预只需对同一轨迹换相机投影；两者最后都经几何条件生成画面。",
       "method": "RehearsalWorld先用预训练点流模型根据初始RGB-D和机器人动作预测三维轨迹，再用对象分组、持续抓取记忆与接触约束修正轨迹。将修正后的三维排演投影为视频条件，生成器负责补出真实画面，同一排演也可换相机重渲染。",
-      "method_source": "https://arxiv.org/html/2611.34288v1#S3",
-      "introduction_source": "https://arxiv.org/html/2611.34288v1#S1",
+      "method_source": "https://arxiv.org/html/2611.34288v2#S3",
+      "introduction_source": "https://arxiv.org/html/2611.34288v2#S1",
       "introduction": [
         {
           "question": "预测点的位置就能预测抓取吗？",
@@ -16386,8 +16386,8 @@
           "title": "刚体被抓起后会滑离多少",
           "metric": "相对夹爪偏移，越低越好",
           "unit": "mm",
-          "locator": "S3.T1",
-          "source": "https://arxiv.org/html/2611.34288v1#S3.T1",
+          "locator": "表1",
+          "source": "https://arxiv.org/html/2611.34288v2#S3.T1",
           "series": [
             {
               "label": "PointWorld",
@@ -16405,8 +16405,8 @@
           "analysis": "只拟合刚体形状仍可能整块物体滑走，加入持续抓取与接触约束后偏移降至12.1毫米。",
           "limitation": "完整方法同时更改分组、抓取记忆及约束，表中三行不足以给单个模块分摊增益。",
           "figure": {
-            "url": "https://arxiv.org/html/2611.34288v1/phys_consistency_single_en_rehearsalworld_bold_arrow_20261112.png",
-            "source": "https://arxiv.org/html/2611.34288v1#S3.F6",
+            "url": "https://arxiv.org/html/2611.34288v2/phys_consistency_single_en_rehearsalworld_bold_arrow_20261112.png",
+            "source": "https://arxiv.org/html/2611.34288v2#S3.F6",
             "caption": "原文对三维结构保持的可视化。"
           }
         }
@@ -16796,14 +16796,14 @@
       "read_next": "先沿引言理解研究问题，再读表1所列对照。比较两轮改进中哪些任务的主要指标下降。"
     },
     "2611.35062": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2611.35062v1",
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2611.35062v2",
       "question": "社会世界中的一段视频结束后，需要留下什么？",
       "claim": "三种选择对应不同的后续动作与相对位置，图中能追踪用户选择进入叙事的具体路径。",
       "takeaway": "古着店案例从同一个局面出发，召回角色把注意力引回机器，交换手电使角色面对面，翻玩具盒则引向另一处活动。",
       "method": "Zoooo-WM将角色和物件置于同一可执行社会模拟中，持续记录谁看见了什么、角色之间的关系怎样变化。叙事模块从事件历史挑选可展示的故事，编程智能体把人的干预变为动作与状态变化，预训练渲染器根据执行结果生成不同视角的画面。",
-      "method_source": "https://arxiv.org/html/2611.35062v1#S4",
-      "introduction_source": "https://arxiv.org/html/2611.35062v1#S1",
+      "method_source": "https://arxiv.org/html/2611.35062v2#S4",
+      "introduction_source": "https://arxiv.org/html/2611.35062v2#S1",
       "introduction": [
         {
           "question": "社会世界中的一段视频结束后，需要留下什么？",
@@ -16843,13 +16843,13 @@
       "experiments": [
         {
           "title": "古着店里不同选择怎样改变后续",
-          "locator": "S6.F8",
-          "source": "https://arxiv.org/html/2611.35062v1#S6.F8",
+          "locator": "图8",
+          "source": "https://arxiv.org/html/2611.35062v2#S6.F8",
           "analysis": "三种选择对应不同的后续动作与相对位置，图中能追踪用户选择进入叙事的具体路径。",
           "limitation": "原文在这里报告示例，没有给出跨场景分支成功率。",
           "figure": {
-            "url": "https://arxiv.org/html/2611.35062v1/fig08_vintage_continuations.png",
-            "source": "https://arxiv.org/html/2611.35062v1#S6.F8",
+            "url": "https://arxiv.org/html/2611.35062v2/fig08_vintage_continuations.png",
+            "source": "https://arxiv.org/html/2611.35062v2#S6.F8",
             "caption": "同一条件下的三种角色交互分支。"
           },
           "kind": "qualitative"
@@ -18927,10 +18927,10 @@
       }
     },
     "2612.05429": {
-      "version": "arXiv v2",
-      "source": "https://arxiv.org/html/2612.05429v2",
+      "version": "arXiv v3",
+      "source": "https://arxiv.org/html/2612.05429v3",
       "question": "一段游戏视频如何在玩家修改规则后继续运行？",
-      "introduction_source": "https://arxiv.org/html/2612.05429v2#S1",
+      "introduction_source": "https://arxiv.org/html/2612.05429v3#S1",
       "introduction": [
         {
           "question": "一段游戏视频如何在玩家修改规则后继续运行？",
@@ -18948,7 +18948,7 @@
       "claim": "四组数字均表示评审偏好S3-Game的比例，平局折半。个别基线的时序一致性比较正好为五成，整体偏好没有在所有单项上兑现。",
       "takeaway": "Vidu S3-Game让编码代理生成可玩的游戏程序，并在互动中修改规则。键盘输入先交给引擎更新持久状态，低模RGB帧再驱动独立的流式视频模型。报告中角色对话与通用视频编辑属于另外两个分支。",
       "method": "Vidu S3-Game让编码代理生成可玩的游戏程序，并在互动中修改规则。键盘输入先交给引擎更新持久状态，低模RGB帧再驱动独立的流式视频模型。报告中角色对话与通用视频编辑属于另外两个分支。",
-      "method_source": "https://arxiv.org/html/2612.05429v2#S4",
+      "method_source": "https://arxiv.org/html/2612.05429v3#S4",
       "cluster": "可编辑游戏规则与流式渲染",
       "related": [
         {
@@ -18968,7 +18968,7 @@
           "metric": "计平局折半的整体偏好率",
           "unit": "%",
           "locator": "第6.4节，35个经过评分筛选的10秒样例",
-          "source": "https://arxiv.org/html/2612.05429v2#S6.SS4",
+          "source": "https://arxiv.org/html/2612.05429v3#S6.SS4",
           "series": [
             {
               "label": "对Happy Oyster",
@@ -18990,9 +18990,9 @@
           "analysis": "四组数字均表示评审偏好S3-Game的比例，平局折半。个别基线的时序一致性比较正好为五成，整体偏好没有在所有单项上兑现。",
           "limitation": "35个样例经过筛选；本实验评价渲染观感，不测中途改写规则的执行成功率。",
           "figure": {
-            "url": "https://arxiv.org/html/2612.05429v2/s3-game-case-papercut.png",
-            "source": "https://arxiv.org/html/2612.05429v2#S6.F46",
-            "caption": "图46呈现世界模型评测中的剪纸场景样例。"
+            "url": "https://arxiv.org/html/2612.05429v3/s3-game-case-papercut.png",
+            "source": "https://arxiv.org/html/2612.05429v3#S6.F44",
+            "caption": "图44呈现世界模型评测中的剪纸场景样例。"
           }
         }
       ],
@@ -19317,10 +19317,10 @@
       }
     },
     "2612.11280": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2612.11280v1",
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.11280v2",
       "question": "能把观测数据拟合成可修改的仿真程序吗？",
-      "introduction_source": "https://arxiv.org/html/2612.11280v1#S1",
+      "introduction_source": "https://arxiv.org/html/2612.11280v2#S1",
       "introduction": [
         {
           "question": "能把观测数据拟合成可修改的仿真程序吗？",
@@ -19338,7 +19338,7 @@
       "claim": "在该构造数据集上，AutoSim保持高空间相关的时段占77.3%。另外两种非标准输运上DISCO领先，程序搜索的相对优势随动力学而变。",
       "takeaway": "AutoSim搜索能复现观测轨迹的完整仿真程序。编码代理执行候选，根据数据误差修改状态表示、物理机制或求解器，并保留版本历史。得到的模型可逐步运行，也可检查哪些边界条件或方程项支撑了预测。",
       "method": "AutoSim搜索能复现观测轨迹的完整仿真程序。编码代理执行候选，根据数据误差修改状态表示、物理机制或求解器，并保留版本历史。得到的模型可逐步运行，也可检查哪些边界条件或方程项支撑了预测。",
-      "method_source": "https://arxiv.org/html/2612.11280v1#S3.SS1",
+      "method_source": "https://arxiv.org/html/2612.11280v2#S3.SS1",
       "cluster": "从观测学习可执行动力学",
       "related": [
         {
@@ -19358,7 +19358,7 @@
           "metric": "空间相关不低于0.8的时段比例",
           "unit": "分",
           "locator": "表5，Fractional dispersion长时递推",
-          "source": "https://arxiv.org/html/2612.11280v1#A6.T5",
+          "source": "https://arxiv.org/html/2612.11280v2#A6.T5",
           "series": [
             {
               "label": "ShinkaEvolve",
@@ -19380,8 +19380,8 @@
           "analysis": "在该构造数据集上，AutoSim保持高空间相关的时段占77.3%。另外两种非标准输运上DISCO领先，程序搜索的相对优势随动力学而变。",
           "limitation": "能拟合观测的程序可能有多种。作者的搜索还允许公开求解器资料，不能只凭低误差判断独立发现了真实物理定律。",
           "figure": {
-            "url": "https://arxiv.org/html/2612.11280v1/fig_4_search.png",
-            "source": "https://arxiv.org/html/2612.11280v1#S4.F5",
+            "url": "https://arxiv.org/html/2612.11280v2/fig_4_search.png",
+            "source": "https://arxiv.org/html/2612.11280v2#S4.F5",
             "caption": "图5追踪同一流场求解程序历次修改，部分机制后来被搜索放弃。"
           }
         }
@@ -20036,10 +20036,10 @@
       "read_next": "先读第III-D节区分2k小时的目标比较与10k小时扩容，再用附录表XIV查看各新任务，用表II核对部署路由的独立消融。"
     },
     "2612.13168": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2612.13168v1",
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.13168v2",
       "question": "为什么写清镜头应该往哪里走，视频仍会走错？",
-      "introduction_source": "https://arxiv.org/html/2612.13168v1#S1",
+      "introduction_source": "https://arxiv.org/html/2612.13168v2#S1",
       "introduction": [
         {
           "question": "为什么写清镜头应该往哪里走，视频仍会走错？",
@@ -20057,7 +20057,7 @@
       "claim": "加入灰色结构参考比无参考高20.62分，白底也取得接近的收益。图像质量得分分别为67.81、68.55和68.43，导航改善与画质变化的幅度明显不同。",
       "takeaway": "WorldRehearsal在冻结视频模型之外维护一个可更新的局部三维世界。它把指令编成相机或角色的运动计划，在该世界中执行并渲染低细节参考帧。已有画面提供外观，历史检索提供重访证据，生成结果再更新下一步状态。",
       "method": "WorldRehearsal在冻结视频模型之外维护一个可更新的局部三维世界。它把指令编成相机或角色的运动计划，在该世界中执行并渲染低细节参考帧。已有画面提供外观，历史检索提供重访证据，生成结果再更新下一步状态。",
-      "method_source": "https://arxiv.org/html/2612.13168v1#S3.SS3",
+      "method_source": "https://arxiv.org/html/2612.13168v2#S3.SS3",
       "cluster": "结构化世界状态与指令预演",
       "related": [
         {
@@ -20077,7 +20077,7 @@
           "metric": "导航得分",
           "unit": "分",
           "locator": "表2，固定后端比较参考帧构造方式",
-          "source": "https://arxiv.org/html/2612.13168v1#S4.T2",
+          "source": "https://arxiv.org/html/2612.13168v2#S4.T2",
           "series": [
             {
               "label": "无参考",
@@ -20095,8 +20095,8 @@
           "analysis": "加入灰色结构参考比无参考高20.62分，白底也取得接近的收益。图像质量得分分别为67.81、68.55和68.43，导航改善与画质变化的幅度明显不同。",
           "limitation": "这里由初始观测回投可见表面，未观察区域仍可能缺少几何；表2也只测参考构造，记忆检索作用另见表4。",
           "figure": {
-            "url": "https://arxiv.org/html/2612.13168v1/figures/ref_20261115/paragliding_ref_generation_split.jpg",
-            "source": "https://arxiv.org/html/2612.13168v1#S4.F3",
+            "url": "https://arxiv.org/html/2612.13168v2/figures/ref_20261115/paragliding_ref_generation_split.jpg",
+            "source": "https://arxiv.org/html/2612.13168v2#S4.F3",
             "caption": "图3比较参考图的几何表达如何影响生成片段。"
           }
         }
@@ -24873,6 +24873,1980 @@
         "interpretation": "在相同增强基础上加入潜动作预测，TRE再降0.091个百分点。表3b把预测目标换成RGB后为1.766%，预测DINOv3特征的误差更低。车队真值上的相对平移误差却从0.352米增至0.372米。",
         "follow_up": "固定输入视频和预测目标，切断潜动作到位姿词元的梯度，按相机视场角分组复测TRE与米制平移误差。"
       }
+    },
+    "2612.20859": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.20859v1",
+      "question": "换到画面中另一个人的位置，原来的左边还算左边吗？",
+      "claim": "综合准确率提高8.1个百分点，但旋转题从79.5%降到64.4%。Among与Around分别由62.3%和72.8%升至77.9%和81.8%。",
+      "takeaway": "让模型把问题改写成移动视点或比较方位等操作，程序负责数值运算。场景单独保存，推理出错时可以检查是哪次观察或哪条指令出了问题。",
+      "method": "Pi3X重建场景，SAM 3提取实例，另用专门的模型估计方向与深度。智能体可通过点提示补检并处理重复实例，随后在统一场景上编排空间操作。",
+      "method_source": "https://arxiv.org/html/2612.20859v1#Sx3.F2",
+      "cluster": "显式三维场景是推理程序的输入，能把感知错误与坐标计算错误分开检查。",
+      "read_if": "想在同一套系统里检验几何重建如何影响空间问答。",
+      "read_next": "先读图2的场景构建，再看表4的错误分类和表5的真值场景。",
+      "introduction_source": "https://arxiv.org/html/2612.20859v1#Sx1",
+      "introduction": [
+        {
+          "question": "换到画面中另一个人的位置，原来的左边还算左边吗？",
+          "answer": "从少量画面推断人与物的相对位置，需要先弄清物体在房间里如何排布，再想象自己站在问题指定的位置。人能在脑中转动观察方向，多模态模型却容易把屏幕上的左右当成答案。"
+        },
+        {
+          "question": "给模型一套三维工具，为什么仍会答错？",
+          "answer": "模型同时要找出对象、决定该用哪个参照系，还要处理坐标和角度。找错物体会让后面的计算失去意义。即使场景正确，选对视角也不等于能准确算出相对方向。"
+        },
+        {
+          "question": "哪些步骤适合交给程序？",
+          "answer": "让模型把问题改写成移动视点或比较方位等操作，程序负责数值运算。场景单独保存，推理出错时可以检查是哪次观察或哪条指令出了问题。"
+        }
+      ],
+      "study": {
+        "problem": "模型同时要找出对象、决定该用哪个参照系，还要处理坐标和角度。找错物体会让后面的计算失去意义。即使场景正确，选对视角也不等于能准确算出相对方向。",
+        "hypothesis": "让模型把问题改写成移动视点或比较方位等操作，程序负责数值运算。场景单独保存，推理出错时可以检查是哪次观察或哪条指令出了问题。",
+        "training": "作者冻结视觉专家与语言模型，采用零样本评测。问题决定需要哪些实体，感知结果经复核后再交给规划模块。",
+        "inference": "整组图像或视频关键帧可供调用。模型输出高层伪代码，执行器根据场景坐标完成变换和比较。",
+        "protocol": "MindCube-tiny用同一个Qwen3.5-plus和同一套视觉专家比较GCA与CogSpace。表5另外固定推理方式，切换感知修正。",
+        "interpretation": "表5中开启感知修正后，准确率从67.3%升到76.2%。使用真值场景时同类推理达到94.1%，说明场景质量仍限制最终表现。",
+        "follow_up": "固定程序，只替换错检物体的位置，观察旋转题能恢复多少。"
+      },
+      "related": [
+        {
+          "name": "GeoCompass",
+          "source": "https://arxiv.org/abs/2612.13697",
+          "relation": "GeoCompass在模型内联合学习相机几何和问答，CogSpace把场景交给独立程序使用。"
+        },
+        {
+          "name": "Thinking with Spatial Evidence",
+          "source": "https://arxiv.org/abs/2612.17323",
+          "relation": "后者训练模型输出三维框并结合视频回答。CogSpace用可执行的视角操作求解。"
+        }
+      ],
+      "experiments": [
+        {
+          "title": "视觉专家相同时，哪类题收益最大？",
+          "locator": "表2",
+          "source": "https://arxiv.org/html/2612.20859v1#Sx4.T2",
+          "analysis": "综合准确率提高8.1个百分点，但旋转题从79.5%降到64.4%。Among与Around分别由62.3%和72.8%升至77.9%和81.8%。",
+          "limitation": "两套系统还改变了感知修正与程序组织方式，表2无法独立量出某个操作的贡献。",
+          "metric": "MindCube-tiny准确率 ↑",
+          "unit": "%",
+          "series": [
+            {
+              "label": "GCA匹配配置",
+              "value": 68.1
+            },
+            {
+              "label": "CogSpace",
+              "value": 76.2
+            }
+          ]
+        }
+      ]
+    },
+    "2612.19776": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.19776v1",
+      "question": "扫过一个房间时，哪些画面值得保留？",
+      "claim": "强化学习后相差3.9个百分点。只做监督微调时也从50.6%升至54.2%，说明差异在强化学习之前就已经出现。",
+      "takeaway": "利用相邻相机的姿态特征估计参考几何应当怎样改变。补偿之后仍对不上的图块更值得交给问答模型，其他区域再压到一个残差词元里。",
+      "method": "VGGT为每帧提取几何。关键帧同时做二维视觉编码，融合外观和空间线索。中间帧用预测的仿射参数校正参考特征，按剩余差异选出前K个图块，再汇总余下信息。",
+      "method_source": "https://arxiv.org/html/2612.19776v1#Sx1.F3",
+      "cluster": "与压缩整段视频的做法相比，这里把有限的词元优先分配给新出现的空间证据。",
+      "read_if": "希望普通RGB视频覆盖更多视角，又受语言模型上下文限制。",
+      "read_next": "用图4对照新出现的表面，再看图6的视角补偿消融。",
+      "introduction_source": "https://arxiv.org/html/2612.19776v1#Sx1",
+      "introduction": [
+        {
+          "question": "扫过一个房间时，哪些画面值得保留？",
+          "answer": "一段普通RGB视频里有许多重复视图。问到某件家具旁还有什么，决定答案的物体却可能只在相机经过门口的几帧里露面。把整段画面都交给语言模型会挤占上下文。"
+        },
+        {
+          "question": "平均抽帧或只看帧差会漏掉什么？",
+          "answer": "平均抽帧可能跳过短暂露出的区域。相机转动又会让大量已知表面换位置，按差异大小保留图块时，旧物体的位移会挤掉真正新出现的内容。"
+        },
+        {
+          "question": "能否先预测视角移动，再保留解释不了的部分？",
+          "answer": "利用相邻相机的姿态特征估计参考几何应当怎样改变。补偿之后仍对不上的图块更值得交给问答模型，其他区域再压到一个残差词元里。"
+        }
+      ],
+      "study": {
+        "problem": "平均抽帧可能跳过短暂露出的区域。相机转动又会让大量已知表面换位置，按差异大小保留图块时，旧物体的位移会挤掉真正新出现的内容。",
+        "hypothesis": "利用相邻相机的姿态特征估计参考几何应当怎样改变。补偿之后仍对不上的图块更值得交给问答模型，其他区域再压到一个残差词元里。",
+        "training": "冻结VGGT。先用监督微调训练补偿模块、连接层和问答模型。强化学习阶段固定补偿与连接模块，用GRPO优化回答。",
+        "inference": "输入预先采样的RGB片段，无须另给深度图。4帧完整编码配28帧增量，语言模型根据压缩后的证据回答。",
+        "protocol": "表5控制骨干、数据和优化策略。均匀抽9帧用1764个视觉词元，增量方案看32帧用1708个，比较SQA3D精确匹配率。",
+        "interpretation": "监督微调后就出现优势，强化学习后优势仍在。所有帧都经过几何模型，节省的主要是进入语言模型的词元。",
+        "follow_up": "固定帧数和词元数，比较去掉视角补偿前后，短暂出现物体的召回率。"
+      },
+      "related": [
+        {
+          "name": "GeoZip",
+          "source": "https://arxiv.org/abs/2612.15037",
+          "relation": "GeoZip将几何知识蒸馏进一组可学习词元。Spatial-VCD在推理时仍逐帧调用几何模型。"
+        },
+        {
+          "name": "Q3DPress",
+          "source": "https://arxiv.org/abs/2612.18487",
+          "relation": "Q3DPress根据问题选择证据，Spatial-VCD以视角补偿后的局部变化作为保留依据。"
+        }
+      ],
+      "experiments": [
+        {
+          "title": "接近的词元预算下，多看中间帧能提高答题准确率吗？",
+          "locator": "表5",
+          "source": "https://arxiv.org/html/2612.19776v1#Sx3.T5",
+          "analysis": "强化学习后相差3.9个百分点。只做监督微调时也从50.6%升至54.2%，说明差异在强化学习之前就已经出现。",
+          "limitation": "对照同时改变了可见帧数和编码方法。要隔离视角补偿的效果还要读图6。",
+          "metric": "SQA3D精确匹配率 ↑",
+          "unit": "%",
+          "series": [
+            {
+              "label": "均匀采样加GRPO",
+              "value": 53.5
+            },
+            {
+              "label": "Spatial-VCD加GRPO",
+              "value": 57.4
+            }
+          ],
+          "figure": {
+            "url": "https://arxiv.org/html/2612.19776v1/visualize_delta.png",
+            "source": "https://arxiv.org/html/2612.19776v1#Sx3.F4",
+            "caption": "图4对比不同K值下的保留区域。注意新露出的表面何时被选中，以及继续增加K后带入哪些重复信息。"
+          }
+        }
+      ]
+    },
+    "2612.19952": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.19952v1",
+      "question": "相机回到原处，没再看到的物体该从记忆里删掉吗？",
+      "claim": "两个配置都误删4个实物，完整方案多清掉8条误检。仍有34条误检留下，因此保留记录并不保证它真实存在。",
+      "takeaway": "柜子的表面从墙上凸出，轮廓仍与投影吻合。镜面上的灯几乎与镜子共面。先检查表面能否看清，再用局部几何判断漏检的含义，可以少删真物体。",
+      "method": "先关联新检测与旧记录。对未匹配的单次检测，投影历史表面并判断遮挡。系统比较SAM分割区域与投影是否重叠，同时估计物体相对周围平面的凸起程度，用对数函数减弱多次相似漏检的影响。",
+      "method_source": "https://arxiv.org/html/2612.19952v1#S3.F2",
+      "cluster": "这项工作研究空间记忆的更新条件，重点是重新观察如何改变旧记录。",
+      "read_if": "研究跨视角物体记忆，尤其关心重访时怎样处理相互矛盾的观测。",
+      "read_next": "读图2的柜子案例，再看图3的误删代价曲线。",
+      "introduction_source": "https://arxiv.org/html/2612.19952v1#S1",
+      "introduction": [
+        {
+          "question": "相机回到原处，没再看到的物体该从记忆里删掉吗？",
+          "answer": "机器人巡视房间，常常只从一个角度看清某件物品。第二次没检测到，既可能有东西挡在前面，也可能检测器忽略了实物，甚至第一次就把镜中倒影认成了物体。"
+        },
+        {
+          "question": "数对了房间里的枕头，说明记忆可靠吗？",
+          "answer": "原文图1里，两种方法都数出七个枕头。其中一种把一个枕头拆成两份，又把相邻的两个合成一份。数量碰巧抵消，机器人要找某一个时仍会认错。"
+        },
+        {
+          "question": "看得见的表面，还能提供什么证据？",
+          "answer": "柜子的表面从墙上凸出，轮廓仍与投影吻合。镜面上的灯几乎与镜子共面。先检查表面能否看清，再用局部几何判断漏检的含义，可以少删真物体。"
+        }
+      ],
+      "study": {
+        "problem": "原文图1里，两种方法都数出七个枕头。其中一种把一个枕头拆成两份，又把相邻的两个合成一份。数量碰巧抵消，机器人要找某一个时仍会认错。",
+        "hypothesis": "柜子的表面从墙上凸出，轮廓仍与投影吻合。镜面上的灯几乎与镜子共面。先检查表面能否看清，再用局部几何判断漏检的含义，可以少删真物体。",
+        "training": "在10个HSSD开发场景校准惩罚强度，固定关联模型与特征权重。迁移到真实场景时保留校准参数。",
+        "inference": "使用截至当前的彩色图像、深度及相机姿态。没有位姿的视频用视觉里程计，并估计米制深度。后续可按问题查询物体或统计数量。",
+        "protocol": "四视图协议固定174条只检出一次的记录，106条来自实物，68条是误检。表1的DEV列报告使用开发集阈值删掉的两类记录数。",
+        "interpretation": "完整方案删掉34条误检也误删4个真物体。用单个总数会掩盖这种取舍，须结合表3逐实例核对。",
+        "follow_up": "把可见比例相近的实物与倒影配成对，单独关闭局部深度项，检查误删率。"
+      },
+      "related": [
+        {
+          "name": "LongTermSeg3D",
+          "source": "https://arxiv.org/abs/2612.14370",
+          "relation": "后者用多次RGB-D矛盾判断场景是否改变，这里专门检查只出现过一次的物体是否真实。"
+        },
+        {
+          "name": "CoMem",
+          "source": "https://arxiv.org/abs/2612.14935",
+          "relation": "CoMem保留多种身份关联历史，VERA-3D调整单条物体记录的可信度。"
+        }
+      ],
+      "experiments": [
+        {
+          "title": "误删同样多的真物体，谁能清掉更多误检？",
+          "locator": "表1 · DEV列",
+          "source": "https://arxiv.org/html/2612.19952v1#S4.T1",
+          "analysis": "两个配置都误删4个实物，完整方案多清掉8条误检。仍有34条误检留下，因此保留记录并不保证它真实存在。",
+          "limitation": "这里比较的是开发集阈值下的一个工作点，不能推断所有容许误删率下差距相同。",
+          "metric": "删除误检数 ↑",
+          "unit": "条",
+          "series": [
+            {
+              "label": "含空闲空间证据的SAM Log",
+              "value": 26
+            },
+            {
+              "label": "VERA-3D",
+              "value": 34
+            }
+          ],
+          "figure": {
+            "url": "https://arxiv.org/html/2612.19952v1/fig3_safe_revision_4cell.svg",
+            "source": "https://arxiv.org/html/2612.19952v1#S4.F3",
+            "caption": "图3左图同时给出删去误检与误删实物的数量，固定后者再比较曲线高度。"
+          }
+        }
+      ]
+    },
+    "2612.19402": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.19402v1",
+      "question": "机器人边走边建图，怎样知道面前的桌子究竟有多远？",
+      "claim": "误差从21.12厘米降到7.16厘米。反向距离由27.64厘米降到8.23厘米，覆盖率从44.41%升到79.29%。",
+      "takeaway": "把参考帧附近到表面的距离预先写入体素。调整相机位姿时，查询新点落到的位置距参考表面多远，就能把大量几何观测用于配准。",
+      "method": "前端融合单目图像和六轴IMU得到位姿。关键帧上的点图先和稀疏地标统一尺度，后端再查询参考点图的欧氏距离场，细化相邻视角之间的变换。",
+      "method_source": "https://arxiv.org/html/2612.19402v1#S1.F1",
+      "cluster": "这类系统用真实运动传感器给单目几何提供尺度，再用密集表面对齐校正运动。",
+      "read_if": "准备把前馈重建接到单目相机与IMU上。",
+      "read_next": "对照图2的距离场与图8的桌边重影，检查表5各条序列。",
+      "introduction_source": "https://arxiv.org/html/2612.19402v1#S1",
+      "introduction": [
+        {
+          "question": "机器人边走边建图，怎样知道面前的桌子究竟有多远？",
+          "answer": "避障需要现实中的距离。单目图像可以恢复稠密的物体形状，但把不同帧拼在一起时，局部尺度不一致会让同一张桌子出现多道边缘。"
+        },
+        {
+          "question": "惯性传感器已经提供了运动信息，还缺什么？",
+          "answer": "视觉惯性跟踪能给出带尺度的位姿与稀疏地标。地标不足以描述整张桌面，运动估计累积的偏差也会影响后续拼接。逐点寻找最近邻又会增加在线计算量。"
+        },
+        {
+          "question": "怎样让稠密表面反过来校正轨迹？",
+          "answer": "把参考帧附近到表面的距离预先写入体素。调整相机位姿时，查询新点落到的位置距参考表面多远，就能把大量几何观测用于配准。"
+        }
+      ],
+      "study": {
+        "problem": "视觉惯性跟踪能给出带尺度的位姿与稀疏地标。地标不足以描述整张桌面，运动估计累积的偏差也会影响后续拼接。逐点寻找最近邻又会增加在线计算量。",
+        "hypothesis": "把参考帧附近到表面的距离预先写入体素。调整相机位姿时，查询新点落到的位置距参考表面多远，就能把大量几何观测用于配准。",
+        "training": "复用前馈点图网络。表5固定CUT3R和视觉惯性前端，检验新增位姿优化对几何的作用。优化变量是位姿。",
+        "inference": "随传感器数据到达增量更新。输入无外部深度图，系统输出米制轨迹与稠密重建。",
+        "protocol": "在RPNG AR Table的8条序列上分别测重建点到真值表面的距离、反向距离和覆盖率。图表取第一条序列。",
+        "interpretation": "首条序列两个方向的距离都下降，覆盖率同时上升，说明减少重影的同时保留了更多表面。",
+        "follow_up": "分别扰动初始尺度和初始旋转，找出距离场配准开始失效的条件。"
+      },
+      "related": [
+        {
+          "name": "SCALE",
+          "source": "https://arxiv.org/abs/2612.14392",
+          "relation": "SCALE利用回环修正跨片段漂移，VIREO从惯性跟踪获得米制地标并优化相邻帧。"
+        },
+        {
+          "name": "MAGE",
+          "source": "https://arxiv.org/abs/2612.17342",
+          "relation": "MAGE检索物体真实尺寸恢复尺度，VIREO的尺度来自运动传感器。"
+        }
+      ],
+      "experiments": [
+        {
+          "title": "使用相同点图，位姿细化改善了多少？",
+          "locator": "表5 · table_01",
+          "source": "https://arxiv.org/html/2612.19402v1#S6.T5",
+          "analysis": "误差从21.12厘米降到7.16厘米。反向距离由27.64厘米降到8.23厘米，覆盖率从44.41%升到79.29%。",
+          "limitation": "图表展示一条序列。表5的八条序列改善幅度不同，且实验依赖同步的惯性观测。",
+          "metric": "重建点到真值表面的距离 ↓",
+          "unit": "cm",
+          "series": [
+            {
+              "label": "仅前端位姿",
+              "value": 21.12
+            },
+            {
+              "label": "加入距离场优化",
+              "value": 7.16
+            }
+          ],
+          "figure": {
+            "url": "https://arxiv.org/html/2612.19402v1/figures/ablation.png",
+            "source": "https://arxiv.org/html/2612.19402v1#S6.F8",
+            "caption": "图8上排关闭位姿优化，下排开启。沿广告牌轮廓和桌边检查重影。"
+          }
+        }
+      ]
+    },
+    "2612.19032": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.19032v1",
+      "question": "视频模型能演示一段操作，机器人怎样把它做出来？",
+      "claim": "允许策略梯度回传后，成功率从4.88%升至7.00%。若把中间记忆替换成解码出的动作，平均成功率只有4.25%。这组任务中，动作回归输出丢掉了部分策略可利用的信息。",
+      "takeaway": "让规划器以完整子任务为单位生成视频，把意图保存在逆动力学网络的中间特征里。每次控制都读取新图像，让动作随着现场变化。",
+      "method": "视频专家负责想象，逆动力学模型将视觉轨迹转成逐层键值记忆并预测动作。策略从记忆读取计划，从实时视图读取执行偏差。压缩后可以释放原视频缓存。",
+      "method_source": "https://arxiv.org/html/2612.19032v1#S3.F3",
+      "cluster": "该方法把逆动力学中间特征当成策略的计划记忆，适合研究如何从想象视频中提取可执行信息。",
+      "read_if": "关注视频生成与实时控制如何分工，或想比较显式动作与中间表示。",
+      "read_next": "先读图3的梯度路径，再分开看表5的成功率和表6的推理开销。",
+      "introduction_source": "https://arxiv.org/html/2612.19032v1#S1",
+      "introduction": [
+        {
+          "question": "视频模型能演示一段操作，机器人怎样把它做出来？",
+          "answer": "同一件物品可以用不同手臂从不同方向拿起。目标图能告诉机器人东西最后放在哪，却未必能告诉它该用哪只手、沿哪条路线移动。生成视频有机会保留整段过程。"
+        },
+        {
+          "question": "为什么想象得对，也可能执行失败？",
+          "answer": "视频模型需要先适应目标机器人的视角和动作习惯。即使计划符合指令，执行时物体的位置也会偏离想象。只解码一次动作无法根据下一帧纠偏，每一步都读取完整视频又很费时。"
+        },
+        {
+          "question": "哪些内容只生成一次，哪些信息必须反复更新？",
+          "answer": "让规划器以完整子任务为单位生成视频，把意图保存在逆动力学网络的中间特征里。每次控制都读取新图像，让动作随着现场变化。"
+        }
+      ],
+      "study": {
+        "problem": "视频模型需要先适应目标机器人的视角和动作习惯。即使计划符合指令，执行时物体的位置也会偏离想象。只解码一次动作无法根据下一帧纠偏，每一步都读取完整视频又很费时。",
+        "hypothesis": "让规划器以完整子任务为单位生成视频，把意图保存在逆动力学网络的中间特征里。每次控制都读取新图像，让动作随着现场变化。",
+        "training": "先按语义事件切分示范，适配视频专家。随后冻结视频专家，联合训练逆动力学与动作策略，允许策略损失反向影响记忆编码。",
+        "inference": "每次子任务生成一次计划。执行阶段复用键值记忆，策略持续接收三视角实拍画面，输出下一段动作。",
+        "protocol": "RoboDojo-Open的八项任务等权平均。表5比较有实时反馈的不同条件输入，表6单独测策略前向耗时。",
+        "interpretation": "完整记忆相对稠密视频条件的平均成功率只高0.12个百分点。更值得看的是缓存从10.510 GB降至0.118 GB，控制时读取的内容少得多。",
+        "follow_up": "固定生成视频，在执行中平移目标物体，对比有无实时反馈时末端轨迹的修正速度。"
+      },
+      "related": [
+        {
+          "name": "DexLaWAM",
+          "source": "https://arxiv.org/abs/2612.00916",
+          "relation": "DexLaWAM用动作码预测未来视觉特征，VTA先想象未来，再从视频提炼策略可用的计划。"
+        },
+        {
+          "name": "Kairos3.2",
+          "source": "https://arxiv.org/abs/2612.00978",
+          "relation": "Kairos3.2在预训练中对齐潜动作与物理动作，VTA在每次子任务开始时生成计划记忆。"
+        }
+      ],
+      "experiments": [
+        {
+          "title": "策略损失能否改善逆动力学记忆？",
+          "locator": "表5",
+          "source": "https://arxiv.org/html/2612.19032v1#S5.T5",
+          "analysis": "允许策略梯度回传后，成功率从4.88%升至7.00%。若把中间记忆替换成解码出的动作，平均成功率只有4.25%。这组任务中，动作回归输出丢掉了部分策略可利用的信息。",
+          "limitation": "完整视频特征与联合记忆得分接近。表6用合成张量估计完整缓存开销，且未计图像编码时间。",
+          "metric": "八任务平均成功率 ↑",
+          "unit": "%",
+          "series": [
+            {
+              "label": "输入解码动作",
+              "value": 4.25
+            },
+            {
+              "label": "记忆停止梯度",
+              "value": 4.88
+            },
+            {
+              "label": "输入完整视频特征",
+              "value": 6.88
+            },
+            {
+              "label": "联合训练记忆",
+              "value": 7.0
+            }
+          ],
+          "figure": {
+            "url": "https://arxiv.org/html/2612.19032v1/src/diversity.png",
+            "source": "https://arxiv.org/html/2612.19032v1#S5.F9",
+            "caption": "图9对照同一环境下的不同指令，观察手臂选择和抓取策略怎样随指令改变。"
+          }
+        }
+      ]
+    },
+    "2612.10865": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.10865v1",
+      "question": "拍摄长走廊时，首尾互相看不到，怎样把照片放到同一坐标系？",
+      "claim": "融合原始特征时，4轮与32轮分别为67.6和67.7。到32轮仍能维持精度，收益主要体现为避免退化。",
+      "takeaway": "重复运行聚合器能扩大传播距离。每次再读一遍固定的图像编码可以纠正上一轮的偏差，避免错误被后续迭代不断放大。",
+      "method": "把多视图聚合器的输出作为下一轮的状态，与固定输入做线性融合。每轮复用权重，最后从更新后的场景状态读出相机与几何。",
+      "method_source": "https://arxiv.org/html/2612.10865v1#S2.F2",
+      "cluster": "在可学习的重建器内部延长优化过程，适合把计算量与视图连通性一起研究。",
+      "read_if": "关心大规模无序视图的位姿传播，或准备把现有前馈模型改成循环结构。",
+      "read_next": "图3a先看可恢复半径，表4再区分保留原始特征与单纯增加计算量。",
+      "introduction_source": "https://arxiv.org/html/2612.10865v1#S1",
+      "introduction": [
+        {
+          "question": "拍摄长走廊时，首尾互相看不到，怎样把照片放到同一坐标系？",
+          "answer": "相邻照片能看到共同的墙角，首尾照片之间却要经过许多中间视图才能建立联系。传统运动恢复结构方法会反复调整相机和场景，前馈模型把这些计算压在固定层数里。"
+        },
+        {
+          "question": "所有图像都能互相注意，信息还会传不过去吗？",
+          "answer": "作者用重叠关系可控的环形视图测试，观察到受测网络每层大约只把有效位姿信息传过一条重叠边。真正需要的计算量随图像之间的连接距离增长。"
+        },
+        {
+          "question": "能否让同一组网络层多算几遍？",
+          "answer": "重复运行聚合器能扩大传播距离。每次再读一遍固定的图像编码可以纠正上一轮的偏差，避免错误被后续迭代不断放大。"
+        }
+      ],
+      "study": {
+        "problem": "作者用重叠关系可控的环形视图测试，观察到受测网络每层大约只把有效位姿信息传过一条重叠边。真正需要的计算量随图像之间的连接距离增长。",
+        "hypothesis": "重复运行聚合器能扩大传播距离。每次再读一遍固定的图像编码可以纠正上一轮的偏差，避免错误被后续迭代不断放大。",
+        "training": "从预训练网络出发，随机抽取循环次数，先无梯度运行前几轮，最后一轮才监督并反传。模型在不同深度遇到修正后的状态。",
+        "inference": "整组视图先编码。推理可固定迭代次数，也可自适应停止。图像编码器无须跟随循环重复运行。",
+        "protocol": "表4使用同一VGGT-Ω初始化、训练7万步，在23个TDX数据集上每组取2至64个视图。固定随机深度训练方式，对比32轮推理。",
+        "interpretation": "训练最多4轮，延长到32轮检验的是迭代稳定性。只回传状态的版本4轮还有54.4，32轮降到21.7。",
+        "follow_up": "固定图像数量，只改变相邻照片的重叠率，对照达到同等位姿精度所需的循环次数。"
+      },
+      "related": [
+        {
+          "name": "LoFT",
+          "source": "https://arxiv.org/abs/2612.12494",
+          "relation": "LoFT分开迭代视频特征与相机参数，LoopMap循环运行完整的多视图聚合器。"
+        },
+        {
+          "name": "TAP3R",
+          "source": "https://arxiv.org/abs/2612.12180",
+          "relation": "TAP3R随新帧更新两种速度的状态。LoopMap对同一组输入进行多轮优化。"
+        }
+      ],
+      "experiments": [
+        {
+          "title": "增加循环次数后，为什么还要保留原始输入？",
+          "locator": "表4 · 固定32轮",
+          "source": "https://arxiv.org/html/2612.10865v1#S4.T4",
+          "analysis": "融合原始特征时，4轮与32轮分别为67.6和67.7。到32轮仍能维持精度，收益主要体现为避免退化。",
+          "limitation": "固定轮次测的是稳定性。简单视图组不一定需要这么多轮。",
+          "metric": "位姿AUC@5° ↑",
+          "unit": "%",
+          "series": [
+            {
+              "label": "仅上一轮状态",
+              "value": 21.7
+            },
+            {
+              "label": "融合原始特征",
+              "value": 67.7
+            }
+          ],
+          "figure": {
+            "url": "https://arxiv.org/html/2612.10865v1/analysis_panel_a.svg",
+            "source": "https://arxiv.org/html/2612.10865v1#S4.F3.sf1",
+            "caption": "图3a固定环形视图的排列，比较网络使用的全局注意力层数与能恢复正确位姿的半径。"
+          }
+        }
+      ]
+    },
+    "2612.12494": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.12494v1",
+      "question": "连续拍下的视频，比随手挑的一组照片多提供了什么？",
+      "claim": "深度相对误差下降0.0229，同时位姿AUC@3由0.1082提高到0.1533。两项指标指向相同的改进方向。",
+      "takeaway": "先在相邻帧间建立对应，逐轮扩大窗口并穿插全局注意力。再把相机估计显式传回下一轮，让网络针对现有位姿修正误差。",
+      "method": "第一个循环块汇聚跨帧特征。第二个循环块每轮预测相机并对位姿和视场角做阻尼更新。深度头结合两组特征输出每帧的深度与置信度，再反投影为三维点。",
+      "method_source": "https://arxiv.org/html/2612.12494v1#S3.F2",
+      "cluster": "为有时间顺序的影像引入邻帧匹配，再让显式相机状态参与循环优化。",
+      "read_if": "想比较视频时序线索与通用多视图重建的差别。",
+      "read_next": "读图2里相机的反馈箭头，接着看表4和表5中的窗口半径。",
+      "introduction_source": "https://arxiv.org/html/2612.12494v1#S1",
+      "introduction": [
+        {
+          "question": "连续拍下的视频，比随手挑的一组照片多提供了什么？",
+          "answer": "拍摄过程中相邻帧的外观通常最接近，运动物体也会沿时间留下连续轨迹。把视频当成无序图片集合后，模型要靠外观自己找出这些联系。"
+        },
+        {
+          "question": "既然跟踪能利用时间，为什么还需要场景重建？",
+          "answer": "点跟踪能描述一个像素对应的三维点如何移动。要把整段视频还原为统一场景，还要让每帧的稠密深度和相机参数彼此一致。"
+        },
+        {
+          "question": "局部匹配如何逐渐变成全局一致的相机轨迹？",
+          "answer": "先在相邻帧间建立对应，逐轮扩大窗口并穿插全局注意力。再把相机估计显式传回下一轮，让网络针对现有位姿修正误差。"
+        }
+      ],
+      "study": {
+        "problem": "点跟踪能描述一个像素对应的三维点如何移动。要把整段视频还原为统一场景，还要让每帧的稠密深度和相机参数彼此一致。",
+        "hypothesis": "先在相邻帧间建立对应，逐轮扩大窗口并穿插全局注意力。再把相机估计显式传回下一轮，让网络针对现有位姿修正误差。",
+        "training": "训练资料来自80个公开数据源，含RGB图像、深度和相机标注。逐步相机监督使中间预测也有训练目标。消融只用第一阶段的42个来源。",
+        "inference": "输入整段RGB片段，注意力可读取后续帧。推理无须提供外部位姿，网络逐轮估计相机，最后一次性读出深度。",
+        "protocol": "表4在SpatialBench Full比较相同初始化、训练10万步的模型。对照组只监督最后一次相机预测，且无显式相机反馈。",
+        "interpretation": "加入逐步监督和反馈后，深度误差也下降，说明位姿改进与几何质量在这组对照中同时出现。",
+        "follow_up": "把逐轮监督和相机反馈拆成两个独立开关，比较动态区域和静态背景的深度误差。"
+      },
+      "related": [
+        {
+          "name": "LoopMap",
+          "source": "https://arxiv.org/abs/2612.10865",
+          "relation": "LoopMap重复聚合整组图像，LoFT额外利用相邻帧顺序，并显式传回相机参数。"
+        },
+        {
+          "name": "Aion",
+          "source": "https://arxiv.org/abs/2612.15409",
+          "relation": "Aion还要估计运动并预测未来轨迹，LoFT主要恢复已观测片段的深度和相机。"
+        }
+      ],
+      "experiments": [
+        {
+          "title": "监督中间相机状态后，深度估计会怎样变化？",
+          "locator": "表4 · SpatialBench Full",
+          "source": "https://arxiv.org/html/2612.12494v1#S4.T4",
+          "analysis": "深度相对误差下降0.0229，同时位姿AUC@3由0.1082提高到0.1533。两项指标指向相同的改进方向。",
+          "limitation": "这一组同时改变监督位置与反馈通路，无法只凭这两行分辨各自贡献。",
+          "metric": "深度AbsRel ↓",
+          "unit": "比值",
+          "series": [
+            {
+              "label": "只监督最后一步",
+              "value": 0.1093
+            },
+            {
+              "label": "逐步监督与反馈",
+              "value": 0.0864
+            }
+          ],
+          "figure": {
+            "url": "https://arxiv.org/html/2612.12494v1/vis_figure1.png",
+            "source": "https://arxiv.org/html/2612.12494v1#S4.F3",
+            "caption": "图3列出4帧、5帧与60帧片段的重建。观察运动物体轮廓与背景能否同时保持清晰。"
+          }
+        }
+      ]
+    },
+    "2612.10095": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.10095v1",
+      "question": "一张房间海报为什么能被重建成一间有纵深的屋子？",
+      "claim": "手机拍摄打印照片时，VGGT把16段视频全部认成立体场景。RBA-select纠正了其中13段，同时保留全部16段真实房间视频。",
+      "takeaway": "相机运动和表面形状可以互相补偿。要识别这种错误，得让不同形状各自寻找最合理的相机运动，再用观测检验它们。",
+      "method": "从首帧向后三帧计算RAFT光流，筛选双向一致的匹配。沿逆深度方向构造原始起伏、平面及凹凸反转三种假设，各自优化相机位姿与焦距。先淘汰纯旋转也能解释的片段，再用九宫格检查局部是否仍有起伏，避免把真的凹面或局部立体物体压平。",
+      "method_source": "https://arxiv.org/html/2612.10095v1#S4.F4",
+      "cluster": "多视图重建里的外观先验诊断，进一步追问错误深度能否被错误相机运动遮掩。",
+      "read_if": "想检验几何编码器是否使用跨帧视差，尤其是用预测位姿做自监督时。",
+      "read_next": "读图3看相机补偿，再对照第4.2节检查哪些窗口会保留原预测。",
+      "introduction_source": "https://arxiv.org/html/2612.10095v1#S1",
+      "introduction": [
+        {
+          "question": "多张照片为什么能告诉我们哪里远、哪里近？",
+          "answer": "相机向侧面移动时，近处物体通常比远处物体移动得更快。几何模型也能凭熟悉的画面猜测深度。拍一间普通房间，两种线索往往给出一样的答案。"
+        },
+        {
+          "question": "把房间照片贴在墙上，手机还能看出深度吗？",
+          "answer": "照片里的透视关系依旧，手机移动时看到的却是同一块平面。作者让相机沿相同轨迹拍摄真实场景和对应平面图，保证首帧相同，再逐渐增大位移，检查模型何时发现差异。"
+        },
+        {
+          "question": "模型能察觉差异，为何仍然给出错误深度？",
+          "answer": "研究者能从后层特征读出两段视频的区别。输出却给平面添上了起伏，还把预测的相机位移缩短了。两项误差部分抵消，拿预测深度和预测位姿互相检查，也能看起来合理。"
+        },
+        {
+          "question": "怎样让画面中的运动决定保留哪种形状？",
+          "answer": "从图像另算光流，不沿用模型的相机轨迹。让平面和起伏场景各自拟合这份光流，只有运动证据足以排除原来的深度解释时才修改结果。"
+        }
+      ],
+      "study": {
+        "problem": "海报占满画面时，透视暗示三维空间，跨帧运动却符合平面。预测深度与相机可能一起出错。",
+        "hypothesis": "给每种几何假设独立的相机参数，可以消除沿用原相机时对模型原始深度的偏好。",
+        "training": "冻结八个重建模型，在开发集确定统一判别阈值。测试时只优化当前窗口的几何参数。",
+        "inference": "四帧全部到齐后判定，不需要真值位姿或深度。平移证据不足就保留原始重建。",
+        "protocol": "比较同轨迹渲染的两类视频，再用手机实拍打印图与真实房间，分别统计误判和误修。",
+        "interpretation": "实拍支持整幅平面纠错。只占画面一角的电视仍会保留原先的虚假深度。",
+        "follow_up": "固定相机平移，让海报逐步缩小，按占画面积报告误修率和漏检率。"
+      },
+      "related": [
+        {
+          "name": "Pictorial Bias",
+          "source": "https://arxiv.org/abs/2612.14400",
+          "relation": "固定参考视图，连续改变场景起伏以测量深度响应。本篇进一步检验相机补偿，并尝试修正模型输出。"
+        },
+        {
+          "name": "VGGT",
+          "source": "https://arxiv.org/abs/2503.11651",
+          "relation": "联合预测深度与相机，正好可以测试两种误差如何互相抵消。RBA-select额外引入图像光流。"
+        }
+      ],
+      "experiments": [
+        {
+          "title": "实拍房间照片会被误认成立体场景吗？",
+          "locator": "表5，VGGT，手机拍摄16段纸质照片视频",
+          "source": "https://arxiv.org/html/2612.10095v1#S5.T5.fig2",
+          "analysis": "16段中有13段得到修正。另拍的16段真实房间没有一段遭到误压平。",
+          "limitation": "屏幕播放的17段房间画面中，修正后仍有53%被当成立体。介质改变会影响效果。",
+          "metric": "平面误判为立体 ↓",
+          "unit": "%",
+          "series": [
+            {
+              "label": "原始预测",
+              "value": 100
+            },
+            {
+              "label": "加入RBA-select",
+              "value": 19
+            }
+          ],
+          "figure": {
+            "url": "https://arxiv.org/html/2612.10095v1/fig6_qualitative_v2.png",
+            "source": "https://arxiv.org/html/2612.10095v1#S5.F5",
+            "caption": "图5对照真实房间与平面照片，观察走廊的纵深何时被保留。"
+          }
+        },
+        {
+          "title": "固定相机位移后，改进还在吗？",
+          "locator": "表1，TUM渲染对照，VGGT，位移参数s=0.08",
+          "source": "https://arxiv.org/html/2612.10095v1#S3.T1",
+          "analysis": "同一位移下，模型仍把大多数平面图当成立体。光流复核使误判降低68个百分点。",
+          "limitation": "这里的位移由渲染控制。接近静止或只旋转时，规则通常放弃判断。",
+          "metric": "平面误判为立体 ↓",
+          "unit": "%",
+          "series": [
+            {
+              "label": "原始预测",
+              "value": 84
+            },
+            {
+              "label": "加入RBA-select",
+              "value": 16
+            }
+          ]
+        }
+      ]
+    },
+    "2612.09540": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.09540v1",
+      "question": "三张照片分别裁去一角，模型为什么会以为相机转了？",
+      "claim": "同一组照片只移动画面位置，也会改变预测的相机朝向。已知原始位置后，补灰边复位能恢复VGGT的大部分旋转精度。",
+      "takeaway": "主点偏移和内容丢失是两个可分别控制的变量。把图像放在更大的画布上，就可以只改变前者。",
+      "method": "将用户变换与模型加载变换逐张复合，把预测映回原图坐标。比较居中、所有视图共用偏移与各视图独立偏移三种情形。保留全图的画布实验用于分辨内容因素，补回外框的实验则检验能否在输入端修复漂移。",
+      "method_source": "https://arxiv.org/html/2612.09540v1#S1.F1",
+      "cluster": "多视图几何的预处理鲁棒性，重点是网络能否区分相机内参改变和真实相机运动。",
+      "read_if": "正在把多个数据集统一裁成固定宽高，或用几何教师给视频自动标位姿。",
+      "read_next": "对照表3与表4，分别看改相机恢复算法和改输入坐标能挽回多少误差。",
+      "introduction_source": "https://arxiv.org/html/2612.09540v1#S1",
+      "introduction": [
+        {
+          "question": "拍摄已经结束，送入模型前还会改变相机吗？",
+          "answer": "三维重建模型要从几张图片恢复拍摄位置与场景形状。为了适配输入尺寸，使用者和模型各自都可能缩放、裁剪图像。裁掉左半幅后，原本居中的光轴投影落到了新画面的左边缘。"
+        },
+        {
+          "question": "理想模型应该改变哪些预测？",
+          "answer": "主点的像素坐标需要更新，缩放还会影响像素单位的焦距。拍照时的朝向和位置没有改变。若模型始终假定主点居中，就可能把画面偏移误解为相机旋转。"
+        },
+        {
+          "question": "怎样排除坐标系差异和画面缺失的干扰？",
+          "answer": "作者追踪模型内部的二次裁剪与取整，在相机之间比较相对旋转，只在共同可见区域比较几何。另设一组把完整图像挪到画布边缘，单独测试位置变化。"
+        },
+        {
+          "question": "知道原图尺寸后还能补救吗？",
+          "answer": "把剩余内容放回原来的位置，缺失处填灰，模型便能再次看到正确的构图。若反复改变裁剪方式后预测相机分歧很大，也可以据此标记需要人工检查的样本。"
+        }
+      ],
+      "study": {
+        "problem": "各视图裁剪位置不同时，原本固定的朝向可能在重建中发生偏转。",
+        "hypothesis": "若主点错位造成损害，就算保留全部像素，只改变它们在画布中的位置也会产生误差。",
+        "training": "冻结两个官方模型，用ETH3D的13个场景确定变换与阈值，再在留出的22个DTU扫描上检验。",
+        "inference": "同时输入三或四个视图。修复需要原始裁剪记录，计算分歧还需多次运行模型。",
+        "protocol": "ETH3D每场景四视图，DTU三视图。独立裁剪各保留宽和高的75%，比较相对旋转误差。",
+        "interpretation": "DUSt3R有约四分之一场景修复后旋转误差反而增大。填灰无法恢复已经丢失的几何线索。",
+        "follow_up": "固定主点偏移，改用灰色、反射填充与随机纹理，区分边界纹理和坐标复位各自的影响。"
+      },
+      "related": [
+        {
+          "name": "VGGT",
+          "source": "https://arxiv.org/abs/2503.11651",
+          "relation": "用相机头预测相机参数。本文还改用正确内参的PnP恢复位姿，发现仍有漂移。"
+        },
+        {
+          "name": "DUSt3R",
+          "source": "https://arxiv.org/abs/2312.14132",
+          "relation": "从图像对预测点图，经全局对齐恢复相机。不同的恢复路径也会受独立偏心裁剪影响。"
+        }
+      ],
+      "experiments": [
+        {
+          "title": "把裁掉的部分留空，能恢复多少旋转精度？",
+          "locator": "表4，VGGT，DTU",
+          "source": "https://arxiv.org/html/2612.09540v1#S4.T4",
+          "analysis": "复位后的中位数只比原图高0.04度。被裁去的像素仍然缺失，恢复构图本身就改善了相机估计。",
+          "limitation": "这是不同条件各自的中位数，不能用三个中位数反推每个场景的恢复比例。",
+          "metric": "场景旋转误差中位数 ↓",
+          "unit": "度",
+          "series": [
+            {
+              "label": "未裁剪",
+              "value": 0.46
+            },
+            {
+              "label": "独立偏心裁剪",
+              "value": 5.58
+            },
+            {
+              "label": "贴回原位",
+              "value": 0.5
+            }
+          ],
+          "figure": {
+            "url": "https://arxiv.org/html/2612.09540v1/qualitative_dtu_v2.png",
+            "source": "https://arxiv.org/html/2612.09540v1#S4.F3",
+            "caption": "图3以第一台相机为参照，灰色表示原图，红色表示裁剪，蓝色表示复位。看蓝色相机朝向与灰色相差多远。"
+          }
+        },
+        {
+          "title": "保留所有像素时，视图之间的偏移差异重要吗？",
+          "locator": "表2，VGGT，DTU，完整画布对照",
+          "source": "https://arxiv.org/html/2612.09540v1#S4.T2",
+          "analysis": "每幅图分别移向画布边缘，误差增量远大于所有图共用偏移。内容缺失并非产生漂移的必要条件。",
+          "limitation": "改变画布也会引入边框，此实验不能把全部差异归给相机头。",
+          "metric": "相对居中放置的旋转误差增量 ↓",
+          "unit": "度",
+          "series": [
+            {
+              "label": "共享偏移",
+              "value": 1.74
+            },
+            {
+              "label": "独立偏移",
+              "value": 10.78
+            }
+          ]
+        }
+      ]
+    },
+    "2612.10200": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.10200v1",
+      "question": "同一座建筑在早晚各拍一次，模型为什么会重建出两座？",
+      "claim": "换回少数全局注意力层里的图像块特征，就能挽回大部分位姿损失。这些层也是训练局部适配器的有效位置。",
+      "takeaway": "回填干净特征用于定位故障。部署时只输入待重建照片，由学到的适配器修正特征。",
+      "method": "在选中的全局注意力层，给图像块的查询、键和值分别加低秩残差，相机词元保持原路径。适配器学习逼近统一光照的特征，同时约束相对位姿，有深度标注时再监督尺度对齐后的深度。",
+      "method_source": "https://arxiv.org/html/2612.10200v1#S3.F6",
+      "cluster": "在多视图重建的光照鲁棒性研究中，用特征替换来决定在哪里插入适配器。",
+      "read_if": "需要用很少的可训练参数增强冻结几何编码器，或想区分外观变化与相机运动。",
+      "read_next": "先读图4的逐层替换，再读图7的同预算位置消融，最后看图8中的真实匹配位置。",
+      "introduction_source": "https://arxiv.org/html/2612.10200v1#S1",
+      "introduction": [
+        {
+          "question": "为什么同一建筑的不同照片应该拼到一起？",
+          "answer": "莫奈多次画鲁昂大教堂，颜色和亮度随时间变化，结构却没有变。实际重建也常把多次拍摄的照片放在一起，模型需要从外观变化中辨认同一块墙面。"
+        },
+        {
+          "question": "重建错了，如何知道原因是光照？",
+          "answer": "真实采集中相机位置与光照往往同时改变。作者固定场景、相机轨迹及视图顺序，只给其中一些视图重新打光，再比较同一模型的输出。"
+        },
+        {
+          "question": "网络在哪一步丢掉了跨视图对应？",
+          "answer": "作者每次只把一层特征替换成统一光照下的值，看预测能恢复多少。少数层有效，位置随骨干改变。改相机词元帮助很小，改全局注意力中的图像块却有效。"
+        },
+        {
+          "question": "测试时拿不到统一光照的照片怎么办？",
+          "answer": "用配对照片训练小模块，让混合光照下的图像块重新找到不同视角中的对应位置。训练结束后就能撤掉统一光照分支。"
+        }
+      ],
+      "study": {
+        "problem": "跨时段图像中同一表面的亮暗差异会削弱匹配，造成场景重复或相机方向错误。",
+        "hypothesis": "若少数层控制跨视图信息交换，在这些层恢复可靠的匹配应比等量修改其他层更有效。",
+        "training": "同一场景选八视图，冻结教师读取统一光照，学生读取混合光照。训练秩128的适配器2500步，使用特征及几何损失，另混入统一光照样本保持原能力。",
+        "inference": "模型一次读取整组视图，无需测试时的配对参考或已知位姿，输出相机与稠密几何。",
+        "protocol": "LightCity用三个区域训练，剩余两个区域64组测试。SK3D用85个物体训练，另22个物体66组测试。",
+        "interpretation": "特征替换能定位可修复的层。适配器还接受几何监督，训练收益不能全归给特征模仿。",
+        "follow_up": "固定训练图像和适配器位置，分别去掉位姿损失与特征损失，比较跨域相机精度和匹配变化。"
+      },
+      "related": [
+        {
+          "name": "VGGT",
+          "source": "https://arxiv.org/abs/2503.11651",
+          "relation": "从跨视图特征估计相机与场景。本篇在冻结骨干上比较修改相机词元及图像块两种干预。"
+        },
+        {
+          "name": "CamCanon3R",
+          "source": "https://arxiv.org/abs/2612.09540",
+          "relation": "同样固定相机做控制实验，改变的是各幅图的主点，本文则固定投影关系只改变照明。"
+        }
+      ],
+      "experiments": [
+        {
+          "title": "固定相机后，适配器能挽回多少位姿精度？",
+          "locator": "表1，LightCity，DA3",
+          "source": "https://arxiv.org/html/2612.10200v1#S4.T1",
+          "analysis": "混合光照使分数下降44个百分点，适配后与统一光照原模型相差0.1个百分点。表中同一行的轨迹误差仍高于统一光照的结果，两个指标恢复程度不同。",
+          "limitation": "测试区域未用于训练，但训练集含同一数据集的其他区域。跨数据集表现另见表3。",
+          "metric": "相机位姿AUC@5° ↑",
+          "unit": "%",
+          "series": [
+            {
+              "label": "统一光照原模型",
+              "value": 60.0
+            },
+            {
+              "label": "混合光照原模型",
+              "value": 16.0
+            },
+            {
+              "label": "混合光照加适配器",
+              "value": 59.9
+            }
+          ],
+          "figure": {
+            "url": "https://arxiv.org/html/2612.10200v1/fig_attention.png",
+            "source": "https://arxiv.org/html/2612.10200v1#S5.F8",
+            "caption": "图8白框标出查询块及其对应处，比较适配前后对正确位置的注意力。"
+          }
+        },
+        {
+          "title": "替换哪类特征最能改变位姿预测？",
+          "locator": "图4，LightCity，单层替换",
+          "source": "https://arxiv.org/html/2612.10200v1#S3.F4",
+          "analysis": "在各模型有效层换回图像块的查询、键和值，可挽回76%至88%的位姿精度缺口。只替换相机词元几乎无效。",
+          "limitation": "恢复比例以原始混光到统一光照的差距为分母。这个诊断用到了成对参考，不能当成部署模型的绝对精度。",
+          "kind": "qualitative",
+          "figure": {
+            "url": "https://arxiv.org/html/2612.10200v1/fig_diagnosis_bc.png",
+            "source": "https://arxiv.org/html/2612.10200v1#S3.F4",
+            "caption": "图4中每个点对应一次层替换。阴影标出连续的高恢复区，三角形标出实际训练适配器的位置。"
+          }
+        }
+      ]
+    },
+    "2612.20218": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.20218v1",
+      "question": "模型答对了转身后的方位，究竟有没有看物体原来的位置？",
+      "claim": "Gemini 3 Flash在90度转向时，95.8%的回答与去掉图像时相同。分角度检查才能看出模型何时很少利用视觉信息。",
+      "takeaway": "评测要在相同动作条件下比较答案分布。即便全卷四个方向出现次数相同，知道相机怎么转也能排除部分方向。",
+      "method": "AI2-THOR与ProcTHOR提供室内场景和几何真值。方向预测题在十个转向组内分别构造，检查最常见答案是否已达到理论最小次数。另用同题去图对照，检查图像究竟改变了多少回答。",
+      "method_source": "https://arxiv.org/html/2612.20218v1#S3.T1",
+      "cluster": "第一视角空间更新评测，重点检验题干中的动作信息能否替代视觉定位。",
+      "read_if": "正在评估转动相机后的物体定位，或者准备设计能排除语言偏差的多视图问答。",
+      "read_next": "看表1如何从每组可行方向数算出上限，再读附表S2核对无图回答。",
+      "introduction_source": "https://arxiv.org/html/2612.20218v1#S1",
+      "introduction": [
+        {
+          "question": "茶壶没动，为什么方向变了？",
+          "answer": "桌上的茶壶起初在正前方。向右转90度，它就到了左边。机器人还需要分清看不到茶壶是因为它离开了视野，还是中间多了一件遮挡物。"
+        },
+        {
+          "question": "为什么四个选项总体均衡仍然可以猜对？",
+          "answer": "题干写明转向和角度。受初始视野限制，一些转法只能产生两种答案。如果某个方向在该转法里尤其常见，模型只看题干也能拿分。"
+        },
+        {
+          "question": "怎么提前知道这种猜法能拿多少分？",
+          "answer": "把五种角度各分左右，在每组内按视场角列出可行方位，再让它们出现得尽量均匀。每组最常见答案的次数相加，就是只靠转动信息所能答对的最大题数。"
+        },
+        {
+          "question": "怎样把认物体和更新方位分开？",
+          "answer": "用双视图确认物体身份，再让模型仅凭起始画面和指令预测转动后的方向，另测离开视野与遮挡的区别。分析时逐个角度比较有图和无图回答。"
+        }
+      ],
+      "study": {
+        "problem": "在转向提示足以缩小答案范围时，高分可能来自题干规律。",
+        "hypothesis": "将答案分布细分到每种转向，再比较同题去图前后的选择，可以发现总分掩盖的视觉依赖差异。",
+        "training": "作者没有训练新模型。开发与测试使用不同房间，用模拟器核对方位真值，并请受训人员回答抽样题。",
+        "inference": "方向题只看转身前的单帧、标注物体和转动指令，不提供目标视图。身份题另给两张图。",
+        "protocol": "测试共12786题，方向题1098道，按五种角度与左右转向分组。另报告36种配置的表现。",
+        "interpretation": "模拟场景只有一种视场角和原地转动。模型猜物体在正前方是作者对行为的解释，尚未证明内部计算过程。",
+        "follow_up": "固定物体和起始图，逐个更换转动指令，再固定指令改变物体位置，检验答案更跟随哪项变化。"
+      },
+      "related": [
+        {
+          "name": "PCSR-Bench",
+          "source": "https://arxiv.org/abs/2605.12413",
+          "relation": "测试全景图中的视角变换与可见性。EgoShift把动作条件下的猜测上限放进了出题过程。"
+        },
+        {
+          "name": "Do VLMs See Space Beyond Their Own",
+          "source": "https://arxiv.org/abs/2612.16701",
+          "relation": "从不同参照系研究空间判断。EgoShift固定在观察者自身的视角，逐个角度分析转身后的判断。"
+        }
+      ],
+      "experiments": [
+        {
+          "title": "转动角度越大，定位就越难吗？",
+          "locator": "附表S2，Gemini 3 Flash，方向预测",
+          "source": "https://arxiv.org/html/2612.20218v1#A2.T2",
+          "analysis": "从90度换到120度，准确率反倒上升58.3个百分点。90度和180度都允许三种方位，其他角度只有两种。",
+          "limitation": "各角度题目难度不同。人类在这两组也会失分，还需结合无图对照解释。",
+          "metric": "分角度准确率 ↑",
+          "unit": "%",
+          "series": [
+            {
+              "label": "30°",
+              "value": 100
+            },
+            {
+              "label": "60°",
+              "value": 99.3
+            },
+            {
+              "label": "90°",
+              "value": 40.6
+            },
+            {
+              "label": "120°",
+              "value": 98.9
+            },
+            {
+              "label": "180°",
+              "value": 33.9
+            }
+          ],
+          "figure": {
+            "url": "https://arxiv.org/html/2612.20218v1/qualitative.png",
+            "source": "https://arxiv.org/html/2612.20218v1#S4.F4",
+            "caption": "图4展示两道镜像题。青色是正确的后方，红色是模型集中选错的侧方。"
+          }
+        },
+        {
+          "title": "只知道转动信息能得到多高的分数？",
+          "locator": "表2，方向题全体",
+          "source": "https://arxiv.org/html/2612.20218v1#S4.T2",
+          "analysis": "按每种转向选最常见答案可答对504题。四选一的25%低估了仅凭转动信息就能取得的分数。",
+          "limitation": "这个上限只约束完全依赖转向的规则，题目措辞中仍可能有其他线索。",
+          "metric": "方向题准确率 ↑",
+          "unit": "%",
+          "series": [
+            {
+              "label": "四选一随机",
+              "value": 25
+            },
+            {
+              "label": "只用转动信息的上限",
+              "value": 45.9
+            },
+            {
+              "label": "Gemini 3 Flash",
+              "value": 83.5
+            }
+          ]
+        }
+      ]
+    },
+    "2612.19475": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.19475v1",
+      "question": "桌腿即将错过插孔，怎样在执行前把预测改成可用的动作？",
+      "claim": "在模拟装配中，智能体可以修改错位的点轨迹。把修改交回世界模型重新生成后，两项消融任务各多成功了10个百分点。",
+      "takeaway": "点的位置同时给出误差方向与实际距离。局部编辑后重新生成，让其余物体的预测运动也随之调整。",
+      "method": "点自编码器对局部点群拟合刚体变换，再学习残余形变。夹爪附近分块较细。每个时间片的点特征与视频词元相加，预训练Wan2.2同时预测两路未来。训练时提供部分或完整点计划，教模型在指定约束下重新生成。",
+      "method_source": "https://arxiv.org/html/2612.19475v1#S1.F2",
+      "cluster": "可编辑四维轨迹介于视频预测与控制之间，研究对象是怎样在动作执行前检查和修正几何关系。",
+      "read_if": "想用显式几何约束视频世界模型，尤其关心局部计划修改如何影响后续动作。",
+      "read_next": "从图3看点轨迹的局部编码，再看图6对比重新生成和仅解码修改后的点。",
+      "introduction_source": "https://arxiv.org/html/2612.19475v1#S1",
+      "introduction": [
+        {
+          "question": "机器人已经会预测下一段视频，为什么还要检查计划？",
+          "answer": "装配任务中，桌腿即使只偏离插孔一点，后面的拧紧也无法完成。若能提前检查预测的接触位置，就能在执行前修正。"
+        },
+        {
+          "question": "让模型看着视频给出纠正方向够吗？",
+          "answer": "画面看起来逼真，零件仍可能没有对准。像素偏移取决于视角，动作指令又只描述机器人该怎么动。要改正装配，需要先知道零件和插孔在同一坐标系里相差多远。"
+        },
+        {
+          "question": "用什么表示才能只改错位的那部分？",
+          "answer": "作者为当前观测到的点预测未来三维坐标。按空间邻域压缩这些轨迹，智能体只需移动相关点，世界模型再补出和修改相符的未来画面与物体运动。"
+        },
+        {
+          "question": "改了场景，怎么保证控制指令跟着改？",
+          "answer": "动作解码器只读取点轨迹潜码。更新的点计划经世界模型细化后，新的动作由同一表示生成，便于比较修改前后的结果。"
+        }
+      ],
+      "study": {
+        "problem": "视频中的接触误差难以换算成实际距离。装配中，一次插入失败会使后续步骤失去条件。",
+        "hypothesis": "把机器人与物体轨迹放进相同的米制坐标系，可让智能体改动几何计划，再由生成模型协调局部修改与整体运动。",
+        "training": "先用示范轨迹训练点自编码器，再用流匹配学习视频和点的联合生成。动作头读取经过梯度截断的点潜码，用示范动作训练。",
+        "inference": "只观察当前和短历史。米制点云由系统提供，机器人点由正向运动学计算。智能体可查示范子步骤，只见预测的未来。输出末端位姿变化与夹爪指令。",
+        "protocol": "FurnitureBench四项模拟装配，每项30次。另在RoboCasa365上区分单技能与复合任务。",
+        "interpretation": "依赖标定和稳定的点轨迹。当前未观测到的物体缺乏可编辑的点，仿真装配成功率也不能套用到真机。",
+        "follow_up": "固定智能体和修改次数，对夹爪及目标点分别加入同等距离的定位误差，检查装配成功率对哪类误差更敏感。"
+      },
+      "related": [
+        {
+          "name": "LingBot-VA",
+          "source": "https://arxiv.org/abs/2601.21998",
+          "relation": "联合建模视频与机器人动作。Bri4Dge让动作头只读点轨迹，将几何编辑传递给控制器。"
+        },
+        {
+          "name": "Aion",
+          "source": "https://arxiv.org/abs/2612.15409",
+          "relation": "也追踪和预测随时间变化的三维点。这里额外输入米制点云，将修改后的轨迹用于生成控制动作。"
+        }
+      ],
+      "experiments": [
+        {
+          "title": "执行前修改计划能提高装配成功率吗？",
+          "locator": "表1，FurnitureBench四项模拟任务",
+          "source": "https://arxiv.org/html/2612.19475v1#S3.T1",
+          "analysis": "四项平均提高26.7个百分点。其中单腿任务从63.3%到70%，台灯任务从3.3%到40%。长任务中前序错误会影响后面的步骤。",
+          "limitation": "两行比较的是整套智能体修正流程，无法分开点编辑和重新生成的收益。",
+          "metric": "平均成功率 ↑",
+          "unit": "%",
+          "series": [
+            {
+              "label": "原始世界模型",
+              "value": 20.8
+            },
+            {
+              "label": "加入智能体修正",
+              "value": 47.5
+            }
+          ],
+          "figure": {
+            "url": "https://arxiv.org/html/2612.19475v1/agent_steps.png",
+            "source": "https://arxiv.org/html/2612.19475v1#S4.F5",
+            "caption": "图5按行观察桌腿与插孔的错位、修改后的点计划及模拟执行。"
+          }
+        },
+        {
+          "title": "轨迹改完后，还需要世界模型再生成一次吗？",
+          "locator": "图6，圆桌和台灯任务，各30次",
+          "source": "https://arxiv.org/html/2612.19475v1#S4.F6",
+          "analysis": "保留点编辑，只去掉重新生成，改成从编辑后的点解码动作。两项任务的成功率各低10个百分点。",
+          "limitation": "每项只测试30次，10个百分点对应3次成功，另两项装配尚无此消融。",
+          "kind": "qualitative",
+          "figure": {
+            "url": "https://arxiv.org/html/2612.19475v1/agent.png",
+            "source": "https://arxiv.org/html/2612.19475v1#S4.F6",
+            "caption": "图6右侧比较编辑后立即解码与重新生成两组，再看只改视频动作和十选一的结果。"
+          }
+        }
+      ]
+    },
+    "2612.20272": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.20272v1",
+      "question": "远处的目标为什么会让世界模型走错路？",
+      "claim": "同一套规划中，单步版本为41%，完整版本为84%。固定先验也达到94%，这组结果更支持拉长预测步长，单靠它无法证明状态条件先验占优。",
+      "takeaway": "从真实起终点学习一段运动的代码，再让只见起点的先验拟合这些代码。连续采样和预测就能把原先分属不同轨迹的路段连起来。",
+      "method": "逆动力学根据两个状态估计动作分布，前向模型重建K步后的状态。规划时按当前预测状态更新采样分布，给候选子目标打分。",
+      "method_source": "https://arxiv.org/html/2612.20272v1#S3.F3",
+      "cluster": "这项工作把长时动作放在状态空间中规划，以实际到达目标检验计划。",
+      "read_if": "研究怎样让潜动作承担长程规划。",
+      "read_next": "对读图5和表3，检查候选分布能否越过路口。",
+      "introduction_source": "https://arxiv.org/html/2612.20272v1#S1",
+      "introduction": [
+        {
+          "question": "远处的目标为什么会让世界模型走错路？",
+          "answer": "在离线导航中，采集者走过的短路径可以在路口拼接。一次任务需要经过许多路口，模型按单步动作逐次推演，每一处状态偏差都会进入下一次预测。"
+        },
+        {
+          "question": "把预测间隔拉长，要预测哪一条路？",
+          "answer": "同一起点能通往多个合法终点。只在原轨迹里找远期目标，会漏掉从别条轨迹接续的走法。离线学习也缺少在线试错来纠正脱离数据的计划。"
+        },
+        {
+          "question": "如何同时学习跨步动作与可行路径？",
+          "answer": "从真实起终点学习一段运动的代码，再让只见起点的先验拟合这些代码。连续采样和预测就能把原先分属不同轨迹的路段连起来。"
+        }
+      ],
+      "study": {
+        "problem": "同一起点能通往多个合法终点。只在原轨迹里找远期目标，会漏掉从别条轨迹接续的走法。离线学习也缺少在线试错来纠正脱离数据的计划。",
+        "hypothesis": "减少递推次数有助于保留远期位置精度，状态条件先验则约束候选走法。",
+        "training": "离线轨迹取相隔K步的状态对，终点均方误差和带权KL散度共同训练逆模型、动力学与先验。",
+        "inference": "给定起点与目标，模型只从先验采样。低层策略追踪选中的子目标。",
+        "protocol": "OGBench的pointmaze-large-stitch-v0要求跨轨迹拼接，报告5个随机种子的平均成功率。",
+        "interpretation": "简单的medium-navigate上两种步长都达到99%。长时抽象的收益与路线难度有关。",
+        "follow_up": "固定规划总步数和候选预算，逐级增加拼接路口数，比较终点误差。"
+      },
+      "related": [
+        {
+          "name": "WISH",
+          "source": "https://arxiv.org/abs/2612.16244",
+          "relation": "WISH用指令预测技能并展开为视频，这里用目标价值选择落点。"
+        },
+        {
+          "name": "AdaWorld",
+          "source": "https://arxiv.org/abs/2503.18938",
+          "relation": "AdaWorld学习画面之间的变化，Te-LAWM学习相隔多步的状态变化。"
+        }
+      ],
+      "experiments": [
+        {
+          "title": "跨轨迹导航是否需要多步预测？",
+          "metric": "成功率 ↑",
+          "unit": "%",
+          "series": [
+            {
+              "label": "单步",
+              "value": 41
+            },
+            {
+              "label": "固定先验",
+              "value": 94
+            },
+            {
+              "label": "完整模型",
+              "value": 84
+            }
+          ],
+          "figure": {
+            "source": "https://arxiv.org/html/2612.20272v1#S4.F5",
+            "url": "https://arxiv.org/html/2612.20272v1/figs/goal_stitching_pointmaze_v1.png",
+            "caption": "图5的白点是候选子目标，绿点是选中位置。看后续可走区域是否超出原轨迹。"
+          },
+          "locator": "表3",
+          "source": "https://arxiv.org/html/2612.20272v1#S4.T3",
+          "analysis": "同一套规划中，单步版本为41%，完整版本为84%。固定先验也达到94%，这组结果更支持拉长预测步长，单靠它无法证明状态条件先验占优。",
+          "limitation": "简单的medium-navigate上两种步长都达到99%。长时抽象的收益与路线难度有关。"
+        }
+      ]
+    },
+    "2612.15909": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.15909v1",
+      "question": "单段镜头都能复现，连续转两次为什么会走偏？",
+      "claim": "XFactor加组合损失后，组合检索命中率达70.1%，接近LTA的70.6%。但31视图迁移的AUC只有19.6，LTA达到44.0。检索到正确组合与生成器能用好它是两件事。",
+      "takeaway": "把不同视图放到共同参照系里，让查询与键的匹配受相对矩阵控制。矩阵乘法保留顺序，多个视图也能共享同一套变换规则。",
+      "method": "每个视图相对参照图得到一个正交矩阵，两个视图之间的相对变换由转置和乘法构成。训练中用图像互补部分分别提取动作与监督预测，降低复制外观的机会。",
+      "method_source": "https://arxiv.org/html/2612.15909v1#S0.F1",
+      "cluster": "相机潜动作从可迁移向可组合扩展，尤其关心视图增多时的几何一致性。",
+      "read_if": "研究自监督相机控制或潜动作的代数结构。",
+      "read_next": "读图5的顺序互换实验，再看表4的长视频末段。",
+      "introduction_source": "https://arxiv.org/html/2612.15909v1#S1",
+      "introduction": [
+        {
+          "question": "单段镜头都能复现，连续转两次为什么会走偏？",
+          "answer": "可控视频生成常靠逐帧相机位姿。无标注视频能给出成对变化，但判断动作有没有学好，还要看连续动作与起终点之间的整体运动是否一致。"
+        },
+        {
+          "question": "让两个动作向量相加有什么困难？",
+          "answer": "先转向再前进，与先前进再转向会到达不同位置。向量加法交换顺序后结果相同。即使给编码器增加组合约束，生成器也未必使用这个结构。"
+        },
+        {
+          "question": "如何让生成器在读取多视图时就利用动作关系？",
+          "answer": "把不同视图放到共同参照系里，让查询与键的匹配受相对矩阵控制。矩阵乘法保留顺序，多个视图也能共享同一套变换规则。"
+        }
+      ],
+      "study": {
+        "problem": "先转向再前进，与先前进再转向会到达不同位置。向量加法交换顺序后结果相同。即使给编码器增加组合约束，生成器也未必使用这个结构。",
+        "hypothesis": "把组合规则放进注意力会迫使模型在跨视图取证时使用动作。",
+        "training": "新视图合成阶段只用重建监督训练动作编码器。之后冻结编码器，微调Wan2.1视频模型。",
+        "inference": "参考视频给出运动，多张目标场景图给出外观，推理无需输入相机位姿标签。",
+        "protocol": "表4固定新视图迁移评测，比较31张上下文图时的30度阈值位姿AUC。",
+        "interpretation": "5视图时两者仅相差1.9分。该实验检验相机运动，无法据此判断多物体交互的组合规律。",
+        "follow_up": "保持编码器和参数量一致，仅替换动作注入位置，测长轨迹漂移。"
+      },
+      "related": [
+        {
+          "name": "Olaf-World",
+          "source": "https://arxiv.org/abs/2602.10104",
+          "relation": "可比较视频动作方向的学习与相机动作顺序的显式建模。"
+        },
+        {
+          "name": "MoBridge",
+          "source": "https://arxiv.org/abs/2612.13011",
+          "relation": "MoBridge把相机运动与手臂动作分开，LTA聚焦相机变换如何组合。"
+        }
+      ],
+      "experiments": [
+        {
+          "title": "加入更多上下文后，哪种动作表示仍能迁移？",
+          "metric": "位姿AUC@30° ↑",
+          "unit": "分",
+          "series": [
+            {
+              "label": "XFactor",
+              "value": 27.1
+            },
+            {
+              "label": "XFactor加组合损失",
+              "value": 19.6
+            },
+            {
+              "label": "矩阵投影",
+              "value": 21.2
+            },
+            {
+              "label": "LTA",
+              "value": 44.0
+            }
+          ],
+          "figure": {
+            "source": "https://arxiv.org/html/2612.15909v1#S5.F5",
+            "url": "https://arxiv.org/html/2612.15909v1/order_composition_onecol.png",
+            "caption": "图5交换转向和前进顺序。比较终点位移方向，再看各转角下的统计趋势。"
+          },
+          "locator": "表4",
+          "source": "https://arxiv.org/html/2612.15909v1#S4.T4",
+          "analysis": "XFactor加组合损失后，组合检索命中率达70.1%，接近LTA的70.6%。但31视图迁移的AUC只有19.6，LTA达到44.0。检索到正确组合与生成器能用好它是两件事。",
+          "limitation": "5视图时两者仅相差1.9分。该实验检验相机运动，无法据此判断多物体交互的组合规律。"
+        }
+      ]
+    },
+    "2612.16972": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.16972v1",
+      "question": "如果机器人先想象再行动，想错一次会怎样？",
+      "claim": "随机选取平均完成3.46项，按潜动作选中心后达到4.34项。连续完成五项的比例由48.4%增至74.1%，表明相同样本预算下选择规则也影响执行。",
+      "takeaway": "在同一视频潜空间训练动作与未来预测模块，再把多条未来映射到动作空间寻找最有代表性的样本，保留它对应的完整预测。",
+      "method": "冻结视频VAE，在其特征空间联合训练视频扩散模型和带离散瓶颈的逆向、前向动力学模块。最低贝叶斯风险解码从已有样本选中心点，避免把不同动作逐元素平均。",
+      "method_source": "https://arxiv.org/html/2612.16972v1#S3.F2",
+      "cluster": "把世界动作模型的测试时计算预算用在动作选择上。",
+      "read_if": "评估额外视频采样能否改善长任务控制。",
+      "read_next": "表5隔离决策规则，图4再看采样数。",
+      "introduction_source": "https://arxiv.org/html/2612.16972v1#S1",
+      "introduction": [
+        {
+          "question": "如果机器人先想象再行动，想错一次会怎样？",
+          "answer": "世界动作模型希望借助未来画面指导控制。生成模型每次采样都可能预测不同结局，单次预测里的抓取偏差会进入后续控制。"
+        },
+        {
+          "question": "没有动作标注的视频怎样帮助控制？",
+          "answer": "只有影像时，模型能观察物体如何变化，却拿不到机器人命令。若潜动作与视频预测分开训练，两个模块还要重新对齐各自的特征。"
+        },
+        {
+          "question": "多条未来怎样变成一次可执行决定？",
+          "answer": "在同一视频潜空间训练动作与未来预测模块，再把多条未来映射到动作空间寻找最有代表性的样本，保留它对应的完整预测。"
+        }
+      ],
+      "study": {
+        "problem": "只有影像时，模型能观察物体如何变化，却拿不到机器人命令。若潜动作与视频预测分开训练，两个模块还要重新对齐各自的特征。",
+        "hypothesis": "若多数预测在动作方向上相互支持，中心候选受少数离群未来影响较小。",
+        "training": "约1400小时无动作标注视频提供未来重建信号。第二阶段加入机器人示范训练动作头，并微调视频模型。",
+        "inference": "当前观测和指令给定后，并行去噪生成候选未来。动作头使用选中未来及其潜动作输出一段控制。",
+        "protocol": "CALVIN ABC-D中两组都生成10个未来，仅改变选择规则，记录连续完成任务数。",
+        "interpretation": "多个候选若共同预测了错误的抓取位置，一致性仍会偏高。表5未与单次预测比较延迟。",
+        "follow_up": "按候选动作分歧度分组，检查一致但失败的任务占比。"
+      },
+      "related": [
+        {
+          "name": "DexLaWAM",
+          "source": "https://arxiv.org/abs/2612.00916",
+          "relation": "DexLaWAM用未来几何约束策略，MIRAI在多个未来之间做选择。"
+        },
+        {
+          "name": "Kairos3.2",
+          "source": "https://arxiv.org/abs/2612.00978",
+          "relation": "Kairos联合学习潜动作和物理动作，MIRAI突出采样后的风险决策。"
+        }
+      ],
+      "experiments": [
+        {
+          "title": "同样预测十个未来，怎样选动作？",
+          "metric": "平均完成长度 ↑",
+          "unit": "项",
+          "series": [
+            {
+              "label": "随机选择",
+              "value": 3.46
+            },
+            {
+              "label": "最小贝叶斯风险",
+              "value": 4.34
+            }
+          ],
+          "figure": {
+            "source": "https://arxiv.org/html/2612.16972v1#S4.F6",
+            "url": "https://arxiv.org/html/2612.16972v1/visualization.png",
+            "caption": "图6把想象画面与实际执行并列，观察打开抽屉和取物时的物体位置。"
+          },
+          "locator": "表5",
+          "source": "https://arxiv.org/html/2612.16972v1#S4.T5",
+          "analysis": "随机选取平均完成3.46项，按潜动作选中心后达到4.34项。连续完成五项的比例由48.4%增至74.1%，表明相同样本预算下选择规则也影响执行。",
+          "limitation": "多个候选若共同预测了错误的抓取位置，一致性仍会偏高。表5未与单次预测比较延迟。"
+        }
+      ]
+    },
+    "2612.16918": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.16918v1",
+      "question": "网上的操作视频可以替代哪些机器人示范？",
+      "claim": "仅加退化分支提高6.3个百分点，单用时间组合却从51.0%降到47.9%。两者合用达到60.4%，表明组合监督的收益依赖动作如何分配。",
+      "takeaway": "刻意破坏最粗层，并要求其余信息只能重建起点。模型若把运动偷偷藏在细层，这个退化目标就与正常预测发生冲突。",
+      "method": "多尺度残差量化后，共享解码器分别完成未来预测、粗层干扰后的起点恢复，另用时间组合分支约束跨步变化。",
+      "method_source": "https://arxiv.org/html/2612.16918v1#S3.F4",
+      "cluster": "通过改变重建条件约束动作信息集中在哪一层。",
+      "read_if": "研究无标签动作码里的外观泄漏。",
+      "read_next": "先看图3的尺度扰动，再看表7只保留粗码的结果。",
+      "introduction_source": "https://arxiv.org/html/2612.16918v1#S1",
+      "introduction": [
+        {
+          "question": "网上的操作视频可以替代哪些机器人示范？",
+          "answer": "遥操作轨迹昂贵，网上却有大量人手操作物体的视频。通过前后两帧反推动作，可以给策略提供训练目标。"
+        },
+        {
+          "question": "画面重建准确，就代表动作提取准确吗？",
+          "answer": "视角、背景和纹理都会与动作同时变化。只要能预测下一帧，编码器也能把这些细节写进动作码。作者发现改变粗码影响最大，细码里却仍然能读出动作。"
+        },
+        {
+          "question": "怎样限制细码绕过粗码传递动作？",
+          "answer": "刻意破坏最粗层，并要求其余信息只能重建起点。模型若把运动偷偷藏在细层，这个退化目标就与正常预测发生冲突。"
+        }
+      ],
+      "study": {
+        "problem": "视角、背景和纹理都会与动作同时变化。只要能预测下一帧，编码器也能把这些细节写进动作码。作者发现改变粗码影响最大，细码里却仍然能读出动作。",
+        "hypothesis": "第一层之前没有别的尺度可以泄漏运动，约束这一层更容易定位动作信息。",
+        "training": "互联网视频先训练量化动力学。视觉语言模型再从观察和指令预测粗码，用少量机器人数据适配。",
+        "inference": "策略读取当前画面与任务语言，预测动作表示并输出控制，不需要真实未来帧。",
+        "protocol": "表6在相同四项操作任务上开关两个辅助分支，比较平均成功率。",
+        "interpretation": "平均表现掩盖了任务差异。加上时间组合后，胡萝卜入盘从45.8%降到41.7%。",
+        "follow_up": "固定码率，交换背景与动作，测粗层能否预测场景身份。"
+      },
+      "related": [
+        {
+          "name": "GLA",
+          "source": "https://arxiv.org/abs/2612.18079",
+          "relation": "GLA利用同步视角提取共同变化，MiDiVLA在量化尺度间分配变化。"
+        },
+        {
+          "name": "MoBridge",
+          "source": "https://arxiv.org/abs/2612.13011",
+          "relation": "MoBridge分开编码相机与肢体运动，这里通过破坏粗码控制动作信息。"
+        }
+      ],
+      "experiments": [
+        {
+          "title": "两个训练分支能分别改善控制吗？",
+          "metric": "平均成功率 ↑",
+          "unit": "%",
+          "series": [
+            {
+              "label": "无辅助分支",
+              "value": 51.0
+            },
+            {
+              "label": "仅退化",
+              "value": 57.3
+            },
+            {
+              "label": "仅时间组合",
+              "value": 47.9
+            },
+            {
+              "label": "两个分支",
+              "value": 60.4
+            }
+          ],
+          "figure": {
+            "source": "https://arxiv.org/html/2612.16918v1#S6.F8",
+            "url": "https://arxiv.org/html/2612.16918v1/latent_swap.png",
+            "caption": "图8固定细层上下文，互换场景间的粗码。看末端执行器方向是否跟随来源动作。"
+          },
+          "locator": "表6",
+          "source": "https://arxiv.org/html/2612.16918v1#S6.T6",
+          "analysis": "仅加退化分支提高6.3个百分点，单用时间组合却从51.0%降到47.9%。两者合用达到60.4%，表明组合监督的收益依赖动作如何分配。",
+          "limitation": "平均表现掩盖了任务差异。加上时间组合后，胡萝卜入盘从45.8%降到41.7%。"
+        }
+      ]
+    },
+    "2612.17745": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.17745v1",
+      "question": "同一个拿杯动作，为什么换了机器人就难以共用数据？",
+      "claim": "共享潜动作头将成功率从16.1%提高到29.3%。RoboTwin未见的7项任务也从7.1%提高至24.3%，而LIBERO仅增加1个百分点。",
+      "takeaway": "让同一解码器从潜动作恢复画面，并在有控制标签时还原真实动作。当前画面与本体状态另行输入，动作码可以专注于接下来怎么动。",
+      "method": "Qwen3-VL用一个查询词元汇总片段。Cosmos3-Nano解码视频与各机体的原生控制，高层策略只需预测统一动作码。",
+      "method_source": "https://arxiv.org/html/2612.17745v1#S1.F3",
+      "cluster": "从视频动作编码延伸到跨机体策略的统一输出。",
+      "read_if": "关心跨机器人共用动作空间。",
+      "read_next": "比较表2的任务成功率与表4的动作方向一致性。",
+      "introduction_source": "https://arxiv.org/html/2612.17745v1#S1",
+      "introduction": [
+        {
+          "question": "同一个拿杯动作，为什么换了机器人就难以共用数据？",
+          "answer": "机械臂关节和夹爪的控制通道各异，记录坐标也不同。人手录像能展示行为，却完全没有机器人指令。"
+        },
+        {
+          "question": "共享视觉骨干还缺了什么？",
+          "answer": "多机器人策略依然要分别学习不同的输出头。只从视频重建训练潜动作，又要专门学习如何把它翻译成控制。"
+        },
+        {
+          "question": "能否在学习动作码时就要求它可以执行？",
+          "answer": "让同一解码器从潜动作恢复画面，并在有控制标签时还原真实动作。当前画面与本体状态另行输入，动作码可以专注于接下来怎么动。"
+        }
+      ],
+      "study": {
+        "problem": "多机器人策略依然要分别学习不同的输出头。只从视频重建训练潜动作，又要专门学习如何把它翻译成控制。",
+        "hypothesis": "视频重建让无标签示范参与学习，控制监督让不同机械结构能解释同一个动作意图。",
+        "training": "联合训练编码器与解码器，机器人片段提供动作监督，人手视频提供视觉监督。策略再从指令和观测预测动作码。",
+        "inference": "可由策略生成潜动作，或从另一具身体的示范提取，交给目标机器人解码。",
+        "protocol": "表2固定骨干与17个机器人数据集，RoboLab-120每项任务测试10次。",
+        "interpretation": "共享的是策略输出。解码器仍有机体专用层，不能把结果解释成任何新机器人无需适配。",
+        "follow_up": "固定目标机体适配预算，分别去掉人手视频与视频重建损失。"
+      },
+      "related": [
+        {
+          "name": "MoBridge",
+          "source": "https://arxiv.org/abs/2612.13011",
+          "relation": "MoBridge约束不同机体之间的相对运动，LAXE让策略共用输出头。"
+        },
+        {
+          "name": "GLA",
+          "source": "https://arxiv.org/abs/2612.18079",
+          "relation": "GLA把潜动作作为辅助预测目标，LAXE把它作为策略和控制解码器之间的接口。"
+        }
+      ],
+      "experiments": [
+        {
+          "title": "统一动作头能否提高多机器人操作表现？",
+          "metric": "RoboLab-120成功率 ↑",
+          "unit": "%",
+          "series": [
+            {
+              "label": "按机体设置动作头",
+              "value": 16.1
+            },
+            {
+              "label": "共享潜动作头",
+              "value": 29.3
+            }
+          ],
+          "figure": {
+            "source": "https://arxiv.org/html/2612.17745v1#S4.F5",
+            "url": "https://arxiv.org/html/2612.17745v1/fig_h2r_col3.png",
+            "caption": "图5把人手放杯子的视频迁移到三台机器人。区分跟随运动与最终放置成功。"
+          },
+          "locator": "表2",
+          "source": "https://arxiv.org/html/2612.17745v1#S4.T2",
+          "analysis": "共享潜动作头将成功率从16.1%提高到29.3%。RoboTwin未见的7项任务也从7.1%提高至24.3%，而LIBERO仅增加1个百分点。",
+          "limitation": "共享的是策略输出。解码器仍有机体专用层，不能把结果解释成任何新机器人无需适配。"
+        }
+      ]
+    },
+    "2612.18079": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.18079v1",
+      "question": "通用操作策略为什么需要不同来源的视频？",
+      "claim": "GLA达到29.2%，比π0.5高1.2个百分点。在LIBERO-Plus分布外任务上，两者为92.9%和85.7%。不同任务的优势幅度不同。",
+      "takeaway": "同一段操作从不同视角观察时，物体如何移动有共同规律。作者先为视角特有的变化留出编码位置，再提取多路观察中可以共用的动作。",
+      "method": "冻结DINOv2提取特征。第一阶段用任务文本和各视角的时间变化学习干扰码，第二阶段冻结相应的查询和码本，用可学习查询汇总同步视角。",
+      "method_source": "https://arxiv.org/html/2612.18079v1#S1.F2",
+      "cluster": "从异构视频提取可供通用策略使用的监督信号。",
+      "read_if": "关心无标签数据规模与多视角预训练。",
+      "read_next": "读图7左侧逐项加入预训练成分的曲线。",
+      "introduction_source": "https://arxiv.org/html/2612.18079v1#S1",
+      "introduction": [
+        {
+          "question": "通用操作策略为什么需要不同来源的视频？",
+          "answer": "真实部署会遇到陌生物体和不同摆放方式。重复采集同一台机器人的动作标签，很难覆盖人类活动中的丰富变化。"
+        },
+        {
+          "question": "把人手和机器人视频放在一起，有哪些信息不能混用？",
+          "answer": "动作重定向需要知道具体机体的运动学。无标签方法绕过了这一步，但视角变化也可能被编码为动作，各数据集的摄像机数量又不同。"
+        },
+        {
+          "question": "哪些变化值得用来教策略？",
+          "answer": "同一段操作从不同视角观察时，物体如何移动有共同规律。作者先为视角特有的变化留出编码位置，再提取多路观察中可以共用的动作。"
+        }
+      ],
+      "study": {
+        "problem": "动作重定向需要知道具体机体的运动学。无标签方法绕过了这一步，但视角变化也可能被编码为动作，各数据集的摄像机数量又不同。",
+        "hypothesis": "从多个观察方向寻找共同变化，可以减少单个摄像机运动对标签的影响。",
+        "training": "约1.41万小时异构视频提供潜动作监督，带机器人标签的样本还训练扩散动作模型。",
+        "inference": "部署时视觉语言模型提供视觉与指令特征，扩散模型预测连续机器人控制。",
+        "protocol": "表1比较RoboLab-120零样本操作成功率，另列任务适配及分布外任务。",
+        "interpretation": "各方法预训练数据与模型不同。表1无法分离多视角汇总模块的独立收益。",
+        "follow_up": "固定视频总时长和动作监督量，比较同步多视角与随机单视角。"
+      },
+      "related": [
+        {
+          "name": "MiDiVLA",
+          "source": "https://arxiv.org/abs/2612.16918",
+          "relation": "MiDiVLA约束不同量化尺度，GLA聚合不同视角。"
+        },
+        {
+          "name": "LAXE",
+          "source": "https://arxiv.org/abs/2612.17745",
+          "relation": "LAXE从共享码解码原生控制，GLA让视觉语言特征同时服务于潜动作与真实控制。"
+        }
+      ],
+      "experiments": [
+        {
+          "title": "陌生任务上的零样本成功率如何？",
+          "metric": "RoboLab-120成功率 ↑",
+          "unit": "%",
+          "series": [
+            {
+              "label": "MVP-LAM",
+              "value": 0
+            },
+            {
+              "label": "MolmoAct2",
+              "value": 11.9
+            },
+            {
+              "label": "π0.5",
+              "value": 28
+            },
+            {
+              "label": "GLA",
+              "value": 29.2
+            }
+          ],
+          "figure": {
+            "source": "https://arxiv.org/html/2612.18079v1#S5.F7",
+            "url": "https://arxiv.org/html/2612.18079v1/ablation_tsne.png",
+            "caption": "图7左图对比不同训练组合。右图展示重新描述文本前后的词向量分布。"
+          },
+          "locator": "表1",
+          "source": "https://arxiv.org/html/2612.18079v1#S3.T1",
+          "analysis": "GLA达到29.2%，比π0.5高1.2个百分点。在LIBERO-Plus分布外任务上，两者为92.9%和85.7%。不同任务的优势幅度不同。",
+          "limitation": "各方法预训练数据与模型不同。表1无法分离多视角汇总模块的独立收益。"
+        }
+      ]
+    },
+    "2612.16244": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.16244v1",
+      "question": "为什么人能在新场景复用熟悉的操作？",
+      "claim": "完整模型达到87.7%，单层潜动作策略为80.7%。Object上两者相差14.4个百分点，Goal上只差1.1个百分点。",
+      "takeaway": "训练时让看过完整动作序列的编码器与只能看到历史的策略对齐。两者共享低层动作重建目标，联合学习离散技能和随行为变化的分段。",
+      "method": "冻结DiLA提取潜动作。两个分支共享技能码本和低层策略。高层策略预测下一项技能，低层结合视觉状态还原动作，前向动力学更新场景。",
+      "method_source": "https://arxiv.org/html/2612.16244v1#S3.F2",
+      "cluster": "为视频世界模型加入指令与局部动作之间的时间层级。",
+      "read_if": "研究层次化世界模型和长任务技能切分。",
+      "read_next": "先看图1训练时谁能看到未来，再核图2生成时保留的路径。",
+      "introduction_source": "https://arxiv.org/html/2612.16244v1#S1",
+      "introduction": [
+        {
+          "question": "为什么人能在新场景复用熟悉的操作？",
+          "answer": "同一项技能可以保留行为结构，又允许每次执行的运动细节不同。智能体若学到这样的中间表示，就能用较少决策组织长任务。"
+        },
+        {
+          "question": "为什么动作和语言之间还需要技能？",
+          "answer": "视频潜动作描述相邻时刻的变化，一句指令却能覆盖多段行为。固定长度切片可能把一项技能拆开，也可能把相邻两项技能混在一起。"
+        },
+        {
+          "question": "没有技能标签，如何决定什么时候换技能？",
+          "answer": "训练时让看过完整动作序列的编码器与只能看到历史的策略对齐。两者共享低层动作重建目标，联合学习离散技能和随行为变化的分段。"
+        }
+      ],
+      "study": {
+        "problem": "视频潜动作描述相邻时刻的变化，一句指令却能覆盖多段行为。固定长度切片可能把一项技能拆开，也可能把相邻两项技能混在一起。",
+        "hypothesis": "动作序列提供行为变化依据，语言预测路径促使技能在执行前即可判断。",
+        "training": "输入带指令的视频，利用潜动作重建与两条路径的对齐损失更新技能表示和分段。",
+        "inference": "推演只使用任务指令和已见画面。预测的视觉特征解码后继续送回下一步。",
+        "protocol": "表3在LIBERO四套任务上分别运行三次，套件等权平均。",
+        "interpretation": "策略成功率反映下游任务表现。能否把人手技能迁移到机器人视频要另看表1。",
+        "follow_up": "固定技能码本大小与平均片段长度，比较固定切分和学习切分。"
+      },
+      "related": [
+        {
+          "name": "Te-LAWM",
+          "source": "https://arxiv.org/abs/2612.20272",
+          "relation": "后者用固定跨度状态对学习规划动作，WISH从动作序列学习可变长度技能。"
+        },
+        {
+          "name": "TempoLAM",
+          "source": "https://arxiv.org/abs/2612.07906",
+          "relation": "两者都处理时间尺度，WISH还要求只见历史的策略预测技能。"
+        }
+      ],
+      "experiments": [
+        {
+          "title": "分层策略能否超过逐步预测？",
+          "metric": "LIBERO平均成功率 ↑",
+          "unit": "%",
+          "series": [
+            {
+              "label": "只用动作编码分支",
+              "value": 79.5
+            },
+            {
+              "label": "只用语言预测分支",
+              "value": 77.1
+            },
+            {
+              "label": "单层潜动作",
+              "value": 80.7
+            },
+            {
+              "label": "WISH",
+              "value": 87.7
+            }
+          ],
+          "figure": {
+            "source": "https://arxiv.org/html/2612.16244v1#S4.F5",
+            "url": "https://arxiv.org/html/2612.16244v1/skill_ana.png",
+            "caption": "图5右侧比较技能片段长度的均值与分布。同样的平均长度也可能对应不同分段策略。"
+          },
+          "locator": "表3",
+          "source": "https://arxiv.org/html/2612.16244v1#S4.T3",
+          "analysis": "完整模型达到87.7%，单层潜动作策略为80.7%。Object上两者相差14.4个百分点，Goal上只差1.1个百分点。",
+          "limitation": "策略成功率反映下游任务表现。能否把人手技能迁移到机器人视频要另看表1。"
+        }
+      ]
+    },
+    "2612.20739": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.20739v1",
+      "question": "镜头移开又转回来，钟表该指向哪一秒？",
+      "claim": "只核画面比无反馈提高14个百分点，在此基础上加入程序核验再提高4个百分点。完整方法的返回进度达标率为68%，满足更严格过程要求的只有49%。",
+      "takeaway": "先按独立的世界时钟执行规则，再按相机和遮挡条件选择每帧能看见的内容。生成前检查程序数值，生成后检查首次重现的状态以及后续变化。",
+      "method": "编程智能体先确定哪些量随时间变化，建立初值与转移函数。桥接模块将状态按当前视角转成逐帧代理条件。验证器把程序轨迹与声明的规则比对，再从视频里检查可见进度。固定初始条件和观测计划，只修订程序与描述。",
+      "method_source": "https://arxiv.org/html/2612.20739v1#S3.F2",
+      "cluster": "延续执行规则、单独渲染的路线，把没有视觉观测的时间段也纳入状态转移。",
+      "read_if": "为什么外观连贯仍会掩盖时间错误？",
+      "read_next": "结合表3，程序已运行，哪种反馈能让画面跟上？",
+      "introduction_source": "https://arxiv.org/html/2612.20739v1#S1",
+      "introduction": [
+        {
+          "question": "镜头移开又转回来，钟表该指向哪一秒？",
+          "answer": "视频世界模型已经能让用户移动相机，再次看见熟悉的房间。房间的外观应当保持，钟表的指针却需要继续走。回放离开前的画面无法兼顾这两件事。"
+        },
+        {
+          "question": "为什么外观连贯仍会掩盖时间错误？",
+          "answer": "海绵受压时被挡住，压力仍会改变它的形状。生成器容易沿用最后看见的厚度。要判断再次看见的海绵有多厚，得把施力过程和遮挡过程分开记录。"
+        },
+        {
+          "question": "怎么查出是状态算错，还是画面画错？",
+          "answer": "先按独立的世界时钟执行规则，再按相机和遮挡条件选择每帧能看见的内容。生成前检查程序数值，生成后检查首次重现的状态以及后续变化。"
+        }
+      ],
+      "study": {
+        "problem": "视频世界模型已经能让用户移动相机，再次看见熟悉的房间。房间的外观应当保持，钟表的指针却需要继续走。回放离开前的画面无法兼顾这两件事。",
+        "hypothesis": "海绵受压时被挡住，压力仍会改变它的形状。生成器容易沿用最后看见的厚度。要判断再次看见的海绵有多厚，得把施力过程和遮挡过程分开记录。",
+        "training": "视频生成器参数冻结。推理期间反复运行候选程序，用状态检查和生成画面的反馈指导下一轮修改。",
+        "inference": "编程智能体先确定哪些量随时间变化，建立初值与转移函数。桥接模块将状态按当前视角转成逐帧代理条件。验证器把程序轨迹与声明的规则比对，再从视频里检查可见进度。固定初始条件和观测计划，只修订程序与描述。",
+        "protocol": "从StEvo构造100项任务，区分成功遮挡与重现、返回时可见进度和隐藏过程成功率。反馈消融固定生成骨干。",
+        "interpretation": "只核画面比无反馈提高14个百分点，在此基础上加入程序核验再提高4个百分点。完整方法的返回进度达标率为68%，满足更严格过程要求的只有49%。程序检查使用声明的规则作参照。规则本身与真实材料特性是否一致，还需测量验证。",
+        "follow_up": "固定运动和首帧，只改遮挡时长，对比返回帧的指针角度与真实经过时间。"
+      },
+      "related": [
+        {
+          "name": "State World Models",
+          "source": "https://arxiv.org/abs/2610.26811",
+          "relation": "前者改变隐藏初值，检查同一动作的不同结局。这里改变看不见物体的时长，检查返回时的进度。"
+        },
+        {
+          "name": "WorldRehearsal",
+          "source": "https://arxiv.org/abs/2612.13168",
+          "relation": "后者用局部三维排演和历史参考控制重访，EvolveWM还要求不可见的过程继续推进。"
+        }
+      ],
+      "experiments": [
+        {
+          "title": "只用文字把状态告诉生成器够吗？",
+          "source": "https://arxiv.org/html/2612.20739v1#S4.T2",
+          "locator": "表2 · Cosmos3-Nano",
+          "metric": "返回时进度达标率 ↑",
+          "unit": "%",
+          "series": [
+            {
+              "label": "原模型",
+              "value": 0
+            },
+            {
+              "label": "扩展描述",
+              "value": 1
+            },
+            {
+              "label": "逐帧代理条件",
+              "value": 68
+            }
+          ],
+          "analysis": "扩写描述只让1%的任务在重现时达到应有进度。给出逐帧代理条件后，模型在68%的任务中画出了进展。",
+          "limitation": "表2针对特定骨干。不同视频模型能接收的代理条件不同，跨骨干表现见表4。",
+          "figure": {
+            "url": "https://arxiv.org/html/2612.20739v1/figure_3.png",
+            "source": "https://arxiv.org/html/2612.20739v1#S4.F3",
+            "caption": "图3把时钟的程序时间线与各模型画面对齐。放大返回瞬间的表盘，可以检查指针是否停在离开前的位置。"
+          }
+        },
+        {
+          "title": "程序已运行，哪种反馈能让画面跟上？",
+          "locator": "表3",
+          "source": "https://arxiv.org/html/2612.20739v1#S4.T3",
+          "analysis": "只核画面比无反馈提高14个百分点，在此基础上加入程序核验再提高4个百分点。完整方法的返回进度达标率为68%，满足更严格过程要求的只有49%。",
+          "limitation": "程序检查使用声明的规则作参照。规则本身与真实材料特性是否一致，还需测量验证。",
+          "metric": "隐藏过程演化成功率 ↑",
+          "unit": "%",
+          "series": [
+            {
+              "label": "无反馈",
+              "value": 31
+            },
+            {
+              "label": "只核程序",
+              "value": 36
+            },
+            {
+              "label": "只核画面",
+              "value": 45
+            },
+            {
+              "label": "两者都核",
+              "value": 49
+            }
+          ],
+          "figure": {
+            "url": "https://arxiv.org/html/2612.20739v1/figure_4.png",
+            "source": "https://arxiv.org/html/2612.20739v1#S4.F4",
+            "caption": "图4比较纸板遮挡期间海绵吸水膨胀的过程。先看遮挡撤去时的体积，再看随后是否继续膨胀。"
+          }
+        }
+      ]
+    },
+    "2612.16566": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.16566v1",
+      "question": "复现物体的形状，为什么还不能用来做仿真？",
+      "claim": "从初始程序到搜索后的算法，位置误差中位数降至0.99个物体尺寸，碰撞F1从0.50升至0.67。两项指标都反映了画面以外的几何改进。",
+      "takeaway": "把重建算法表示成可编辑的计算图。智能体选择、组合或改写数值方法，再由这些方法从视频证据中估计场景参数。",
+      "method": "从已有数值方法库组装初始图。每次执行后把误差定位到具体对象和帧，智能体参考以往尝试决定下一步改哪个节点，再运行仿真。",
+      "method_source": "https://arxiv.org/html/2612.16566v1#S3.F2",
+      "cluster": "把单目重建中的算法选择交给代码搜索，最终交付可执行仿真。",
+      "read_if": "应该让智能体修改哪个环节？",
+      "read_next": "结合表1，画面更贴合时，三维位置也更准吗？",
+      "introduction_source": "https://arxiv.org/html/2612.16566v1#S1",
+      "introduction": [
+        {
+          "question": "复现物体的形状，为什么还不能用来做仿真？",
+          "answer": "机器人要预判接触后的结果，需要估计物体在空间中的位置和速度。单目投影把深度压掉了，轮廓吻合的两条轨迹可能给出不同的碰撞时刻。"
+        },
+        {
+          "question": "应该让智能体修改哪个环节？",
+          "answer": "固定数值流程擅长精确拟合，却难以适应遮挡和相机运动。编程智能体能根据画面判断哪里出了问题，逐个猜测连续参数却不够准。"
+        },
+        {
+          "question": "如何把两种能力放进同一个求解过程？",
+          "answer": "把重建算法表示成可编辑的计算图。智能体选择、组合或改写数值方法，再由这些方法从视频证据中估计场景参数。"
+        }
+      ],
+      "study": {
+        "problem": "机器人要预判接触后的结果，需要估计物体在空间中的位置和速度。单目投影把深度压掉了，轮廓吻合的两条轨迹可能给出不同的碰撞时刻。",
+        "hypothesis": "固定数值流程擅长精确拟合，却难以适应遮挡和相机运动。编程智能体能根据画面判断哪里出了问题，逐个猜测连续参数却不够准。",
+        "training": "现成编程智能体按视频搜索算法，数值模块拟合当前场景。评测时用合成场景的三维真值检验从画面出发的搜索。",
+        "inference": "从已有数值方法库组装初始图。每次执行后把误差定位到具体对象和帧，智能体参考以往尝试决定下一步改哪个节点，再运行仿真。",
+        "protocol": "100段合成刚体视频，位置误差按物体尺寸归一化。初始算法在3段上没有返回结果。",
+        "interpretation": "从初始程序到搜索后的算法，位置误差中位数降至0.99个物体尺寸，碰撞F1从0.50升至0.67。两项指标都反映了画面以外的几何改进。误差仍接近一个物体的尺寸。真实视频和非刚体场景需要另测。",
+        "follow_up": "固定搜索时间，比较保留方法库与仅给计算图结构两种配置在强遮挡下的误差。"
+      },
+      "related": [
+        {
+          "name": "Harness4D",
+          "source": "https://arxiv.org/abs/2612.08678",
+          "relation": "Harness4D检验Blender中的几何和接触。PhysCoder把相机与物体参数交给可替换的数值模块拟合。"
+        },
+        {
+          "name": "AutoSim",
+          "source": "https://arxiv.org/abs/2612.11280",
+          "relation": "AutoSim从观测轨迹搜索仿真程序。PhysCoder还要处理从二维影像恢复三维轨迹的歧义。"
+        }
+      ],
+      "experiments": [
+        {
+          "title": "画面更贴合时，三维位置也更准吗？",
+          "locator": "表1",
+          "source": "https://arxiv.org/html/2612.16566v1#S5.T1",
+          "analysis": "从初始程序到搜索后的算法，位置误差中位数降至0.99个物体尺寸，碰撞F1从0.50升至0.67。两项指标都反映了画面以外的几何改进。",
+          "limitation": "误差仍接近一个物体的尺寸。真实视频和非刚体场景需要另测。",
+          "metric": "位置误差中位数 ↓",
+          "unit": "物体尺寸",
+          "series": [
+            {
+              "label": "初始程序单次执行",
+              "value": 1.72
+            },
+            {
+              "label": "只看视频的智能体",
+              "value": 2.6
+            },
+            {
+              "label": "PhysCoder",
+              "value": 0.99
+            }
+          ],
+          "figure": {
+            "url": "https://arxiv.org/html/2612.16566v1/results_qualitative_physinone.png",
+            "source": "https://arxiv.org/html/2612.16566v1#S5.F5",
+            "caption": "图5对比运动物体与真值掩码。沿时间观察初始算法的投影何时偏离物体。"
+          }
+        }
+      ]
+    },
+    "2612.15307": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.15307v1",
+      "question": "从街道照片出发，走出画面后世界还需要保存什么？",
+      "claim": "抽屉移动时柜体留在原处，可以从连续帧区分可动部件与固定结构。图中先检查执行层，再用图17查看同一次交互的生成画面。",
+      "takeaway": "把编辑提交给同一份场景表示，再分别渲染。玩家共享物理状态，各相机的可见范围与历史画面分开处理。",
+      "method": "智能体调用几何感知和确定性检查工具，向场景写入局部修改。运行时维护统一物理状态，为每个视角输出几何缓冲，渲染器依据缓冲和历史特征合成外观。",
+      "method_source": "https://arxiv.org/html/2612.15307v1#S1.F1",
+      "cluster": "把程序场景的生命周期从初始构建延长到在线编辑和多人共享。",
+      "read_if": "已有程序场景为什么还需要版本管理？",
+      "read_next": "结合图14，编辑命令落到场景的哪个对象上？",
+      "introduction_source": "https://arxiv.org/html/2612.15307v1#S1",
+      "introduction": [
+        {
+          "question": "从街道照片出发，走出画面后世界还需要保存什么？",
+          "answer": "照片只记录一个观察位置。用户走到街角后，系统要补建原来没有拍到的区域。转身时，先前经过的建筑仍需位于原处。"
+        },
+        {
+          "question": "已有程序场景为什么还需要版本管理？",
+          "answer": "一次构建可以支撑固定场景漫游。用户继续编辑对象、另一位玩家又在操作同一场景时，更新必须保留其他对象的状态，并让各视角读取一致的几何。"
+        },
+        {
+          "question": "场景改动怎样传到不同玩家的画面里？",
+          "answer": "把编辑提交给同一份场景表示，再分别渲染。玩家共享物理状态，各相机的可见范围与历史画面分开处理。"
+        }
+      ],
+      "study": {
+        "problem": "照片只记录一个观察位置。用户走到街角后，系统要补建原来没有拍到的区域。转身时，先前经过的建筑仍需位于原处。",
+        "hypothesis": "一次构建可以支撑固定场景漫游。用户继续编辑对象、另一位玩家又在操作同一场景时，更新必须保留其他对象的状态，并让各视角读取一致的几何。",
+        "training": "用几何与视频对齐的样本训练深度和法线条件渲染器，再将双向教师蒸馏为少步因果生成器，支持逐段输出。",
+        "inference": "智能体调用几何感知和确定性检查工具，向场景写入局部修改。运行时维护统一物理状态，为每个视角输出几何缓冲，渲染器依据缓冲和历史特征合成外观。",
+        "protocol": "每行展示连续六个白模画面，分别观察运行中编辑和第一人称操作。",
+        "interpretation": "抽屉移动时柜体留在原处，可以从连续帧区分可动部件与固定结构。图中先检查执行层，再用图17查看同一次交互的生成画面。示例没有报告随机编辑请求的成功比例，也不足以判断多用户同时改动一个对象时的稳定性。",
+        "follow_up": "在两个视角同时记录同一抽屉的开合量，对齐场景版本后检查重投影误差。"
+      },
+      "related": [
+        {
+          "name": "WorldRehearsal",
+          "source": "https://arxiv.org/abs/2612.13168",
+          "relation": "两者都从低细节场景生成参考，WorldScape让多个玩家共同操作同一场景。"
+        },
+        {
+          "name": "Vidu S3-Game",
+          "source": "https://arxiv.org/abs/2612.05429",
+          "relation": "后者从游戏引擎的低模画面生成视频，这里还处理由现实照片开始的扩展与编辑。"
+        }
+      ],
+      "experiments": [
+        {
+          "title": "编辑命令落到场景的哪个对象上？",
+          "locator": "图14",
+          "source": "https://arxiv.org/html/2612.15307v1#S5.F14",
+          "analysis": "抽屉移动时柜体留在原处，可以从连续帧区分可动部件与固定结构。图中先检查执行层，再用图17查看同一次交互的生成画面。",
+          "limitation": "示例没有报告随机编辑请求的成功比例，也不足以判断多用户同时改动一个对象时的稳定性。",
+          "kind": "qualitative",
+          "figure": {
+            "url": "https://arxiv.org/html/2612.15307v1/editing_and_interaction_whitebox.png",
+            "source": "https://arxiv.org/html/2612.15307v1#S5.F14",
+            "caption": "图14上半部显示局部编辑，下半部显示拉开抽屉、搬运包裹和开门等操作。"
+          }
+        }
+      ]
+    },
+    "2612.17071": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.17071v2",
+      "question": "驾驶策略换了动作，周围车辆会跟着改变吗？",
+      "claim": "Qwen3配置的碰撞率只有8.89%，成功率37.78%。Cosmos配置的成功率升至50%，碰撞率也升至21.11%。两个指标反映不同能力。",
+      "takeaway": "让参考策略先尝试通行，再对照待测策略的轨迹。系统记录通过与失败的条件，供下一轮场景构造使用。",
+      "method": "生成智能体定义事件时间关系和车辆任务。执行过程中，周围车辆由另一智能体在线控制，执行器合并双方动作，视频生成器按更新后的交通状态合成多视角观测。",
+      "method_source": "https://arxiv.org/html/2612.17071v2#S3.F3",
+      "cluster": "把可编程交通场景和生成渲染放进同一个驾驶评测过程。",
+      "read_if": "为什么能控制画面的生成器仍需要交通执行器？",
+      "read_next": "结合表2，低碰撞率能说明策略完成了驾驶任务吗？",
+      "introduction_source": "https://arxiv.org/html/2612.17071v2#S1",
+      "introduction": [
+        {
+          "question": "驾驶策略换了动作，周围车辆会跟着改变吗？",
+          "answer": "评测自动驾驶需要反复运行同一局面，观察自车决策造成的后果。预先录制的车辆轨迹只能还原原来那次驾驶。"
+        },
+        {
+          "question": "为什么能控制画面的生成器仍需要交通执行器？",
+          "answer": "如果外部先把所有车辆轨迹定好，视频模型可以画出路面细节，却无法决定其他车辆此时该如何响应。轨迹本身需要根据最新状态重新计算。"
+        },
+        {
+          "question": "怎样区分策略能力不足和场景本身无解？",
+          "answer": "让参考策略先尝试通行，再对照待测策略的轨迹。系统记录通过与失败的条件，供下一轮场景构造使用。"
+        }
+      ],
+      "study": {
+        "problem": "评测自动驾驶需要反复运行同一局面，观察自车决策造成的后果。预先录制的车辆轨迹只能还原原来那次驾驶。",
+        "hypothesis": "如果外部先把所有车辆轨迹定好，视频模型可以画出路面细节，却无法决定其他车辆此时该如何响应。轨迹本身需要根据最新状态重新计算。",
+        "training": "系统复用现成模型。外层累积评测经验并修改场景，内层逐步执行交通状态和策略响应。",
+        "inference": "生成智能体定义事件时间关系和车辆任务。执行过程中，周围车辆由另一智能体在线控制，执行器合并双方动作，视频生成器按更新后的交通状态合成多视角观测。",
+        "protocol": "从90个经过筛选的场景上评估的8种配置中取3种，保持场景集相同，另读碰撞率。",
+        "interpretation": "Qwen3配置的碰撞率只有8.89%，成功率37.78%。Cosmos配置的成功率升至50%，碰撞率也升至21.11%。两个指标反映不同能力。场景经过参考策略筛选，成功率只描述这套压力测试。",
+        "follow_up": "固定事件与视频骨干，分别在线控制或回放其他车辆，比较两组策略排名。"
+      },
+      "related": [
+        {
+          "name": "DriveBlox",
+          "source": "https://arxiv.org/abs/2612.04169",
+          "relation": "DriveBlox研究方块场景到驾驶视频的外观生成，DriveVerse把生成画面送回驾驶策略。"
+        },
+        {
+          "name": "Seoul Drive Model",
+          "source": "https://arxiv.org/abs/2612.11222",
+          "relation": "后者将真实街道转成可编程环境。这里另用参考策略验证场景能否通过。"
+        }
+      ],
+      "experiments": [
+        {
+          "title": "低碰撞率能说明策略完成了驾驶任务吗？",
+          "locator": "表2",
+          "source": "https://arxiv.org/html/2612.17071v2#S5.T2",
+          "analysis": "Qwen3配置的碰撞率只有8.89%，成功率37.78%。Cosmos配置的成功率升至50%，碰撞率也升至21.11%。两个指标反映不同能力。",
+          "limitation": "场景经过参考策略筛选，成功率只描述这套压力测试。",
+          "metric": "任务成功率 ↑",
+          "unit": "%",
+          "series": [
+            {
+              "label": "AnchorReasoning（Qwen3）",
+              "value": 37.78
+            },
+            {
+              "label": "AnchorReasoning（Cosmos）",
+              "value": 50
+            },
+            {
+              "label": "Qwen-Drive-R（SFT）",
+              "value": 42.22
+            }
+          ],
+          "figure": {
+            "url": "https://arxiv.org/html/2612.17071v2/Compound-v2.png",
+            "source": "https://arxiv.org/html/2612.17071v2#S4.F5",
+            "caption": "图5对照复合交通事件的先后顺序。表2在筛选后的整套场景上评分。"
+          }
+        }
+      ]
+    },
+    "2612.09464": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.09464v1",
+      "question": "机器人只练过三个物体，怎么规划六个物体的任务？",
+      "claim": "单调搜索禁止搬动已经到位的物体，72次都没有找到方案。允许先移开再归位，72次均能规划成功，其中65次在MuJoCo开环执行成功。",
+      "takeaway": "将决定技能是否适用的条件与改变状态的效果分别表示。规划器可以在新场景把规则中的变量换成当前物体，推演到目标所需的步骤。",
+      "method": "编码器分离物体中随技能变化的属性与稳定属性。CP-SAT联合求解谓词、技能算子和目标绑定条件。给定起点与目标图像，规划器在学得的符号状态空间里做广度优先搜索。",
+      "method_source": "https://arxiv.org/html/2612.09464v1#S2.F2",
+      "cluster": "从视觉经验归纳可执行的一阶规则，用更大规模的组合任务检验复用性。",
+      "read_if": "只有技能编号，如何知道哪一个物体受了影响？",
+      "read_next": "结合表1，为什么有时必须先挪开已经到位的物体？",
+      "introduction_source": "https://arxiv.org/html/2612.09464v1#S1",
+      "introduction": [
+        {
+          "question": "机器人只练过三个物体，怎么规划六个物体的任务？",
+          "answer": "收拾桌面时，同一项抓取技能可以用在不同物体上。如果模型把整张桌子编码成一个状态，物体数一变，就很难复用原来的规则。"
+        },
+        {
+          "question": "只有技能编号，如何知道哪一个物体受了影响？",
+          "answer": "已有方法常把作用对象当作已知输入。实际记录只有动作前后的图像和技能编号，需要从多次执行中找出哪些变化跟技能一起出现。"
+        },
+        {
+          "question": "怎样让学出的规则可以换一批物体再用？",
+          "answer": "将决定技能是否适用的条件与改变状态的效果分别表示。规划器可以在新场景把规则中的变量换成当前物体，推演到目标所需的步骤。"
+        }
+      ],
+      "study": {
+        "problem": "收拾桌面时，同一项抓取技能可以用在不同物体上。如果模型把整张桌子编码成一个状态，物体数一变，就很难复用原来的规则。",
+        "hypothesis": "已有方法常把作用对象当作已知输入。实际记录只有动作前后的图像和技能编号，需要从多次执行中找出哪些变化跟技能一起出现。",
+        "training": "用三个物体场景中的160回合共4592次转移训练，输入RGB-D观测和技能编号，无需提供真值物体掩码或技能作用对象。",
+        "inference": "编码器分离物体中随技能变化的属性与稳定属性。CP-SAT联合求解谓词、技能算子和目标绑定条件。给定起点与目标图像，规划器在学得的符号状态空间里做广度优先搜索。",
+        "protocol": "固定学得的模型，比较三种搜索策略。Pocket Trap在三个随机种子下合计72次，训练外场景包含4至6件物体。",
+        "interpretation": "单调搜索禁止搬动已经到位的物体，72次都没有找到方案。允许先移开再归位，72次均能规划成功，其中65次在MuJoCo开环执行成功。找到符号计划与仿真执行成功之间仍差7次。这里测的是仿真技能的组合能力。",
+        "follow_up": "保持规则不变，在每次技能执行后重新观测并规划，检查失败是否来自开环累计误差。"
+      },
+      "related": [
+        {
+          "name": "State World Models",
+          "source": "https://arxiv.org/abs/2610.26811",
+          "relation": "两者都按规则演算下一状态。这里需要从技能执行记录学出规则。"
+        },
+        {
+          "name": "ST-CWM",
+          "source": "https://arxiv.org/abs/2612.10326",
+          "relation": "ST-CWM从可编辑任务规则生成视频。这里把视觉转移化成规则，再用规则搜索动作。"
+        }
+      ],
+      "experiments": [
+        {
+          "title": "为什么有时必须先挪开已经到位的物体？",
+          "locator": "表1",
+          "source": "https://arxiv.org/html/2612.09464v1#S6.T1",
+          "analysis": "单调搜索禁止搬动已经到位的物体，72次都没有找到方案。允许先移开再归位，72次均能规划成功，其中65次在MuJoCo开环执行成功。",
+          "limitation": "找到符号计划与仿真执行成功之间仍差7次。这里测的是仿真技能的组合能力。",
+          "metric": "Pocket Trap有效计划数 ↑",
+          "unit": "次",
+          "series": [
+            {
+              "label": "贪心",
+              "value": 0
+            },
+            {
+              "label": "单调搜索",
+              "value": 0
+            },
+            {
+              "label": "完整搜索",
+              "value": 72
+            }
+          ]
+        }
+      ]
     }
   }
 }

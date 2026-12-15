@@ -4628,8 +4628,8 @@
     "doi": null,
     "code": "https://github.com/Zhangyr2022/StateWorldModel",
     "project": "https://ivg-yanranzhang.github.io/StateWorldModel/",
-    "arxiv_version": 1,
-    "revised_at": "2026-10-19T17:50:32Z",
+    "arxiv_version": 2,
+    "revised_at": "2026-12-13T06:44:53Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
       "核心方法",
@@ -5793,7 +5793,7 @@
     "source": "https://arxiv.org/abs/2612.08678",
     "arxiv": "2612.08678",
     "doi": null,
-    "code": null,
+    "code": "https://github.com/zcychar/Harness4D",
     "project": null,
     "arxiv_version": 3,
     "revised_at": "2026-12-11T07:32:01Z",
@@ -5869,8 +5869,8 @@
     "doi": null,
     "code": "https://github.com/Adonis-galaxy/RoboCodeVerse",
     "project": "https://adonis-galaxy.github.io/RoboCodeVerse/",
-    "arxiv_version": 2,
-    "revised_at": "2026-12-08T22:06:58Z",
+    "arxiv_version": 3,
+    "revised_at": "2026-12-13T19:08:26Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
       "核心方法",
@@ -5939,7 +5939,7 @@
     "arxiv": "2611.34288",
     "doi": null,
     "code": null,
-    "project": null,
+    "project": "https://metaengine-world.github.io/RehearsalWorld/",
     "arxiv_version": 2,
     "revised_at": "2026-12-10T02:30:37Z",
     "added_at": "2026-12-09T09:15:07Z",
@@ -6141,8 +6141,8 @@
     "doi": null,
     "code": null,
     "project": "https://research.zoooo.ai/Zoooo-WM",
-    "arxiv_version": 1,
-    "revised_at": "2026-11-25T16:01:13Z",
+    "arxiv_version": 2,
+    "revised_at": "2026-12-12T07:33:57Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
       "核心方法",
@@ -7459,7 +7459,7 @@
     "source": "https://arxiv.org/abs/2612.13168",
     "arxiv": "2612.13168",
     "doi": null,
-    "code": null,
+    "code": "https://github.com/byb-eng/WorldRehearsal",
     "project": "https://worldrehearsal.github.io/",
     "arxiv_version": 2,
     "revised_at": "2026-12-10T07:45:45Z",
@@ -9313,7 +9313,7 @@
     "source": "https://arxiv.org/abs/2612.17158",
     "arxiv": "2612.17158",
     "doi": null,
-    "code": "https://github.com/pradyumnaym/dwell3r",
+    "code": null,
     "project": "https://pradyumnaym.github.io/dwell3r",
     "arxiv_version": 1,
     "revised_at": "2026-12-10T17:29:13Z",
@@ -9537,5 +9537,792 @@
       "相机位姿"
     ],
     "added_at": "2026-12-14T12:24:41Z"
+  },
+  {
+    "id": "2612.09464",
+    "title": "Learning First-Order Symbolic Visual World Models for Multi-Skill Robot Manipulation",
+    "authors": [
+      "Abhiroop Ajith",
+      "Constantinos Chamzas"
+    ],
+    "published": "2026-12-06",
+    "group": "code",
+    "representation": "program",
+    "summary": "作者从技能执行前后的RGB-D观测中分出物体，把物体变化编码为离散状态。约束求解器从技能编号和状态变化中一起学出作用对象与执行规则，再从起点和目标图像搜索操作序列。",
+    "source": "https://arxiv.org/abs/2612.09464",
+    "arxiv": "2612.09464",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-06T06:58:23Z",
+    "model_types": [
+      "核心方法",
+      "符号世界模型"
+    ],
+    "tags": [
+      "程序控制",
+      "物理仿真"
+    ],
+    "added_at": "2026-12-15T04:30:38Z"
+  },
+  {
+    "id": "2612.09540",
+    "title": "A Crop Is a Camera Change: Auditing Preprocessing-Induced Geometry Drift in Feed-Forward 3D Reconstruction",
+    "authors": [
+      "Tingshuo Zhang",
+      "Yibo Liu",
+      "Shukai Zhang",
+      "Jinshen He"
+    ],
+    "published": "2026-12-06",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "CamCanon3R记录每张图从裁剪到模型加载的全部坐标变换，用相对位姿和共同可见区域测量重建漂移。已知裁剪位置时，将保留的图像贴回原画布再预测，减轻偏心裁剪造成的旋转误差。",
+    "source": "https://arxiv.org/abs/2612.09540",
+    "arxiv": "2612.09540",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-06T09:10:59Z",
+    "model_types": [
+      "多视图几何诊断"
+    ],
+    "tags": [
+      "单环节方法",
+      "专项评测",
+      "相机位姿",
+      "图像预处理"
+    ],
+    "added_at": "2026-12-15T04:30:38Z"
+  },
+  {
+    "id": "2612.10095",
+    "title": "Catching and Repairing Parallax Blindness in Feed-Forward 3D Reconstruction",
+    "authors": [
+      "Ömer Bıçakcıoğlu",
+      "Mehmet M. Dalkilic",
+      "Hasan Kurban"
+    ],
+    "published": "2026-12-06",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "RBA-select从四帧视频提取光流，让模型预测的起伏表面与平面分别拟合相机运动。只有横向位移提供足够视差，且平面能明显更好地解释观测时，才将深度改为平面并同步修正相机。",
+    "source": "https://arxiv.org/abs/2612.10095",
+    "arxiv": "2612.10095",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-06T23:17:22Z",
+    "model_types": [
+      "多视图几何诊断"
+    ],
+    "tags": [
+      "单环节方法",
+      "专项评测",
+      "视差",
+      "深度估计",
+      "相机位姿"
+    ],
+    "added_at": "2026-12-15T04:30:38Z"
+  },
+  {
+    "id": "2612.10200",
+    "title": "Light Shouldn't Distort Geometry in Feed-Forward 3D Reconstruction",
+    "authors": [
+      "Chanyoung Kim",
+      "Donghyun Kim",
+      "Yilin Xu",
+      "Jooyoung Yoo",
+      "Shengze Wang",
+      "Joon-Seok Kim",
+      "Youngjoong Kwon"
+    ],
+    "published": "2026-12-07",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "作者固定相机，给同一组视图换光，再逐层换回统一光照下的内部特征，找到最能挽回位姿精度的注意力层。只在这些层训练小型适配器，校正图像块之间的跨视图匹配，测试时可处理混合光照照片。",
+    "source": "https://arxiv.org/abs/2612.10200",
+    "arxiv": "2612.10200",
+    "doi": null,
+    "code": null,
+    "project": "https://kochanha.github.io/light-geometry/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-07T02:16:33Z",
+    "model_types": [
+      "多视图几何诊断"
+    ],
+    "tags": [
+      "单环节方法",
+      "专项评测",
+      "相机位姿",
+      "跨视图一致性",
+      "光照变化"
+    ],
+    "added_at": "2026-12-15T04:30:38Z"
+  },
+  {
+    "id": "2612.10865",
+    "title": "Structure-from-Motion by Looping a Feedforward Transformer",
+    "authors": [
+      "Linfei Pan",
+      "Samuel Rota Bulò",
+      "Nikhil Keetha",
+      "Duncan Zauss",
+      "Yuchen Zhang",
+      "Manuel Lopez-Antequera",
+      "Peter Hedman",
+      "Peter Kontschieder",
+      "Johannes Schönberger"
+    ],
+    "published": "2026-12-07",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "LoopMap只编码一次输入图像，随后反复调用同一个多视图聚合器。每一轮都把上一轮的场景状态与原始图像特征混合，让位姿信息沿重叠视图继续传播，减少长序列末端的漂移。",
+    "source": "https://arxiv.org/abs/2612.10865",
+    "arxiv": "2612.10865",
+    "doi": null,
+    "code": "https://github.com/facebookresearch/loopmap",
+    "project": "https://facebookresearch.github.io/loopmap/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-07T11:26:33Z",
+    "model_types": [
+      "迭代式多视图重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "相机位姿",
+      "多视图"
+    ],
+    "added_at": "2026-12-15T04:30:38Z"
+  },
+  {
+    "id": "2612.12494",
+    "title": "Looped Foundation Transformer for Video Geometry",
+    "authors": [
+      "Zequn Chen",
+      "Zhengyu Zou",
+      "Xiangyu Sun",
+      "Liu Liu",
+      "Dingwen Zhang",
+      "Zhizhong Su"
+    ],
+    "published": "2026-12-08",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "LoFT先在逐渐扩大的时间窗口和整段视频间交替匹配特征，再反复估计相机位姿与内参。每轮只向预测值移动一部分，把修正后的相机状态送回网络，最终用深度和相机参数还原场景。",
+    "source": "https://arxiv.org/abs/2612.12494",
+    "arxiv": "2612.12494",
+    "doi": null,
+    "code": "https://github.com/HorizonRobotics/LoFT",
+    "project": "https://horizonrobotics.github.io/robot_lab/loft",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-08T05:22:03Z",
+    "model_types": [
+      "循环视频几何模型"
+    ],
+    "tags": [
+      "单环节方法",
+      "视频重建",
+      "相机位姿"
+    ],
+    "added_at": "2026-12-15T04:30:38Z"
+  },
+  {
+    "id": "2612.15307",
+    "title": "WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction",
+    "authors": [
+      "Jianjie Fang",
+      "Xin Zhang",
+      "Peizhi Tang",
+      "Zhiheng Zheng",
+      "Zhaolu Wang",
+      "Ziyou Wang",
+      "Liangwei Qin",
+      "Lizhi Sun",
+      "Rongze Tang",
+      "Yuhao Shi",
+      "Jiacheng Xu",
+      "Xuyuan Liu",
+      "Honglin Zhang",
+      "Hongjin Chen",
+      "Haisheng Su",
+      "Chen Gao",
+      "Xinlei Chen",
+      "Wei Wu",
+      "Yong Li"
+    ],
+    "published": "2026-12-09",
+    "group": "code",
+    "representation": "program",
+    "summary": "WorldScape 3.0把照片、单目视频或文字编成可逐次修订的三维场景。物理引擎维护共享状态，智能体在运行中补建或修改局部对象。各玩家按自己的相机读取深度与法线，再由流式视频模型生成画面。",
+    "source": "https://arxiv.org/abs/2612.15307",
+    "arxiv": "2612.15307",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-09T17:04:13Z",
+    "model_types": [
+      "核心方法",
+      "可执行世界模型"
+    ],
+    "tags": [
+      "程序控制",
+      "生成渲染"
+    ],
+    "added_at": "2026-12-15T04:30:38Z"
+  },
+  {
+    "id": "2612.15909",
+    "title": "Self-Supervised Camera-Controllable World Models with Latent Transform Attention",
+    "authors": [
+      "Youngjoon Jeong",
+      "Hyunwoo Ryu",
+      "Jinwoo Kim",
+      "Thomas W. Mitchel",
+      "Floor Eijkelboom",
+      "Gihoon Kim",
+      "Takeru Miyato",
+      "Vincent Sitzmann",
+      "Taesup Kim"
+    ],
+    "published": "2026-12-09",
+    "source": "https://arxiv.org/abs/2612.15909",
+    "arxiv": "2612.15909",
+    "doi": null,
+    "group": "world",
+    "representation": "continuous",
+    "model_types": [
+      "潜动作视频世界模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "相机控制",
+      "动作组合"
+    ],
+    "summary": "LTA把视频里两幅图之间的相机运动编码为正交矩阵。注意力用矩阵乘积计算相对变换，再把源视频的运动应用到目标场景，生成新视角视频。",
+    "code": "https://github.com/joon-stack/LTA",
+    "project": "https://joon-stack.github.io/LTA/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-09T23:42:51Z",
+    "added_at": "2026-12-15T04:30:38Z"
+  },
+  {
+    "id": "2612.16244",
+    "title": "Learning Latent Skills for Hierarchical World Models",
+    "authors": [
+      "Muyang Lyu",
+      "Tianqiu Zhang",
+      "Fang Fang",
+      "Si Wu"
+    ],
+    "published": "2026-12-10",
+    "source": "https://arxiv.org/abs/2612.16244",
+    "arxiv": "2612.16244",
+    "doi": null,
+    "group": "world",
+    "representation": "discrete",
+    "model_types": [
+      "潜动作视频世界模型",
+      "策略模型"
+    ],
+    "tags": [
+      "分层控制",
+      "技能学习"
+    ],
+    "summary": "WISH让两条路径学习同一套技能码。一条从完整视频中的潜动作推断技能，另一条只看指令和历史观测预测技能。低层策略再把技能展开为逐步动作，驱动世界模型生成后续画面。",
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-10T07:06:31Z",
+    "added_at": "2026-12-15T04:30:38Z"
+  },
+  {
+    "id": "2612.16566",
+    "title": "PhysCoder: Monocular Video-to-Simulation via Agentic Algorithm Discovery",
+    "authors": [
+      "David Fox",
+      "Kevin Qinghong Lin",
+      "Raul Santos-Rodriguez",
+      "Mauro Comi",
+      "Philip Torr",
+      "Mengyue Yang"
+    ],
+    "published": "2026-12-10",
+    "group": "code",
+    "representation": "program",
+    "summary": "PhysCoder让编程智能体为每段单目视频修改重建算法。数值模块据此拟合相机与物体参数，再将模拟结果投回视频。智能体根据局部误差调整计算步骤，输出能重演物体运动的仿真场景。",
+    "source": "https://arxiv.org/abs/2612.16566",
+    "arxiv": "2612.16566",
+    "doi": null,
+    "code": "https://github.com/davidfox-66/PhysCoder",
+    "project": "https://davidfox-66.github.io/PhysCoder",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-10T11:27:14Z",
+    "model_types": [
+      "核心方法",
+      "程序化物理仿真"
+    ],
+    "tags": [
+      "程序控制",
+      "物理仿真"
+    ],
+    "added_at": "2026-12-15T04:30:38Z"
+  },
+  {
+    "id": "2612.16918",
+    "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+    "authors": [
+      "Weiyu Zhao",
+      "Haozhe Xie",
+      "Shuo Yang",
+      "Sizhe Zhao",
+      "Huan Wang",
+      "Shuigen Wang",
+      "Qinglin Liu",
+      "Chenyang Wang",
+      "Shengping Zhang",
+      "Xiangyang Ji"
+    ],
+    "published": "2026-12-10",
+    "source": "https://arxiv.org/abs/2612.16918",
+    "arxiv": "2612.16918",
+    "doi": null,
+    "group": "policy",
+    "representation": "discrete",
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "多尺度量化",
+      "视频预训练"
+    ],
+    "summary": "MiDiVLA把视频变化拆成多层离散码。训练时干扰最粗一层，要求模型退回起始画面，让决定动作的变化集中到这一层，再用它监督视觉语言策略。",
+    "code": "https://github.com/Weiyu0726/MiDiVLA",
+    "project": "https://weiyu0726.github.io/midivla/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-10T15:22:19Z",
+    "added_at": "2026-12-15T04:30:38Z"
+  },
+  {
+    "id": "2612.16972",
+    "title": "Think Like Doctor Strange: Marginalizing over Imagined Futures in Latent World-Action Models",
+    "authors": [
+      "Jiayi Zhou",
+      "Zuntao Liu",
+      "Xiuying Wang",
+      "Sifeng Shang",
+      "Chenyu Lin",
+      "Kaiyang Zhou"
+    ],
+    "published": "2026-12-10",
+    "source": "https://arxiv.org/abs/2612.16972",
+    "arxiv": "2612.16972",
+    "doi": null,
+    "group": "policy",
+    "representation": "discrete",
+    "model_types": [
+      "策略模型",
+      "潜动作特征世界模型"
+    ],
+    "tags": [
+      "多未来预测",
+      "视频预训练"
+    ],
+    "summary": "MIRAI并行生成多个潜在未来，用逆动力学把每个未来还原为潜动作。它选出与其他候选总距离最小的那一个，把该动作及对应未来交给动作头生成控制序列。",
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-10T15:52:16Z",
+    "added_at": "2026-12-15T04:30:38Z"
+  },
+  {
+    "id": "2612.17071",
+    "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
+    "authors": [
+      "Tianyi Yang",
+      "Chenjin Wang",
+      "Zexuan Wen",
+      "Tiangang Luo",
+      "Tianle Chen",
+      "Zihan Zhou",
+      "Jun Gao",
+      "Wenzheng Chen"
+    ],
+    "published": "2026-12-10",
+    "group": "code",
+    "representation": "program",
+    "summary": "DriveVerse把交通事件编成可执行场景。周围车辆根据自车决策在线响应，执行器更新共享交通状态，再从各相机生成下一帧。参考驾驶策略帮助筛出可以通过、却能暴露待测策略弱点的场景。",
+    "source": "https://arxiv.org/abs/2612.17071",
+    "arxiv": "2612.17071",
+    "doi": null,
+    "code": "https://github.com/young-tianyi/driveverse",
+    "project": "https://young-tianyi.github.io/driveverse/",
+    "arxiv_version": 2,
+    "revised_at": "2026-12-13T12:41:01Z",
+    "model_types": [
+      "核心方法",
+      "可执行交通仿真",
+      "专题评测"
+    ],
+    "tags": [
+      "程序控制",
+      "生成渲染"
+    ],
+    "added_at": "2026-12-15T04:30:38Z"
+  },
+  {
+    "id": "2612.17745",
+    "title": "LAXE: Learning a Unified Latent Action Space across Embodiments",
+    "authors": [
+      "Xinxuan Lu",
+      "Zhe Wang",
+      "Shanlin Sun",
+      "Yuanhao Zhai",
+      "Wenyi Wu",
+      "Mengmeng Xu",
+      "Wei Liu",
+      "Charless Fowlkes"
+    ],
+    "published": "2026-12-10",
+    "source": "https://arxiv.org/abs/2612.17745",
+    "arxiv": "2612.17745",
+    "doi": null,
+    "group": "representation",
+    "representation": "continuous",
+    "model_types": [
+      "动作编码器",
+      "策略模型"
+    ],
+    "tags": [
+      "跨具身迁移",
+      "多视角"
+    ],
+    "summary": "LAXE把不同机器人与人手的视频片段压成一个共享潜动作。世界动作模型结合目标机器人的首帧与自身状态，把共享码展开成该机器人的控制序列，同时预测视频。",
+    "code": "https://github.com/facebookresearch/laxe",
+    "project": "https://facebookresearch.github.io/laxe/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-10T22:40:04Z",
+    "added_at": "2026-12-15T04:30:38Z"
+  },
+  {
+    "id": "2612.18079",
+    "title": "A Generalist via Latent Actions for Real-World Robot Manipulation",
+    "authors": [
+      "Jung Min Lee",
+      "Kyuhwan Shim",
+      "Dowon Kim",
+      "Jisung Kim",
+      "Sihaeng Lee",
+      "Seung Hwan Kim",
+      "Jinhyung Kim",
+      "Jungwoo Lee"
+    ],
+    "published": "2026-12-11",
+    "source": "https://arxiv.org/abs/2612.18079",
+    "arxiv": "2612.18079",
+    "doi": null,
+    "group": "policy",
+    "representation": "discrete",
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "多视角",
+      "视频预训练"
+    ],
+    "summary": "GLA用MVP-LAM v2从多机位操作视频提取共用动作码。它先为各视角单独建模与任务无关的变化，再聚合同步视角，用共享码教视觉语言模型预测动作，同时训练连续控制。",
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-11T07:18:56Z",
+    "added_at": "2026-12-15T04:30:38Z"
+  },
+  {
+    "id": "2612.19032",
+    "title": "Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation",
+    "authors": [
+      "Juncheng Mu",
+      "Chengyu Bai",
+      "Longfei Li",
+      "Chenxiao Zhang",
+      "Youliang Zhang",
+      "Shaoting Qiao",
+      "Heyuan Yao",
+      "Hao Luo",
+      "Zhilong Zhang",
+      "Guanghao Li",
+      "Shanghang Zhang",
+      "Boyi Li",
+      "Huazhe Xu",
+      "Qian Wang"
+    ],
+    "published": "2026-12-11",
+    "group": "policy",
+    "representation": "continuous",
+    "summary": "VTA先生成完成一个子任务的第一视角视频。逆动力学模型把想象中的运动压缩成可反复读取的动作记忆，策略每一步结合这份记忆和实时三视角画面，重新决定机械臂怎么动。",
+    "source": "https://arxiv.org/abs/2612.19032",
+    "arxiv": "2612.19032",
+    "doi": null,
+    "code": null,
+    "project": "https://visual-thought-action-model.github.io/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-11T18:59:17Z",
+    "model_types": [
+      "逆动力学辅助策略"
+    ],
+    "tags": [
+      "逆动力学",
+      "视频预训练"
+    ],
+    "added_at": "2026-12-15T04:30:38Z"
+  },
+  {
+    "id": "2612.19402",
+    "title": "VIREO: Visual-Inertial-based Reconstruction with Euclidean-Distance Optimization",
+    "authors": [
+      "Yuze Du",
+      "Chuchu Chen",
+      "Zijun Sha",
+      "Guoquan Huang"
+    ],
+    "published": "2026-12-11",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "VIREO用单目相机和惯性传感器跟踪运动。每到关键帧，系统用少量米制地标校正稠密点图的尺度，再根据相邻点图之间的距离调整相机位姿，减少拼接重影。",
+    "source": "https://arxiv.org/abs/2612.19402",
+    "arxiv": "2612.19402",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-11T21:21:45Z",
+    "model_types": [
+      "视觉惯性在线重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "相机位姿",
+      "度量深度"
+    ],
+    "added_at": "2026-12-15T04:30:38Z"
+  },
+  {
+    "id": "2612.19475",
+    "title": "Bri4Dge: Bridging Agent Reasoning with World Model Prediction through 4D Point Steering",
+    "authors": [
+      "Howard Ji",
+      "Yang Zheng",
+      "Chongkai Gao",
+      "Boyang Deng",
+      "Yining Hong",
+      "Gordon Wetzstein",
+      "Leonidas Guibas"
+    ],
+    "published": "2026-12-11",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "Bri4Dge把当前图像和米制点云编码进视频扩散模型，同时生成未来画面和三维点轨迹。视觉语言智能体检查零件是否对准，按实际距离修改局部轨迹。模型据此重新生成未来，再仅从点轨迹潜码解出机器人动作。",
+    "source": "https://arxiv.org/abs/2612.19475",
+    "arxiv": "2612.19475",
+    "doi": null,
+    "code": null,
+    "project": "https://lol-png.github.io/bri4dge/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-11T23:12:13Z",
+    "model_types": [
+      "四维点轨迹世界模型"
+    ],
+    "tags": [
+      "单环节方法",
+      "专项评测",
+      "四维运动重建",
+      "机器人控制"
+    ],
+    "added_at": "2026-12-15T04:30:38Z"
+  },
+  {
+    "id": "2612.19776",
+    "title": "Smart Laziness Makes Efficient Spatial Intelligence: Exploring View Compensation for Spatial MLLMs",
+    "authors": [
+      "Zhenyu Lu",
+      "Liupeng Li",
+      "Haoqian Kang",
+      "Ying Luo",
+      "Chengkai Zhuang",
+      "Ke Chen",
+      "Jinpeng Wang"
+    ],
+    "published": "2026-12-12",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "Spatial-VCD保留关键帧的完整视觉特征。对两帧之间的画面，先估计相机换视角造成的变化，再挑出仍难解释的局部几何，把这些区域压成少量词元送给语言模型。",
+    "source": "https://arxiv.org/abs/2612.19776",
+    "arxiv": "2612.19776",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-12T08:59:53Z",
+    "model_types": [
+      "视频几何问答模型"
+    ],
+    "tags": [
+      "联合方法",
+      "空间问答",
+      "视觉词元压缩"
+    ],
+    "added_at": "2026-12-15T04:30:38Z"
+  },
+  {
+    "id": "2612.19952",
+    "title": "VERA-3D: When Should an Agent Revise Its 3D Object Memory?",
+    "authors": [
+      "Runxiang Wang",
+      "Jingwei Qi",
+      "Xiqing Guo"
+    ],
+    "published": "2026-12-12",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "VERA-3D把只检测到一次的物体表面投回后续视图。若表面可见却没有匹配检测，就用分割轮廓和局部深度判断它究竟是漏检的实物还是先前的误检，再调整物体存在的可信度。",
+    "source": "https://arxiv.org/abs/2612.19952",
+    "arxiv": "2612.19952",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-12T13:17:44Z",
+    "model_types": [
+      "物体级三维记忆"
+    ],
+    "tags": [
+      "联合方法",
+      "物体级记忆",
+      "空间问答"
+    ],
+    "added_at": "2026-12-15T04:30:38Z"
+  },
+  {
+    "id": "2612.20218",
+    "title": "EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models",
+    "authors": [
+      "Faisal Ahmed",
+      "John Quarles",
+      "Kevin Desai"
+    ],
+    "published": "2026-12-12",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "EgoShift要求模型看一张室内图，推断相机按指定方向转动后物体落在哪个方位。作者先用相机几何列出每种转动允许的答案，再在各组内平衡选项，量出只读转动指令能拿到多少分。",
+    "source": "https://arxiv.org/abs/2612.20218",
+    "arxiv": "2612.20218",
+    "doi": null,
+    "code": "https://github.com/UTSA-VIRLab/EgoShift",
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-12T20:10:53Z",
+    "model_types": [
+      "空间推理评测"
+    ],
+    "tags": [
+      "专项评测",
+      "参考系变换",
+      "空间问答"
+    ],
+    "added_at": "2026-12-15T04:30:38Z"
+  },
+  {
+    "id": "2612.20272",
+    "title": "Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models",
+    "authors": [
+      "Dan Haramati",
+      "Chandradithya S Jonnalagadda",
+      "Akhil Bagaria",
+      "George Konidaris"
+    ],
+    "published": "2026-12-12",
+    "source": "https://arxiv.org/abs/2612.20272",
+    "arxiv": "2612.20272",
+    "doi": null,
+    "group": "world",
+    "representation": "continuous",
+    "model_types": [
+      "潜动作状态世界模型",
+      "策略模型"
+    ],
+    "tags": [
+      "分层控制",
+      "长时规划"
+    ],
+    "summary": "Te-LAWM从相隔K步的状态反推一个潜动作，再用它预测整段运动的终点。规划器从当前状态采样多个潜动作，跨段推演后选择高价值子目标，让短程策略负责执行。",
+    "code": "https://github.com/DanHrmti/TeLAWM",
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-12T22:07:43Z",
+    "added_at": "2026-12-15T04:30:38Z"
+  },
+  {
+    "id": "2612.20739",
+    "title": "EvolveWM: Sustaining Continuous World State Evolution in World Models",
+    "authors": [
+      "Junjie Yang",
+      "Yixuan Ding",
+      "Ruijie Quan",
+      "Yi Yang"
+    ],
+    "published": "2026-12-13",
+    "group": "code",
+    "representation": "program",
+    "summary": "EvolveWM把初始画面和任务拆成实体、状态变量与演化规则，编写一段按世界时间运行的程序。物体离开视野后程序继续更新，重新出现时用当前状态生成参考画面，交给冻结的视频模型渲染。",
+    "source": "https://arxiv.org/abs/2612.20739",
+    "arxiv": "2612.20739",
+    "doi": null,
+    "code": null,
+    "project": "https://sanity2023.github.io/EvolveWM_Webpage/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-13T13:11:38Z",
+    "model_types": [
+      "核心方法",
+      "可执行世界模型"
+    ],
+    "tags": [
+      "程序控制",
+      "生成渲染"
+    ],
+    "added_at": "2026-12-15T04:30:38Z"
+  },
+  {
+    "id": "2612.20859",
+    "title": "CogSpace: Unleashing Spatial Intelligence in MLLMs via Decoupled Cognitive Agent",
+    "authors": [
+      "Haolin Yu",
+      "Yingming Li"
+    ],
+    "published": "2026-12-13",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "CogSpace把多视图里的物体放进同一个有米制尺度的三维场景。语言模型只需描述要站在哪里、朝哪里看、比较哪两个对象。代码智能体把这些操作翻译成程序，在场景中执行后返回答案。",
+    "source": "https://arxiv.org/abs/2612.20859",
+    "arxiv": "2612.20859",
+    "doi": null,
+    "code": "https://github.com/fhfjsd1/CogSpace",
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-13T15:13:36Z",
+    "model_types": [
+      "工具增强空间推理"
+    ],
+    "tags": [
+      "联合方法",
+      "空间问答",
+      "参考系变换"
+    ],
+    "added_at": "2026-12-15T04:30:38Z"
   }
 ]
