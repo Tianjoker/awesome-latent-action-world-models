@@ -753,20 +753,21 @@
       }
     },
     "2610.18855": {
-      "version": "arXiv v3",
       "source": "https://arxiv.org/html/2610.18855v3",
+      "version": "arXiv v3",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
       "abstract": {
-        "text": "Contact-rich manipulation requires robots to coordinate not only where to move, but also how contact and force should evolve throughout an interaction. Yet most robot policies represent actions primarily as motion trajectories, using tactile signals as inputs or auxiliary prediction targets without explicitly encoding contact dynamics in the action representation. We propose ILA (Interaction Latents as Actions), which uses decodable interaction latents that jointly capture the evolution of motion, contact, and force application as policy action units, providing a shared representation for action generation, evaluation, and offline improvement. We learn these latents through visually conditioned joint action-tactile reconstruction with a time-conditioned implicit decoder. Using them as flow-matching generation targets supports post-training of pretrained vision-language-action models (VLAs) and world action models (WAMs), as well as training flow-matching policies from scratch. A shared decoder maps generated latents to executable actions. For offline improvement, we learn a tactile-conditioned expert reference model from interaction latents encoded from expert demonstrations. The resulting expert-consistency rewards guide weighted learning from successful rollouts, while observation-compatible expert references guide correction of low-reward predictions from failed rollouts. Across three policy families, ILA improves success rates averaged over four real-world tasks by 21.0-36.5 percentage points relative to tactile-conditioned direct-action baselines. Controlled comparisons support joint motion-contact encoding, with further evidence of representation transfer on new tasks, policy gains in simulation, and expert-guided offline improvement. Project website: this https URL.",
-        "source": "https://arxiv.org/abs/2610.18855v3"
+        "text": "how contact and force should evolve throughout an interaction",
+        "source": "https://arxiv.org/abs/2610.18855v3",
+        "excerpt": true
       },
       "contributions": {
+        "source": "https://arxiv.org/html/2610.18855v3#S1.I1.i1.p1.1",
         "items": [
-          "Interaction latents as policy actions. We introduce a decodable action representation that jointly captures motion, contact, and force evolution, and use it as a common generation target across VLA, WAM, and flow-matching policies.",
-          "Interaction-space evaluation and offline improvement. We use expert demonstrations to define tactile-conditioned expert-consistency rewards in the same latent space, combining reward-weighted learning from successful rollouts with observation-compatible expert correction of failed interactions.",
-          "Systematic evaluation of interaction latent actions. Experiments across three policy families on four real-world tasks, together with a six-task simulation benchmark, demonstrate the effectiveness of ILA. Ablations, representation analyses, transfer experiments,and offline improvement studies support interaction latents for policy learning and improvement."
+          "We introduce a decodable action representation that jointly captures motion, contact, and force evolution"
         ],
-        "source": "https://arxiv.org/html/2610.18855v3#S1.I1",
-        "status": "explicit"
+        "excerpt": true,
+        "status": "passage"
       }
     },
     "2610.19327": {
@@ -3305,18 +3306,19 @@
     "2612.01144": {
       "version": "arXiv v3",
       "source": "https://arxiv.org/html/2612.01144v3",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
       "abstract": {
-        "text": "Code world models combine executable scene programs with video diffusion for physically structured simulation, yet existing pipelines compile full scripts before offline rendering. Consequently, mid-stream user edits take minutes and force full prefix recomputation, while open-loop execution prevents the code policy from learning from rendered frames. We introduce FastCWM, a chunk-synchronized code world model that allows users to steer a simulation in seconds without re-rendering prefix history and learns from its own rendered feedback. At each $17$-frame causal chunk, a code agent emits compact state-transition patches $\\Delta c_t$ over explicit $3$D proxies, while a $4$-step streaming renderer synthesizes matching video frames over a sliding key-value cache so edits branch immediately from cached memory. One-to-one chunk alignment further enables render-in-the-loop learning during offline training, where physical and visual verifiers localize errors to individual patches and resample suffixes from cached states before distilling repairs into single-pass inference. Evaluated on our FastCWM-Bench suite across five rigid-body and articulated domains plus a held-out split, FastCWM runs at $0.38\\times$ real-time playback pacing ($1.85$ s per $0.71$ s chunk on five H$100$ GPUs) while keeping interactive edit latency to $3.73$ s ($4.3$ s warm start) and reaching $83.1\\%$ task success. We plan to release the model weights and source code.",
-        "source": "https://arxiv.org/abs/2612.01144v3"
+        "text": "existing pipelines compile full scripts before offline rendering",
+        "source": "https://arxiv.org/abs/2612.01144v3",
+        "excerpt": true
       },
       "contributions": {
         "items": [
-          "Synchronized Code World Modeling. FastCWM couples incremental executable 3D updates with 4-step shared-cache rendering so mid-stream edits keep prefix state and video history.",
-          "Render-in-the-Loop Policy Learning. Chunk-aligned physical and visual verification localizes suffix resampling to failing patches and distills repairs into single-pass policy inference.",
-          "Benchmark and Controlled Evaluation. We establish FastCWM-Bench with a held-out split, paired counterfactual branches, simulator ground-truth kinematics, and controlled single-variable ablations."
+          "Synchronizing incremental code patches with KV-cached rendering enables mid-stream branching"
         ],
-        "source": "https://arxiv.org/html/2612.01144v3#S1.I2",
-        "status": "explicit"
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.01144v3#S1.I1.i1.p1.1",
+        "excerpt": true
       }
     },
     "2611.41729": {
@@ -5383,6 +5385,582 @@
         ],
         "source": "https://arxiv.org/html/2612.09464v1#S1.p4.1",
         "excerpt": true
+      }
+    },
+    "2612.23932": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.23932v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Multi-view spatial reasoning requires integrating partial observations of a scene",
+        "source": "https://arxiv.org/abs/2612.23932v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We develop a training data pipeline that combines task-specific camera planning"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.23932v1#S1.I1.i2.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.23658": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.23658v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "integrating current observations with accumulated experiences",
+        "source": "https://arxiv.org/abs/2612.23658v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "Construct3R first partitions it into overlapping subsequences and reconstructs local geometry"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.23658v1#S1.p5.1",
+        "excerpt": true
+      }
+    },
+    "2612.22103": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.22103v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "most existing approaches target static scenes",
+        "source": "https://arxiv.org/abs/2612.22103v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose a new point-to-patch querying paradigm"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.22103v1#S1.I1.i2.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.24114": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.24114v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Elevated outdoor observations bring geometry, motion, and connectivity into a common scene",
+        "source": "https://arxiv.org/abs/2612.24114v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce SIGHT-Bench, built from stationary elevated cameras with changing viewing directions."
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.24114v1#S1.p3.1",
+        "excerpt": true
+      }
+    },
+    "2612.20969": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.20969v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Classical 3D reconstruction of faces and bodies",
+        "source": "https://arxiv.org/abs/2612.20969v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "A two-pass optimization scheme combining event-tracked landmarks"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.20969v1#S1.I1.i2.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.21741": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.21741v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "omnidirectional stereo matching (OSM) with multiple fisheye cameras",
+        "source": "https://arxiv.org/abs/2612.21741v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce an STR loss that advances practical unsupervised OSM"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.21741v1#S1.I1.i2.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.22227": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.22227v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Can these same priors guide iterative refinement of the reconstruction?",
+        "source": "https://arxiv.org/abs/2612.22227v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We separate endpoint prediction from pose updates."
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.22227v1#S1.I1.i2.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.22443": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.22443v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "objects retain complete geometry, scene-relative size, and temporal state",
+        "source": "https://arxiv.org/abs/2612.22443v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We provide separate object-aligned and scene-grounded evaluations across three real-world domains"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.22443v1#S1.I1.i3.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.22925": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.22925v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "video diffusion models offer a stronger foundation for scaling 3D reconstruction",
+        "source": "https://arxiv.org/abs/2612.22925v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "a feed-forward reconstruction architecture that converts pretrained video diffusion priors"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.22925v1#S1.I1.i1.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.22924": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.22924v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "a few perspective images enables immersive exploration of real-world scenes",
+        "source": "https://arxiv.org/abs/2612.22924v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "a flexible conditioning scheme that combines panoramic point-cloud renders"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.22924v1#S1.I1.i1.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.21270": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.21270v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "producing redundant Gaussians in dense-view settings",
+        "source": "https://arxiv.org/abs/2612.21270v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose a Sensitivity Aware Decoder that restores pruned regions"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.21270v1#S1.p12.1",
+        "excerpt": true
+      }
+    },
+    "2612.25145": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.25145v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "We introduce MapSplat",
+        "source": "https://arxiv.org/abs/2612.25145v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We augment feed-forward geometry transformers with a Gaussian head and replace per-view depth supervision with novel-view depth rendering supervision"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.25145v1#S1.I1.i1.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.24275": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.24275v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Reconstructing evolving 3D scenes from egocentric videos remains challenging",
+        "source": "https://arxiv.org/abs/2612.24275v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce contact-gated, globally shared adaptive opacity steps over time-independent world-frame Gaussians."
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.24275v1#S1.I1.i2.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.23448": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.23448v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Jointly reconstructing human motion, scene geometry, and camera trajectories",
+        "source": "https://arxiv.org/abs/2612.23448v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "A generative motion refinement module that fuses generated and observed motions via a learned gate"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.23448v1#S1.I1.i3.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.23577": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.23577v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Feed-forward 3DGS methods avoid costly per-scene optimization.",
+        "source": "https://arxiv.org/abs/2612.23577v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We design a training-free, similarity-based 3D token merging strategy that combines feature similarity and spatial distance"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.23577v1#S1.I1.i2.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.18012": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.18012v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Synchronizing the 3D physical world with its digital counterparts",
+        "source": "https://arxiv.org/abs/2612.18012v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose VGTT as a novel 3D wireless transmission paradigm"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.18012v1#S1.I1.i1.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.18343": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.18343v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "3D Gaussian Splatting (3DGS) enables photorealistic reconstruction",
+        "source": "https://arxiv.org/abs/2612.18343v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "an object’s physical role determines how it is reconstructed and placed in the scene"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.18343v1#S1.p4.1",
+        "excerpt": true
+      }
+    },
+    "2612.14409": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.14409v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Overlapping satellite maps capture buildings from different viewing directions",
+        "source": "https://arxiv.org/abs/2612.14409v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce MapLift, which combines predicted height and projection with the map grid"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.14409v1#S1.I1.i3.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.22564": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.22564v1",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "abstract": {
+        "text": "an agent must reconstruct an observed 3D scene",
+        "source": "https://arxiv.org/abs/2612.22564v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We construct 4DCodeArena, an expert-verified benchmark"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.22564v1#S1.I1.i1.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.22951": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.22951v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "keep evolving outside the current view",
+        "source": "https://arxiv.org/abs/2612.22951v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We present JiT-World, an agentic world model"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.22951v1#S1.I1.i1.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.25010": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.25010v1",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "abstract": {
+        "text": "CSVR maintains a persistent 3D simulation",
+        "source": "https://arxiv.org/abs/2612.25010v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "uses paired engine views to train a causal renderer"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.25010v1#S1.I1.i1.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.24488": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.24488v1",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "abstract": {
+        "text": "they reconstruct rather than inherit scene states across cuts",
+        "source": "https://arxiv.org/abs/2612.24488v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We reformulate novel-to-film generation as coupled world execution and observation"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.24488v1#S1.I1.i1.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.22396": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.22396v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "faithful physical dynamics and causal consequences",
+        "source": "https://arxiv.org/abs/2612.22396v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "An agentic, programmable, and interactive world model."
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.22396v1#S1.I1.i2.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.20635": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.20635v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "specifies operating modes and dependencies on assembly states",
+        "source": "https://arxiv.org/abs/2612.20635v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We present ArtiLogic, a framework that automatically generates functional 3D appliances"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.20635v1#S1.I1.i1.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.22690": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.22690v1",
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "abstract": {
+        "text": "This pipeline converts annotated real driving scenes into Scenic programs for CARLA.",
+        "source": "https://arxiv.org/abs/2612.22690v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "a pipeline that turns each described scene into a Scenic program"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.22690v1#S1.p3.1",
+        "excerpt": true
+      }
+    },
+    "2612.24569": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.24569v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "floor-plan-conditioned indoor walkthrough generation",
+        "source": "https://arxiv.org/abs/2612.24569v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose Design2Real and an agent-driven 3D scene programming method"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.24569v1#S1.I1.i1.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.23819": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.23819v1",
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "abstract": {
+        "text": "Enterprise applications are often closed source",
+        "source": "https://arxiv.org/abs/2612.23819v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "EES, a framework that reconstructs application-specific enterprise dynamics from user manuals"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.23819v1#S1.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.21056": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.21056v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "we derive 2D room layouts from shared 3D geometry",
+        "source": "https://arxiv.org/abs/2612.21056v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce CoReGen, a language-driven agentic framework for generating physically interactive environments"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.21056v1#S1.I1.i1.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.24271": {
+      "source": "https://arxiv.org/html/2612.24271v1",
+      "version": "arXiv v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "pixel-level future prediction entangles action-induced visual changes",
+        "source": "https://arxiv.org/abs/2612.24271v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "source": "https://arxiv.org/html/2612.24271v1#S1.I1.i1.p1.1",
+        "items": [
+          "We propose DRAWAM, a framework that aligns learnable queries in the action stream with dynamic transition representations"
+        ],
+        "excerpt": true,
+        "status": "passage"
+      }
+    },
+    "2612.22658": {
+      "source": "https://arxiv.org/html/2612.22658v1",
+      "version": "arXiv v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "modeling object physical dynamics",
+        "source": "https://arxiv.org/abs/2612.22658v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "source": "https://arxiv.org/html/2612.22658v1#S1.I1.i1.p1.1",
+        "items": [
+          "We introduce a spatiotemporal motion representation that unifies heterogeneous video data across diverse embodiments"
+        ],
+        "excerpt": true,
+        "status": "passage"
+      }
+    },
+    "2612.09925": {
+      "source": "https://arxiv.org/html/2612.09925v1",
+      "version": "arXiv v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "they show where the hands move but not how firmly they press",
+        "source": "https://arxiv.org/abs/2612.09925v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "source": "https://arxiv.org/html/2612.09925v1#S1.p5.1",
+        "items": [
+          "we introduce ConAct (Contact as Action), a bimanual policy for multi-fingered hands"
+        ],
+        "excerpt": true,
+        "status": "passage"
+      }
+    },
+    "2612.00919": {
+      "source": "https://arxiv.org/html/2612.00919v2",
+      "version": "arXiv v2",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "continuous control and discrete token sequences",
+        "source": "https://arxiv.org/abs/2612.00919v2",
+        "excerpt": true
+      },
+      "contributions": {
+        "source": "https://arxiv.org/html/2612.00919v2#S1.I1.i1.p1.1",
+        "items": [
+          "We propose a residual ordered action tokenization framework named ROAT"
+        ],
+        "excerpt": true,
+        "status": "passage"
       }
     }
   }

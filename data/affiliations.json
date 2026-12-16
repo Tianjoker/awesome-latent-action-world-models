@@ -770,16 +770,12 @@
         "type": "大学"
       },
       {
-        "name": "Anyverse Robotics",
-        "type": "企业"
+        "name": "Beijing Institute of Technology",
+        "type": "大学"
       },
       {
         "name": "Open-Phoenix Team",
         "type": "其他"
-      },
-      {
-        "name": "Beijing Institute of Technology",
-        "type": "大学"
       },
       {
         "name": "University of Chinese Academy of Sciences",
@@ -788,9 +784,13 @@
       {
         "name": "Fudan University",
         "type": "大学"
+      },
+      {
+        "name": "University of California, Berkeley",
+        "type": "大学"
       }
     ],
-    "source": "https://arxiv.org/html/2610.18855"
+    "source": "https://arxiv.org/html/2610.18855v3"
   },
   "2610.19327": {
     "institutions": [
@@ -3196,7 +3196,7 @@
   "2612.01144": {
     "institutions": [
       {
-        "name": "Carnegie Mellon University",
+        "name": "Tsinghua University",
         "type": "大学"
       },
       {
@@ -3205,6 +3205,10 @@
       },
       {
         "name": "City College of New York",
+        "type": "大学"
+      },
+      {
+        "name": "Carnegie Mellon University",
         "type": "大学"
       },
       {
@@ -3220,7 +3224,7 @@
         "type": "大学"
       }
     ],
-    "source": "https://arxiv.org/html/2612.01144v2"
+    "source": "https://arxiv.org/html/2612.01144v3"
   },
   "2611.41729": {
     "institutions": [
@@ -5118,5 +5122,501 @@
         "type": "大学"
       }
     ]
+  },
+  "2612.23932": {
+    "institutions": [
+      {
+        "name": "Beihang University",
+        "type": "大学"
+      },
+      {
+        "name": "Shanghai Jiao Tong University",
+        "type": "大学"
+      },
+      {
+        "name": "Shanghai Innovation Institute",
+        "type": "研究机构"
+      },
+      {
+        "name": "Shanghai Artificial Intelligence Laboratory",
+        "type": "研究机构"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.23932v1"
+  },
+  "2612.23658": {
+    "institutions": [
+      {
+        "name": "Beijing Jiaotong University",
+        "type": "大学"
+      },
+      {
+        "name": "Visual Intelligence + X International Cooperation Joint Laboratory of the Ministry of Education",
+        "type": "研究机构"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.23658v1"
+  },
+  "2612.22103": {
+    "institutions": [
+      {
+        "name": "University of Oxford",
+        "type": "大学"
+      },
+      {
+        "name": "FAR, Amazon",
+        "type": "企业"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.22103v1"
+  },
+  "2612.24114": {
+    "institutions": [
+      {
+        "name": "Inner Mongolia Normal University",
+        "type": "大学"
+      },
+      {
+        "name": "Dalian University of Technology",
+        "type": "大学"
+      },
+      {
+        "name": "Nanyang Technological University",
+        "type": "大学"
+      },
+      {
+        "name": "China Tower Corporation Limited",
+        "type": "企业"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.24114v1"
+  },
+  "2612.20969": {
+    "institutions": [
+      {
+        "name": "University of Zurich",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.20969v1"
+  },
+  "2612.21741": {
+    "institutions": [
+      {
+        "name": "Jeonbuk National University",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.21741v1"
+  },
+  "2612.22227": {
+    "institutions": [
+      {
+        "name": "Nantong University",
+        "type": "大学"
+      },
+      {
+        "name": "Southeast University",
+        "type": "大学"
+      },
+      {
+        "name": "Nanjing University of Science and Technology",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.22227v1"
+  },
+  "2612.22443": {
+    "institutions": [
+      {
+        "name": "Nanyang Technological University",
+        "type": "大学"
+      },
+      {
+        "name": "Huazhong University of Science and Technology",
+        "type": "大学"
+      },
+      {
+        "name": "Beijing Institute of Technology",
+        "type": "大学"
+      },
+      {
+        "name": "Xiaomi Corporation",
+        "type": "企业"
+      },
+      {
+        "name": "The University of Hong Kong",
+        "type": "大学"
+      },
+      {
+        "name": "Westlake University",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.22443v1"
+  },
+  "2612.22925": {
+    "institutions": [
+      {
+        "name": "Carnegie Mellon University",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.22925v1"
+  },
+  "2612.22924": {
+    "institutions": [
+      {
+        "name": "Carnegie Mellon University",
+        "type": "大学"
+      },
+      {
+        "name": "Meta Reality Labs",
+        "type": "企业"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.22924v1"
+  },
+  "2612.21270": {
+    "institutions": [
+      {
+        "name": "Indian Institute of Science, Bangalore",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.21270v1"
+  },
+  "2612.25145": {
+    "institutions": [
+      {
+        "name": "Carnegie Mellon University",
+        "type": "大学"
+      },
+      {
+        "name": "Robert Bosch GmbH, Corporate Research",
+        "type": "企业"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.25145v1"
+  },
+  "2612.24275": {
+    "institutions": [
+      {
+        "name": "Southern University of Science and Technology",
+        "type": "大学"
+      },
+      {
+        "name": "Harbin Institute of Technology",
+        "type": "大学"
+      },
+      {
+        "name": "Shenzhen University",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.24275v1"
+  },
+  "2612.23448": {
+    "institutions": [
+      {
+        "name": "ETH Zürich",
+        "type": "大学"
+      },
+      {
+        "name": "Meta Reality Labs",
+        "type": "企业"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.23448v1"
+  },
+  "2612.23577": {
+    "institutions": [
+      {
+        "name": "East China University of Science and Technology",
+        "type": "大学"
+      },
+      {
+        "name": "Shanghai Open University",
+        "type": "大学"
+      },
+      {
+        "name": "Shanghai Aerospace Equipments Manufacturer Co., Ltd.",
+        "type": "企业"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.23577v1"
+  },
+  "2612.18012": {
+    "institutions": [
+      {
+        "name": "Beijing University of Posts and Telecommunications",
+        "type": "大学"
+      },
+      {
+        "name": "Shanghai Jiao Tong University",
+        "type": "大学"
+      },
+      {
+        "name": "Chongqing University of Posts and Telecommunications",
+        "type": "大学"
+      },
+      {
+        "name": "University of Electronic Science and Technology of China",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.18012v1"
+  },
+  "2612.18343": {
+    "institutions": [
+      {
+        "name": "Shanghai Jiao Tong University",
+        "type": "大学"
+      },
+      {
+        "name": "Xiaomi Robotics",
+        "type": "企业"
+      },
+      {
+        "name": "Beijing Key Laboratory of Intelligent Driving Foundation Models and Simulation",
+        "type": "研究机构"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.18343v1"
+  },
+  "2612.14409": {
+    "institutions": [
+      {
+        "name": "Northwestern Polytechnical University",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.14409v1"
+  },
+  "2612.22564": {
+    "institutions": [
+      {
+        "name": "Tsinghua University",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.22564v1"
+  },
+  "2612.22951": {
+    "institutions": [
+      {
+        "name": "Zhejiang University",
+        "type": "大学"
+      },
+      {
+        "name": "Tencent ARC Lab",
+        "type": "企业"
+      },
+      {
+        "name": "Nanjing University",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.22951v1"
+  },
+  "2612.25010": {
+    "institutions": [
+      {
+        "name": "Tsinghua University",
+        "type": "大学"
+      },
+      {
+        "name": "Nanyang Technological University",
+        "type": "大学"
+      },
+      {
+        "name": "Nanjing University",
+        "type": "大学"
+      },
+      {
+        "name": "The Hong Kong Polytechnic University",
+        "type": "大学"
+      },
+      {
+        "name": "The Hong Kong University of Science and Technology",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.25010v1"
+  },
+  "2612.24488": {
+    "institutions": [
+      {
+        "name": "Huazhong University of Science and Technology",
+        "type": "大学"
+      },
+      {
+        "name": "Monash University",
+        "type": "大学"
+      },
+      {
+        "name": "Shanghai University",
+        "type": "大学"
+      },
+      {
+        "name": "Fudan University",
+        "type": "大学"
+      },
+      {
+        "name": "Cornell University",
+        "type": "大学"
+      },
+      {
+        "name": "University of Science and Technology of China",
+        "type": "大学"
+      },
+      {
+        "name": "HappyWan Team, Alibaba Token Hub",
+        "type": "企业"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.24488v1"
+  },
+  "2612.22396": {
+    "institutions": [
+      {
+        "name": "HiDream.ai",
+        "type": "企业"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.22396v1"
+  },
+  "2612.20635": {
+    "institutions": [
+      {
+        "name": "ShanghaiTech University",
+        "type": "大学"
+      },
+      {
+        "name": "Eastern Institute of Technology, Ningbo",
+        "type": "大学"
+      },
+      {
+        "name": "Shanghai Jiao Tong University",
+        "type": "大学"
+      },
+      {
+        "name": "The University of Nottingham Ningbo China",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.20635v1"
+  },
+  "2612.22690": {
+    "institutions": [
+      {
+        "name": "University of California, Merced",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.22690v1"
+  },
+  "2612.23819": {
+    "institutions": [
+      {
+        "name": "Fujitsu Research",
+        "type": "研究机构"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.23819v1"
+  },
+  "2612.21056": {
+    "institutions": [
+      {
+        "name": "Peking University",
+        "type": "大学"
+      },
+      {
+        "name": "Xi’an Jiaotong University",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.21056v1"
+  },
+  "2612.24271": {
+    "institutions": [
+      {
+        "name": "The Chinese University of Hong Kong, Shenzhen",
+        "type": "大学"
+      },
+      {
+        "name": "Huazhong University of Science and Technology",
+        "type": "大学"
+      },
+      {
+        "name": "University of Science and Technology of China",
+        "type": "大学"
+      },
+      {
+        "name": "Jilin University",
+        "type": "大学"
+      },
+      {
+        "name": "Shanghai Jiao Tong University",
+        "type": "大学"
+      },
+      {
+        "name": "SLAI",
+        "type": "研究机构"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.24271v1"
+  },
+  "2612.22658": {
+    "institutions": [
+      {
+        "name": "The Hong Kong Polytechnic University",
+        "type": "大学"
+      },
+      {
+        "name": "Astribot",
+        "type": "企业"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.22658v1"
+  },
+  "2612.09925": {
+    "institutions": [
+      {
+        "name": "KAIST",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.09925v1"
+  },
+  "2612.00919": {
+    "institutions": [
+      {
+        "name": "Shanghai University",
+        "type": "大学"
+      },
+      {
+        "name": "Nankai University",
+        "type": "大学"
+      }
+    ],
+    "source": "https://arxiv.org/html/2612.00919v2"
+  },
+  "2612.24569": {
+    "institutions": [
+      {
+        "name": "Westlake University",
+        "type": "大学"
+      },
+      {
+        "name": "Nanyang Technological University",
+        "type": "大学"
+      },
+      {
+        "name": "Spellbrush",
+        "type": "企业"
+      }
+    ],
+    "source": "https://chenxi-song.github.io/design2real/"
   }
 }

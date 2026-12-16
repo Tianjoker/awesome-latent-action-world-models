@@ -2152,14 +2152,6 @@
     "status": "pending"
   },
   {
-    "title": "Residual Ordered Action Tokenization",
-    "arxiv": "2612.00919",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.00919",
-    "published": "2026-12-01",
-    "status": "pending"
-  },
-  {
     "title": "SPACE: Enabling Learning from Cross-Robot Data Toward Generalist Policies",
     "arxiv": "2606.24049",
     "doi": null,
@@ -3044,14 +3036,6 @@
     "status": "pending"
   },
   {
-    "title": "ConAct: Contact as Action for Multi-Fingered Robot Hand Policies from Human Videos",
-    "arxiv": "2612.09925",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.09925",
-    "published": "2026-12-06",
-    "status": "pending"
-  },
-  {
     "title": "WorldBind: Binding Intent and Consequence for Vision-Language-Action Policies",
     "arxiv": "2612.10297",
     "doi": null,
@@ -3428,15 +3412,6 @@
     "review_topic": "spatial"
   },
   {
-    "title": "MapLift: Multi-View Pointmap Prediction from Orthorectified Satellite Imagery",
-    "arxiv": "2612.14409",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.14409",
-    "published": "2026-12-09",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
     "title": "Mono4D: Lifting Single-Image 3D Gaussian Reconstruction to Coherent 4D Scenes from Monocular Videos",
     "arxiv": "2612.14568",
     "doi": null,
@@ -3518,28 +3493,10 @@
     "review_topic": "spatial"
   },
   {
-    "title": "VGTT: Feed-Forward Visual Geometry Token Transmission for 6G Immersive Communication",
-    "arxiv": "2612.18012",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.18012",
-    "published": "2026-12-11",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
     "title": "RPGNav: Reference-Route Progress Guidance for Online Topological Vision-Language Navigation",
     "arxiv": "2612.18229",
     "doi": null,
     "source": "https://arxiv.org/abs/2612.18229",
-    "published": "2026-12-11",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "RISC-3D: Reconstructing Interactive 3D Scenes from Real-World Captures",
-    "arxiv": "2612.18343",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.18343",
     "published": "2026-12-11",
     "status": "pending",
     "review_topic": "spatial"
@@ -3632,91 +3589,10 @@
     "status": "pending"
   },
   {
-    "title": "High-Speed Human Reconstruction with Events and Frames",
-    "arxiv": "2612.20969",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.20969",
-    "published": "2026-12-13",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "SensitiveSplat: Feed-Forward Controllable 3D Gaussian Splatting via Rendering Sensitivity and Self Distillation",
-    "arxiv": "2612.21270",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.21270",
-    "published": "2026-12-14",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "OS-Omni: Optimal Selection of Geometric Features for Unsupervised Omnidirectional Stereo Matching",
-    "arxiv": "2612.21741",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.21741",
-    "published": "2026-12-14",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
     "title": "Spatial learning for visually impaired students based on rapid 3D reconstruction",
     "arxiv": "2612.21798",
     "doi": null,
     "source": "https://arxiv.org/abs/2612.21798",
-    "published": "2026-12-14",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "VGGM-Nexus: Unified Visual Geometry-Grounded Model",
-    "arxiv": "2612.22103",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.22103",
-    "published": "2026-12-14",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "GeoPilot: Pretrained Geometry Transformers as Endpoint Predictors for Iterative 3D Reconstruction",
-    "arxiv": "2612.22227",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.22227",
-    "published": "2026-12-14",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "Beyond Observed Surfaces: Grounding Complete Object Geometry in 4D Scene Reconstruction",
-    "arxiv": "2612.22443",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.22443",
-    "published": "2026-12-14",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
-    "arxiv": "2612.22924",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.22924",
-    "published": "2026-12-14",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
-    "arxiv": "2612.22925",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.22925",
-    "published": "2026-12-14",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
-    "arxiv": "2612.22951",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.22951",
     "published": "2026-12-14",
     "status": "pending",
     "review_topic": "spatial"
@@ -3976,5 +3852,95 @@
     "source": "https://doi.org/10.1145/3757377.3763966",
     "published": "2025-12-14",
     "status": "pending"
+  },
+  {
+    "title": "Tour the World Using Internet Photos",
+    "arxiv": "2612.25140",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.25140",
+    "published": "2026-12-15",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Reconstruct to Recognize: Geometric Pretraining as a Foundation for Visual Disambiguation",
+    "arxiv": "2612.25124",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.25124",
+    "published": "2026-12-15",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "JODY: Joint Dynamic Actor Graph and Scene Reconstruction",
+    "arxiv": "2612.24861",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.24861",
+    "published": "2026-12-15",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "On-the-Fly S3D: Online Open-Vocabulary Semantic 3D Reconstruction from UAV Imagery",
+    "arxiv": "2612.24560",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.24560",
+    "published": "2026-12-15",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "CountRnG: Make Every Training Sample Count in Unified 3D Reconstruction",
+    "arxiv": "2612.24299",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.24299",
+    "published": "2026-12-15",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Magnifier3R: A Feed-Forward 3R Framework for Ultra High-Resolution Aerial Imagery",
+    "arxiv": "2612.24119",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.24119",
+    "published": "2026-12-15",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Invers3R: Streaming Scene-scale Inverse Rendering",
+    "arxiv": "2612.23760",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.23760",
+    "published": "2026-12-15",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Learning Affinities, Optimizing Identities: Minimum Cost Multicut for 3D Object Mapping",
+    "arxiv": "2612.23742",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.23742",
+    "published": "2026-12-15",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Rigid Positional Encoding for Multi-View Transformers",
+    "arxiv": "2612.23668",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.23668",
+    "published": "2026-12-15",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "RoboWorld4D: A Coherent 4D World Model Toward Real-Time Scene Forecasting for Robotic Manipulation",
+    "arxiv": "2612.23210",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.23210",
+    "published": "2026-12-14",
+    "status": "pending",
+    "review_topic": "spatial"
   }
 ]
