@@ -5010,21 +5010,20 @@
       }
     },
     "2612.19402": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2612.19402v1",
-      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.19402v2",
       "abstract": {
-        "text": "regressing dense pointmaps from images",
-        "source": "https://arxiv.org/abs/2612.19402v1",
-        "excerpt": true
+        "text": "While recent feed-forward 3D reconstruction models offer a powerful vision-based solution by regressing dense pointmaps from images, their inherent scale ambiguity, cross-frame inconsistency, and unconstrained computational cost hinder long-horizon and/or real-time deployment. This paper presents an online visual-inertial-based reconstruction framework with Euclidean-distance pose optimization that integrates three modules: (i) Visual-Inertial Motion Tracking as frontend (ii) Per-keyframe dense pointmap prediction, with customized keyframe selection, a feed-forward 3D reconstruction network to predict dense pointmap and sparse-to-dense depth alignment to recover metric-scale pointmap, and (iii) Euclidean Distance Field (EDF)-based pose optimization to efficiently refine the current keyframe pose, without analytical (re-)evaluation of distance residuals in optimization iterations. The refined keyframe pose and its uncertainty serve as a global pose measurement fed back to the frontend to reduce long-term drift. Extensive evaluations on the public benchmarking datasets demonstrate the proposed VIREO achieves superior localization accuracy and dense reconstruction fidelity over the state-of-the-art (SOTA) methods. Moreover, we successfully deploy it on a humanoid robot, processing a 5900-frame sequence entirely on a Jetson Orin NX (16,GB) and achieving real-time navigation with approximately 10 FPS dense reconstruction on selected keyframes.",
+        "source": "https://arxiv.org/abs/2612.19402v2"
       },
       "contributions": {
         "items": [
-          "We develop a novel EDF-based pose optimization to efficiently align the scaled 3D keyframe pointmaps"
+          "We propose an online monocular visual-inertial-based reconstruction system with Euclidean-distance optimization (VIREO) by efficiently using VINS as frontend motion tracking and a novel EDF-optimized 3D reconstruction backend, to produce metric-scale, geometrically consistent 3D point cloud and accurate motion tracking.",
+          "We develop a novel EDF-based pose optimization to efficiently align the scaled 3D keyframe pointmaps, without explicit search of geometric feature correspondences and analytical (re)evaluation of residuals.",
+          "We perform extensive evaluations showing that the proposed VIREO significantly improves pose estimation accuracy and metric fidelity while strictly maintaining real-time reconstruction performance onboard (10 FPS on selected keyframes)."
         ],
-        "status": "passage",
-        "source": "https://arxiv.org/html/2612.19402v1#S1.I1.i2.p1.1",
-        "excerpt": true
+        "source": "https://arxiv.org/html/2612.19402v2#S1.I1",
+        "status": "explicit"
       }
     },
     "2612.19032": {

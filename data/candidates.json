@@ -3942,5 +3942,221 @@
     "published": "2026-12-14",
     "status": "pending",
     "review_topic": "spatial"
+  },
+  {
+    "title": "Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos",
+    "arxiv": "2612.23185",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.23185",
+    "published": "2026-12-14",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "SemiColon: Learning Colonoscopy Geometry and Materials from Rendered Supervision",
+    "arxiv": "2612.23533",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.23533",
+    "published": "2026-12-15",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+    "arxiv": "2612.25144",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.25144",
+    "published": "2026-12-15",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "MoMo: Incremental Motion Modeling for Efficient Monocular 4D Gaussian Reconstruction",
+    "arxiv": "2612.25425",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.25425",
+    "published": "2026-12-15",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors",
+    "arxiv": "2612.25705",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.25705",
+    "published": "2026-12-16",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs",
+    "arxiv": "2612.25825",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.25825",
+    "published": "2026-12-16",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Cross-Modal Prior-Guided Training with Visual Foundation Models for Unsupervised LiDAR Point Cloud Registration",
+    "arxiv": "2612.26093",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.26093",
+    "published": "2026-12-16",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "InfraGen: Metric-Anchored and Morphology-Consistent Generative 3D Reconstruction of Roadside Infrastructure from Sparse Street-view Images",
+    "arxiv": "2612.26194",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.26194",
+    "published": "2026-12-16",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
+    "arxiv": "2612.26210",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.26210",
+    "published": "2026-12-16",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "StreamReason: Observer-Centric Streaming Reasoning over Persistent Spatial Memory",
+    "arxiv": "2612.26331",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.26331",
+    "published": "2026-12-16",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "PanoWorld 2.0: Closing the Loop for Whole-House Reconstruction and Generation",
+    "arxiv": "2612.26339",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.26339",
+    "published": "2026-12-16",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "CoFields: Learning Continuous Co-Membership Fields for 3D Instance Segmentation",
+    "arxiv": "2612.26390",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.26390",
+    "published": "2026-12-16",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "MemFrontier: Unifying Memory and Exploration for Long-Term Robot Navigation",
+    "arxiv": "2612.26544",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.26544",
+    "published": "2026-12-16",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "LORE: Streaming 3D Reconstruction with Local Recurrent Memory",
+    "arxiv": "2612.26849",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.26849",
+    "published": "2026-12-16",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "StreamRUA: Full-Duplex Streaming Robot-Use Agents",
+    "arxiv": "2612.26902",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.26902",
+    "published": "2026-12-16",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "SSUP3R: Geometric 3D Vision That Surpasses Its Supervision",
+    "arxiv": "2612.27153",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.27153",
+    "published": "2026-12-16",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Predicting Semantic Latents for Robust and Efficient World-Action Models",
+    "arxiv": "2612.24777",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.24777",
+    "published": "2026-12-15",
+    "status": "pending"
+  },
+  {
+    "title": "Identifying Embodiment Gaps as Context for Cross-Embodiment Robotic Policy Learning",
+    "arxiv": "2612.24804",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.24804",
+    "published": "2026-12-15",
+    "status": "pending"
+  },
+  {
+    "title": "Agentic Programming of Articulated Motion for Video Authoring and Editing",
+    "arxiv": "2612.25288",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.25288",
+    "published": "2026-12-15",
+    "status": "pending"
+  },
+  {
+    "title": "EffectVLA: Grounding Action Representations through Effect Prediction",
+    "arxiv": "2612.25986",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.25986",
+    "published": "2026-12-16",
+    "status": "pending"
+  },
+  {
+    "title": "LARO: Look-Ahead and Roll-Out with a Dual-Mode World-Action Model for Visual Navigation",
+    "arxiv": "2612.26008",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.26008",
+    "published": "2026-12-16",
+    "status": "pending"
+  },
+  {
+    "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+    "arxiv": "2612.26709",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.26709",
+    "published": "2026-12-16",
+    "status": "pending"
+  },
+  {
+    "title": "WAIM: Scaling Cross-Embodiment Manipulation with World Action Image Models",
+    "arxiv": "2612.26898",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.26898",
+    "published": "2026-12-16",
+    "status": "pending"
+  },
+  {
+    "title": "PAWM+: A Policy-Agnostic Plug-in World Model for Generalist Production Scheduling via Latent Action Imagination",
+    "arxiv": "2612.26977",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.26977",
+    "published": "2026-12-16",
+    "status": "pending"
+  },
+  {
+    "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
+    "arxiv": "2612.27229",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.27229",
+    "published": "2026-12-16",
+    "status": "pending"
   }
 ]
