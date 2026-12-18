@@ -5027,21 +5027,20 @@
       }
     },
     "2612.19032": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2612.19032v1",
-      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.19032v2",
       "abstract": {
-        "text": "visual instruction following does not directly translate into effective closed-loop robot control",
-        "source": "https://arxiv.org/abs/2612.19032v1",
-        "excerpt": true
+        "text": "Powerful general-purpose video foundation models offer a promising source of transferable manipulation knowledge beyond costly robot demonstrations. Yet visual instruction following does not directly translate into effective closed-loop robot control. We introduce Visual Thought Action (VTA), an agentic framework that grounds pretrained video priors in robot manipulation through visual thought, a dense spatiotemporal representation capturing both what to accomplish and how to accomplish it. VTA organizes manipulation into agent-defined semantic subtasks, each imagined as a coherent visual event, preserving the native joint generation paradigm of pretrained video models. An inverse dynamics model compiles each visual plan into compact, action-grounded memory, which a vision-language-action expert reuses for high-frequency feedback control. This design decouples the semantic horizon of visual planning from the frequency of physical execution. With only approximately 20 hours of target-embodiment adaptation data, the MiniMax H3 video expert achieves 88.13% visual instruction following on RoboDojo-Open. VTA achieves 83.8% success on RoboTwin Clean2Random and 81% across five unseen real-world tasks without task-specific fine-tuning. Compared with GPT-6 Astra direct control, VTA achieves comparable success (81% vs. 84%) with an approximately 36x speedup, reducing average task completion time from approximately 15 minutes to 25 seconds. Beyond execution, visual thought serves as a reusable interface for multimodal in-context learning, dense reward guidance, and synthetic demonstration generation. These results suggest that broad manipulation knowledge can be acquired through large-scale video pretraining and grounded in efficient robot control with limited embodiment-specific data.",
+        "source": "https://arxiv.org/abs/2612.19032v2"
       },
       "contributions": {
         "items": [
-          "decoupling visual planning from robot execution"
+          "General-purpose video models as a source of transferable manipulation knowledge. We demonstrate that the rich knowledge from a powerful general-purpose video foundation model can be grounded in diverse robot manipulation tasks with limited embodiment-specific data, suggesting an alternative to large-scale robot-action pretraining.",
+          "VTA: decoupling visual planning from robot execution. We introduce an agentic framework that imagines complete semantic subtasks as coherent visual events and compiles them into compact, action-grounded plan memory through joint inverse-dynamics and feedback action learning. This design preserves the pretrained model’s event-level generation capabilities while enabling efficient, high-frequency closed-loop control.",
+          "Visual thought as a reusable interface for behavior specification and policy learning. We demonstrate that visual thought enables multimodal in-context behavior specification without specific training, dense video-based reward guidance for reinforcement learning, and automated synthesis of action-labeled demonstrations for training standalone robot policies."
         ],
-        "status": "passage",
-        "source": "https://arxiv.org/html/2612.19032v1#S1.I1.i2.p1.1",
-        "excerpt": true
+        "source": "https://arxiv.org/html/2612.19032v2#S1.I1",
+        "status": "explicit"
       }
     },
     "2612.10865": {
@@ -5261,21 +5260,18 @@
       }
     },
     "2612.18079": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2612.18079v1",
-      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.18079v2",
       "abstract": {
-        "text": "pretrained on 14.1k hours of heterogeneous videos using latent action supervision",
-        "source": "https://arxiv.org/abs/2612.18079v1",
-        "excerpt": true
+        "text": "To assist humans and perform tasks on their behalf, robots must be capable of reliable manipulation across diverse real-world environments. Although vision-language-action (VLA) models have shown promising results toward generalist robot manipulation, they require large-scale action-labeled data, which remain expensive to collect. We introduce GLA, a VLA model pretrained on 14.1k hours of heterogeneous videos using latent action supervision. To this end, we develop MVP-LAM v2, an extension of MVP-LAM that extracts effective training signals from heterogeneous videos. MVP-LAM v2 learns task-relevant and view-consistent latent actions in an unsupervised manner, which are used to jointly train GLA on latent action prediction and robot action prediction. Extensive experiments demonstrate that GLA achieves strong task-specific performance and improved generalization under out-of-distribution conditions. Notably, GLA also outperforms previously proposed generalist models in zero-shot evaluations on tasks and scenes unseen during training, without task-specific finetuning. We find that effective latent action supervision from MVP-LAM v2 and large-scale pretraining beyond robot demonstrations are key to GLA's strong generalization performance.",
+        "source": "https://arxiv.org/abs/2612.18079v2"
       },
       "contributions": {
         "items": [
-          "a scalable unsupervised latent action learning framework"
+          "Our main contributions are summarized as follows. First, we introduce MVP-LAM v2, a scalable unsupervised latent action learning framework that provides unified, action-related supervision across heterogeneous human and robot videos. Second, we develop GLA, a generalist VLA that integrates this latent action supervision with continuous-action learning, enabling effective pretraining from both human and robot data and improving generalization in real-world manipulation. Third, we systematically evaluate key generalist manipulation capabilities in both simulation and real-world settings, covering multi-task performance, robustness to unseen scenarios, and zero-shot task generalization. Across these evaluations, GLA achieves the best overall performance among the baselines."
         ],
-        "source": "https://arxiv.org/html/2612.18079v1#S1.p5.1",
-        "status": "passage",
-        "excerpt": true
+        "source": "https://arxiv.org/html/2612.18079v2#S1.p5.1",
+        "status": "explicit"
       }
     },
     "2612.16244": {

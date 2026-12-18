@@ -10041,8 +10041,8 @@
     "summary": "GLA用MVP-LAM v2从多机位操作视频提取共用动作码。它先为各视角单独建模与任务无关的变化，再聚合同步视角，用共享码教视觉语言模型预测动作，同时训练连续控制。",
     "code": null,
     "project": null,
-    "arxiv_version": 1,
-    "revised_at": "2026-12-11T07:18:56Z",
+    "arxiv_version": 2,
+    "revised_at": "2026-12-17T09:02:06Z",
     "added_at": "2026-12-15T04:30:38Z"
   },
   {
@@ -10057,6 +10057,7 @@
       "Shaoting Qiao",
       "Heyuan Yao",
       "Hao Luo",
+      "Yucheng Wang",
       "Zhilong Zhang",
       "Guanghao Li",
       "Shanghang Zhang",
@@ -10073,8 +10074,8 @@
     "doi": null,
     "code": null,
     "project": "https://visual-thought-action-model.github.io/",
-    "arxiv_version": 1,
-    "revised_at": "2026-12-11T18:59:17Z",
+    "arxiv_version": 2,
+    "revised_at": "2026-12-17T11:40:57Z",
     "model_types": [
       "逆动力学辅助策略"
     ],

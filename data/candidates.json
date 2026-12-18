@@ -4158,5 +4158,120 @@
     "source": "https://arxiv.org/abs/2612.27229",
     "published": "2026-12-16",
     "status": "pending"
+  },
+  {
+    "title": "MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds",
+    "arxiv": "2612.27264",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.27264",
+    "published": "2026-12-16",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig",
+    "arxiv": "2612.27727",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.27727",
+    "published": "2026-12-17",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "DetailTune4D: A Plug-in for Refining Local Detail in Dynamic Gaussian Models",
+    "arxiv": "2612.27945",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.27945",
+    "published": "2026-12-17",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Privacy-Preserving Token Adaptation for Geometric Foundation Models",
+    "arxiv": "2612.28099",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.28099",
+    "published": "2026-12-17",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Stop Going Back and Forth: Closed-Loop Global Spatial Memory for Lifelong Object Navigation",
+    "arxiv": "2612.28129",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.28129",
+    "published": "2026-12-17",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "CrossViewReasoner: Spatial Reasoning for Active Perception",
+    "arxiv": "2612.28172",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.28172",
+    "published": "2026-12-17",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra",
+    "arxiv": "2612.28251",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.28251",
+    "published": "2026-12-17",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "GAF-WAM: Geometry-Aligned Features for Direct Geometric Conditioning within the Action Expert in World Action Models",
+    "arxiv": "2612.28387",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.28387",
+    "published": "2026-12-17",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Where Do Spatial Answers Come From? Tracing Utility Across the Visual Scene",
+    "arxiv": "2612.28669",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.28669",
+    "published": "2026-12-17",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "MoM: Metric World Mapping on Maps",
+    "arxiv": "2612.28885",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.28885",
+    "published": "2026-12-17",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "EndoChrono: Time-Anchored Gaussians for Sequential 4D Reconstruction From Endoscopic Video",
+    "arxiv": "2612.29123",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.29123",
+    "published": "2026-12-17",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "A$^2$-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
+    "arxiv": "2612.28528",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.28528",
+    "published": "2026-12-17",
+    "status": "pending"
+  },
+  {
+    "title": "What Do Continual World Action Models Actually Forget?",
+    "arxiv": "2612.13298",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.13298",
+    "published": "2026-12-08",
+    "status": "pending"
   }
 ]
