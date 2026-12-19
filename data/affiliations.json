@@ -4795,7 +4795,7 @@
     ]
   },
   "2612.19402": {
-    "source": "https://arxiv.org/html/2612.19402v1",
+    "source": "https://arxiv.org/html/2612.19402v2",
     "institutions": [
       {
         "name": "University of Delaware",
@@ -4812,7 +4812,7 @@
     ]
   },
   "2612.19032": {
-    "source": "https://arxiv.org/html/2612.19032v1",
+    "source": "https://arxiv.org/html/2612.19032v2",
     "institutions": [
       {
         "name": "ByteDance Seed",
@@ -5013,7 +5013,7 @@
     ]
   },
   "2612.18079": {
-    "source": "https://arxiv.org/html/2612.18079v1",
+    "source": "https://arxiv.org/html/2612.18079v2",
     "institutions": [
       {
         "name": "Seoul National University",
@@ -5618,5 +5618,438 @@
       }
     ],
     "source": "https://chenxi-song.github.io/design2real/"
+  },
+  "2612.14392": {
+    "source": "https://arxiv.org/pdf/2612.14392v1#page=1",
+    "institutions": [
+      {
+        "name": "KAIST",
+        "type": "大学"
+      },
+      {
+        "name": "Korea Electronics Technology Institute (KETI)",
+        "type": "研究机构"
+      },
+      {
+        "name": "NAVER AI Lab",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.26210": {
+    "source": "https://arxiv.org/html/2612.26210v1",
+    "institutions": [
+      {
+        "name": "Shanghai Jiao Tong University",
+        "type": "大学"
+      },
+      {
+        "name": "Cornell University",
+        "type": "大学"
+      },
+      {
+        "name": "University of Science and Technology of China",
+        "type": "大学"
+      },
+      {
+        "name": "The Hong Kong University of Science and Technology",
+        "type": "大学"
+      },
+      {
+        "name": "Shanghai Artificial Intelligence Laboratory",
+        "type": "研究机构"
+      }
+    ]
+  },
+  "2612.26331": {
+    "source": "https://arxiv.org/html/2612.26331v1",
+    "institutions": [
+      {
+        "name": "Tsinghua University",
+        "type": "大学"
+      },
+      {
+        "name": "The Hong Kong University of Science and Technology (Guangzhou)",
+        "type": "大学"
+      },
+      {
+        "name": "Peking University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.28172": {
+    "source": "https://arxiv.org/pdf/2612.28172v1#page=1",
+    "institutions": [
+      {
+        "name": "ShanghaiTech University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.28669": {
+    "source": "https://arxiv.org/html/2612.28669v1",
+    "institutions": [
+      {
+        "name": "École Polytechnique Fédérale de Lausanne",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.27228": {
+    "source": "https://arxiv.org/html/2612.27228v1",
+    "institutions": [
+      {
+        "name": "Cornell University",
+        "type": "大学"
+      },
+      {
+        "name": "Carnegie Mellon University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.28129": {
+    "source": "https://arxiv.org/pdf/2612.28129v1#page=1",
+    "institutions": [
+      {
+        "name": "Central South University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.26544": {
+    "source": "https://arxiv.org/html/2612.26544v1",
+    "institutions": [
+      {
+        "name": "ETH Zurich",
+        "type": "大学"
+      },
+      {
+        "name": "Microsoft Spatial AI Lab",
+        "type": "企业"
+      },
+      {
+        "name": "University of Bonn",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.26849": {
+    "source": "https://arxiv.org/html/2612.26849v1",
+    "institutions": [
+      {
+        "name": "University of Augsburg",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.25705": {
+    "source": "https://arxiv.org/html/2612.25705v1",
+    "institutions": [
+      {
+        "name": "University of California, Riverside",
+        "type": "大学"
+      },
+      {
+        "name": "University of Illinois Urbana-Champaign",
+        "type": "大学"
+      },
+      {
+        "name": "University of Michigan",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.27153": {
+    "source": "https://arxiv.org/html/2612.27153v1",
+    "institutions": [
+      {
+        "name": "Google DeepMind",
+        "type": "研究机构"
+      }
+    ]
+  },
+  "2612.26339": {
+    "source": "https://arxiv.org/html/2612.26339v1",
+    "institutions": [
+      {
+        "name": "KE Holdings Inc.",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.27727": {
+    "source": "https://arxiv.org/html/2612.27727v1",
+    "institutions": [
+      {
+        "name": "ETH Zurich",
+        "type": "大学"
+      },
+      {
+        "name": "University of Ulm",
+        "type": "大学"
+      },
+      {
+        "name": "Microsoft Research",
+        "type": "研究机构"
+      },
+      {
+        "name": "Technical University of Munich",
+        "type": "大学"
+      },
+      {
+        "name": "Munich Center for Machine Learning",
+        "type": "研究机构"
+      }
+    ]
+  },
+  "2612.28885": {
+    "source": "https://arxiv.org/html/2612.28885v1",
+    "institutions": [
+      {
+        "name": "University College London",
+        "type": "大学"
+      },
+      {
+        "name": "Niantic Spatial",
+        "type": "企业"
+      },
+      {
+        "name": "University of Oxford",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.27264": {
+    "source": "https://arxiv.org/html/2612.27264v1",
+    "institutions": [
+      {
+        "name": "KOKONI 3D, Moxin Technology",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.28188": {
+    "source": "https://arxiv.org/html/2612.28188v1",
+    "institutions": [
+      {
+        "name": "Northwestern Polytechnical University",
+        "type": "大学"
+      },
+      {
+        "name": "University of Chinese Academy of Sciences",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.25898": {
+    "source": "https://arxiv.org/html/2612.25898v1",
+    "institutions": [
+      {
+        "name": "University of Science and Technology Beijing",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.28722": {
+    "source": "https://arxiv.org/html/2612.28722v1",
+    "institutions": [
+      {
+        "name": "Inria center at Université Grenoble Alpes",
+        "type": "研究机构"
+      },
+      {
+        "name": "Université de Strasbourg",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.28315": {
+    "source": "https://arxiv.org/html/2612.28315v1",
+    "institutions": [
+      {
+        "name": "Xi’an Jiaotong University",
+        "type": "大学"
+      },
+      {
+        "name": "ACE Robotics",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.27272": {
+    "source": "https://arxiv.org/html/2612.27272v1",
+    "institutions": [
+      {
+        "name": "Shanghai Jiao Tong University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.25986": {
+    "source": "https://arxiv.org/html/2612.25986v1",
+    "institutions": [
+      {
+        "name": "Linkerbot",
+        "type": "企业"
+      },
+      {
+        "name": "Tsinghua University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.28024": {
+    "source": "https://arxiv.org/html/2612.28024v1",
+    "institutions": [
+      {
+        "name": "University of Pennsylvania",
+        "type": "大学"
+      },
+      {
+        "name": "Yonsei University",
+        "type": "大学"
+      },
+      {
+        "name": "Korea Advanced Institute of Science & Technology",
+        "type": "大学"
+      },
+      {
+        "name": "Carnegie Mellon University",
+        "type": "大学"
+      },
+      {
+        "name": "LG AI Research",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.26709": {
+    "source": "https://arxiv.org/html/2612.26709v1",
+    "institutions": [
+      {
+        "name": "The Hong Kong University of Science and Technology",
+        "type": "大学"
+      },
+      {
+        "name": "Noiz AI",
+        "type": "企业"
+      },
+      {
+        "name": "Shanghai University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.25832": {
+    "source": "https://arxiv.org/html/2612.25832v1",
+    "institutions": [
+      {
+        "name": "Huazhong University of Science and Technology",
+        "type": "大学"
+      },
+      {
+        "name": "Tsinghua University",
+        "type": "大学"
+      },
+      {
+        "name": "Xidian University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.29442": {
+    "source": "https://arxiv.org/html/2612.29442v1",
+    "institutions": [
+      {
+        "name": "Alibaba Group",
+        "type": "企业"
+      },
+      {
+        "name": "Huazhong University of Science and Technology",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.25847": {
+    "source": "https://arxiv.org/html/2612.25847v1",
+    "institutions": [
+      {
+        "name": "Prana Labs",
+        "type": "企业"
+      },
+      {
+        "name": "University of California, Berkeley",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.28293": {
+    "source": "https://arxiv.org/html/2612.28293v1",
+    "institutions": [
+      {
+        "name": "Beihang University",
+        "type": "大学"
+      },
+      {
+        "name": "University of Chinese Academy of Sciences",
+        "type": "大学"
+      },
+      {
+        "name": "Zhiman AI",
+        "type": "企业"
+      },
+      {
+        "name": "Tongji University",
+        "type": "大学"
+      },
+      {
+        "name": "Tsinghua University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.25288": {
+    "source": "https://arxiv.org/html/2612.25288v1",
+    "institutions": [
+      {
+        "name": "Carnegie Mellon University",
+        "type": "大学"
+      },
+      {
+        "name": "Adobe",
+        "type": "企业"
+      },
+      {
+        "name": "Czech Technical University in Prague",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.27224": {
+    "source": "https://arxiv.org/html/2612.27224v1",
+    "institutions": [
+      {
+        "name": "Zhejiang University",
+        "type": "大学"
+      },
+      {
+        "name": "Westlake University",
+        "type": "大学"
+      },
+      {
+        "name": "University of Tübingen",
+        "type": "大学"
+      },
+      {
+        "name": "Tübingen AI Center",
+        "type": "研究机构"
+      },
+      {
+        "name": "MPI WMC",
+        "type": "研究机构"
+      }
+    ]
   }
 }

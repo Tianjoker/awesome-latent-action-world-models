@@ -20,8 +20,9 @@
 
 <!-- papers:start -->
 
-### 潜动作世界模型（40）
+### 潜动作世界模型（41）
 
+- 2026-12-17 · [See as I Move, Move as I See: World Modeling with Human Motion](<https://arxiv.org/abs/2612.28024>) · [Project](<https://lgai-research.github.io/SeeMo/>)
 - 2026-12-12 · [Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models](<https://arxiv.org/abs/2612.20272>) · [Code](<https://github.com/DanHrmti/TeLAWM>)
 - 2026-12-10 · [Learning Latent Skills for Hierarchical World Models](<https://arxiv.org/abs/2612.16244>)
 - 2026-12-09 · [Self-Supervised Camera-Controllable World Models with Latent Transform Attention](<https://arxiv.org/abs/2612.15909>) · [Code](<https://github.com/joon-stack/LTA>) · [Project](<https://joon-stack.github.io/LTA/>)
@@ -63,8 +64,9 @@
 - 2022-03-03 · [Playable Environments: Video Manipulation in Space and Time](<https://arxiv.org/abs/2203.01914>) · [Code](<https://github.com/willi-menapace/PlayableEnvironments>) · [Project](<https://willi-menapace.github.io/playable-environments-website/>)
 - 2021-01-28 · [Playable Video Generation](<https://arxiv.org/abs/2101.12195>) · [Code](<https://github.com/willi-menapace/PlayableVideoGeneration>) · [Project](<https://willi-menapace.github.io/playable-video-generation-website/>)
 
-### 潜动作表示学习（34）
+### 潜动作表示学习（35）
 
+- 2026-12-17 · [Unsupervised Discovery of Kinematics-Regularized Action Abstractions for Robotic Manipulation](<https://arxiv.org/abs/2612.28315>) · [Project](<https://xiaolanliu.github.io/Discovery-of-Action-Abstraction/>)
 - 2026-12-10 · [LAXE: Learning a Unified Latent Action Space across Embodiments](<https://arxiv.org/abs/2612.17745>) · [Code](<https://github.com/facebookresearch/laxe>) · [Project](<https://facebookresearch.github.io/laxe/>)
 - 2026-12-03 · [Decodable, Not Transferable: Latent Actions Across Worlds](<https://arxiv.org/abs/2612.06101>) · [Code](<https://github.com/Sland0r/decodable-not-transferable-across-worlds>) · [Project](<https://sland0r.github.io/decodable-not-transferable/>) · [OpenReview](<https://openreview.net/forum?id=xm1HUPnL4w>) · NeurIPS 2026 PTA Workshop 接收
 - 2026-12-01 · [Residual Ordered Action Tokenization](<https://arxiv.org/abs/2612.00919>) · [Code](<https://github.com/intcomp/roat>)
@@ -100,11 +102,12 @@
 - 2025-05-08 · [CLAM: Continuous Latent Action Models for Robot Learning from Unlabeled Demonstrations](<https://arxiv.org/abs/2505.04999>) · [Code](<https://github.com/clamrobot/clam>) · [Project](<https://clamrobot.github.io/>)
 - 2025-02-01 · [Latent Action Learning Requires Supervision in the Presence of Distractors](<https://arxiv.org/abs/2502.00379>) · [Code](<https://github.com/dunnolab/laom>) · [Project](<https://laom.dunnolab.ai/>)
 
-### 潜动作策略与控制（62）
+### 潜动作策略与控制（64）
 
+- 2026-12-16 · [EffectVLA: Grounding Action Representations through Effect Prediction](<https://arxiv.org/abs/2612.25986>)
 - 2026-12-15 · [From States to Transitions: Revisiting Representation Alignment in World-Action Models](<https://arxiv.org/abs/2612.24271>)
 - 2026-12-14 · [ScaleMore: Scaling Object Motion Representations for Robotic Manipulation](<https://arxiv.org/abs/2612.22658>) · [Project](<https://vlar-group.github.io/ScaleMore.html>)
-- 2026-12-11 · [A Generalist via Latent Actions for Real-World Robot Manipulation](<https://arxiv.org/abs/2612.18079>)
+- 2026-12-11 · [A Generalist via Latent Actions for Real-World Robot Manipulation](<https://arxiv.org/abs/2612.18079>) · [Project](<https://lgai-research.github.io/GLA/>)
 - 2026-12-11 · [Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation](<https://arxiv.org/abs/2612.19032>) · [Project](<https://visual-thought-action-model.github.io/>)
 - 2026-12-10 · [MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos](<https://arxiv.org/abs/2612.16918>) · [Code](<https://github.com/Weiyu0726/MiDiVLA>) · [Project](<https://weiyu0726.github.io/midivla/>)
 - 2026-12-10 · [Think Like Doctor Strange: Marginalizing over Imagined Futures in Latent World-Action Models](<https://arxiv.org/abs/2612.16972>)
@@ -125,6 +128,7 @@
 - 2026-11-20 · [Ego4Gen: Generating Geometry-Grounded Motion Tokens as a World-Action Interface](<https://arxiv.org/abs/2611.27513>)
 - 2026-11-18 · [DiWALI: Diffusion Policy Learning in World Models via Latent Action Inference from Human and Robot Play](<https://arxiv.org/abs/2611.24836>) · [Code](<https://github.com/robot-learning-freiburg/diwali>) · [Project](<https://diwali.cs.uni-freiburg.de/>)
 - 2026-11-03 · [FloMo: 3D Scene Flow as a World Action Model Intermediate for Learning from Human Video](<https://arxiv.org/abs/2611.05062>)
+- 2026-10-29 · [Amortizing Both Levels of Hierarchical JEPA Planning with Learned Macro-Action Proposals and Action Decoders](<https://arxiv.org/abs/2612.27272>)
 - 2026-10-27 · [ThinkWorld: World Imagination Reinforces Chain-of-Dynamics Reasoning](<https://arxiv.org/abs/2610.37666>)
 - 2026-10-27 · [Whole-Body Humanoid Control via Stochastic Motion Tokenization](<https://arxiv.org/abs/2610.36452>)
 - 2026-10-25 · [RynnVLA-Latent: Scaling Robotic Manipulation Foundation Models with 3D-Grounded Latent Actions](<https://arxiv.org/abs/2610.34356>) · [Code](<https://github.com/alibaba-damo-academy/RynnVLA-Latent>) · [Project](<https://alibaba-damo-academy.github.io/RynnVLA-Latent.github.io/>)
@@ -165,12 +169,18 @@
 - 2023-12-17 · [Learning to Act without Actions](<https://arxiv.org/abs/2312.10812>) · [Code](<https://github.com/schmidtdominik/LAPO>)
 - 2018-05-21 · [Imitating Latent Policies from Observation](<https://arxiv.org/abs/1805.07914>) · [Code](<https://github.com/ashedwards/ILPO>)
 
-### Code World Models（122）
+### Code World Models（128）
 
+- 2026-12-17 · [DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language](<https://arxiv.org/abs/2612.29442>) · [Code](<https://github.com/H-EmbodVis/DriveMirror>) · [Project](<https://h-embodvis.github.io/DriveMirror/>)
+- 2026-12-17 · [GameEvoBench: Evaluating Multimodal Coding Agents under Evolving Game Requirements](<https://arxiv.org/abs/2612.28293>) · [Project](<https://zhouthic13.github.io/GameEvoBench-website/>)
+- 2026-12-16 · [AuraWorld: An Agent Harness for Self-Evolving Code to World](<https://arxiv.org/abs/2612.26709>) · [Code](<https://github.com/NoizAI/AuraWorld>) · [Project](<https://auraworld-project.github.io/>)
+- 2026-12-16 · [WorldMax: Agentic Long Video Generation from a Code World](<https://arxiv.org/abs/2612.25832>) · [Code](<https://github.com/jankinf/WorldMax>)
+- 2026-12-16 · [3DSceneBench: Can Coding Agents Build Functional and Versatile 3D Worlds?](<https://arxiv.org/abs/2612.25847>) · [Code](<https://github.com/PranaLabs/3DSceneBench>) · [Project](<https://pranalabs.github.io/3DSceneBench/>)
 - 2026-12-15 · [CSVR: Code as a World Simulator, Video Models as Real-Time Renderers](<https://arxiv.org/abs/2612.25010>) · [Project](<https://yisuanwang.github.io/CSVR>)
 - 2026-12-15 · [Film World Model: Films as Observations of Executable Worlds](<https://arxiv.org/abs/2612.24488>) · [Project](<https://filmworldmodel.github.io>)
 - 2026-12-15 · [Design2Real: Programmable Indoor Walkthrough Video Generation from Floor Plans](<https://arxiv.org/abs/2612.24569>) · [Code](<https://github.com/Westlake-AGI-Lab/Design2Real>) · [Project](<https://chenxi-song.github.io/design2real/>)
 - 2026-12-15 · [From Manuals to Worlds: Synthesizing Executable Enterprise Environments for LLM Agents](<https://arxiv.org/abs/2612.23819>)
+- 2026-12-15 · [Agentic Programming of Articulated Motion for Video Authoring and Editing](<https://arxiv.org/abs/2612.25288>) · [Project](<https://maxwelljon.es/agentic-motion/>)
 - 2026-12-14 · [4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling](<https://arxiv.org/abs/2612.22564>)
 - 2026-12-14 · [Just-in-Time Worlds: An Agentic World Model That Grows Where You Go](<https://arxiv.org/abs/2612.22951>) · [Code](<https://github.com/TencentARC/JiT-World>) · [Project](<https://volcverse.github.io/JiT-World/>)
 - 2026-12-14 · [HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds](<https://arxiv.org/abs/2612.22396>)
@@ -290,11 +300,29 @@
 - 2026-08-14 · [Twin: Playing an Unknown Game with a Test-Time Digital Twin](<https://arxiv.org/abs/2608.14490>)
 - 2026-08-06 · [AppDeltaWorld: Transition-Grounded Delta Code World Model for Mobile GUI Agents](<https://arxiv.org/abs/2608.05891>)
 
-### 空间重建与推理（89）
+### 空间重建与推理（107）
 
+- 2026-12-17 · [CrossViewReasoner: Spatial Reasoning for Active Perception](<https://arxiv.org/abs/2612.28172>) · [Project](<https://github.com/ZhongyaoTuo/CrossViewReasoner>)
+- 2026-12-17 · [Where Do Spatial Answers Come From? Tracing Utility Across the Visual Scene](<https://arxiv.org/abs/2612.28669>)
+- 2026-12-17 · [Stop Going Back and Forth: Closed-Loop Global Spatial Memory for Lifelong Object Navigation](<https://arxiv.org/abs/2612.28129>)
+- 2026-12-17 · [RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig](<https://arxiv.org/abs/2612.27727>)
+- 2026-12-17 · [MoM: Metric World Mapping on Maps](<https://arxiv.org/abs/2612.28885>) · [Project](<https://nianticspatial.github.io/mom>)
+- 2026-12-17 · [SkyVGGT:Joint Metric 3D Reconstruction from Aerial Images and Satellite Maps](<https://arxiv.org/abs/2612.28188>)
+- 2026-12-17 · [High-Fidelity Dynamic 3D Reconstruction with Persistent Topology and Dense Correspondence](<https://arxiv.org/abs/2612.28722>)
+- 2026-12-16 · [SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos](<https://arxiv.org/abs/2612.26210>) · [Project](<https://visionary-laboratory.github.io/SceneCompiler/>)
+- 2026-12-16 · [StreamReason: Observer-Centric Streaming Reasoning over Persistent Spatial Memory](<https://arxiv.org/abs/2612.26331>)
+- 2026-12-16 · [OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning](<https://arxiv.org/abs/2612.27228>) · [Code](<https://github.com/alansong1322/OpenVGL>) · [Project](<https://open-vgl.github.io/>)
+- 2026-12-16 · [MemFrontier: Unifying Memory and Exploration for Long-Term Robot Navigation](<https://arxiv.org/abs/2612.26544>) · [Project](<https://xanderyap.com/memfrontier/>)
+- 2026-12-16 · [LORE: Streaming 3D Reconstruction with Local Recurrent Memory](<https://arxiv.org/abs/2612.26849>) · [Project](<https://embodiedvision.github.io/lore/>)
+- 2026-12-16 · [Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors](<https://arxiv.org/abs/2612.25705>)
+- 2026-12-16 · [SSUP3R: Geometric 3D Vision That Surpasses Its Supervision](<https://arxiv.org/abs/2612.27153>)
+- 2026-12-16 · [PanoWorld 2.0: Closing the Loop for Whole-House Reconstruction and Generation](<https://arxiv.org/abs/2612.26339>)
+- 2026-12-16 · [MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds](<https://arxiv.org/abs/2612.27264>)
+- 2026-12-16 · [MVSPro: Multi-View Stereo with Probability Volume Diffusion](<https://arxiv.org/abs/2612.25898>) · [Project](<https://github.com/RuiYang26/MVSPro>)
+- 2026-12-16 · [NanoRelive: Interactive Video Replay in Real Time](<https://arxiv.org/abs/2612.27224>) · [Project](<https://fanegg.github.io/nanorelive-page/>)
 - 2026-12-15 · [Fuse-to-Imagination: Geometrically Grounded Progressive Spatial Reasoning](<https://arxiv.org/abs/2612.23932>) · [Code](<https://github.com/LittttleRed/fuse-to-imagination-code>) · [Project](<https://littttlered.github.io/fuse-to-imagination/>)
 - 2026-12-15 · [Construct3R: Constructivist Perception for Long-Sequence 3D Reconstruction](<https://arxiv.org/abs/2612.23658>)
-- 2026-12-15 · [SIGHT-Bench: Diagnosing Reference-Frame Consistency and Global Spatial Reasoning in Multimodal Models](<https://arxiv.org/abs/2612.24114>)
+- 2026-12-15 · [SIGHT-Bench: Diagnosing Reference-Frame Consistency and Global Spatial Reasoning in Multimodal Models](<https://arxiv.org/abs/2612.24114>) · [Code](<https://github.com/ICCOLab/SIGHT-Bench>)
 - 2026-12-15 · [MapSplat: Feed-Forward Geometry Beyond Visible Surfaces](<https://arxiv.org/abs/2612.25145>)
 - 2026-12-15 · [StepGauss: Reconstructing Evolving 3D Scenes from Egocentric Videos](<https://arxiv.org/abs/2612.24275>)
 - 2026-12-15 · [PivotSplat: Geometrically Accurate Feed-Forward Gaussian Splatting from Dense Views](<https://arxiv.org/abs/2612.23577>)

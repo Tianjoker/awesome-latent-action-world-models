@@ -5012,35 +5012,37 @@
     "2612.19402": {
       "version": "arXiv v2",
       "source": "https://arxiv.org/html/2612.19402v2",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
       "abstract": {
-        "text": "While recent feed-forward 3D reconstruction models offer a powerful vision-based solution by regressing dense pointmaps from images, their inherent scale ambiguity, cross-frame inconsistency, and unconstrained computational cost hinder long-horizon and/or real-time deployment. This paper presents an online visual-inertial-based reconstruction framework with Euclidean-distance pose optimization that integrates three modules: (i) Visual-Inertial Motion Tracking as frontend (ii) Per-keyframe dense pointmap prediction, with customized keyframe selection, a feed-forward 3D reconstruction network to predict dense pointmap and sparse-to-dense depth alignment to recover metric-scale pointmap, and (iii) Euclidean Distance Field (EDF)-based pose optimization to efficiently refine the current keyframe pose, without analytical (re-)evaluation of distance residuals in optimization iterations. The refined keyframe pose and its uncertainty serve as a global pose measurement fed back to the frontend to reduce long-term drift. Extensive evaluations on the public benchmarking datasets demonstrate the proposed VIREO achieves superior localization accuracy and dense reconstruction fidelity over the state-of-the-art (SOTA) methods. Moreover, we successfully deploy it on a humanoid robot, processing a 5900-frame sequence entirely on a Jetson Orin NX (16,GB) and achieving real-time navigation with approximately 10 FPS dense reconstruction on selected keyframes.",
-        "source": "https://arxiv.org/abs/2612.19402v2"
+        "text": "regressing dense pointmaps from images",
+        "source": "https://arxiv.org/abs/2612.19402v2",
+        "excerpt": true
       },
       "contributions": {
         "items": [
-          "We propose an online monocular visual-inertial-based reconstruction system with Euclidean-distance optimization (VIREO) by efficiently using VINS as frontend motion tracking and a novel EDF-optimized 3D reconstruction backend, to produce metric-scale, geometrically consistent 3D point cloud and accurate motion tracking.",
-          "We develop a novel EDF-based pose optimization to efficiently align the scaled 3D keyframe pointmaps, without explicit search of geometric feature correspondences and analytical (re)evaluation of residuals.",
-          "We perform extensive evaluations showing that the proposed VIREO significantly improves pose estimation accuracy and metric fidelity while strictly maintaining real-time reconstruction performance onboard (10 FPS on selected keyframes)."
+          "We develop a novel EDF-based pose optimization"
         ],
-        "source": "https://arxiv.org/html/2612.19402v2#S1.I1",
-        "status": "explicit"
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.19402v2#S1.I1.i2.p1.1",
+        "excerpt": true
       }
     },
     "2612.19032": {
       "version": "arXiv v2",
       "source": "https://arxiv.org/html/2612.19032v2",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
       "abstract": {
-        "text": "Powerful general-purpose video foundation models offer a promising source of transferable manipulation knowledge beyond costly robot demonstrations. Yet visual instruction following does not directly translate into effective closed-loop robot control. We introduce Visual Thought Action (VTA), an agentic framework that grounds pretrained video priors in robot manipulation through visual thought, a dense spatiotemporal representation capturing both what to accomplish and how to accomplish it. VTA organizes manipulation into agent-defined semantic subtasks, each imagined as a coherent visual event, preserving the native joint generation paradigm of pretrained video models. An inverse dynamics model compiles each visual plan into compact, action-grounded memory, which a vision-language-action expert reuses for high-frequency feedback control. This design decouples the semantic horizon of visual planning from the frequency of physical execution. With only approximately 20 hours of target-embodiment adaptation data, the MiniMax H3 video expert achieves 88.13% visual instruction following on RoboDojo-Open. VTA achieves 83.8% success on RoboTwin Clean2Random and 81% across five unseen real-world tasks without task-specific fine-tuning. Compared with GPT-6 Astra direct control, VTA achieves comparable success (81% vs. 84%) with an approximately 36x speedup, reducing average task completion time from approximately 15 minutes to 25 seconds. Beyond execution, visual thought serves as a reusable interface for multimodal in-context learning, dense reward guidance, and synthetic demonstration generation. These results suggest that broad manipulation knowledge can be acquired through large-scale video pretraining and grounded in efficient robot control with limited embodiment-specific data.",
-        "source": "https://arxiv.org/abs/2612.19032v2"
+        "text": "Powerful general-purpose video foundation models offer a promising source",
+        "source": "https://arxiv.org/abs/2612.19032v2",
+        "excerpt": true
       },
       "contributions": {
         "items": [
-          "General-purpose video models as a source of transferable manipulation knowledge. We demonstrate that the rich knowledge from a powerful general-purpose video foundation model can be grounded in diverse robot manipulation tasks with limited embodiment-specific data, suggesting an alternative to large-scale robot-action pretraining.",
-          "VTA: decoupling visual planning from robot execution. We introduce an agentic framework that imagines complete semantic subtasks as coherent visual events and compiles them into compact, action-grounded plan memory through joint inverse-dynamics and feedback action learning. This design preserves the pretrained model’s event-level generation capabilities while enabling efficient, high-frequency closed-loop control.",
-          "Visual thought as a reusable interface for behavior specification and policy learning. We demonstrate that visual thought enables multimodal in-context behavior specification without specific training, dense video-based reward guidance for reinforcement learning, and automated synthesis of action-labeled demonstrations for training standalone robot policies."
+          "We introduce an agentic framework that imagines complete semantic subtasks as coherent visual events"
         ],
-        "source": "https://arxiv.org/html/2612.19032v2#S1.I1",
-        "status": "explicit"
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.19032v2#S1.I1.i2.p1.1",
+        "excerpt": true
       }
     },
     "2612.10865": {
@@ -5262,16 +5264,19 @@
     "2612.18079": {
       "version": "arXiv v2",
       "source": "https://arxiv.org/html/2612.18079v2",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
       "abstract": {
-        "text": "To assist humans and perform tasks on their behalf, robots must be capable of reliable manipulation across diverse real-world environments. Although vision-language-action (VLA) models have shown promising results toward generalist robot manipulation, they require large-scale action-labeled data, which remain expensive to collect. We introduce GLA, a VLA model pretrained on 14.1k hours of heterogeneous videos using latent action supervision. To this end, we develop MVP-LAM v2, an extension of MVP-LAM that extracts effective training signals from heterogeneous videos. MVP-LAM v2 learns task-relevant and view-consistent latent actions in an unsupervised manner, which are used to jointly train GLA on latent action prediction and robot action prediction. Extensive experiments demonstrate that GLA achieves strong task-specific performance and improved generalization under out-of-distribution conditions. Notably, GLA also outperforms previously proposed generalist models in zero-shot evaluations on tasks and scenes unseen during training, without task-specific finetuning. We find that effective latent action supervision from MVP-LAM v2 and large-scale pretraining beyond robot demonstrations are key to GLA's strong generalization performance.",
-        "source": "https://arxiv.org/abs/2612.18079v2"
+        "text": "MVP-LAM v2 learns task-relevant and view-consistent latent actions",
+        "source": "https://arxiv.org/abs/2612.18079v2",
+        "excerpt": true
       },
       "contributions": {
         "items": [
-          "Our main contributions are summarized as follows. First, we introduce MVP-LAM v2, a scalable unsupervised latent action learning framework that provides unified, action-related supervision across heterogeneous human and robot videos. Second, we develop GLA, a generalist VLA that integrates this latent action supervision with continuous-action learning, enabling effective pretraining from both human and robot data and improving generalization in real-world manipulation. Third, we systematically evaluate key generalist manipulation capabilities in both simulation and real-world settings, covering multi-task performance, robustness to unseen scenarios, and zero-shot task generalization. Across these evaluations, GLA achieves the best overall performance among the baselines."
+          "we develop GLA, a generalist VLA that integrates this latent action supervision with continuous-action learning"
         ],
+        "status": "passage",
         "source": "https://arxiv.org/html/2612.18079v2#S1.p5.1",
-        "status": "explicit"
+        "excerpt": true
       }
     },
     "2612.16244": {
@@ -5956,6 +5961,510 @@
         ],
         "excerpt": true,
         "status": "passage"
+      }
+    },
+    "2612.26210": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.26210v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Answering spatial questions from monocular video requires inferring 3D relationships",
+        "source": "https://arxiv.org/abs/2612.26210v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "SceneCompiler uses object tracks and estimated camera poses to construct an executable 3D scene."
+        ],
+        "source": "https://arxiv.org/html/2612.26210v1#S1.I1.i2.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.26331": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.26331v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Streaming spatial understanding requires models to accumulate scene information",
+        "source": "https://arxiv.org/abs/2612.26331v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce an observer- and time-conditioned readout that re-encodes persistent spatial memory"
+        ],
+        "source": "https://arxiv.org/html/2612.26331v1#S1.I1.i2.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.28172": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.28172v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Visual localization and 3D reconstruction are fundamental to robotic perception",
+        "source": "https://arxiv.org/abs/2612.28172v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose CrossViewReasoner, a framework that transfers spatial reasoning learned through question answering"
+        ],
+        "source": "https://arxiv.org/html/2612.28172v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.28669": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.28669v1",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "abstract": {
+        "text": "Vision-language models (VLMs) have made rapid progress on video-based spatial reasoning",
+        "source": "https://arxiv.org/abs/2612.28669v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "U-probe and U-Space: an answer-conditioned analysis yielding interpretable, causally validated feature directions"
+        ],
+        "source": "https://arxiv.org/html/2612.28669v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.27228": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.27228v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Feed-forward visual geometry models have steadily improved",
+        "source": "https://arxiv.org/abs/2612.27228v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "we present OpenVGL, a fully open pipeline for visual geometry learning"
+        ],
+        "source": "https://arxiv.org/html/2612.27228v1#S1.p3.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.28129": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.28129v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Lifelong object navigation requires embodied agents to solve successive tasks",
+        "source": "https://arxiv.org/abs/2612.28129v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose LoopNav, a closed-loop global spatial memory framework"
+        ],
+        "source": "https://arxiv.org/html/2612.28129v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.26544": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.26544v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "To find an object, a robot must either search for it",
+        "source": "https://arxiv.org/abs/2612.26544v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We present MemFrontier, a unified image-only scene memory"
+        ],
+        "source": "https://arxiv.org/html/2612.26544v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.26849": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.26849v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Mobile robots need to estimate their motion",
+        "source": "https://arxiv.org/abs/2612.26849v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "Our method uses local supervision to encourage the recurrent state to summarize local context"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.26849v1#S1.I1.i2.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.25705": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.25705v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Cooperative simultaneous localization and mapping",
+        "source": "https://arxiv.org/abs/2612.25705v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "A robust relocalization module that leverages feed-forward 3D reconstruction priors"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.25705v1#S1.I1.i2.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.27153": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.27153v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "dense 3D pointmaps and two-view correspondences",
+        "source": "https://arxiv.org/abs/2612.27153v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "the trained student outperforms its teacher in geometric accuracy"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.27153v1#S1.I1.i3.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.26339": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.26339v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "sparse observations of a single home",
+        "source": "https://arxiv.org/abs/2612.26339v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce PanoWorld-Inverse, which jointly recovers a Gaussian scene and multilevel spatial structure."
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.26339v1#S1.I1.i2.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.27727": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.27727v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "disentangling camera motion, scene geometry, and object motion",
+        "source": "https://arxiv.org/abs/2612.27727v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "Cross-camera track association that keeps consistent tracks for dynamic objects"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.27727v1#S1.I1.i2.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.28885": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.28885v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Large-scale localization and mapping with monocular SLAM",
+        "source": "https://arxiv.org/abs/2612.28885v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose a feed-forward model for gravity-aligned metric-scale 3D reconstruction and map localization."
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.28885v1#S1.I1.i1.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.27264": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.27264v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Building interactive and simulation-ready 3D worlds from limited observations",
+        "source": "https://arxiv.org/abs/2612.27264v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "we propose MoWorld-1.5, a reconstruction-native world model"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.27264v1#S1.p4.1",
+        "excerpt": true
+      }
+    },
+    "2612.28188": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.28188v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Joint urban reconstruction from aerial images and satellite maps requires surface geometry",
+        "source": "https://arxiv.org/abs/2612.28188v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "a geometric bridge connects the satellite surface to the first aerial camera frame"
+        ],
+        "source": "https://arxiv.org/html/2612.28188v1#S1.p4.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.25898": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.25898v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Existing learning-based Multi-View Stereo (MVS) methods typically rely on cost volume regularization",
+        "source": "https://arxiv.org/abs/2612.25898v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce a Depth Attention Module (DAM) and a Spatial Attention Module (SAM)"
+        ],
+        "source": "https://arxiv.org/html/2612.25898v1#Sx1.I1.i2.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.28722": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.28722v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "We present ShapeFlow, a method for high-fidelity reconstruction of arbitrary deforming objects",
+        "source": "https://arxiv.org/abs/2612.28722v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "A sparse spatial representation for high-frequency geometric detail, supporting differentiable marching cubes"
+        ],
+        "source": "https://arxiv.org/html/2612.28722v1#S1.I1.i3.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.28315": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.28315v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Robots can perform increasingly diverse manipulation tasks",
+        "source": "https://arxiv.org/abs/2612.28315v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose an unsupervised skill discovery framework that extracts variable-length action abstractions from unsegmented demonstrations"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.28315v1#S1.I1.i1.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.27272": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.27272v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Two-level H-JEPA (Zhang et al., 2026) learns a separate latent space per level",
+        "source": "https://arxiv.org/abs/2612.27272v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "we amortize both planning levels of a fully frozen two-level H-JEPA"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.27272v1#S1.p5.1",
+        "excerpt": true
+      }
+    },
+    "2612.25986": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.25986v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "EffectVLA predicts action-induced changes in latent visual space",
+        "source": "https://arxiv.org/abs/2612.25986v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose an action-conditioned effect prediction framework that directly supervises the internal representations"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.25986v1#S1.I1.i1.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.28024": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.28024v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Human motion and egocentric vision are inherently coupled",
+        "source": "https://arxiv.org/abs/2612.28024v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose Visuomotor Bridges (VMBs), a set of trainable layers with temporally local grouped attention"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.28024v1#S1.I1.i2.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.26709": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.26709v1",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "abstract": {
+        "text": "coding agents author a world as an executable program",
+        "source": "https://arxiv.org/abs/2612.26709v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "an agent harness that places the video renderer inside the agent’s feedback loop"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.26709v1#S1.p4.1",
+        "excerpt": true
+      }
+    },
+    "2612.25832": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.25832v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Long-form video generation holds immense promise for automated filmmaking",
+        "source": "https://arxiv.org/abs/2612.25832v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We develop a deterministic scheduling algorithm that derives shot dependencies from visible foreground overlap"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.25832v1#S1.I1.i3.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.29442": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.29442v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Coding agents can build 3D scenes through executable programs",
+        "source": "https://arxiv.org/abs/2612.29442v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We offer a new perspective on driving data construction through coding agents"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.29442v1#S1.p8.1",
+        "excerpt": true
+      }
+    },
+    "2612.25847": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.25847v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Can coding agents build one simulated world",
+        "source": "https://arxiv.org/abs/2612.25847v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "Every test acts on the same submitted world"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.25847v1#S1.I1.i1.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.28293": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.28293v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Game development is a continual process of building interacting gameplay mechanics",
+        "source": "https://arxiv.org/abs/2612.28293v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We develop a stage-wise evaluation protocol that combines behavioral validation"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.28293v1#S1.I1.i2.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.25288": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.25288v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Recent video generation models can produce compelling motion",
+        "source": "https://arxiv.org/abs/2612.25288v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "A vision-grounded authoring agent that retrieves and adapts procedural motion code"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.25288v1#S1.I1.i2.p1.1",
+        "excerpt": true
+      }
+    },
+    "2612.27224": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.27224v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Interacting with a captured video requires faithful visual feedback",
+        "source": "https://arxiv.org/abs/2612.27224v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "A shared builder constructs an editable Gaussian proxy and compact scene tokens"
+        ],
+        "status": "passage",
+        "source": "https://arxiv.org/html/2612.27224v1#S1.I1.i2.p1.1",
+        "excerpt": true
       }
     }
   }

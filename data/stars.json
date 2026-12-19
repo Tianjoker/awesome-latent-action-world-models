@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-19T06:21:16Z",
+  "checked_at": "2026-12-19T07:10:27Z",
   "repositories": [
     {
       "full_name": "2kxx/ProxyGenBench",
       "html_url": "https://github.com/2kxx/ProxyGenBench",
       "stars": 16,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2611.34457"
@@ -15,7 +15,7 @@
       "full_name": "819346675/Think-Capture",
       "html_url": "https://github.com/819346675/Think-Capture",
       "stars": 5,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2610.29232"
@@ -25,7 +25,7 @@
       "full_name": "Adonis-galaxy/RoboCodeVerse",
       "html_url": "https://github.com/Adonis-galaxy/RoboCodeVerse",
       "stars": 14,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.10470"
@@ -35,7 +35,7 @@
       "full_name": "AetherLabsAI/Video2World",
       "html_url": "https://github.com/AetherLabsAI/Video2World",
       "stars": 233,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2610.04432"
@@ -45,7 +45,7 @@
       "full_name": "AIGeeksGroup/Code2Games",
       "html_url": "https://github.com/AIGeeksGroup/Code2Games",
       "stars": 92,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2610.05033"
@@ -55,7 +55,7 @@
       "full_name": "AIGeeksGroup/Code2Worlds-2",
       "html_url": "https://github.com/AIGeeksGroup/Code2Worlds-2",
       "stars": 7,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2610.17651"
@@ -65,17 +65,27 @@
       "full_name": "AIGeeksGroup/Nav3R",
       "html_url": "https://github.com/AIGeeksGroup/Nav3R",
       "stars": 7,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2611.39285"
       ]
     },
     {
+      "full_name": "alansong1322/OpenVGL",
+      "html_url": "https://github.com/alansong1322/OpenVGL",
+      "stars": 46,
+      "checked_at": "2026-12-19T07:10:27Z",
+      "status": "ok",
+      "paper_ids": [
+        "2612.27228"
+      ]
+    },
+    {
       "full_name": "alaya-lab/PROWBench",
       "html_url": "https://github.com/alaya-lab/PROWBench",
       "stars": 0,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2610.02205"
@@ -85,7 +95,7 @@
       "full_name": "AlayaLab/AnyGameRenderer",
       "html_url": "https://github.com/AlayaLab/AnyGameRenderer",
       "stars": 58,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2610.31466"
@@ -95,7 +105,7 @@
       "full_name": "alibaba-damo-academy/RynnVLA-Latent",
       "html_url": "https://github.com/alibaba-damo-academy/RynnVLA-Latent",
       "stars": 19,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2610.34356"
@@ -105,7 +115,7 @@
       "full_name": "alibaba-damo-academy/RynnWorld-Latent",
       "html_url": "https://github.com/alibaba-damo-academy/RynnWorld-Latent",
       "stars": 17,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2610.36791"
@@ -115,7 +125,7 @@
       "full_name": "amap-cvlab/ABot-Recon",
       "html_url": "https://github.com/amap-cvlab/ABot-Recon",
       "stars": 1450,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2608.27529"
@@ -125,7 +135,7 @@
       "full_name": "AricLau07/ST-CWM-A-Spatiotemporal-Code-World-Mode",
       "html_url": "https://github.com/AricLau07/ST-CWM-A-Spatiotemporal-Code-World-Mode",
       "stars": 1,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.10326"
@@ -135,7 +145,7 @@
       "full_name": "ashedwards/ILPO",
       "html_url": "https://github.com/ashedwards/ILPO",
       "stars": 75,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "1805.07914"
@@ -145,7 +155,7 @@
       "full_name": "BadrinathS/SensitiveSplat_Code",
       "html_url": "https://github.com/BadrinathS/SensitiveSplat_Code",
       "stars": 0,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.21270"
@@ -155,7 +165,7 @@
       "full_name": "Beyond3D-bench/vlm-evaluation",
       "html_url": "https://github.com/Beyond3D-bench/vlm-evaluation",
       "stars": 12,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2609.34630"
@@ -165,7 +175,7 @@
       "full_name": "bhattarailab/Surgical-Vision-World-Model",
       "html_url": "https://github.com/bhattarailab/Surgical-Vision-World-Model",
       "stars": 12,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2611.05443"
@@ -175,7 +185,7 @@
       "full_name": "buaacyw/code-world-model",
       "html_url": "https://github.com/buaacyw/code-world-model",
       "stars": 616,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2608.25927"
@@ -185,7 +195,7 @@
       "full_name": "byb-eng/WorldRehearsal",
       "html_url": "https://github.com/byb-eng/WorldRehearsal",
       "stars": 2,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.13168"
@@ -195,7 +205,7 @@
       "full_name": "clamrobot/clam",
       "html_url": "https://github.com/clamrobot/clam",
       "stars": 17,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2505.04999"
@@ -205,7 +215,7 @@
       "full_name": "Colezwhy/StateStream",
       "html_url": "https://github.com/Colezwhy/StateStream",
       "stars": 4,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2611.40451"
@@ -215,7 +225,7 @@
       "full_name": "CompVis/StaDy",
       "html_url": "https://github.com/CompVis/StaDy",
       "stars": 3,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.07632"
@@ -224,8 +234,8 @@
     {
       "full_name": "cvlab-kaist/ReMemSplat",
       "html_url": "https://github.com/cvlab-kaist/ReMemSplat",
-      "stars": 38,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "stars": 39,
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.17335"
@@ -235,7 +245,7 @@
       "full_name": "CYWang735/Video-Coder",
       "html_url": "https://github.com/CYWang735/Video-Coder",
       "stars": 135,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2611.09894"
@@ -245,7 +255,7 @@
       "full_name": "DanHrmti/TeLAWM",
       "html_url": "https://github.com/DanHrmti/TeLAWM",
       "stars": 11,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.20272"
@@ -255,7 +265,7 @@
       "full_name": "davidfox-66/PhysCoder",
       "html_url": "https://github.com/davidfox-66/PhysCoder",
       "stars": 5,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.16566"
@@ -265,7 +275,7 @@
       "full_name": "dunnolab/laom",
       "html_url": "https://github.com/dunnolab/laom",
       "stars": 43,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2502.00379"
@@ -275,7 +285,7 @@
       "full_name": "Dzyy123/EgoLAM",
       "html_url": "https://github.com/Dzyy123/EgoLAM",
       "stars": 0,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2611.27290"
@@ -285,7 +295,7 @@
       "full_name": "Enderfga/SolarRenderer",
       "html_url": "https://github.com/Enderfga/SolarRenderer",
       "stars": 459,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2610.28630"
@@ -295,7 +305,7 @@
       "full_name": "facebookresearch/laxe",
       "html_url": "https://github.com/facebookresearch/laxe",
       "stars": 4,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.17745"
@@ -304,8 +314,8 @@
     {
       "full_name": "facebookresearch/loopmap",
       "html_url": "https://github.com/facebookresearch/loopmap",
-      "stars": 803,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "stars": 805,
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.10865"
@@ -315,7 +325,7 @@
       "full_name": "facebookresearch/surround",
       "html_url": "https://github.com/facebookresearch/surround",
       "stars": 83,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.22924"
@@ -325,7 +335,7 @@
       "full_name": "fhfjsd1/CogSpace",
       "html_url": "https://github.com/fhfjsd1/CogSpace",
       "stars": 4,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.20859"
@@ -335,17 +345,27 @@
       "full_name": "GameRecreationBench/GameRecreationBench",
       "html_url": "https://github.com/GameRecreationBench/GameRecreationBench",
       "stars": 2,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2611.41733"
       ]
     },
     {
+      "full_name": "H-EmbodVis/DriveMirror",
+      "html_url": "https://github.com/H-EmbodVis/DriveMirror",
+      "stars": 59,
+      "checked_at": "2026-12-19T07:10:27Z",
+      "status": "ok",
+      "paper_ids": [
+        "2612.29442"
+      ]
+    },
+    {
       "full_name": "hebing-sjtu/GameWM",
       "html_url": "https://github.com/hebing-sjtu/GameWM",
       "stars": 30,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2611.19247"
@@ -355,17 +375,27 @@
       "full_name": "HorizonRobotics/LoFT",
       "html_url": "https://github.com/HorizonRobotics/LoFT",
       "stars": 9,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.12494"
       ]
     },
     {
+      "full_name": "ICCOLab/SIGHT-Bench",
+      "html_url": "https://github.com/ICCOLab/SIGHT-Bench",
+      "stars": 3,
+      "checked_at": "2026-12-19T07:10:27Z",
+      "status": "ok",
+      "paper_ids": [
+        "2612.24114"
+      ]
+    },
+    {
       "full_name": "inclusionAI/CodeWorldModel",
       "html_url": "https://github.com/inclusionAI/CodeWorldModel",
       "stars": 549,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2611.22925"
@@ -375,7 +405,7 @@
       "full_name": "InitalZ/PointWM",
       "html_url": "https://github.com/InitalZ/PointWM",
       "stars": 3,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2611.20090"
@@ -385,17 +415,27 @@
       "full_name": "intcomp/roat",
       "html_url": "https://github.com/intcomp/roat",
       "stars": 0,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.00919"
       ]
     },
     {
+      "full_name": "jankinf/WorldMax",
+      "html_url": "https://github.com/jankinf/WorldMax",
+      "stars": 16,
+      "checked_at": "2026-12-19T07:10:27Z",
+      "status": "ok",
+      "paper_ids": [
+        "2612.25832"
+      ]
+    },
+    {
       "full_name": "joon-stack/LTA",
       "html_url": "https://github.com/joon-stack/LTA",
       "stars": 12,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.15909"
@@ -405,7 +445,7 @@
       "full_name": "JunhaoWu7/RIFT",
       "html_url": "https://github.com/JunhaoWu7/RIFT",
       "stars": 7,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2611.41314"
@@ -415,7 +455,7 @@
       "full_name": "KangLiao929/Puffin",
       "html_url": "https://github.com/KangLiao929/Puffin",
       "stars": 523,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2609.04196"
@@ -425,7 +465,7 @@
       "full_name": "KevinHuge/WorldDraft",
       "html_url": "https://github.com/KevinHuge/WorldDraft",
       "stars": 22,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2611.16217"
@@ -435,7 +475,7 @@
       "full_name": "LambdaHumanoid/EgoAlign",
       "html_url": "https://github.com/LambdaHumanoid/EgoAlign",
       "stars": 24,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2609.38046"
@@ -445,7 +485,7 @@
       "full_name": "LatentActionPretraining/LAPA",
       "html_url": "https://github.com/LatentActionPretraining/LAPA",
       "stars": 593,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2410.11758"
@@ -455,7 +495,7 @@
       "full_name": "Little-Podi/AdaWorld",
       "html_url": "https://github.com/Little-Podi/AdaWorld",
       "stars": 264,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2503.18938"
@@ -465,7 +505,7 @@
       "full_name": "LittttleRed/fuse-to-imagination-code",
       "html_url": "https://github.com/LittttleRed/fuse-to-imagination-code",
       "stars": 0,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.23932"
@@ -475,7 +515,7 @@
       "full_name": "LiXin97/PhysVideo",
       "html_url": "https://github.com/LiXin97/PhysVideo",
       "stars": 0,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.03471"
@@ -485,7 +525,7 @@
       "full_name": "Luo-Yihang/Mundo",
       "html_url": "https://github.com/Luo-Yihang/Mundo",
       "stars": 445,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2611.37932"
@@ -494,8 +534,8 @@
     {
       "full_name": "LynnReal-AI/LynnReal",
       "html_url": "https://github.com/LynnReal-AI/LynnReal",
-      "stars": 393,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "stars": 395,
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.11071"
@@ -505,7 +545,7 @@
       "full_name": "Mid-Push/Agent-State-LAM",
       "html_url": "https://github.com/Mid-Push/Agent-State-LAM",
       "stars": 0,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2611.32017"
@@ -515,7 +555,7 @@
       "full_name": "MIKUZ12/WING_code",
       "html_url": "https://github.com/MIKUZ12/WING_code",
       "stars": 47,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2610.03607"
@@ -525,7 +565,7 @@
       "full_name": "MirroS-Lab/AgentGarten",
       "html_url": "https://github.com/MirroS-Lab/AgentGarten",
       "stars": 244,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2610.12374"
@@ -535,7 +575,7 @@
       "full_name": "MirroS-Lab/Code-as-World",
       "html_url": "https://github.com/MirroS-Lab/Code-as-World",
       "stars": 467,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2608.27549"
@@ -545,17 +585,27 @@
       "full_name": "Mo-ZheHan/FreeAct",
       "html_url": "https://github.com/Mo-ZheHan/FreeAct",
       "stars": 0,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2611.40406"
       ]
     },
     {
+      "full_name": "NoizAI/AuraWorld",
+      "html_url": "https://github.com/NoizAI/AuraWorld",
+      "stars": 137,
+      "checked_at": "2026-12-19T07:10:27Z",
+      "status": "ok",
+      "paper_ids": [
+        "2612.26709"
+      ]
+    },
+    {
       "full_name": "NVIDIA/DreamDojo",
       "html_url": "https://github.com/NVIDIA/DreamDojo",
       "stars": 1140,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2602.06949"
@@ -565,7 +615,7 @@
       "full_name": "omni-CLAP/clap",
       "html_url": "https://github.com/omni-CLAP/clap",
       "stars": 15,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2608.27406"
@@ -575,17 +625,27 @@
       "full_name": "OpenSpace-Lab/OpenNWM",
       "html_url": "https://github.com/OpenSpace-Lab/OpenNWM",
       "stars": 18,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2611.01844"
       ]
     },
     {
+      "full_name": "PranaLabs/3DSceneBench",
+      "html_url": "https://github.com/PranaLabs/3DSceneBench",
+      "stars": 48,
+      "checked_at": "2026-12-19T07:10:27Z",
+      "status": "ok",
+      "paper_ids": [
+        "2612.25847"
+      ]
+    },
+    {
       "full_name": "PrevisWorld/PrevisWorld",
       "html_url": "https://github.com/PrevisWorld/PrevisWorld",
       "stars": 269,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.02018"
@@ -595,7 +655,7 @@
       "full_name": "PuzhenYuan/GALA",
       "html_url": "https://github.com/PuzhenYuan/GALA",
       "stars": 5,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2609.21948"
@@ -605,7 +665,7 @@
       "full_name": "qiaomu0516/Q3DPress",
       "html_url": "https://github.com/qiaomu0516/Q3DPress",
       "stars": 4,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.18487"
@@ -615,7 +675,7 @@
       "full_name": "qin-jingyun/VGTT",
       "html_url": "https://github.com/qin-jingyun/VGTT",
       "stars": 0,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.18012"
@@ -625,7 +685,7 @@
       "full_name": "qingh097/Latent_action_world_model",
       "html_url": "https://github.com/qingh097/Latent_action_world_model",
       "stars": 5,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2610.10846"
@@ -635,7 +695,7 @@
       "full_name": "RobbinW/DemoFoundry",
       "html_url": "https://github.com/RobbinW/DemoFoundry",
       "stars": 20,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2611.34671"
@@ -645,7 +705,7 @@
       "full_name": "robingg1/CodeV",
       "html_url": "https://github.com/robingg1/CodeV",
       "stars": 103,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.07890"
@@ -655,7 +715,7 @@
       "full_name": "RoboSimReady/code",
       "html_url": "https://github.com/RoboSimReady/code",
       "stars": 6,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.00957"
@@ -665,7 +725,7 @@
       "full_name": "robot-learning-freiburg/diwali",
       "html_url": "https://github.com/robot-learning-freiburg/diwali",
       "stars": 3,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2611.24836"
@@ -675,7 +735,7 @@
       "full_name": "runjiali-rl/onlyact",
       "html_url": "https://github.com/runjiali-rl/onlyact",
       "stars": 8,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2611.14420"
@@ -685,7 +745,7 @@
       "full_name": "sagileo/MoBridge",
       "html_url": "https://github.com/sagileo/MoBridge",
       "stars": 0,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.13011"
@@ -695,7 +755,7 @@
       "full_name": "sailor-z/vggm-nexus",
       "html_url": "https://github.com/sailor-z/vggm-nexus",
       "stars": 22,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.22103"
@@ -705,7 +765,7 @@
       "full_name": "SakanaAI/AutoSim",
       "html_url": "https://github.com/SakanaAI/AutoSim",
       "stars": 165,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.11280"
@@ -715,7 +775,7 @@
       "full_name": "schmidtdominik/LAPO",
       "html_url": "https://github.com/schmidtdominik/LAPO",
       "stars": 150,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2312.10812"
@@ -725,7 +785,7 @@
       "full_name": "SGEthan/tap3r",
       "html_url": "https://github.com/SGEthan/tap3r",
       "stars": 2,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.12180"
@@ -735,7 +795,7 @@
       "full_name": "showlab/o2laf",
       "html_url": "https://github.com/showlab/o2laf",
       "stars": 34,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2611.26617"
@@ -745,7 +805,7 @@
       "full_name": "showlab/Olaf-World",
       "html_url": "https://github.com/showlab/Olaf-World",
       "stars": 130,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2602.10104"
@@ -755,7 +815,7 @@
       "full_name": "siqiZ805/VCN-Bench",
       "html_url": "https://github.com/siqiZ805/VCN-Bench",
       "stars": 2,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2609.34687"
@@ -764,8 +824,8 @@
     {
       "full_name": "SkyworkAI/Matrix-Game",
       "html_url": "https://github.com/SkyworkAI/Matrix-Game",
-      "stars": 3065,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "stars": 3066,
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2610.27999"
@@ -775,7 +835,7 @@
       "full_name": "Sland0r/decodable-not-transferable-across-worlds",
       "html_url": "https://github.com/Sland0r/decodable-not-transferable-across-worlds",
       "stars": 0,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.06101"
@@ -785,7 +845,7 @@
       "full_name": "Steller-Chen/VideoRSI-code",
       "html_url": "https://github.com/Steller-Chen/VideoRSI-code",
       "stars": 351,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2611.38151"
@@ -795,7 +855,7 @@
       "full_name": "sumuru789/DK-VLM",
       "html_url": "https://github.com/sumuru789/DK-VLM",
       "stars": 116,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2610.22356"
@@ -805,7 +865,7 @@
       "full_name": "szqwu/GenMap",
       "html_url": "https://github.com/szqwu/GenMap",
       "stars": 39,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.22925"
@@ -815,7 +875,7 @@
       "full_name": "TencentARC/JiT-World",
       "html_url": "https://github.com/TencentARC/JiT-World",
       "stars": 102,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.22951"
@@ -825,7 +885,7 @@
       "full_name": "TencentARC/Moto",
       "html_url": "https://github.com/TencentARC/Moto",
       "stars": 182,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2412.04445"
@@ -835,7 +895,7 @@
       "full_name": "TencentARC/WorldRender",
       "html_url": "https://github.com/TencentARC/WorldRender",
       "stars": 155,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.11702"
@@ -845,7 +905,7 @@
       "full_name": "TingtingLiao/SimPWM",
       "html_url": "https://github.com/TingtingLiao/SimPWM",
       "stars": 12,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2611.32786"
@@ -855,7 +915,7 @@
       "full_name": "tmlr-group/Spatial-Harness",
       "html_url": "https://github.com/tmlr-group/Spatial-Harness",
       "stars": 151,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2611.11344"
@@ -865,7 +925,7 @@
       "full_name": "UTSA-VIRLab/EgoShift",
       "html_url": "https://github.com/UTSA-VIRLab/EgoShift",
       "stars": 0,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.20218"
@@ -875,7 +935,7 @@
       "full_name": "VAST-AI-Research/EdenLive",
       "html_url": "https://github.com/VAST-AI-Research/EdenLive",
       "stars": 513,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "report-edenlive"
@@ -885,7 +945,7 @@
       "full_name": "VinayMohan0409/DexLatentWorld",
       "html_url": "https://github.com/VinayMohan0409/DexLatentWorld",
       "stars": 8,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2611.30907"
@@ -895,7 +955,7 @@
       "full_name": "wangzizhao/flam",
       "html_url": "https://github.com/wangzizhao/flam",
       "stars": 0,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2602.16229"
@@ -905,7 +965,7 @@
       "full_name": "Weiyu0726/MiDiVLA",
       "html_url": "https://github.com/Weiyu0726/MiDiVLA",
       "stars": 29,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.16918"
@@ -915,7 +975,7 @@
       "full_name": "Westlake-AGI-Lab/Design2Real",
       "html_url": "https://github.com/Westlake-AGI-Lab/Design2Real",
       "stars": 4,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.24569"
@@ -925,7 +985,7 @@
       "full_name": "Westlake-AGI-Lab/Slot3R",
       "html_url": "https://github.com/Westlake-AGI-Lab/Slot3R",
       "stars": 16,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2610.12282"
@@ -935,7 +995,7 @@
       "full_name": "willi-menapace/PlayableEnvironments",
       "html_url": "https://github.com/willi-menapace/PlayableEnvironments",
       "stars": 71,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2203.01914"
@@ -945,7 +1005,7 @@
       "full_name": "willi-menapace/PlayableVideoGeneration",
       "html_url": "https://github.com/willi-menapace/PlayableVideoGeneration",
       "stars": 160,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2101.12195"
@@ -955,7 +1015,7 @@
       "full_name": "worldbench/VITAL",
       "html_url": "https://github.com/worldbench/VITAL",
       "stars": 19,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2610.20604"
@@ -965,7 +1025,7 @@
       "full_name": "XizoB/LAM",
       "html_url": "https://github.com/XizoB/LAM",
       "stars": 7,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2608.19613"
@@ -978,7 +1038,7 @@
       "full_name": "yelonhu/PhysEvolve",
       "html_url": "https://github.com/yelonhu/PhysEvolve",
       "stars": 7,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2610.34921"
@@ -988,7 +1048,7 @@
       "full_name": "YeyingLab/MaLiang",
       "html_url": "https://github.com/YeyingLab/MaLiang",
       "stars": 18,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2611.35782"
@@ -998,7 +1058,7 @@
       "full_name": "YeyingLab/UnboundRun",
       "html_url": "https://github.com/YeyingLab/UnboundRun",
       "stars": 12,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.02942"
@@ -1008,7 +1068,7 @@
       "full_name": "young-tianyi/driveverse",
       "html_url": "https://github.com/young-tianyi/driveverse",
       "stars": 13,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.17071"
@@ -1018,7 +1078,7 @@
       "full_name": "YueWangWE/WE-Dream",
       "html_url": "https://github.com/YueWangWE/WE-Dream",
       "stars": 24,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.10741"
@@ -1028,7 +1088,7 @@
       "full_name": "Yui010206/VideoCoS-code",
       "html_url": "https://github.com/Yui010206/VideoCoS-code",
       "stars": 14,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2611.35375"
@@ -1038,7 +1098,7 @@
       "full_name": "zcychar/Harness4D",
       "html_url": "https://github.com/zcychar/Harness4D",
       "stars": 1,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2612.08678"
@@ -1048,7 +1108,7 @@
       "full_name": "Zhangyr2022/StateWorldModel",
       "html_url": "https://github.com/Zhangyr2022/StateWorldModel",
       "stars": 28,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2610.26811"
@@ -1058,7 +1118,7 @@
       "full_name": "zhucezhanghao12345-source/DynaSlots-Anonymous",
       "html_url": "https://github.com/zhucezhanghao12345-source/DynaSlots-Anonymous",
       "stars": 0,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2610.32330"
@@ -1068,7 +1128,7 @@
       "full_name": "ZihanGuo1024/EnRealWorld",
       "html_url": "https://github.com/ZihanGuo1024/EnRealWorld",
       "stars": 21,
-      "checked_at": "2026-12-19T06:21:16Z",
+      "checked_at": "2026-12-19T07:10:27Z",
       "status": "ok",
       "paper_ids": [
         "2611.36327"
