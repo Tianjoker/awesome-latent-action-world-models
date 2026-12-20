@@ -1,5 +1,5 @@
 {
-  "last_checked_at": "2026-12-19T06:20:42Z",
+  "last_checked_at": "2026-12-20T06:28:13Z",
   "latest_added_at": "2026-12-19T07:12:53Z",
   "latest_added_ids": [
     "2612.26210",
@@ -40,7 +40,7 @@
     },
     "2503.18938": {
       "last_success_at": "2026-12-18T06:41:17Z",
-      "last_attempt_at": "2026-12-18T06:41:17Z",
+      "last_attempt_at": "2026-12-20T06:28:13Z",
       "state": "retry"
     },
     "2410.11758": {
