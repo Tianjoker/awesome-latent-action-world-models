@@ -1823,5 +1823,95 @@
     "url": "https://arxiv.org/html/2612.16950v1/system.png",
     "source": "https://arxiv.org/html/2612.16950v1#S3.F2",
     "alt": "Scenic从无人机俯拍视频中分出道路与物体。系统结合GPS和惯性测量估计相机轨迹，用稀疏地标拟合局部地面，把多帧看到的道路位置投回地图。物体则取掩码内地标位置的中位数。重访时合并节点，供地面机器人规划路线。"
+  },
+  "2612.26390": {
+    "url": "https://arxiv.org/html/2612.26390v1/figures/fig2_framework.png",
+    "source": "https://arxiv.org/html/2612.26390v1#S3.F2",
+    "alt": "CoFields从已知位姿的多视图照片重建并冻结高斯场，再统计每对三维位置在不同角度下有多常落进同一个掩码。模型学会判断两点是否属于同一物体，用参考点查询和区域合并把场景划成独立物体。"
+  },
+  "2612.24106": {
+    "url": "https://arxiv.org/html/2612.24106v1/benchmark_overview.png",
+    "source": "https://arxiv.org/html/2612.24106v1#S4.F3",
+    "alt": "3DCoordBench把坐标轴画到图像上，再用不同轴向和原点重新描述同一物理任务。模型既要选择正确方向，也要算出平移或旋转向量。作者另让模型连续推动T形物体，检验坐标理解能否转化为动作。"
+  },
+  "2612.20047": {
+    "url": "https://arxiv.org/html/2612.20047v1/Figures/full-system2.png",
+    "source": "https://arxiv.org/html/2612.20047v1#S2.F2",
+    "alt": "MonoS6VO在单帧内部用状态空间模型汇集关键点信息，在相邻两帧之间保留交叉注意力。位姿解码器把匹配点看作无序集合，降低异常点的权重，分别估计旋转、平移方向与行进距离。"
+  },
+  "2612.25196": {
+    "url": "https://arxiv.org/html/2612.25196v1/figures/ADI-AMR.png",
+    "source": "https://arxiv.org/html/2612.25196v1#S4.F2",
+    "alt": "图2，用于同步采集双目图像和轮速的ADI-AMR移动机器人。"
+  },
+  "2612.16838": {
+    "url": "https://arxiv.org/html/2612.16838v2/pipeline.png",
+    "source": "https://arxiv.org/html/2612.16838v2#S2.F2",
+    "alt": "TimeResGS从多机位视频中每隔一帧选一个时刻，建立局部三维高斯。给定两帧之间的时间，运动场预测每个高斯移到了哪里，Beta函数决定它还有多可见。渲染器据此合成新机位下的慢动作。"
+  },
+  "2612.17681": {
+    "url": "https://arxiv.org/html/2612.17681v2/Pipeline_v6_crop.png",
+    "source": "https://arxiv.org/html/2612.17681v2#S2.F2",
+    "alt": "GHOST分别从多台相机的录像中恢复人体关节旋转，用同一个人的动作序列估计相机时差。对齐后逐关节融合各机位的姿态，再用三角测量把人体放回米制场景。"
+  },
+  "2612.14568": {
+    "url": "https://arxiv.org/html/2612.14568v1/pipeline.png",
+    "source": "https://arxiv.org/html/2612.14568v1#S3.F2",
+    "alt": "Mono4D先从单目视频估计相机轨迹，再把每帧独立预测的三维高斯换算到同一坐标系。反复出现的背景跨帧匹配后合并，运动部分则保留随时间变化的位置。两者合在一起，可从不同机位回放同一个场景。"
+  },
+  "2612.19983": {
+    "url": "https://arxiv.org/html/2612.19983v1/fig02_art.png",
+    "source": "https://arxiv.org/html/2612.19983v1#S2.F2",
+    "alt": "AnyGSLoc从已有三维高斯场景离线渲染多个视角，把反复识别到的角点三角化，还原为一张带描述子的地标地图。机器人只要把新照片里的特征与地标匹配，就能求出相机位姿，查询时无需重新渲染。"
+  },
+  "2612.20533": {
+    "url": "https://arxiv.org/html/2612.20533v1/Images/Fig_5.jpg",
+    "source": "https://arxiv.org/html/2612.20533v1#S3.F5",
+    "alt": "VoxWeave先把多视图照片还原为粗体素，每个保留的体素承载一块贝塞尔曲面。相邻曲面按规则共用边界控制点，补好缺口后固定连接关系，最后对照照片微调表面与纹理。"
+  },
+  "2612.25140": {
+    "url": "https://arxiv.org/html/2612.25140v1/arch_v20b_fig1.png",
+    "source": "https://arxiv.org/html/2612.25140v1#S1.F3",
+    "alt": "WorldTour将参考照片、辅助照片与已生成画面的点云分开存储。沿新相机路径投影时，先延续上一帧，空白处优先取参考照片，再取其他角度。来源标记让模型能借用其他照片中的结构，同时保持参考照片的天气与光照。"
+  },
+  "2612.19271": {
+    "url": "https://arxiv.org/html/2612.19271v2/figures/method.png",
+    "source": "https://arxiv.org/html/2612.19271v2#S2.F2",
+    "alt": "TokCap把单目视频中的关节动作与身体整体运动编码成离散词元。跨窗口只传确定的索引，输出时却按预测分布求连续姿态。相机分支从背景估计米制轨迹，再用脚落地和图像对齐修正人体在世界中的位置。"
+  },
+  "2612.21798": {
+    "url": "https://arxiv.org/html/2612.21798v1/figure2.png",
+    "source": "https://arxiv.org/html/2612.21798v1#S3.F2",
+    "alt": "系统用DA3-Streaming把室内步行视频还原成点云，在可通行区域规划路线。转弯和距离由路径确定，Qwen3-VL-Plus只从沿途生成的全景中挑选地标。规则模块把两部分合成可在出发前听的路线说明。"
+  },
+  "2612.20497": {
+    "url": "https://arxiv.org/html/2612.20497v1/fig2_scene_atlas.png",
+    "source": "https://arxiv.org/html/2612.20497v1#S4.F2",
+    "alt": "Nav-RUA把模拟器的深度与位姿转成可通行地图，同时按位置和朝向保存带深度的关键帧。再次寻找物体时，模型先调取旧画面确认目标，再把目标像素投回三维地图，规划到达路线。"
+  },
+  "2612.23533": {
+    "url": "https://arxiv.org/html/2612.23533v1/training_clips.png",
+    "source": "https://arxiv.org/html/2612.23533v1#S2.F2",
+    "alt": "SemiColon先从CT恢复肠壁形状，模拟内镜沿途看到的深度。视频生成器只提供外观参考，作者拟合材质后回到原网格重新渲染。这样每个像素都有对应的几何真值，可用于训练DV-Colon从视频估计深度和镜头位姿。"
+  },
+  "2612.25144": {
+    "url": "https://arxiv.org/html/2612.25144v1/tracking_h.png",
+    "source": "https://arxiv.org/html/2612.25144v1#S3.F9",
+    "alt": "PokeBot用手机彩色视频与激光深度重建物体，跟踪人拿探针推动它的过程。系统在仿真中按测得的接触点重放推力，搜索能复现实测轨迹的质量与摩擦参数，得到可用于规划的场景。"
+  },
+  "2612.23185": {
+    "url": "https://arxiv.org/html/2612.23185v1/fig2_sec3_metahuman.png",
+    "source": "https://arxiv.org/html/2612.23185v1#S3.F3",
+    "alt": "HMH从第三人称视频联合拟合人体、房间和物体。在手握住物体的一段时间内，手腕相对物体的位置和朝向近似不变。系统借清楚的帧补足被遮挡的接触，再按机器人的身材调整握法与落脚点。"
+  },
+  "2612.23210": {
+    "url": "https://arxiv.org/html/2612.23210v1/pipeline_20261203.png",
+    "source": "https://arxiv.org/html/2612.23210v1#S3.F2",
+    "alt": "RoboWorld4D把四帧画面和动作历史编码一次，在指定像素与时刻查询机器人坐标下的三维位置。网络估计哪些点在一起运动，用加权刚体配准校正点轨迹，既能还原已观察的运动，也可预测目标运动供策略使用。"
+  },
+  "2612.28251": {
+    "url": "https://arxiv.org/html/2612.28251v1/method.png",
+    "source": "https://arxiv.org/html/2612.28251v1#S1.F2",
+    "alt": "Ego2Robot从单目操作视频抽取关键帧，让视觉语言模型写出物体应如何移动的程序。系统只把参与接触的物体和支撑面编译成MuJoCo场景，按机器人手型重新求解抓法，再用接触仿真筛掉无效示范。"
   }
 }

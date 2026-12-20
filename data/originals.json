@@ -6844,6 +6844,330 @@
         "status": "passage",
         "excerpt": true
       }
+    },
+    "2612.26390": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.26390v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "We introduce CoFields, a new representation that reformulates 3D instance segmentation",
+        "source": "https://arxiv.org/abs/2612.26390v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We decode the field into disjoint instances through reference queries and region merging"
+        ],
+        "source": "https://arxiv.org/html/2612.26390v1#S1.I1.i3.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.24106": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.24106v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Understanding 3D scenes and manipulating objects require specified coordinate systems",
+        "source": "https://arxiv.org/abs/2612.24106v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "we introduce 3DCoordBench, which covers different coordinate conventions and perturbed variants."
+        ],
+        "source": "https://arxiv.org/html/2612.24106v1#S1.p5.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.20047": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.20047v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "UAVs flying under forest canopy cannot rely on GNSS",
+        "source": "https://arxiv.org/abs/2612.20047v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "SelectiveGlue, a hybrid matcher whose intra-image context aggregation is fully linear"
+        ],
+        "source": "https://arxiv.org/html/2612.20047v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.25196": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.25196v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Visual odometry provides accurate motion estimates and constrains drift by tracking persistent scene landmarks",
+        "source": "https://arxiv.org/abs/2612.25196v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "a soft encoder-constrained pose solver that adds a weighted residual"
+        ],
+        "source": "https://arxiv.org/html/2612.25196v1#S1.I1.i2.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.16838": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.16838v2",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "3D reconstruction becomes valuable as a renderable asset by",
+        "source": "https://arxiv.org/abs/2612.16838v2",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "we introduce TimeResGS, a novel 4D Gaussian representation"
+        ],
+        "source": "https://arxiv.org/html/2612.16838v2#S1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.17681": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.17681v2",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Virtually every multi-view human reconstruction method assumes its input",
+        "source": "https://arxiv.org/abs/2612.17681v2",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "A temporal synchronization method for multi-person multi-view videos based on cross-view joint rotation matching, without"
+        ],
+        "source": "https://arxiv.org/html/2612.17681v2#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.14568": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.14568v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Monocular 4D scene reconstruction is a challenging yet important",
+        "source": "https://arxiv.org/abs/2612.14568v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose Mono4D, a novel geometry-aligned temporal Gaussian consolidation framework that organizes independent Gaussian predictions"
+        ],
+        "source": "https://arxiv.org/html/2612.14568v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.19983": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.19983v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Visual localization directly from prebuilt Gaussian scenes has practical limitations",
+        "source": "https://arxiv.org/abs/2612.19983v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We quantify the geometric discrepancy between Gaussian rendering primitives and 2D feature observations"
+        ],
+        "source": "https://arxiv.org/html/2612.19983v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.20533": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.20533v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Reconstructing watertight meshes from multi-view images is essential for downstream tasks",
+        "source": "https://arxiv.org/abs/2612.20533v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "A rule-based conversion module that enforces watertightness by construction"
+        ],
+        "source": "https://arxiv.org/html/2612.20533v1#S1.I1.i2.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.25140": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.25140v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Rendering smooth flythroughs from a few Internet photos is hard",
+        "source": "https://arxiv.org/abs/2612.25140v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "Source-aware spatial memory that adds the input photos to memory"
+        ],
+        "source": "https://arxiv.org/html/2612.25140v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.19271": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.19271v2",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "place the recovered motion in a metric world frame as the camera moves",
+        "source": "https://arxiv.org/abs/2612.19271v2",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "Unified discrete state and distribution decoding."
+        ],
+        "source": "https://arxiv.org/html/2612.19271v2#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.21798": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.21798v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Pre-visit spatial learning helps visually impaired students understand unfamiliar educational environments",
+        "source": "https://arxiv.org/abs/2612.21798v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "Geometry-constrained spatial instruction generation."
+        ],
+        "source": "https://arxiv.org/html/2612.21798v1#S1.I1.i3.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.20497": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.20497v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "A practical indoor service robot must handle diverse, sequential requests",
+        "source": "https://arxiv.org/abs/2612.20497v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "Dual-Layer Persistent Scene Atlas Construction and Cross-Episode Access."
+        ],
+        "source": "https://arxiv.org/html/2612.20497v1#S1.I1.i2.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.23533": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.23533v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Existing geometry foundation models carry priors from natural scenes that transfer poorly to the colon",
+        "source": "https://arxiv.org/abs/2612.23533v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "Realistic synthetic colonoscopy video with exact labels."
+        ],
+        "source": "https://arxiv.org/html/2612.23533v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.25144": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.25144v1",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "abstract": {
+        "text": "Visual reconstruction tools for real2sim recover object shapes",
+        "source": "https://arxiv.org/abs/2612.25144v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "a pipeline that combines agentic scene reconstruction with physics identification"
+        ],
+        "source": "https://arxiv.org/html/2612.25144v1#S1.I2.i2.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.23185": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.23185v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Everyday activities offer a rich source of whole-body manipulation demonstrations for humanoid robots.",
+        "source": "https://arxiv.org/abs/2612.23185v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "First, we resolve contact ambiguities using temporal and geometric cues"
+        ],
+        "source": "https://arxiv.org/html/2612.23185v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.23210": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.23210v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Predictive world models for robotic manipulation face a trade-off between computational cost and physical fidelity.",
+        "source": "https://arxiv.org/abs/2612.23210v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "Query-centric 4D forecasting of gripper and objects."
+        ],
+        "source": "https://arxiv.org/html/2612.23210v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.28251": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.28251v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Converting monocular human videos into robot demonstrations remains fragile",
+        "source": "https://arxiv.org/abs/2612.28251v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "Object-centric selective reconstruction."
+        ],
+        "source": "https://arxiv.org/html/2612.28251v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
     }
   }
 }

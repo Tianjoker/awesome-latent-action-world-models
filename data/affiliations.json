@@ -6339,5 +6339,262 @@
         "type": "大学"
       }
     ]
+  },
+  "2612.26390": {
+    "source": "https://arxiv.org/html/2612.26390v1",
+    "institutions": [
+      {
+        "name": "Seoul National University",
+        "type": "大学"
+      },
+      {
+        "name": "Hanyang University",
+        "type": "大学"
+      },
+      {
+        "name": "Sequor Robotics",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.24106": {
+    "source": "https://arxiv.org/html/2612.24106v1",
+    "institutions": [
+      {
+        "name": "Nanyang Technological University",
+        "type": "大学"
+      },
+      {
+        "name": "DAMO Academy, Alibaba Group",
+        "type": "企业"
+      },
+      {
+        "name": "HuPan Lab",
+        "type": "研究机构"
+      },
+      {
+        "name": "Alibaba Group",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.20047": {
+    "source": "https://arxiv.org/html/2612.20047v1",
+    "institutions": [
+      {
+        "name": "Universidade Federal do Rio Grande",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.25196": {
+    "source": "https://arxiv.org/html/2612.25196v1",
+    "institutions": [
+      {
+        "name": "Analog Devices",
+        "type": "企业"
+      },
+      {
+        "name": "NVIDIA",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.16838": {
+    "source": "https://arxiv.org/html/2612.16838v2",
+    "institutions": [
+      {
+        "name": "Changchun Institute of Optics, Fine Mechanics and Physics, Chinese Academy of Sciences",
+        "type": "研究机构"
+      },
+      {
+        "name": "University of Chinese Academy of Sciences",
+        "type": "大学"
+      },
+      {
+        "name": "Tsinghua University",
+        "type": "大学"
+      },
+      {
+        "name": "Central China Normal University",
+        "type": "大学"
+      },
+      {
+        "name": "Shadow AI",
+        "type": "其他"
+      }
+    ]
+  },
+  "2612.17681": {
+    "source": "https://arxiv.org/html/2612.17681v2",
+    "institutions": [
+      {
+        "name": "ETH Zurich",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.14568": {
+    "source": "https://arxiv.org/pdf/2612.14568v1#page=1",
+    "institutions": [
+      {
+        "name": "Tsinghua University, Shenzhen International Graduate School",
+        "type": "大学"
+      },
+      {
+        "name": "BlueImage, vivo",
+        "type": "企业"
+      },
+      {
+        "name": "Peng Cheng Laboratory",
+        "type": "研究机构"
+      },
+      {
+        "name": "University of Hong Kong",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.19983": {
+    "source": "https://arxiv.org/html/2612.19983v1",
+    "institutions": [
+      {
+        "name": "Shanghai Jiao Tong University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.20533": {
+    "source": "https://arxiv.org/html/2612.20533v1",
+    "institutions": [
+      {
+        "name": "Beijing Institute of Technology",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.25140": {
+    "source": "https://arxiv.org/html/2612.25140v1",
+    "institutions": [
+      {
+        "name": "University of Maryland College Park",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.19271": {
+    "source": "https://arxiv.org/html/2612.19271v2",
+    "institutions": [
+      {
+        "name": "Tsinghua University",
+        "type": "大学"
+      },
+      {
+        "name": "The Hong Kong University of Science and Technology",
+        "type": "大学"
+      },
+      {
+        "name": "Tohoku University",
+        "type": "大学"
+      },
+      {
+        "name": "Tencent",
+        "type": "企业"
+      },
+      {
+        "name": "The University of Hong Kong",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.21798": {
+    "source": "https://arxiv.org/pdf/2612.21798v1#page=1",
+    "institutions": [
+      {
+        "name": "Beijing Normal University",
+        "type": "大学"
+      },
+      {
+        "name": "Xi’an University of Posts and Telecommunications",
+        "type": "大学"
+      },
+      {
+        "name": "National University of Singapore",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.23533": {
+    "source": "https://arxiv.org/html/2612.23533v1",
+    "institutions": [
+      {
+        "name": "Harvard Medical School",
+        "type": "大学"
+      },
+      {
+        "name": "Beth Israel Deaconess Medical Center",
+        "type": "研究机构"
+      }
+    ]
+  },
+  "2612.25144": {
+    "source": "https://poke-it-bot.github.io/",
+    "institutions": [
+      {
+        "name": "Johns Hopkins University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.23185": {
+    "source": "https://arxiv.org/pdf/2612.23185v1#page=1",
+    "institutions": [
+      {
+        "name": "Shanghai Jiao Tong University",
+        "type": "大学"
+      },
+      {
+        "name": "Moore Threads",
+        "type": "企业"
+      },
+      {
+        "name": "The University of Hong Kong",
+        "type": "大学"
+      },
+      {
+        "name": "D-Robotics",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.23210": {
+    "source": "https://arxiv.org/html/2612.23210v1",
+    "institutions": [
+      {
+        "name": "Technical University of Munich",
+        "type": "大学"
+      },
+      {
+        "name": "MCML",
+        "type": "研究机构"
+      },
+      {
+        "name": "University of Cambridge",
+        "type": "大学"
+      },
+      {
+        "name": "University of Oxford",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.28251": {
+    "source": "https://arxiv.org/pdf/2612.28251v1#page=1",
+    "institutions": [
+      {
+        "name": "Institute of Automation, Chinese Academy of Science",
+        "type": "研究机构"
+      }
+    ]
   }
 }

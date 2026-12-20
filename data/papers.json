@@ -12948,5 +12948,590 @@
       "空间记忆"
     ],
     "added_at": "2026-12-20T09:14:57Z"
+  },
+  {
+    "id": "2612.26390",
+    "title": "CoFields: Learning Continuous Co-Membership Fields for 3D Instance Segmentation",
+    "authors": [
+      "Hongjung Lee",
+      "Jaewon Lee",
+      "Jinah Kim",
+      "Jihong Park",
+      "Hyejun Yoon",
+      "Hanbin Jang",
+      "Jungmin Yoo",
+      "Jeongwoo Oh",
+      "Songhwai Oh"
+    ],
+    "published": "2026-12-16",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "CoFields从已知位姿的多视图照片重建并冻结高斯场，再统计每对三维位置在不同角度下有多常落进同一个掩码。模型学会判断两点是否属于同一物体，用参考点查询和区域合并把场景划成独立物体。",
+    "source": "https://arxiv.org/abs/2612.26390",
+    "arxiv": "2612.26390",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-16T11:26:01Z",
+    "model_types": [
+      "物体级三维建图"
+    ],
+    "tags": [
+      "单环节方法",
+      "多视图关联",
+      "三维实例分割"
+    ],
+    "added_at": "2026-12-20T09:14:57Z"
+  },
+  {
+    "id": "2612.24106",
+    "title": "Learning to Understand Specified 3D Coordinate Systems for Spatial Reasoning and Action",
+    "authors": [
+      "Xueying Jiang",
+      "Wenhao Li",
+      "Quanhao Qian",
+      "Shijian Lu",
+      "Gongjie Zhang",
+      "Ran Xu"
+    ],
+    "published": "2026-12-15",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "3DCoordBench把坐标轴画到图像上，再用不同轴向和原点重新描述同一物理任务。模型既要选择正确方向，也要算出平移或旋转向量。作者另让模型连续推动T形物体，检验坐标理解能否转化为动作。",
+    "source": "https://arxiv.org/abs/2612.24106",
+    "arxiv": "2612.24106",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-15T09:44:32Z",
+    "model_types": [
+      "空间推理评测"
+    ],
+    "tags": [
+      "专项评测",
+      "参考系",
+      "空间推理"
+    ],
+    "added_at": "2026-12-20T09:14:57Z"
+  },
+  {
+    "id": "2612.20047",
+    "title": "MonoS6VO: Efficient Mamba-Based Monocular Visual Odometry for Forest Environments",
+    "authors": [
+      "Lucas B. V. de Cordova",
+      "Christopher A. A. Tatsch",
+      "Luís F. M. Quadros",
+      "Matheus G. Mateus",
+      "Rodrigo S. Guerra",
+      "Paulo L. J. Drews Jr"
+    ],
+    "published": "2026-12-12",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "MonoS6VO在单帧内部用状态空间模型汇集关键点信息，在相邻两帧之间保留交叉注意力。位姿解码器把匹配点看作无序集合，降低异常点的权重，分别估计旋转、平移方向与行进距离。",
+    "source": "https://arxiv.org/abs/2612.20047",
+    "arxiv": "2612.20047",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-12T15:32:21Z",
+    "model_types": [
+      "单目视觉里程计"
+    ],
+    "tags": [
+      "单环节方法",
+      "相机位姿",
+      "视觉里程计"
+    ],
+    "added_at": "2026-12-20T09:14:57Z"
+  },
+  {
+    "id": "2612.25196",
+    "title": "Industrial-Grade Visual Odometry: Tightly Coupled Encoder Fusion in cuVSLAM",
+    "authors": [
+      "Dara Molloy",
+      "Wonju Lee",
+      "David Adley",
+      "Petar Trslic",
+      "Onias Castelo",
+      "Conor Ferguson",
+      "Hesam Rabeti"
+    ],
+    "published": "2026-10-14",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "作者把相邻视频帧之间的轮子转动量换算成平面位移，与图像重投影误差一起优化相机位姿。画面中断时沿轮速推算位置，车轮打滑时再用独立视觉估计判断轮速是否可信。",
+    "source": "https://arxiv.org/abs/2612.25196",
+    "arxiv": "2612.25196",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-10-14T21:12:35Z",
+    "model_types": [
+      "视觉里程计"
+    ],
+    "tags": [
+      "单环节方法",
+      "相机位姿",
+      "视觉里程计"
+    ],
+    "added_at": "2026-12-20T09:14:57Z"
+  },
+  {
+    "id": "2612.16838",
+    "title": "TimeResGS: Temporally Resamplable 4D Gaussian Splatting for Volumetric Video",
+    "authors": [
+      "Guoqing Zheng",
+      "Zhanfeng Liao",
+      "Jiajun Zhang",
+      "Yunqi Gao",
+      "Xiaowen Zhang",
+      "Zhouchang Chen",
+      "Wei Min",
+      "Haijiang Sun",
+      "Yebin Liu"
+    ],
+    "published": "2026-12-10",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "TimeResGS从多机位视频中每隔一帧选一个时刻，建立局部三维高斯。给定两帧之间的时间，运动场预测每个高斯移到了哪里，Beta函数决定它还有多可见。渲染器据此合成新机位下的慢动作。",
+    "source": "https://arxiv.org/abs/2612.16838",
+    "arxiv": "2612.16838",
+    "doi": null,
+    "code": null,
+    "project": "https://qingqing-ucas.github.io/TimeResGS/",
+    "arxiv_version": 2,
+    "revised_at": "2026-12-16T06:42:31Z",
+    "model_types": [
+      "四维高斯重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "动态场景重建",
+      "时间插值"
+    ],
+    "added_at": "2026-12-20T09:14:57Z"
+  },
+  {
+    "id": "2612.17681",
+    "title": "GHOST: Geometric Human Out-of-sync Spatio-Temporal Reconstruction",
+    "authors": [
+      "Tommaso Nanni",
+      "Marc Pollefeys",
+      "Sunghwan Hong"
+    ],
+    "published": "2026-12-10",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "GHOST分别从多台相机的录像中恢复人体关节旋转，用同一个人的动作序列估计相机时差。对齐后逐关节融合各机位的姿态，再用三角测量把人体放回米制场景。",
+    "source": "https://arxiv.org/abs/2612.17681",
+    "arxiv": "2612.17681",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 2,
+    "revised_at": "2026-12-14T09:13:42Z",
+    "model_types": [
+      "多视图人体重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "多视图重建",
+      "时间同步"
+    ],
+    "added_at": "2026-12-20T09:14:57Z"
+  },
+  {
+    "id": "2612.14568",
+    "title": "Mono4D: Lifting Single-Image 3D Gaussian Reconstruction to Coherent 4D Scenes from Monocular Videos",
+    "authors": [
+      "Jingrui Ye",
+      "Ziqi Zhang",
+      "Linjie Guan",
+      "Zhongang Qi",
+      "Lixin Gao",
+      "Kanzhi Wu",
+      "Wei Li",
+      "Yuhuan Xie",
+      "Yuzhi Huang",
+      "Chao Wang",
+      "Ronggang Wang",
+      "Yujiu Yang"
+    ],
+    "published": "2026-12-09",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "Mono4D先从单目视频估计相机轨迹，再把每帧独立预测的三维高斯换算到同一坐标系。反复出现的背景跨帧匹配后合并，运动部分则保留随时间变化的位置。两者合在一起，可从不同机位回放同一个场景。",
+    "source": "https://arxiv.org/abs/2612.14568",
+    "arxiv": "2612.14568",
+    "doi": null,
+    "code": null,
+    "project": "https://muses0229.github.io/mono4d",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-09T08:36:22Z",
+    "model_types": [
+      "单目动态场景重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "视频重建",
+      "动静分离"
+    ],
+    "added_at": "2026-12-20T09:14:57Z"
+  },
+  {
+    "id": "2612.19983",
+    "title": "AnyGSLoc: Primitive-Decoupled Visual Localization from Prebuilt Gaussian Scenes",
+    "authors": [
+      "Qiyuan Shen",
+      "Chunxiang Wang",
+      "Ming Yang"
+    ],
+    "published": "2026-12-12",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "AnyGSLoc从已有三维高斯场景离线渲染多个视角，把反复识别到的角点三角化，还原为一张带描述子的地标地图。机器人只要把新照片里的特征与地标匹配，就能求出相机位姿，查询时无需重新渲染。",
+    "source": "https://arxiv.org/abs/2612.19983",
+    "arxiv": "2612.19983",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-12T14:11:48Z",
+    "model_types": [
+      "视觉定位"
+    ],
+    "tags": [
+      "单环节方法",
+      "相机位姿",
+      "多视图重建",
+      "三维高斯"
+    ],
+    "added_at": "2026-12-20T09:14:57Z"
+  },
+  {
+    "id": "2612.20533",
+    "title": "VoxWeave: Watertight Mesh Reconstruction via Differentiable Parametric Surfaces",
+    "authors": [
+      "Dongdong Bai",
+      "Tiantian Liu",
+      "Junyu Liu",
+      "Jupeng Luo",
+      "Chang Liu",
+      "Tianyu Huang"
+    ],
+    "published": "2026-12-13",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "VoxWeave先把多视图照片还原为粗体素，每个保留的体素承载一块贝塞尔曲面。相邻曲面按规则共用边界控制点，补好缺口后固定连接关系，最后对照照片微调表面与纹理。",
+    "source": "https://arxiv.org/abs/2612.20533",
+    "arxiv": "2612.20533",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-13T08:26:16Z",
+    "model_types": [
+      "网格重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "多视图重建",
+      "拓扑约束"
+    ],
+    "added_at": "2026-12-20T09:14:57Z"
+  },
+  {
+    "id": "2612.25140",
+    "title": "Tour the World Using Internet Photos",
+    "authors": [
+      "Laith Tahboub",
+      "Vinayak Gupta",
+      "Hadi Alzayer",
+      "Jia-Bin Huang"
+    ],
+    "published": "2026-12-15",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "WorldTour将参考照片、辅助照片与已生成画面的点云分开存储。沿新相机路径投影时，先延续上一帧，空白处优先取参考照片，再取其他角度。来源标记让模型能借用其他照片中的结构，同时保持参考照片的天气与光照。",
+    "source": "https://arxiv.org/abs/2612.25140",
+    "arxiv": "2612.25140",
+    "doi": null,
+    "code": null,
+    "project": "https://tour-the-world.net/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-15T18:58:38Z",
+    "model_types": [
+      "空间记忆视频生成"
+    ],
+    "tags": [
+      "单环节方法",
+      "空间记忆",
+      "多视图重建",
+      "新视角合成"
+    ],
+    "added_at": "2026-12-20T09:14:57Z"
+  },
+  {
+    "id": "2612.19271",
+    "title": "TokCap: All-in-Tokens Real-Time World-Grounded Video Motion Capture",
+    "authors": [
+      "Jun Dong",
+      "Zhongyuan Hu",
+      "Ronghui Li",
+      "Jiazhi Shu",
+      "Yunqi Zhao",
+      "Yifei Zhu",
+      "Linchao Bao",
+      "Di Kang",
+      "Taku Komura",
+      "Xiu Li"
+    ],
+    "published": "2026-12-11",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "TokCap把单目视频中的关节动作与身体整体运动编码成离散词元。跨窗口只传确定的索引，输出时却按预测分布求连续姿态。相机分支从背景估计米制轨迹，再用脚落地和图像对齐修正人体在世界中的位置。",
+    "source": "https://arxiv.org/abs/2612.19271",
+    "arxiv": "2612.19271",
+    "doi": null,
+    "code": "https://github.com/JunDong-dev/TokCap",
+    "project": "https://jundong-dev.github.io/TokCap-project-page/",
+    "arxiv_version": 2,
+    "revised_at": "2026-12-17T13:36:57Z",
+    "model_types": [
+      "流式人体运动重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "流式重建",
+      "相机位姿",
+      "人体运动"
+    ],
+    "added_at": "2026-12-20T09:14:57Z"
+  },
+  {
+    "id": "2612.21798",
+    "title": "Spatial learning for visually impaired students based on rapid 3D reconstruction",
+    "authors": [
+      "Shiqi Huang",
+      "Chenhe Fan",
+      "Zihan Wang",
+      "Bojian Li",
+      "Yachun Fan",
+      "Jianwei Guo"
+    ],
+    "published": "2026-12-14",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "系统用DA3-Streaming把室内步行视频还原成点云，在可通行区域规划路线。转弯和距离由路径确定，Qwen3-VL-Plus只从沿途生成的全景中挑选地标。规则模块把两部分合成可在出发前听的路线说明。",
+    "source": "https://arxiv.org/abs/2612.21798",
+    "arxiv": "2612.21798",
+    "doi": null,
+    "code": null,
+    "project": "https://github.com/shiqi1717123/video-to-spatial-learning",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-14T09:04:35Z",
+    "model_types": [
+      "视频三维重建与路径推理"
+    ],
+    "tags": [
+      "单环节方法",
+      "多视图重建",
+      "空间推理",
+      "视觉语言模型"
+    ],
+    "added_at": "2026-12-20T09:14:57Z"
+  },
+  {
+    "id": "2612.20497",
+    "title": "Nav-RUA: A Robot-Use Agent for Generalized Navigation Tasks",
+    "authors": [
+      "Lei Zhang"
+    ],
+    "published": "2026-12-13",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "Nav-RUA把模拟器的深度与位姿转成可通行地图，同时按位置和朝向保存带深度的关键帧。再次寻找物体时，模型先调取旧画面确认目标，再把目标像素投回三维地图，规划到达路线。",
+    "source": "https://arxiv.org/abs/2612.20497",
+    "arxiv": "2612.20497",
+    "doi": null,
+    "code": "https://github.com/leilegelei1/nav-rua",
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-13T07:10:34Z",
+    "model_types": [
+      "跨任务空间记忆"
+    ],
+    "tags": [
+      "单环节方法",
+      "空间记忆",
+      "空间推理",
+      "具身导航"
+    ],
+    "added_at": "2026-12-20T09:14:57Z"
+  },
+  {
+    "id": "2612.23533",
+    "title": "SemiColon: Learning Colonoscopy Geometry and Materials from Rendered Supervision",
+    "authors": [
+      "Romain Hardy",
+      "Lucia Morris",
+      "Andrea Dunn Beltran",
+      "Todd A. Brenner",
+      "Tyler M. Berzin",
+      "Pranav Rajpurkar"
+    ],
+    "published": "2026-12-15",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "SemiColon先从CT恢复肠壁形状，模拟内镜沿途看到的深度。视频生成器只提供外观参考，作者拟合材质后回到原网格重新渲染。这样每个像素都有对应的几何真值，可用于训练DV-Colon从视频估计深度和镜头位姿。",
+    "source": "https://arxiv.org/abs/2612.23533",
+    "arxiv": "2612.23533",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-15T01:21:31Z",
+    "model_types": [
+      "多视图几何重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "内镜重建",
+      "深度估计"
+    ],
+    "added_at": "2026-12-20T09:14:57Z"
+  },
+  {
+    "id": "2612.25144",
+    "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+    "authors": [
+      "Yuze Cai",
+      "Zehao Wen",
+      "Justin Ely",
+      "Tuhin Basu",
+      "Yash Jangir",
+      "Homanga Bharadhwaj"
+    ],
+    "published": "2026-12-15",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "PokeBot用手机彩色视频与激光深度重建物体，跟踪人拿探针推动它的过程。系统在仿真中按测得的接触点重放推力，搜索能复现实测轨迹的质量与摩擦参数，得到可用于规划的场景。",
+    "source": "https://arxiv.org/abs/2612.25144",
+    "arxiv": "2612.25144",
+    "doi": null,
+    "code": "https://github.com/curryabalone/PokeBot-Code",
+    "project": "https://poke-it-bot.github.io/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-15T18:59:02Z",
+    "model_types": [
+      "交互场景重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "物理参数辨识",
+      "三维跟踪"
+    ],
+    "added_at": "2026-12-20T09:14:57Z"
+  },
+  {
+    "id": "2612.23185",
+    "title": "Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos",
+    "authors": [
+      "Weijie Shen",
+      "Yitian Liu",
+      "Zhixuan Liang",
+      "Yiming Meng",
+      "Yusen Qin",
+      "Yichao Yan",
+      "XiaoKang Yang",
+      "Feng Yang",
+      "Lei Xu",
+      "Xinping Guan",
+      "Yao Mu"
+    ],
+    "published": "2026-12-14",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "HMH从第三人称视频联合拟合人体、房间和物体。在手握住物体的一段时间内，手腕相对物体的位置和朝向近似不变。系统借清楚的帧补足被遮挡的接触，再按机器人的身材调整握法与落脚点。",
+    "source": "https://arxiv.org/abs/2612.23185",
+    "arxiv": "2612.23185",
+    "doi": null,
+    "code": "https://github.com/swjTheDad/HMH",
+    "project": "https://swjthedad.github.io/hmh/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-14T19:05:38Z",
+    "model_types": [
+      "人和物体联合重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "人物交互",
+      "四维重建"
+    ],
+    "added_at": "2026-12-20T09:14:57Z"
+  },
+  {
+    "id": "2612.23210",
+    "title": "RoboWorld4D: A Coherent 4D World Model Toward Real-Time Scene Forecasting for Robotic Manipulation",
+    "authors": [
+      "Penglin Li",
+      "Weihang Li",
+      "Wanli Ma",
+      "Qizhen Ying",
+      "Yuan Feng",
+      "Brian Sheil",
+      "Guangming Wang",
+      "Benjamin Busam"
+    ],
+    "published": "2026-12-14",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "RoboWorld4D把四帧画面和动作历史编码一次，在指定像素与时刻查询机器人坐标下的三维位置。网络估计哪些点在一起运动，用加权刚体配准校正点轨迹，既能还原已观察的运动，也可预测目标运动供策略使用。",
+    "source": "https://arxiv.org/abs/2612.23210",
+    "arxiv": "2612.23210",
+    "doi": null,
+    "code": null,
+    "project": "https://cnlintum.github.io/RoboWorld4D/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-14T19:17:33Z",
+    "model_types": [
+      "四维轨迹重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "三维跟踪",
+      "运动预测"
+    ],
+    "added_at": "2026-12-20T09:14:57Z"
+  },
+  {
+    "id": "2612.28251",
+    "title": "Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra",
+    "authors": [
+      "Jianli Sun",
+      "Yonglin Tian"
+    ],
+    "published": "2026-12-17",
+    "group": "code",
+    "representation": "program",
+    "summary": "Ego2Robot从单目操作视频抽取关键帧，让视觉语言模型写出物体应如何移动的程序。系统只把参与接触的物体和支撑面编译成MuJoCo场景，按机器人手型重新求解抓法，再用接触仿真筛掉无效示范。",
+    "source": "https://arxiv.org/abs/2612.28251",
+    "arxiv": "2612.28251",
+    "doi": null,
+    "code": "https://github.com/spencerjlsun/ego2robot-sim",
+    "project": "https://spencerjlsun.github.io/ego2robot-sim/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-17T09:27:23Z",
+    "model_types": [
+      "核心方法",
+      "可执行世界模型"
+    ],
+    "tags": [],
+    "added_at": "2026-12-20T09:14:57Z"
   }
 ]

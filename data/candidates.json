@@ -3382,8 +3382,9 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2612.14139",
     "published": "2026-12-09",
-    "status": "pending",
-    "review_topic": "spatial"
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "Gaia-VLA把射线变换到末端执行器坐标系以输出动作，未恢复场景或评测空间推理。"
   },
   {
     "title": "Loom: Leveraging In-situ Smart Speakers for Scalable Neural Floorplan Inference",
@@ -3391,17 +3392,9 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2612.14390",
     "published": "2026-12-09",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "Mono4D: Lifting Single-Image 3D Gaussian Reconstruction to Coherent 4D Scenes from Monocular Videos",
-    "arxiv": "2612.14568",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.14568",
-    "published": "2026-12-09",
-    "status": "pending",
-    "review_topic": "spatial"
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "Loom从音响采集的声学信号推断平面图，输入没有视频或多视图观测。"
   },
   {
     "title": "Chord: Unifying Gaussian Splat and Point Cloud Pretraining via Semantics and Instance Grouping",
@@ -3409,8 +3402,9 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2612.15166",
     "published": "2026-12-09",
-    "status": "pending",
-    "review_topic": "spatial"
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "Chord以现成点云或高斯为输入，图像用于训练时特征监督，问答对照读取冻结点云特征。"
   },
   {
     "title": "Vfly: Learning Visual Dynamics for Drone Flight",
@@ -3418,17 +3412,9 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2612.16377",
     "published": "2026-12-10",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "TimeResGS: Temporally Resamplable 4D Gaussian Splatting for Volumetric Video",
-    "arxiv": "2612.16838",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.16838",
-    "published": "2026-12-10",
-    "status": "pending",
-    "review_topic": "spatial"
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "Vfly用给定的飞行控制预测视觉特征，未从视频恢复几何或检验空间推理能力。"
   },
   {
     "title": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
@@ -3436,8 +3422,9 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2612.17206",
     "published": "2026-12-10",
-    "status": "pending",
-    "review_topic": "spatial"
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "WarpGeo-VLA根据当前图像和候选动作合成视角，评测导航控制，深度仅用作辅助信号。"
   },
   {
     "title": "PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents",
@@ -3445,17 +3432,9 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2612.17240",
     "published": "2026-12-10",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "GHOST: Geometric Human Out-of-sync Spatio-Temporal Reconstruction",
-    "arxiv": "2612.17681",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.17681",
-    "published": "2026-12-10",
-    "status": "pending",
-    "review_topic": "spatial"
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "PRIMA从单张照片推断人景接触，生成的辅助视角来自同一张输入图。"
   },
   {
     "title": "RPGNav: Reference-Route Progress Guidance for Online Topological Vision-Language Navigation",
@@ -3463,8 +3442,9 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2612.18229",
     "published": "2026-12-11",
-    "status": "pending",
-    "review_topic": "spatial"
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "RPGNav预测参考路线进度并选择路径点，评测导航策略，未恢复几何或回答空间问题。"
   },
   {
     "title": "LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models",
@@ -3472,8 +3452,9 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2612.18862",
     "published": "2026-12-11",
-    "status": "pending",
-    "review_topic": "spatial"
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "LesionCompass从已有医学断层扫描体数据判断病灶位置，输入没有视频或多视图图像序列。"
   },
   {
     "title": "FIND: Boosting Gloss-Free Sign Language Translation with Fine-Grained Action Descriptions",
@@ -3484,31 +3465,14 @@
     "status": "pending"
   },
   {
-    "title": "TokCap: All-in-Tokens Real-Time World-Grounded Video Motion Capture",
-    "arxiv": "2612.19271",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.19271",
-    "published": "2026-12-11",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
     "title": "MTC 2.0: An Immersive Data Collection System for Humanoid Tasks in Cluttered Spaces",
     "arxiv": "2612.19352",
     "doi": null,
     "source": "https://arxiv.org/abs/2612.19352",
     "published": "2026-12-11",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "AnyGSLoc: Primitive-Decoupled Visual Localization from Prebuilt Gaussian Scenes",
-    "arxiv": "2612.19983",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.19983",
-    "published": "2026-12-12",
-    "status": "pending",
-    "review_topic": "spatial"
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "MTC 2.0在已建场景中采集全身交互示范，研究示范采集，不从多视图恢复场景。"
   },
   {
     "title": "Coloring Plato's Cave: Generative Single-View 3D Reconstruction from RGB and Two-Bounce LiDAR",
@@ -3516,26 +3480,9 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2612.20292",
     "published": "2026-12-12",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "Nav-RUA: A Robot-Use Agent for Generalized Navigation Tasks",
-    "arxiv": "2612.20497",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.20497",
-    "published": "2026-12-13",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "VoxWeave: Watertight Mesh Reconstruction via Differentiable Parametric Surfaces",
-    "arxiv": "2612.20533",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.20533",
-    "published": "2026-12-13",
-    "status": "pending",
-    "review_topic": "spatial"
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "输入为单视图图像和同机位激光信息，目标是推断遮挡后的三维内容。"
   },
   {
     "title": "JEPAGeneralist: Generalizing Action-Conditioned Latent World Models with Video Model Rewards",
@@ -3552,15 +3499,6 @@
     "source": "https://arxiv.org/abs/2612.20857",
     "published": "2026-12-13",
     "status": "pending"
-  },
-  {
-    "title": "Spatial learning for visually impaired students based on rapid 3D reconstruction",
-    "arxiv": "2612.21798",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.21798",
-    "published": "2026-12-14",
-    "status": "pending",
-    "review_topic": "spatial"
   },
   {
     "title": "Don't Shoot from One End: A Preplay Planner for Frozen JEPA World Models",
@@ -3819,58 +3757,14 @@
     "status": "pending"
   },
   {
-    "title": "Tour the World Using Internet Photos",
-    "arxiv": "2612.25140",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.25140",
-    "published": "2026-12-15",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "RoboWorld4D: A Coherent 4D World Model Toward Real-Time Scene Forecasting for Robotic Manipulation",
-    "arxiv": "2612.23210",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.23210",
-    "published": "2026-12-14",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos",
-    "arxiv": "2612.23185",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.23185",
-    "published": "2026-12-14",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "SemiColon: Learning Colonoscopy Geometry and Materials from Rendered Supervision",
-    "arxiv": "2612.23533",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.23533",
-    "published": "2026-12-15",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
-    "arxiv": "2612.25144",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.25144",
-    "published": "2026-12-15",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
     "title": "Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs",
     "arxiv": "2612.25825",
     "doi": null,
     "source": "https://arxiv.org/abs/2612.25825",
     "published": "2026-12-16",
-    "status": "pending",
-    "review_topic": "spatial"
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "SHARP只对第三人称图像做二维单应变换，评测动作策略对机位变化的鲁棒性。"
   },
   {
     "title": "Cross-Modal Prior-Guided Training with Visual Foundation Models for Unsupervised LiDAR Point Cloud Registration",
@@ -3878,17 +3772,9 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2612.26093",
     "published": "2026-12-16",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "CoFields: Learning Continuous Co-Membership Fields for 3D Instance Segmentation",
-    "arxiv": "2612.26390",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.26390",
-    "published": "2026-12-16",
-    "status": "pending",
-    "review_topic": "spatial"
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "Promoter借视觉教师训练激光点云配准模型，推理时只处理激光点云。"
   },
   {
     "title": "StreamRUA: Full-Duplex Streaming Robot-Use Agents",
@@ -3896,8 +3782,9 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2612.26902",
     "published": "2026-12-16",
-    "status": "pending",
-    "review_topic": "spatial"
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "StreamRUA复用已有三维跟踪结果，研究控制指令执行前的检查与重规划。"
   },
   {
     "title": "Predicting Semantic Latents for Robust and Efficient World-Action Models",
@@ -3948,22 +3835,14 @@
     "status": "pending"
   },
   {
-    "title": "Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra",
-    "arxiv": "2612.28251",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.28251",
-    "published": "2026-12-17",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
     "title": "GAF-WAM: Geometry-Aligned Features for Direct Geometric Conditioning within the Action Expert in World Action Models",
     "arxiv": "2612.28387",
     "doi": null,
     "source": "https://arxiv.org/abs/2612.28387",
     "published": "2026-12-17",
-    "status": "pending",
-    "review_topic": "spatial"
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "GAF-WAM将VGGT特征和预测的未来几何特征用于动作生成，评测操作成功率，未检验场景重建或空间问答。"
   },
   {
     "title": "A$^2$-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
