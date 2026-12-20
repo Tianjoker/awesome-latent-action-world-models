@@ -1733,5 +1733,95 @@
     "url": "https://arxiv.org/html/2612.27224v1/overview-streaming.png",
     "source": "https://arxiv.org/html/2612.27224v1#S1.F2",
     "alt": "NanoRelive从录像预测深度和相机位姿，按录制时间保存能编辑的三维高斯，并把全局外观压缩成一组可复用的词元。用户选择时刻、移动物体或换机位时，系统先重渲染修改后的场景，再用一步生成补足细节。"
+  },
+  "2612.24861": {
+    "url": "https://arxiv.org/html/2612.24861v1/methodfigure.png",
+    "source": "https://arxiv.org/html/2612.24861v1#S2.F2",
+    "alt": "JODY接收已标定的多相机视频与带噪三维轨迹。先借视频分割的持续身份把同一辆车的轨迹碎片并到一份高斯模型，再单独渲染车辆，利用轮廓与深度误差反向修正轨迹，跨帧核准后补回缺失状态。"
+  },
+  "2612.24119": {
+    "url": "https://louliyuan.github.io/Magnifier3R/assets/img/architecture.png",
+    "source": "https://arxiv.org/pdf/2612.24119v1#page=3",
+    "alt": "图2，全景与局部切块如何交换几何信息。"
+  },
+  "2612.25425": {
+    "url": "https://arxiv.org/html/2612.25425v1/img/combined-sweep.png",
+    "source": "https://arxiv.org/html/2612.25425v1#S1.fig1",
+    "alt": "MoMo用相机位姿与深度把单目视频的二维跟踪点提升为三维轨迹。先用一组刚体运动解释全部轨迹，再对残差集中的部位增加运动基，直到误差满足阈值。所得运动基与混合权重用于初始化动态高斯，后续仍按原方法拟合颜色。"
+  },
+  "2612.23742": {
+    "url": "https://arxiv.org/html/2612.23742v2/method.png",
+    "source": "https://arxiv.org/html/2612.23742v2#S0.F2",
+    "alt": "IDFormer把同一视频里的二维物体掩码当作图节点，结合裁剪图、整帧上下文与估计几何，预测每对掩码属于同一物体的可能性。最小代价多割统一决定哪些节点合并，再把同一组掩码反投影成物体点云，融合各视角的三维框。"
+  },
+  "2612.25124": {
+    "url": "https://arxiv.org/html/2612.25124v1/architecture_figure.png",
+    "source": "https://arxiv.org/html/2612.25124v1#S2.F2",
+    "alt": "R2R给前馈重建器加上同景判别头。先用无序图像学习相机几何与稠密匹配，再从相机词元和寄存器词元读出每张照片能否经连续重叠的视图连到参考图。分数用于剔除混入的别处照片，或将照片集合按场景分组。"
+  },
+  "2612.24299": {
+    "url": "https://arxiv.org/html/2612.24299v1/fig_overview.png",
+    "source": "https://arxiv.org/html/2612.24299v1#S2.F2",
+    "alt": "CountRnG从少量未标定位姿的照片预测相机和深度。给定新视角的射线，网络只需预测预训练图像解码器能读懂的特征，再由解码器还原纹理。作者还估算每批样本实际带来多少训练收益，用来选择批量与更新步数。"
+  },
+  "2612.23760": {
+    "url": "https://arxiv.org/html/2612.23760v1/method.png",
+    "source": "https://arxiv.org/html/2612.23760v1#S2.F2",
+    "alt": "Invers3R逐帧读入没有相机位姿的画面，把外观和几何特征一起写进多层记忆。两个预测头分别确定表面在房间里的位置和它怎样反光，逐步拼出可重新打光的三维点云。"
+  },
+  "2612.23668": {
+    "url": "https://arxiv.org/html/2612.23668v1/token_pose.png",
+    "source": "https://arxiv.org/html/2612.23668v1#S3.F1",
+    "alt": "RigidPE给每块图像建立一个局部三维坐标系，原点放在相机中心，朝向取图块中心的视线。注意力按两个坐标系之间的旋转和平移比较特征，让模型判断多张照片与相机位置能否相互印证。"
+  },
+  "2612.28099": {
+    "url": "https://arxiv.org/html/2612.28099v1/figure3.png",
+    "source": "https://arxiv.org/html/2612.28099v1#S4.F4",
+    "alt": "这项工作让眼镜端先把每张图的特征压成离散编码，减少可还原的外观细节，再把编码对齐到原有几何模型的输入空间。服务器仍能跨图匹配和估计相机位姿，作者另外检查哪些深度信息也保留下来。"
+  },
+  "2612.27945": {
+    "url": "https://arxiv.org/html/2612.27945v1/figures/figure2.png",
+    "source": "https://arxiv.org/html/2612.27945v1#S3.F2",
+    "alt": "DetailTune4D沿原模型预测的轨迹，把运动相似的高斯连到共享锚点，协同修正轮廓。再把选中的高斯分成两半，只让一侧随时间变形。作者用合成场景的网格顶点跟踪同一处细节，在留出的另一台相机上检查边缘是否完整。"
+  },
+  "2612.19738": {
+    "url": "https://arxiv.org/html/2612.19738v1/caesr_bench_overview.png",
+    "source": "https://arxiv.org/html/2612.19738v1#S1.F1",
+    "alt": "CAESR-Bench让编程智能体根据演示补写仿真器，再给程序施加演示之外的控制，逐时比较响应。另设独立任务测场景重建、执行目标与物理参数变化后的修正能力。"
+  },
+  "2612.26194": {
+    "url": "https://arxiv.org/html/2612.26194v1/Figs/workflow.jpg",
+    "source": "https://arxiv.org/html/2612.26194v1#S2.F2",
+    "alt": "InfraGen先从街景中挑一张看得清的照片，用SAM3D-Objects补全路边设施。再将模型投回多个已标定的视角，按轮廓和粗略三维中心调整尺寸与位姿。同款路灯还能借用彼此的结构，若换过骨架后轮廓偏差过大，就恢复原模型。"
+  },
+  "2612.29123": {
+    "url": "https://arxiv.org/html/2612.29123v1/fig_overview.png",
+    "source": "https://arxiv.org/html/2612.29123v1#S1.F2",
+    "alt": "EndoChrono逐帧接收内镜彩色图和估计深度。它先降低非刚性运动区域对相机配准的影响，再给每个表面高斯固定创建时刻。形变相对这一时刻计算，可见性随时间衰减，让同一模型既能跟踪镜头，又能回放组织变形前的状态。"
+  },
+  "2610.34453": {
+    "url": "https://arxiv.org/html/2610.34453v1/fig2_method.png",
+    "source": "https://arxiv.org/html/2610.34453v1#S3.F1",
+    "alt": "ARPG把人手轨迹编码成连续向量，让它们与同段视频的V-JEPA 2.1特征对齐。再冻结动作编码器，用机器人示范分别学习如何生成这些向量、如何把它们还原成灵巧手能执行的动作。"
+  },
+  "2611.25366": {
+    "url": "https://arxiv.org/html/2611.25366v1/figures/overview_arxiv.png",
+    "source": "https://arxiv.org/html/2611.25366v1#S0.F2",
+    "alt": "M4M让机器人从当前双目图像和指令预测各个候选站位的操作成功率。训练时，冻结策略在候选视角生成的动作隐特征提供监督，少量试操作标定分数。移动控制器边走边更新这些预测，决定何时交给原策略动手。"
+  },
+  "2612.21000": {
+    "url": "https://arxiv.org/html/2612.21000v1/fig2_inference.png",
+    "source": "https://arxiv.org/html/2612.21000v1#S3.F2",
+    "alt": "I-WAM将一段人类示范编码成连续交互特征，分别记录手与物体的位置、手的开合及相对运动。机器人每次观察后先估计演示进度，再将对应片段和全程交互特征送进视频世界模型，从中间特征读出下一段控制动作。"
+  },
+  "2612.15486": {
+    "url": "https://arxiv.org/html/2612.15486v1/architecture_crossbow4.png",
+    "source": "https://arxiv.org/html/2612.15486v1#S3.F2",
+    "alt": "CROSSBOW保留D4RT原有的低分辨率跨帧计算，另用冻结的DINOv3逐帧读取高清图像。适配器把对应帧的局部细节送入几何编码器中层，让后续跨帧注意力判断这些轮廓属于哪一层表面。原解码器据此输出更细的深度图和三维点图。"
+  },
+  "2612.16950": {
+    "url": "https://arxiv.org/html/2612.16950v1/system.png",
+    "source": "https://arxiv.org/html/2612.16950v1#S3.F2",
+    "alt": "Scenic从无人机俯拍视频中分出道路与物体。系统结合GPS和惯性测量估计相机轨迹，用稀疏地标拟合局部地面，把多帧看到的道路位置投回地图。物体则取掩码内地标位置的中位数。重访时合并节点，供地面机器人规划路线。"
   }
 }

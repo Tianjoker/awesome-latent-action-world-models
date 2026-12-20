@@ -6051,5 +6051,293 @@
         "type": "研究机构"
       }
     ]
+  },
+  "2612.24861": {
+    "source": "https://arxiv.org/pdf/2612.24861v1#page=1",
+    "institutions": [
+      {
+        "name": "Torc Robotics",
+        "type": "企业"
+      },
+      {
+        "name": "Zuse Institute Berlin",
+        "type": "研究机构"
+      },
+      {
+        "name": "Princeton University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.24560": {
+    "source": "https://arxiv.org/pdf/2612.24560v1#page=1",
+    "institutions": [
+      {
+        "name": "Wuhan University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.24119": {
+    "source": "https://arxiv.org/pdf/2612.24119v1#page=1",
+    "institutions": [
+      {
+        "name": "Wuhan University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.25425": {
+    "source": "https://arxiv.org/pdf/2612.25425v1#page=1",
+    "institutions": [
+      {
+        "name": "University of Toronto",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.23742": {
+    "source": "https://arxiv.org/pdf/2612.23742v2#page=1",
+    "institutions": [
+      {
+        "name": "ETH Zurich",
+        "type": "大学"
+      },
+      {
+        "name": "CUHK",
+        "type": "大学"
+      },
+      {
+        "name": "Google",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.25124": {
+    "source": "https://arxiv.org/pdf/2612.25124v1#page=1",
+    "institutions": [
+      {
+        "name": "Meta Reality Labs",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.24299": {
+    "source": "https://arxiv.org/pdf/2612.24299v1#page=1",
+    "institutions": [
+      {
+        "name": "MVP Lab",
+        "type": "研究机构"
+      },
+      {
+        "name": "Imperial College London",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.23760": {
+    "source": "https://arxiv.org/html/2612.23760v1",
+    "institutions": [
+      {
+        "name": "POSTECH",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.23668": {
+    "source": "https://arxiv.org/html/2612.23668v1",
+    "institutions": [
+      {
+        "name": "Nanjing University",
+        "type": "大学"
+      },
+      {
+        "name": "East China Normal University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.28099": {
+    "source": "https://arxiv.org/html/2612.28099v1",
+    "institutions": [
+      {
+        "name": "Nanjing University of Information Science and Technology",
+        "type": "大学"
+      },
+      {
+        "name": "University of California, Merced",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.17495": {
+    "source": "https://arxiv.org/html/2612.17495v1",
+    "institutions": [
+      {
+        "name": "KAIST",
+        "type": "大学"
+      },
+      {
+        "name": "AWS Agentic AI",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.19738": {
+    "source": "https://arxiv.org/html/2612.19738v1",
+    "institutions": [
+      {
+        "name": "University of Wisconsin–Madison",
+        "type": "大学"
+      },
+      {
+        "name": "University of California, Santa Cruz",
+        "type": "大学"
+      },
+      {
+        "name": "Luma AI",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.28069": {
+    "source": "https://arxiv.org/html/2612.28069v1",
+    "institutions": [
+      {
+        "name": "Ben-Gurion University of the Negev",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.26194": {
+    "source": "https://arxiv.org/html/2612.26194v1",
+    "institutions": [
+      {
+        "name": "Wuhan University",
+        "type": "大学"
+      },
+      {
+        "name": "Sichuan Highway Planning, Survey, Design and Research Institute Ltd",
+        "type": "企业"
+      },
+      {
+        "name": "Liaoning Technical University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.29123": {
+    "source": "https://arxiv.org/pdf/2612.29123v1#page=1",
+    "institutions": [
+      {
+        "name": "University of Liverpool",
+        "type": "大学"
+      },
+      {
+        "name": "Xi’an Jiaotong-Liverpool University",
+        "type": "大学"
+      },
+      {
+        "name": "The Chinese University of Hong Kong",
+        "type": "大学"
+      },
+      {
+        "name": "The Hong Kong University of Science and Technology (Guangzhou)",
+        "type": "大学"
+      },
+      {
+        "name": "Imperial College London",
+        "type": "大学"
+      },
+      {
+        "name": "University College London",
+        "type": "大学"
+      }
+    ]
+  },
+  "2610.34453": {
+    "source": "https://arxiv.org/html/2610.34453v1",
+    "institutions": [
+      {
+        "name": "Huazhong University of Science and Technology",
+        "type": "大学"
+      }
+    ]
+  },
+  "2611.25366": {
+    "source": "https://arxiv.org/html/2611.25366v1",
+    "institutions": [
+      {
+        "name": "University of Michigan",
+        "type": "大学"
+      },
+      {
+        "name": "University of Michigan Transportation Research Institute",
+        "type": "研究机构"
+      }
+    ]
+  },
+  "2612.21000": {
+    "source": "https://arxiv.org/pdf/2612.21000v1#page=1",
+    "institutions": [
+      {
+        "name": "University of Macau",
+        "type": "大学"
+      },
+      {
+        "name": "The University of Hong Kong",
+        "type": "大学"
+      },
+      {
+        "name": "The Hong Kong University of Science and Technology (GZ)",
+        "type": "大学"
+      },
+      {
+        "name": "Imperial College London",
+        "type": "大学"
+      },
+      {
+        "name": "Hunan University",
+        "type": "大学"
+      },
+      {
+        "name": "Fudan University",
+        "type": "大学"
+      },
+      {
+        "name": "Southern University of Science and Technology",
+        "type": "大学"
+      },
+      {
+        "name": "The Hong Kong Polytechnic University",
+        "type": "大学"
+      },
+      {
+        "name": "Guangdong Laboratory of Artificial Intelligence and Digital Economy (SZ)",
+        "type": "研究机构"
+      }
+    ]
+  },
+  "2612.15486": {
+    "source": "https://arxiv.org/pdf/2612.15486v1#page=1",
+    "institutions": [
+      {
+        "name": "Google DeepMind",
+        "type": "企业"
+      },
+      {
+        "name": "KAIST AI",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.16950": {
+    "source": "https://arxiv.org/pdf/2612.16950v1#page=1",
+    "institutions": [
+      {
+        "name": "University of Pennsylvania",
+        "type": "大学"
+      }
+    ]
   }
 }

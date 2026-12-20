@@ -6466,6 +6466,384 @@
         "source": "https://arxiv.org/html/2612.27224v1#S1.I1.i2.p1.1",
         "excerpt": true
       }
+    },
+    "2612.24861": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.24861v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Dynamic scene reconstruction requires the reconstruction and tracking of",
+        "source": "https://arxiv.org/abs/2612.24861v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce a persistent actor-graph construction that consolidates fragmented tracklets into actor roots using multi-view"
+        ],
+        "source": "https://arxiv.org/html/2612.24861v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.24560": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/pdf/2612.24560v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Online semantic 3D reconstruction from UAV imagery is vital",
+        "source": "https://arxiv.org/abs/2612.24560v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "A novel framework, On-the-Fly S3D, enabling open-vocabulary semantic 3D reconstruction for UAV RGB imagery. Our"
+        ],
+        "source": "https://arxiv.org/html/2612.24560v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.24119": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/pdf/2612.24119v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Feed-forward 3D reconstruction (3R) has recently garnered significant attention",
+        "source": "https://arxiv.org/abs/2612.24119v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce Magnifier3R, a tile-wise feed-forward 3R framework for UHR multi-view 3D reconstruction. It features"
+        ],
+        "source": "https://arxiv.org/html/2612.24119v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.25425": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.25425v1",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "abstract": {
+        "text": "4D reconstruction from a single casual video is highly",
+        "source": "https://arxiv.org/abs/2612.25425v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "MoMo, an incremental motion modelling method that identifies motion bases that align with the kinematic"
+        ],
+        "source": "https://arxiv.org/html/2612.25425v1#S1.I1.i2.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.23742": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.23742v2",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "3D object mapping---parsing multi-view RGB observations of a static",
+        "source": "https://arxiv.org/abs/2612.23742v2",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We formulate multi-view 3D object identity association as a minimum cost multicut problem, enabling globally"
+        ],
+        "source": "https://arxiv.org/html/2612.23742v2#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.25124": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.25124v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Visual disambiguation ,differentiating images of similar structures or places,",
+        "source": "https://arxiv.org/abs/2612.25124v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "R2R introduces several technical contributions. First, we extend the VGGT-Ω\\Omega [86] architecture and add a"
+        ],
+        "source": "https://arxiv.org/html/2612.25124v1#S1.p4.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.24299": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.24299v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Unified feed-forward 3D models recover complete 3D objects from sparse images by jointly predicting geometry and appearance",
+        "source": "https://arxiv.org/abs/2612.24299v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "Latent prediction for unified 3D models."
+        ],
+        "source": "https://arxiv.org/html/2612.24299v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.23760": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.23760v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Inverse rendering recovers scene geometry and spatially varying reflectance from images.",
+        "source": "https://arxiv.org/abs/2612.23760v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce Invers3R, a framework for scene-scale streaming inverse rendering from unposed image streams."
+        ],
+        "source": "https://arxiv.org/html/2612.23760v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.23668": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.23668v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Multi-view tasks typically require encoding 3D relationships between image patches.",
+        "source": "https://arxiv.org/abs/2612.23668v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose RigidPE, which assigns each token an"
+        ],
+        "source": "https://arxiv.org/html/2612.23668v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.28099": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.28099v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Geometric foundation models are emerging models that infer 3D geometry from images",
+        "source": "https://arxiv.org/abs/2612.28099v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce a plug-in module for frozen geometric foundation models."
+        ],
+        "source": "https://arxiv.org/html/2612.28099v1#S1.I1.i2.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.27945": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.27945v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Monocular dynamic scene reconstruction aims to generate a 4D scene from a single video.",
+        "source": "https://arxiv.org/abs/2612.27945v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose DetailTune4D, a plug-in for pretrained dynamic Gaussian models"
+        ],
+        "source": "https://arxiv.org/html/2612.27945v1#S1.I1.i2.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.17495": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.17495v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Training tool-use agents built on large language models (LLMs) requires executable environments.",
+        "source": "https://arxiv.org/abs/2612.17495v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "a meta-agent infers the world behind each service and designs a pipeline"
+        ],
+        "source": "https://arxiv.org/html/2612.17495v1#S1.I1.i2.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.19738": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.19738v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Executable digital scene replicas for a target scene provide scalable environments",
+        "source": "https://arxiv.org/abs/2612.19738v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce CAESR-Bench for evaluating coding agents on executable scene replication"
+        ],
+        "source": "https://arxiv.org/html/2612.19738v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.28069": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.28069v1",
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "abstract": {
+        "text": "one program generates plans for many instances in a domain.",
+        "source": "https://arxiv.org/abs/2612.28069v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "The learned model describes the actions to the LLM and validates candidate plans"
+        ],
+        "source": "https://arxiv.org/html/2612.28069v1#S1.p4.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.26194": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.26194v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Reconstructing roadside infrastructure from street-view imagery supports urban mapping and infrastructure inventory",
+        "source": "https://arxiv.org/abs/2612.26194v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "A geometry-informed multi-view optimization mechanism is designed for metric anchoring."
+        ],
+        "source": "https://arxiv.org/html/2612.26194v1#S1.I1.i2.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.29123": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.29123v1",
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "abstract": {
+        "text": "deformable tissue states and endoscope trajectories reconstructed from endoscopic video.",
+        "source": "https://arxiv.org/abs/2612.29123v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose time-anchored surface Gaussians"
+        ],
+        "source": "https://arxiv.org/html/2612.29123v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2610.34453": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2610.34453v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "we first pretrain an action representation encoder on large-scale human manipulation data.",
+        "source": "https://arxiv.org/abs/2610.34453v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "we freeze the action tower and use it as an action representation encoder"
+        ],
+        "source": "https://arxiv.org/html/2610.34453v1#S1.p3.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2611.25366": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2611.25366v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "we learn a spatially conditioned embedding that captures task-dependent manipulation success",
+        "source": "https://arxiv.org/abs/2611.25366v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "spatializing a frozen policy’s latent action representations into a success field over unvisited stances"
+        ],
+        "source": "https://arxiv.org/html/2611.25366v1#S1.p5.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.21000": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.21000v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "We introduce I-WAM, a world action model that supervises these interactions explicitly.",
+        "source": "https://arxiv.org/abs/2612.21000v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "which parses a human demonstration into structured interaction tokens across three groups"
+        ],
+        "source": "https://arxiv.org/html/2612.21000v1#S1.p3.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.15486": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.15486v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Recovering fine geometric detail such as thin structures and",
+        "source": "https://arxiv.org/abs/2612.15486v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose Crossbow, a lightweight adapter that injects high-resolution 2D features into the encoder of"
+        ],
+        "source": "https://arxiv.org/html/2612.15486v1#S1.I1.i2.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.16950": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.16950v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Scene graphs provide an efficient and expressive representation for",
+        "source": "https://arxiv.org/abs/2612.16950v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We provide accurate metric localization of scene graph nodes from multi-view geometry by localizing each"
+        ],
+        "source": "https://arxiv.org/html/2612.16950v1#S1.I1.i2.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
     }
   }
 }

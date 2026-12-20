@@ -117,15 +117,6 @@
     "reason": "输入已有动作或重定向轨迹，工作研究其表示、生成或控制。未从无动作标注的观测转移辨识动作码。"
   },
   {
-    "title": "Learning to Move from and for Manipulation Policies: Spatializing Latent Action Representations for Goal-Pose-Free Mobile Manipulation",
-    "arxiv": "2611.25366",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2611.25366",
-    "published": "2026-11-19",
-    "status": "dismissed",
-    "reason": "使用已有策略的隐藏特征预测各位置的操作成功率，再训练导航策略。"
-  },
-  {
     "title": "RoboAda: Adapting Frozen Robot Policies at Test Time to Physics They Cannot See",
     "arxiv": "2611.30209",
     "doi": null,
@@ -2144,14 +2135,6 @@
     "status": "pending"
   },
   {
-    "title": "Scaling Dexterous Manipulation via Action Representation Pretraining",
-    "arxiv": "2610.34453",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2610.34453",
-    "published": "2026-10-25",
-    "status": "pending"
-  },
-  {
     "title": "SPACE: Enabling Learning from Cross-Robot Data Toward Generalist Policies",
     "arxiv": "2606.24049",
     "doi": null,
@@ -3430,15 +3413,6 @@
     "review_topic": "spatial"
   },
   {
-    "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
-    "arxiv": "2612.15486",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.15486",
-    "published": "2026-12-09",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
     "title": "Vfly: Learning Visual Dynamics for Drone Flight",
     "arxiv": "2612.16377",
     "doi": null,
@@ -3452,15 +3426,6 @@
     "arxiv": "2612.16838",
     "doi": null,
     "source": "https://arxiv.org/abs/2612.16838",
-    "published": "2026-12-10",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "Scenic: Real-Time Open-Set 3D Scene Graphs from Overhead UAVs",
-    "arxiv": "2612.16950",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.16950",
     "published": "2026-12-10",
     "status": "pending",
     "review_topic": "spatial"
@@ -3863,78 +3828,6 @@
     "review_topic": "spatial"
   },
   {
-    "title": "Reconstruct to Recognize: Geometric Pretraining as a Foundation for Visual Disambiguation",
-    "arxiv": "2612.25124",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.25124",
-    "published": "2026-12-15",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "JODY: Joint Dynamic Actor Graph and Scene Reconstruction",
-    "arxiv": "2612.24861",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.24861",
-    "published": "2026-12-15",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "On-the-Fly S3D: Online Open-Vocabulary Semantic 3D Reconstruction from UAV Imagery",
-    "arxiv": "2612.24560",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.24560",
-    "published": "2026-12-15",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "CountRnG: Make Every Training Sample Count in Unified 3D Reconstruction",
-    "arxiv": "2612.24299",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.24299",
-    "published": "2026-12-15",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "Magnifier3R: A Feed-Forward 3R Framework for Ultra High-Resolution Aerial Imagery",
-    "arxiv": "2612.24119",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.24119",
-    "published": "2026-12-15",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "Invers3R: Streaming Scene-scale Inverse Rendering",
-    "arxiv": "2612.23760",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.23760",
-    "published": "2026-12-15",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "Learning Affinities, Optimizing Identities: Minimum Cost Multicut for 3D Object Mapping",
-    "arxiv": "2612.23742",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.23742",
-    "published": "2026-12-15",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "Rigid Positional Encoding for Multi-View Transformers",
-    "arxiv": "2612.23668",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.23668",
-    "published": "2026-12-15",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
     "title": "RoboWorld4D: A Coherent 4D World Model Toward Real-Time Scene Forecasting for Robotic Manipulation",
     "arxiv": "2612.23210",
     "doi": null,
@@ -3971,15 +3864,6 @@
     "review_topic": "spatial"
   },
   {
-    "title": "MoMo: Incremental Motion Modeling for Efficient Monocular 4D Gaussian Reconstruction",
-    "arxiv": "2612.25425",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.25425",
-    "published": "2026-12-15",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
     "title": "Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs",
     "arxiv": "2612.25825",
     "doi": null,
@@ -3993,15 +3877,6 @@
     "arxiv": "2612.26093",
     "doi": null,
     "source": "https://arxiv.org/abs/2612.26093",
-    "published": "2026-12-16",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "InfraGen: Metric-Anchored and Morphology-Consistent Generative 3D Reconstruction of Roadside Infrastructure from Sparse Street-view Images",
-    "arxiv": "2612.26194",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.26194",
     "published": "2026-12-16",
     "status": "pending",
     "review_topic": "spatial"
@@ -4073,24 +3948,6 @@
     "status": "pending"
   },
   {
-    "title": "DetailTune4D: A Plug-in for Refining Local Detail in Dynamic Gaussian Models",
-    "arxiv": "2612.27945",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.27945",
-    "published": "2026-12-17",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "Privacy-Preserving Token Adaptation for Geometric Foundation Models",
-    "arxiv": "2612.28099",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.28099",
-    "published": "2026-12-17",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
     "title": "Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra",
     "arxiv": "2612.28251",
     "doi": null,
@@ -4104,15 +3961,6 @@
     "arxiv": "2612.28387",
     "doi": null,
     "source": "https://arxiv.org/abs/2612.28387",
-    "published": "2026-12-17",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "EndoChrono: Time-Anchored Gaussians for Sequential 4D Reconstruction From Endoscopic Video",
-    "arxiv": "2612.29123",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.29123",
     "published": "2026-12-17",
     "status": "pending",
     "review_topic": "spatial"
