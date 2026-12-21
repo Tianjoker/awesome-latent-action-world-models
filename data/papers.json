@@ -3870,8 +3870,8 @@
     "doi": null,
     "project": null,
     "code": null,
-    "arxiv_version": 1,
-    "revised_at": "2026-12-04T04:13:08Z",
+    "arxiv_version": 2,
+    "revised_at": "2026-12-18T06:59:17Z",
     "added_at": "2026-12-08T02:52:00Z",
     "model_types": [
       "策略模型",
@@ -12291,8 +12291,8 @@
     "doi": null,
     "code": "https://github.com/fanegg/NanoRelive",
     "project": "https://fanegg.github.io/nanorelive-page/",
-    "arxiv_version": 1,
-    "revised_at": "2026-12-16T18:59:15Z",
+    "arxiv_version": 2,
+    "revised_at": "2026-12-18T17:07:19Z",
     "model_types": [
       "可交互场景重建"
     ],
@@ -13025,7 +13025,7 @@
       "Luís F. M. Quadros",
       "Matheus G. Mateus",
       "Rodrigo S. Guerra",
-      "Paulo L. J. Drews Jr"
+      "Paulo L. J. Drews"
     ],
     "published": "2026-12-12",
     "group": "spatial",

@@ -3659,5 +3659,145 @@
     "source": "https://arxiv.org/abs/2612.13298",
     "published": "2026-12-08",
     "status": "pending"
+  },
+  {
+    "title": "InstantGS: Redesigning 3D Gaussian Splatting for Subsecond Training",
+    "arxiv": "2612.29510",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.29510",
+    "published": "2026-12-17",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "C4RT: Complete 4D Reconstruction and Tracking, No Surface Left Behind",
+    "arxiv": "2612.29812",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.29812",
+    "published": "2026-12-18",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "DriveDiffuse: Iterative Multi-Camera Diffusion Feedback for Structured Driving Scene Reconstruction",
+    "arxiv": "2612.30103",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.30103",
+    "published": "2026-12-18",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "LSM-VLM: Combining Long- and Short-Term Memory with a World Model for 3D Spatial Reasoning",
+    "arxiv": "2612.30223",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.30223",
+    "published": "2026-12-18",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "TTT-360: Geometry-Guided Test-Time Training for Zero-Shot Panoramic Depth Estimation",
+    "arxiv": "2612.30232",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.30232",
+    "published": "2026-12-18",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Code as Policies via Geometry-Conditioned Branching and Evolution",
+    "arxiv": "2612.30258",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.30258",
+    "published": "2026-12-18",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "LR-Bench: Diagnosing and Mitigating Left-Right Confusion in MLLMs for Human-Centric Spatial Understanding",
+    "arxiv": "2612.30357",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.30357",
+    "published": "2026-12-18",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
+    "arxiv": "2612.30758",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.30758",
+    "published": "2026-12-18",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency",
+    "arxiv": "2612.30876",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.30876",
+    "published": "2026-12-18",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "SpatialAfford: Unified Spatial Context Parsing for 3D Affordance Grounding",
+    "arxiv": "2612.30950",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.30950",
+    "published": "2026-12-18",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+    "arxiv": "2612.31362",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.31362",
+    "published": "2026-12-18",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+    "arxiv": "2612.31363",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.31363",
+    "published": "2026-12-18",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Masked Video-Action Prediction",
+    "arxiv": "2612.29977",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.29977",
+    "published": "2026-12-18",
+    "status": "pending"
+  },
+  {
+    "title": "TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models",
+    "arxiv": "2612.30045",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.30045",
+    "published": "2026-12-18",
+    "status": "pending"
+  },
+  {
+    "title": "Can Action-Free Vision Mislead World-Action Models?",
+    "arxiv": "2612.30659",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.30659",
+    "published": "2026-12-18",
+    "status": "pending"
+  },
+  {
+    "title": "Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs",
+    "arxiv": "2612.30683",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.30683",
+    "published": "2026-12-18",
+    "status": "pending"
   }
 ]

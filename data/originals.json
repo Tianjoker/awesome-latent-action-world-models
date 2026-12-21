@@ -2021,11 +2021,11 @@
       }
     },
     "2612.06836": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2612.06836v1",
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.06836v2",
       "abstract": {
         "text": "World Action Models (WAMs) have demonstrated the effectiveness of future scene prediction for robotic manipulation. However, existing WAMs predict either pixel-level futures or generic latent representations, both of which may contain control-irrelevant information, such as background and illumination changes. Moreover, predicted futures may deviate from actual outcomes under occlusion, contact ambiguity, and distribution shifts, potentially misleading action generation. We argue that effective robotic foresight requires addressing both what to predict and how predicted futures should influence action generation. To this end, we propose $\\Phi$-WAM, a latent world action model that integrates control-relevant future prediction with evidence-calibrated action generation. Specifically, a vision-language model predicts control-relevant latent transition specifications from current observations and language instructions, guiding a latent world model to predict future representations aligned with the next action chunk without RGB reconstruction. An evidence-calibrated action module preserves current-observation representations as the primary control pathway while selectively incorporating predicted future evidence through a consistency-supervised residual gate. Experiments on LIBERO, LIBERO-Plus Long, and real-world manipulation tasks demonstrate strong in-distribution performance and out-of-distribution generalization, with particularly clear gains under distribution shifts and challenging long-horizon, contact-sensitive manipulation.",
-        "source": "https://arxiv.org/abs/2612.06836v1"
+        "source": "https://arxiv.org/abs/2612.06836v2"
       },
       "contributions": {
         "items": [
@@ -2033,7 +2033,7 @@
           "We introduce an evidence-calibrated action module that selectively incorporates predicted future representations through a consistency-supervised residual gate.",
           "Extensive simulation and real-world experiments demonstrate strong manipulation performance and generalization, supported by ablations of the proposed components."
         ],
-        "source": "https://arxiv.org/html/2612.06836v1#S1.I1",
+        "source": "https://arxiv.org/html/2612.06836v2#S1.I1",
         "status": "explicit"
       }
     },
@@ -6450,21 +6450,20 @@
       }
     },
     "2612.27224": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2612.27224v1",
-      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.27224v2",
       "abstract": {
-        "text": "Interacting with a captured video requires faithful visual feedback",
-        "source": "https://arxiv.org/abs/2612.27224v1",
-        "excerpt": true
+        "text": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across diverse real-world scenes. Our key insight is to store the world in an editable scene proxy and compact scene tokens, making high-fidelity replay a lightweight refinement task after each interaction. A shared scene builder predicts geometry, constructs a Gaussian proxy analytically, and aggregates source observations into compact scene tokens. These tokens provide global context in fewer tokens, while the rendered proxy guides one-step synthesis. Joint image and geometry supervision adapts the shared representation for generation while preserving geometric capabilities. Editing the Gaussian proxy provides object control through the same refinement interface. Across static and dynamic tasks, NanoRelive synthesizes novel views at 43 FPS, with 20.9x the rendering throughput and 43% less peak GPU memory than InSpatio 1.5.",
+        "source": "https://arxiv.org/abs/2612.27224v2"
       },
       "contributions": {
         "items": [
-          "A shared builder constructs an editable Gaussian proxy and compact scene tokens"
+          "Interactive Video Replay. We introduce NanoRelive, a framework that turns real-world videos into playable worlds with camera, recorded-time, and object control, combining generative fidelity with real-time, memory-efficient synthesis.",
+          "Shared Scene Builder. A shared builder constructs an editable Gaussian proxy and compact scene tokens, which are reused by a one-step refiner to reduce the computation required after each interaction.",
+          "Joint Reconstruction and Synthesis. Joint image and geometry supervision adapts the shared representation for visual synthesis while preserving its geometric capabilities."
         ],
-        "status": "passage",
-        "source": "https://arxiv.org/html/2612.27224v1#S1.I1.i2.p1.1",
-        "excerpt": true
+        "source": "https://arxiv.org/html/2612.27224v2#S1.I1",
+        "status": "explicit"
       }
     },
     "2612.24861": {
