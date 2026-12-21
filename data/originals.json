@@ -7168,6 +7168,546 @@
         "status": "passage",
         "excerpt": true
       }
+    },
+    "2612.11304": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.11304v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Open-vocabulary perception lets robots name objects beyond fixed taxonomies, yet maintaining a",
+        "source": "https://arxiv.org/abs/2612.11304v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "An optimization-consistent floor-room hierarchy combining pose-anchored depth submaps with semantic structural barriers"
+        ],
+        "source": "https://arxiv.org/html/2612.11304v1#S1.I1.i2.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.11495": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.11495v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Aggregate accuracy in 3D question answering (3DQA) obscures how models use language",
+        "source": "https://arxiv.org/abs/2612.11495v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce ATOM, an additive architecture whose per-branch logits are readable as contributions"
+        ],
+        "source": "https://arxiv.org/html/2612.11495v1#Sx1.I1.i2.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.11715": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.11715v2",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs",
+        "source": "https://arxiv.org/abs/2612.11715v2",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "compact persistent working memory supports recurrent visual reasoning while preserving dense prediction states"
+        ],
+        "source": "https://arxiv.org/html/2612.11715v2#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.12963": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.12963v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "To understand the physical world, vision models must reason about",
+        "source": "https://arxiv.org/abs/2612.12963v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "separate object identity tracking from 3D geometric estimation while maintaining dedicated temporal memories for both"
+        ],
+        "source": "https://arxiv.org/html/2612.12963v1#S1.p4.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.12136": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.12136v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "With the recent advancement of 4D Gaussian Splatting (4DGS) reconstruction, autonomous",
+        "source": "https://arxiv.org/abs/2612.12136v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We present AGT, a feed-forward model for amodal 4D reconstruction from obstructed driving videos"
+        ],
+        "source": "https://arxiv.org/html/2612.12136v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.11546": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.11546v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Dynamic three-dimensional (3D) reconstruction from colonoscopy video can support mucosal coverage assessment,",
+        "source": "https://arxiv.org/abs/2612.11546v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We link Gaussians by surface orientation and shared node support"
+        ],
+        "source": "https://arxiv.org/html/2612.11546v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.14084": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.14084v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Editable and re-renderable reconstructions of real scenes are needed for simulation, augmented",
+        "source": "https://arxiv.org/abs/2612.14084v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "VLM agents author and revise a scene program"
+        ],
+        "source": "https://arxiv.org/html/2612.14084v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.13043": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.13043v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Video world models rely on memory to keep",
+        "source": "https://arxiv.org/abs/2612.13043v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We discuss how the address of an addressable memory decides whether repeated content can be merged safely"
+        ],
+        "source": "https://arxiv.org/html/2612.13043v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.12714": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.12714v2",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Understanding and modeling the real world from the perspective of a moving",
+        "source": "https://arxiv.org/abs/2612.12714v2",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We design a collection rig and protocol and collect Journey"
+        ],
+        "source": "https://arxiv.org/html/2612.12714v2#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.12474": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.12474v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Reconstructing and generating 3D worlds are critical problems in computer vision and",
+        "source": "https://arxiv.org/abs/2612.12474v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We use these principles to design Atlas"
+        ],
+        "source": "https://arxiv.org/html/2612.12474v1#S1.p4.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.11628": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.11628v2",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "abstract": {
+        "text": "Vision-language-action (VLA) models inherit rich semantic knowledge from pretrained vision-language models (VLMs),",
+        "source": "https://arxiv.org/abs/2612.11628v2",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose SpaVLA, a spatially enhanced VLA framework that integrates geometric representations"
+        ],
+        "source": "https://arxiv.org/html/2612.11628v2#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.11964": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.11964v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Quantitative physical understanding refers to a model's ability to perceive and reason",
+        "source": "https://arxiv.org/abs/2612.11964v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce PhysQuant, a large-scale dataset and benchmark comprising nine task families"
+        ],
+        "source": "https://arxiv.org/html/2612.11964v1#S1.p5.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.09451": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.09451v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Persistent scene memory that organizes spatial and semantic knowledge",
+        "source": "https://arxiv.org/abs/2612.09451v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "Hierarchical memory-driven active sensing."
+        ],
+        "source": "https://arxiv.org/html/2612.09451v1#S1.I1.i3.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.09524": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.09524v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Part-aware hierarchical semantic 3D reconstruction seeks to recover scene geometry",
+        "source": "https://arxiv.org/abs/2612.09524v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose ParS3R, a feed-forward framework that jointly reconstructs scene geometry"
+        ],
+        "source": "https://arxiv.org/html/2612.09524v1#Sx1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.10305": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.10305v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Online 3D instance segmentation equips embodied agents with incremental object-level understanding",
+        "source": "https://arxiv.org/abs/2612.10305v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We formulate instance-memory evolution as nonlinear spatiotemporal state estimation"
+        ],
+        "source": "https://arxiv.org/html/2612.10305v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.09874": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.09874v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Feedforward generalizable Gaussian models offer an efficient alternative",
+        "source": "https://arxiv.org/abs/2612.09874v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "we present 3D consistency tokens, a compact set of anchors"
+        ],
+        "source": "https://arxiv.org/html/2612.09874v1#S1.p4.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.09495": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.09495v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Existing feed-forward methods for joint 3D reconstruction and scene understanding",
+        "source": "https://arxiv.org/abs/2612.09495v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose USTAG, a compact feed-forward framework"
+        ],
+        "source": "https://arxiv.org/html/2612.09495v1#Sx1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.10215": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.10215v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Large Reconstruction Models (LRMs) have recently emerged",
+        "source": "https://arxiv.org/abs/2612.10215v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose T-LRM, a temporal-aware framework for efficient feed-forward reconstruction"
+        ],
+        "source": "https://arxiv.org/html/2612.10215v1#S1.p6.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.10864": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.10864v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Existing generalizable 3D Gaussian Splatting (3DGS) methods",
+        "source": "https://arxiv.org/abs/2612.10864v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "we propose DMVA-GS, a multi-scale, depth-guided feed-forward 3DGS network"
+        ],
+        "source": "https://arxiv.org/html/2612.10864v1#S1.p3.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.09386": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.09386v2",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Egocentric full-body 3D reconstruction from head-mounted multi-view fisheye cameras",
+        "source": "https://arxiv.org/abs/2612.09386v2",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose EgoMax3D, a coarse-to-fine framework"
+        ],
+        "source": "https://arxiv.org/html/2612.09386v2#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.09997": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.09997v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Planetary digital elevation models (DEMs) support precision landing",
+        "source": "https://arxiv.org/abs/2612.09997v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "we introduce a probabilistic terrain representation that jointly models elevation and albedo"
+        ],
+        "source": "https://arxiv.org/html/2612.09997v1#S1.p5.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2611.36206": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2611.36206v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Reliable 3D scenes provide a foundation for interactive experiences and embodied simulation.",
+        "source": "https://arxiv.org/abs/2611.36206v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce ReWorldBench, covering reconstruction, layout, and editing"
+        ],
+        "source": "https://arxiv.org/html/2611.36206v1#S1.I1.i2.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2611.33457": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2611.33457v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Coding agents can generate runnable games from natural-language descriptions.",
+        "source": "https://arxiv.org/abs/2611.33457v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We develop a play-guided method that explores gameplay, repairs evidenced defects"
+        ],
+        "source": "https://arxiv.org/html/2611.33457v1#S1.I1.i2.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2611.38800": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2611.38800v2",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "complex game generation has emerged as a challenging testbed for spatial reasoning capability.",
+        "source": "https://arxiv.org/abs/2611.38800v2",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce AAAWorld with a 1,001-game pool"
+        ],
+        "source": "https://arxiv.org/html/2611.38800v2#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2611.24073": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2611.24073v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Coding agents now resolve repository issues and generate compact playable games",
+        "source": "https://arxiv.org/abs/2611.24073v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "Functional tests keep the rubric fixed and adapt the test code to each game"
+        ],
+        "source": "https://arxiv.org/html/2611.24073v1#S1.I1.i2.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2611.09017": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2611.09017v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Coding agents combine visual understanding with program execution",
+        "source": "https://arxiv.org/abs/2611.09017v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We assess executable Blender and Unreal Engine artifacts through visual judgments, structural measurements"
+        ],
+        "source": "https://arxiv.org/html/2611.09017v1#S1.I1.i2.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.10899": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.10899v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Coding agents have demonstrated strong 3D generation capabilities",
+        "source": "https://arxiv.org/abs/2612.10899v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "3D subagents for flexible 3D tool orchestration and an evolving advisor for experience-guided refinement."
+        ],
+        "source": "https://arxiv.org/html/2612.10899v1#S1.p5.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.09794": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.09794v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Navigation world models predict future observations from the current observation and action",
+        "source": "https://arxiv.org/abs/2612.09794v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "DS-NWM attaches a pose probe to intermediate world-model features"
+        ],
+        "source": "https://arxiv.org/html/2612.09794v1#Sx1.p3.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.24638": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.24638v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Human-like path-conditioned humanoid locomotion presents two challenges.",
+        "source": "https://arxiv.org/abs/2612.24638v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We develop a control-oriented motion prior learning framework that combines state-conditioned motion encoding and whole-body reconstruction"
+        ],
+        "source": "https://arxiv.org/html/2612.24638v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.24029": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.24029v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Learning to navigate in dynamic environments requires diverse scenes and interactions",
+        "source": "https://arxiv.org/abs/2612.24029v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We develop a data engine that combines planning-oriented spatiotemporal mapping with a geometric planner"
+        ],
+        "source": "https://arxiv.org/html/2612.24029v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
     }
   }
 }

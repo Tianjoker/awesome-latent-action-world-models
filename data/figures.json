@@ -1913,5 +1913,145 @@
     "url": "https://arxiv.org/html/2612.28251v1/method.png",
     "source": "https://arxiv.org/html/2612.28251v1#S1.F2",
     "alt": "Ego2Robot从单目操作视频抽取关键帧，让视觉语言模型写出物体应如何移动的程序。系统只把参与接触的物体和支撑面编译成MuJoCo场景，按机器人手型重新求解抓法，再用接触仿真筛掉无效示范。"
+  },
+  "2612.11304": {
+    "url": "https://arxiv.org/html/2612.11304v1/F02_visual_framework.png",
+    "source": "https://arxiv.org/html/2612.11304v1#S3.F2",
+    "alt": "FM-RAG Fusion用多视角外观核验同一物体，再把深度图里漏检的墙面补进局部地图。轨迹纠正后重新划定房间并延续房间身份，回答定位问题时可先限定楼层与房间，再找物体。"
+  },
+  "2612.11495": {
+    "url": "https://arxiv.org/html/2612.11495v1/framework_v3.png",
+    "source": "https://arxiv.org/html/2612.11495v1#Sx2.F2",
+    "alt": "ATOM把同一道三维问题交给纯语言、点云、图像与图像点云联合分支，最后相加各自给候选答案的分数。作者分别移除某条分支和重新训练，检查视觉证据究竟改变了哪些答案。"
+  },
+  "2612.11715": {
+    "url": "https://arxiv.org/html/2612.11715v2/figures/web/pipeline_pastel.png",
+    "source": "https://arxiv.org/html/2612.11715v2#S3.F4",
+    "alt": "LoopViM把像素细节留在各张照片里，用少量记忆词元在视图间交换信息。每次循环先汇集局部证据再写回各视图，最后从深度和射线恢复世界坐标与相机位姿。"
+  },
+  "2612.12963": {
+    "url": "https://arxiv.org/html/2612.12963v1/architecture.png",
+    "source": "https://arxiv.org/html/2612.12963v1#S2.F2",
+    "alt": "WildTrack3D用首帧方框指定物体。二维跟踪器负责认出同一个目标，三维预测头另存过去的尺寸与朝向线索，用掩码内深度中位数估计距离起点，再预测物体中心的偏移。"
+  },
+  "2612.12136": {
+    "url": "https://arxiv.org/html/2612.12136v1/pipeline_v10.png",
+    "source": "https://arxiv.org/html/2612.12136v1#S4.F3",
+    "alt": "AGT从带遮挡的行车记录仪视频预测相机与深度，逐像素检查这块表面是否曾在其他帧露出。看过的位置按观测重建，始终不可见的位置用生成模型补齐，再把补全内容写入动态高斯。"
+  },
+  "2612.11546": {
+    "url": "https://arxiv.org/html/2612.11546v1/overview_TMI.png",
+    "source": "https://arxiv.org/html/2612.11546v1#S3.F2",
+    "alt": "ColonGraph根据表面朝向与共享控制节点连接高斯，让同一片组织共用运动，再补偿局部变形。隔着空腔相对的两面即使空间上很近，也不必跟着彼此移动。"
+  },
+  "2612.13043": {
+    "url": "https://arxiv.org/html/2612.13043v1/fig3_method.png",
+    "source": "https://arxiv.org/html/2612.13043v1#S3.F2",
+    "alt": "RayMem将历史图块挂到已知相机的观测射线上。方向接近且机位相近时再检查内容是否一致，避免重复存储。重访时挑出射入目标视野的旧记录，供视频模型参考。"
+  },
+  "2612.12714": {
+    "url": "https://arxiv.org/html/2612.12714v2/pipeline_simple.png",
+    "source": "https://arxiv.org/html/2612.12714v2#S3.F2",
+    "alt": "Journey把步行视频与全景和定位轨迹同步，沿400公里路线记录人走过时的视野变化。模型既要沿指定路线生成画面，也要在回到同一位姿时复现同一场景。另用连续行走片段测定位漂移。"
+  },
+  "2612.12474": {
+    "url": "https://arxiv.org/html/2612.12474v1/f006.png",
+    "source": "https://arxiv.org/html/2612.12474v1#S3.F2",
+    "alt": "Atlas把照片当作已知观察，按指定相机逐帧生成新视角。先用图像和视频学习不同视角怎样互相约束，再训练Atlas-3D输出每个位置的深度与可重渲染的高斯。"
+  },
+  "2612.11628": {
+    "url": "https://arxiv.org/html/2612.11628v2/SpaVLA_pipeline.png",
+    "source": "https://arxiv.org/html/2612.11628v2#S3.F2",
+    "alt": "SpaVLA把冻结VGGT的几何特征与多视图语义特征对齐。模型先用空间问答确定指令指的是哪个物体、要放到哪里，再让动作模块读取答案对应的隐藏表示生成连续动作。"
+  },
+  "2612.11964": {
+    "url": "https://arxiv.org/html/2612.11964v1/pipeline.png",
+    "source": "https://arxiv.org/html/2612.11964v1#S3.F3",
+    "alt": "PhysQuant把物体尺寸、移动距离与摆放间隔写进任务指令。模拟器自动生成满足要求的轨迹，再按实际执行结果检查每一项数值约束。额外提供三维场景信息，检验策略在哪一步丢失尺度。"
+  },
+  "2612.09451": {
+    "url": "https://arxiv.org/html/2612.09451v1/figures/tro/01_overview.png",
+    "source": "https://arxiv.org/html/2612.09451v1#S2.F2",
+    "alt": "SMART把激光雷达地图与RGB-D相机看到的物体对应起来。系统合并同一物体的碎片，记录哪些区域已经看过、哪些身份仍有疑问，再据此选择下一次观测的位置。"
+  },
+  "2612.09524": {
+    "url": "https://arxiv.org/html/2612.09524v1/method.png",
+    "source": "https://arxiv.org/html/2612.09524v1#Sx3.F2",
+    "alt": "ParS3R从多张未知位姿的照片恢复几何，让一条独立的外观分支补上细节，再把不同视角的掩码放到同一三维空间比对。模型能从同一套特征里分别找出整个物体和它的部件。"
+  },
+  "2612.10305": {
+    "url": "https://arxiv.org/html/2612.10305v1/overview.png",
+    "source": "https://arxiv.org/html/2612.10305v1#S2.F2",
+    "alt": "CrossSeg3D先用当前深度分布校正物体尺度，再估计历史物体在下一帧应出现的位置和特征。新观测与预测对上以后，系统按置信度更新三维实例记忆。"
+  },
+  "2612.09874": {
+    "url": "https://arxiv.org/html/2612.09874v1/figures/main_pipeline.jpg",
+    "source": "https://arxiv.org/html/2612.09874v1#S3.F2",
+    "alt": "作者把场景点云按空间邻近关系分组，得到跨视图共享的三维锚点。不同图像的特征通过锚点交换信息，最后仍由图像分支逐像素生成高斯，所以没有采到点的区域也能得到表面表示。"
+  },
+  "2612.09495": {
+    "url": "https://arxiv.org/html/2612.09495v1/fig2_model_cropped.png",
+    "source": "https://arxiv.org/html/2612.09495v1#Sx3.F2",
+    "alt": "USTAG先找出三维位置接近、又像是同一物体的图块，跨视角合并重复观测。解码时给纹理复杂的区域分配更多高斯，平坦区域保留较少高斯，并保留物体查询与高斯的对应。"
+  },
+  "2612.10215": {
+    "url": "https://arxiv.org/html/2612.10215v1/pipeline2.png",
+    "source": "https://arxiv.org/html/2612.10215v1#S3.F4",
+    "alt": "T-LRM在同步固定机位的视频中比较同一位置的图块。稳定的背景只参与一次全局信息交换，运动区域保留逐帧特征，解码前再把共享背景分回每一帧。"
+  },
+  "2612.10864": {
+    "url": "https://arxiv.org/html/2612.10864v1/overview.png",
+    "source": "https://arxiv.org/html/2612.10864v1#S2.F2",
+    "alt": "DMVA-GS先由粗到细估计深度，把其他机位的特征投回当前视角，再对同一空间体素中的高斯按权重合并。训练时VGGT提供伪深度，让模型从稀疏照片恢复更稳定的几何。"
+  },
+  "2612.09386": {
+    "url": "https://arxiv.org/html/2612.09386v2/figures/Overview_v6.png",
+    "source": "https://arxiv.org/html/2612.09386v2#S1.F2",
+    "alt": "EgoMax3D用头戴相机的多视角画面先估计人体姿态，并标出把握较小的关节。第二阶段用独立的二维检测和设备SLAM给出的地面高度引导姿态采样，让可信关节尽量留在原位。"
+  },
+  "2612.09997": {
+    "url": "https://arxiv.org/html/2612.09997v1/sec/figs/lunar_depth_gt_color_center.png",
+    "source": "https://arxiv.org/html/2612.09997v1#S1.F1",
+    "alt": "作者从下降相机拍摄的多幅广角图像联合推断地表高度与反照率。相邻网格点的高度可以一起变化，模型据此生成多幅与观测相容的地形，检查哪些区域的高度仍难确定。"
+  },
+  "2611.36206": {
+    "url": "https://arxiv.org/html/2611.36206v1/data_construction_pipeline_editable.png",
+    "source": "https://arxiv.org/html/2611.36206v1#S2.F3",
+    "alt": "ReWorldBench把每个物体所属的网格明确写进Blender场景，分别要求智能体看图重建、用给定物体重新布局或按指令修改场景。实际运行代码后，评测器能按物体检查支撑和穿插，定位画面看不出的错误。"
+  },
+  "2611.33457": {
+    "url": "https://arxiv.org/html/2611.33457v1/pipeline_compact.png",
+    "source": "https://arxiv.org/html/2611.33457v1#S3.F2",
+    "alt": "Play2Evolve让智能体实际操作生成的游戏，按录像修复失效的交互，再为新玩法改写程序和素材。每次更新都让新旧版本重做核心操作和新任务，由对照评审决定保留哪一个版本。"
+  },
+  "2611.38800": {
+    "url": "https://arxiv.org/html/2611.38800v2/Fig2_revised_vector.png",
+    "source": "https://arxiv.org/html/2611.38800v2#S3.F2",
+    "alt": "AAAWorld让玩家对照参照游戏，实际操作智能体生成的浏览器版本，记录按键、画面和评分。作者从同一初版分出四条修订路径，检验程序检查清单、开发者意见或玩家反馈能否改善多轮后的可玩性。"
+  },
+  "2611.24073": {
+    "url": "https://arxiv.org/html/2611.24073v1/acceptance-harness.png",
+    "source": "https://arxiv.org/html/2611.24073v1#S4.F3",
+    "alt": "3D GameDev Arena让编程智能体从空目录建造浏览器游戏。评测器保持玩法判据不变，按每个项目的接口编写测试，检查输入如何改变游戏状态。另用录像评估实际试玩表现，再让玩家匿名比较同一任务的两个版本。"
+  },
+  "2611.09017": {
+    "url": "https://arxiv.org/html/2611.09017v1/Figures/task_formulation.png",
+    "source": "https://arxiv.org/html/2611.09017v1#S2.F2",
+    "alt": "Frontier3DBench让智能体把指令和可选参考图写成三维工程。交互部分要求用虚幻引擎连接多个区域，玩家跨区操作后，机关和物体仍要保持先前状态。作者把这项能力与单物体建模、场景布置分别评分。"
+  },
+  "2612.10899": {
+    "url": "https://arxiv.org/html/2612.10899v1/MARES_pipeline.png",
+    "source": "https://arxiv.org/html/2612.10899v1#S3.F4",
+    "alt": "Mathes从单张照片出发，让编程智能体用脚本逐次修改Blender场景。辅助智能体组合几何工具，检查真实网格有没有穿插。系统比较修改前后的场景，记录哪种修法有效，再决定下一轮先改哪里。"
+  },
+  "2612.09794": {
+    "url": "https://arxiv.org/html/2612.09794v1/method.png",
+    "source": "https://arxiv.org/html/2612.09794v1#Sx3.F3",
+    "alt": "DS-NWM用一个小网络从视频预测模型的中间特征猜房间身份和绝对位置。小网络学习定位，共享主干则沿相反方向更新，减少依赖熟悉房间的布局。若要重访旧环境，另一条独立分支可以保留该场景的信息。"
+  },
+  "2612.24638": {
+    "url": "https://arxiv.org/html/2612.24638v1/figures/framework_overview_state_inputs.png",
+    "source": "https://arxiv.org/html/2612.24638v1#S1.F1",
+    "alt": "作者将人体动捕序列和人形机器人当前状态压成32维运动码，同时训练它生成关节指令并还原全身参考动作。再让只看局部路径和本体信息的学生预测这个码，通过可微世界模型推演执行偏差，修正路径编码器和动作解码器。"
   }
 }

@@ -7127,7 +7127,7 @@
     "source": "https://arxiv.org/abs/2612.06486",
     "arxiv": "2612.06486",
     "doi": null,
-    "code": null,
+    "code": "https://github.com/leduy99/MemCWM",
     "project": "https://leduy99.github.io/MemCWM/",
     "arxiv_version": 1,
     "revised_at": "2026-12-03T20:01:35Z",
@@ -8831,7 +8831,7 @@
     "source": "https://arxiv.org/abs/2612.14391",
     "arxiv": "2612.14391",
     "doi": null,
-    "code": null,
+    "code": "https://github.com/ry-lu/asap3r",
     "project": "https://asap3r.github.io/",
     "arxiv_version": 1,
     "revised_at": "2026-12-09T05:51:09Z",
@@ -12688,7 +12688,7 @@
     "source": "https://arxiv.org/abs/2612.19738",
     "arxiv": "2612.19738",
     "doi": null,
-    "code": null,
+    "code": "https://github.com/lzhangbj/CAESR-Bench",
     "project": "https://caesr-bench.github.io",
     "arxiv_version": 1,
     "revised_at": "2026-12-12T07:51:26Z",
@@ -13533,5 +13533,1056 @@
     ],
     "tags": [],
     "added_at": "2026-12-20T09:14:57Z"
+  },
+  {
+    "id": "2612.11304",
+    "title": "FM-RAG Fusion: Globally Consistent Open-Vocabulary Hierarchical Spatial Memory for Online Robots",
+    "authors": [
+      "Zhenhao Chen",
+      "Shuo Yang",
+      "Dawei Li",
+      "Hao Xu"
+    ],
+    "published": "2026-12-07",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "FM-RAG Fusion用多视角外观核验同一物体，再把深度图里漏检的墙面补进局部地图。轨迹纠正后重新划定房间并延续房间身份，回答定位问题时可先限定楼层与房间，再找物体。",
+    "source": "https://arxiv.org/abs/2612.11304",
+    "arxiv": "2612.11304",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-07T15:30:18Z",
+    "model_types": [
+      "层级空间记忆与定位问答"
+    ],
+    "tags": [
+      "联合方法",
+      "在线建图",
+      "空间问答"
+    ],
+    "added_at": "2026-12-21T03:46:01Z"
+  },
+  {
+    "id": "2612.11495",
+    "title": "Decomposing Language Priors and Visual Contributions in 3DQA: Where Do Answers Come From?",
+    "authors": [
+      "Haodi Weng",
+      "Jingyao Zheng",
+      "Lik-Hang Lee"
+    ],
+    "published": "2026-12-07",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "ATOM把同一道三维问题交给纯语言、点云、图像与图像点云联合分支，最后相加各自给候选答案的分数。作者分别移除某条分支和重新训练，检查视觉证据究竟改变了哪些答案。",
+    "source": "https://arxiv.org/abs/2612.11495",
+    "arxiv": "2612.11495",
+    "doi": null,
+    "code": "https://github.com/Victorvv-1024/ATOM",
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-07T17:03:55Z",
+    "model_types": [
+      "三维问答诊断"
+    ],
+    "tags": [
+      "专项评测",
+      "空间问答",
+      "语言先验"
+    ],
+    "added_at": "2026-12-21T03:46:01Z"
+  },
+  {
+    "id": "2612.11715",
+    "title": "LoopViM: Looped Visual Memory Transformer",
+    "authors": [
+      "Xingyu Chen",
+      "Yue Chen",
+      "Huachen Gao",
+      "Baorui Ma",
+      "Andreas Geiger",
+      "Anpei Chen"
+    ],
+    "published": "2026-12-07",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "LoopViM把像素细节留在各张照片里，用少量记忆词元在视图间交换信息。每次循环先汇集局部证据再写回各视图，最后从深度和射线恢复世界坐标与相机位姿。",
+    "source": "https://arxiv.org/abs/2612.11715",
+    "arxiv": "2612.11715",
+    "doi": null,
+    "code": "https://github.com/Inception3D/LoopViM",
+    "project": "https://rover-xingyu.github.io/LoopViM",
+    "arxiv_version": 2,
+    "revised_at": "2026-12-08T14:42:16Z",
+    "model_types": [
+      "循环多视图重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "多视图重建",
+      "工作记忆"
+    ],
+    "added_at": "2026-12-21T03:46:01Z"
+  },
+  {
+    "id": "2612.12963",
+    "title": "WildTrack3D: Metric 3D Tracking in the Wild",
+    "authors": [
+      "Weikai Huang",
+      "Jieyu Zhang",
+      "Sijun Li",
+      "Bowen Wen",
+      "Baicheng Wu",
+      "Gehao Zhang",
+      "Bharath Hariharan",
+      "Zhongzheng Ren",
+      "Ranjay Krishna"
+    ],
+    "published": "2026-12-08",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "WildTrack3D用首帧方框指定物体。二维跟踪器负责认出同一个目标，三维预测头另存过去的尺寸与朝向线索，用掩码内深度中位数估计距离起点，再预测物体中心的偏移。",
+    "source": "https://arxiv.org/abs/2612.12963",
+    "arxiv": "2612.12963",
+    "doi": null,
+    "code": "https://github.com/weikaih04/wildtrack3d",
+    "project": "https://weikaih04.github.io/wildtrack3d/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-08T11:24:00Z",
+    "model_types": [
+      "提示式三维目标跟踪"
+    ],
+    "tags": [
+      "单环节方法",
+      "三维跟踪",
+      "视频几何"
+    ],
+    "added_at": "2026-12-21T03:46:01Z"
+  },
+  {
+    "id": "2612.12136",
+    "title": "AGT: Amodal 4D Reconstruction from Obstructed Driving Videos",
+    "authors": [
+      "Bodong Bi",
+      "Nuo Chen",
+      "Hongyu Xu",
+      "Xiaoqiang Kong",
+      "Baoru Huang",
+      "Anh Nguyen",
+      "Yang Zhou",
+      "Zhiwen Fan"
+    ],
+    "published": "2026-12-07",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "AGT从带遮挡的行车记录仪视频预测相机与深度，逐像素检查这块表面是否曾在其他帧露出。看过的位置按观测重建，始终不可见的位置用生成模型补齐，再把补全内容写入动态高斯。",
+    "source": "https://arxiv.org/abs/2612.12136",
+    "arxiv": "2612.12136",
+    "doi": null,
+    "code": "https://github.com/phai-lab/AGT",
+    "project": "https://agt4d.github.io/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-07T21:57:17Z",
+    "model_types": [
+      "遮挡场景四维重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "动态场景重建",
+      "遮挡补全"
+    ],
+    "added_at": "2026-12-21T03:46:01Z"
+  },
+  {
+    "id": "2612.11546",
+    "title": "Surface-Structured Deformation Graphs for Dynamic 3D Gaussian Splatting in Colonoscopy",
+    "authors": [
+      "Van Bang Nguyen",
+      "Duc Manh Do",
+      "Xiem HoangVan",
+      "Thanh Nguyen Canh"
+    ],
+    "published": "2026-12-07",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "ColonGraph根据表面朝向与共享控制节点连接高斯，让同一片组织共用运动，再补偿局部变形。隔着空腔相对的两面即使空间上很近，也不必跟着彼此移动。",
+    "source": "https://arxiv.org/abs/2612.11546",
+    "arxiv": "2612.11546",
+    "doi": null,
+    "code": "https://github.com/pairs-lab/colonGS",
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-07T17:33:26Z",
+    "model_types": [
+      "动态高斯重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "非刚性重建"
+    ],
+    "added_at": "2026-12-21T03:46:01Z"
+  },
+  {
+    "id": "2612.14084",
+    "title": "Dr.Agent: Agentic Scene Reconstruction Using Differentiable Rendering",
+    "authors": [
+      "Peiyu Xu",
+      "Lifan Wu",
+      "Bowen Xue",
+      "Milos Hasan",
+      "Shuang Zhao"
+    ],
+    "published": "2026-12-08",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "Dr.Agent让视觉语言模型根据房间照片编写场景程序，由可微路径追踪器拟合位置、材质与灯光。优化后仍解释不了的区域交回模型修改结构，再从留出机位检查重建。",
+    "source": "https://arxiv.org/abs/2612.14084",
+    "arxiv": "2612.14084",
+    "doi": null,
+    "code": null,
+    "project": "https://xupaya.github.io/dragent/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-08T23:21:57Z",
+    "model_types": [
+      "可编辑场景逆渲染"
+    ],
+    "tags": [
+      "单环节方法",
+      "多视图重建",
+      "逆渲染"
+    ],
+    "added_at": "2026-12-21T03:46:01Z"
+  },
+  {
+    "id": "2612.13043",
+    "title": "RayMem: Ray-Indexed Memory for Consistent Video World Models",
+    "authors": [
+      "Leyan Chen",
+      "Li Ding",
+      "Yang Hu",
+      "Xuanming Shang",
+      "Yuhang Han",
+      "Zequn Yang"
+    ],
+    "published": "2026-12-08",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "RayMem将历史图块挂到已知相机的观测射线上。方向接近且机位相近时再检查内容是否一致，避免重复存储。重访时挑出射入目标视野的旧记录，供视频模型参考。",
+    "source": "https://arxiv.org/abs/2612.13043",
+    "arxiv": "2612.13043",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-08T12:13:43Z",
+    "model_types": [
+      "射线空间记忆"
+    ],
+    "tags": [
+      "单环节方法",
+      "空间记忆",
+      "新视角合成"
+    ],
+    "added_at": "2026-12-21T03:46:01Z"
+  },
+  {
+    "id": "2612.12714",
+    "title": "Journey Dataset: Connecting Scenes and Motion Along a 400km Walk",
+    "authors": [
+      "Nedko Savov",
+      "Sombit Dey",
+      "Lorenzo Venturoli",
+      "Danda Pani Paudel",
+      "Xi Wang",
+      "Luc Van Gool"
+    ],
+    "published": "2026-12-08",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "Journey把步行视频与全景和定位轨迹同步，沿400公里路线记录人走过时的视野变化。模型既要沿指定路线生成画面，也要在回到同一位姿时复现同一场景。另用连续行走片段测定位漂移。",
+    "source": "https://arxiv.org/abs/2612.12714",
+    "arxiv": "2612.12714",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 2,
+    "revised_at": "2026-12-13T15:39:24Z",
+    "model_types": [
+      "长程空间记忆评测"
+    ],
+    "tags": [
+      "专项评测",
+      "视觉里程计",
+      "空间记忆"
+    ],
+    "added_at": "2026-12-21T03:46:01Z"
+  },
+  {
+    "id": "2612.12474",
+    "title": "Atlas: Autoregressive View Synthesis from Reconstruction to Generation",
+    "authors": [
+      "Atlas Team",
+      "Keunhong Park",
+      "Justin Johnson",
+      "Ben Mildenhall",
+      "Panini Bhamidipati",
+      "Jason Bunk",
+      "Minhao Chen",
+      "Zeyi Chen",
+      "Jen-Hao Cheng",
+      "Karan Desai",
+      "Mohamed El Banani",
+      "Raghav Garg",
+      "Nikunj Gupta",
+      "Winnie Lin",
+      "Baqiao Liu",
+      "Bailey Miller",
+      "Eryn Qian",
+      "Katja Schwarz",
+      "Gowthami Somepalli",
+      "Chris Wendler",
+      "Chao-Yuan Wu",
+      "Chongjie Ye",
+      "Hao Zhang",
+      "Bingbing Zhuang",
+      "Daniel Chao",
+      "Mukesh Hira",
+      "Yi Hua",
+      "Eunjae Kim",
+      "Neilson Koerner-Safrata",
+      "Oscar Lorentzon",
+      "Anushka Sagar",
+      "Joned Sarwar",
+      "Madhumitha Sivaraj",
+      "Vibhaa Sivaraman",
+      "Andreas Sundquist",
+      "Zach Teed",
+      "David Tian",
+      "Jos van der Westhuizen",
+      "Yunhua Zhang",
+      "Yufeng Zhou",
+      "Martin Casado",
+      "Bardienus Duisterhof",
+      "Sheldon Lewis",
+      "Alexander Mcneilly",
+      "David Pantera",
+      "Li Fei-Fei"
+    ],
+    "published": "2026-12-08",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "Atlas把照片当作已知观察，按指定相机逐帧生成新视角。先用图像和视频学习不同视角怎样互相约束，再训练Atlas-3D输出每个位置的深度与可重渲染的高斯。",
+    "source": "https://arxiv.org/abs/2612.12474",
+    "arxiv": "2612.12474",
+    "doi": null,
+    "code": null,
+    "project": "https://worldlabs.ai/blog/atlas-paper",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-08T04:55:21Z",
+    "model_types": [
+      "自回归多视图重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "新视角合成",
+      "多视图重建"
+    ],
+    "added_at": "2026-12-21T03:46:01Z"
+  },
+  {
+    "id": "2612.11628",
+    "title": "SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation",
+    "authors": [
+      "Bin Wang",
+      "Xinyi Chen",
+      "Mengchen Ma",
+      "Pingrui Zhang",
+      "Weipeng Zhong",
+      "Xiaoxu Xu",
+      "Jingli Lin",
+      "Shuai Yang",
+      "Jiafei Cao",
+      "Jingbo Wang",
+      "Kailin Li",
+      "Weinan Zhang"
+    ],
+    "published": "2026-12-07",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "SpaVLA把冻结VGGT的几何特征与多视图语义特征对齐。模型先用空间问答确定指令指的是哪个物体、要放到哪里，再让动作模块读取答案对应的隐藏表示生成连续动作。",
+    "source": "https://arxiv.org/abs/2612.11628",
+    "arxiv": "2612.11628",
+    "doi": null,
+    "code": null,
+    "project": "https://blinleaf.github.io/spavla/",
+    "arxiv_version": 2,
+    "revised_at": "2026-12-10T14:24:27Z",
+    "model_types": [
+      "几何增强空间问答与操作"
+    ],
+    "tags": [
+      "联合方法",
+      "专项评测",
+      "空间问答"
+    ],
+    "added_at": "2026-12-21T03:46:01Z"
+  },
+  {
+    "id": "2612.11964",
+    "title": "PhysQuant: A Study of Quantitative Physical Understanding, Control, and Planning in Vision-Language-Action Models",
+    "authors": [
+      "Phu Loc Nguyen",
+      "Hao Vo",
+      "Cuong Ngo",
+      "Duy Minh Ho Nguyen",
+      "Anh Nguyen",
+      "Khoa Vo",
+      "Ngan Le"
+    ],
+    "published": "2026-12-07",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "PhysQuant把物体尺寸、移动距离与摆放间隔写进任务指令。模拟器自动生成满足要求的轨迹，再按实际执行结果检查每一项数值约束。额外提供三维场景信息，检验策略在哪一步丢失尺度。",
+    "source": "https://arxiv.org/abs/2612.11964",
+    "arxiv": "2612.11964",
+    "doi": null,
+    "code": null,
+    "project": "https://uark-aicv.github.io/PhysQuant/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-07T19:21:17Z",
+    "model_types": [
+      "定量空间操作评测"
+    ],
+    "tags": [
+      "专项评测",
+      "空间推理"
+    ],
+    "added_at": "2026-12-21T03:46:01Z"
+  },
+  {
+    "id": "2612.09451",
+    "title": "Self-Refining Scene Memory toward Open-World Robot Autonomy",
+    "authors": [
+      "Mingjie Zhang",
+      "Tengkai Zhuang",
+      "Xinlu Yan",
+      "Chengkai Wu",
+      "Guiyong Zheng",
+      "Jinni Zhou",
+      "Jie Mei",
+      "Jun Ma",
+      "Boyu Zhou"
+    ],
+    "published": "2026-12-06",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "SMART把激光雷达地图与RGB-D相机看到的物体对应起来。系统合并同一物体的碎片，记录哪些区域已经看过、哪些身份仍有疑问，再据此选择下一次观测的位置。",
+    "source": "https://arxiv.org/abs/2612.09451",
+    "arxiv": "2612.09451",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-06T06:40:02Z",
+    "model_types": [
+      "主动场景记忆"
+    ],
+    "tags": [
+      "单环节方法",
+      "空间记忆",
+      "主动感知"
+    ],
+    "added_at": "2026-12-21T03:46:01Z"
+  },
+  {
+    "id": "2612.09524",
+    "title": "ParS3R: Feed-Forward Part-Aware Hierarchical Semantic 3D Scene Reconstruction",
+    "authors": [
+      "Tianchi Luan",
+      "Yuze Wang",
+      "Yue Qi"
+    ],
+    "published": "2026-12-06",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "ParS3R从多张未知位姿的照片恢复几何，让一条独立的外观分支补上细节，再把不同视角的掩码放到同一三维空间比对。模型能从同一套特征里分别找出整个物体和它的部件。",
+    "source": "https://arxiv.org/abs/2612.09524",
+    "arxiv": "2612.09524",
+    "doi": null,
+    "code": "https://github.com/uan021112/ParS3R",
+    "project": "https://uan021112.github.io/ParS3R/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-06T08:43:17Z",
+    "model_types": [
+      "分层语义重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "专项评测",
+      "多视图重建"
+    ],
+    "added_at": "2026-12-21T03:46:01Z"
+  },
+  {
+    "id": "2612.10305",
+    "title": "CrossSeg3D: Segment 3D Instances Online across Embodiments via Nonlinear Spatiotemporal State Estimation",
+    "authors": [
+      "Enze Zhu",
+      "Kan Wei",
+      "Yongkang Zou",
+      "Xuyang Li",
+      "Luxiao Xu",
+      "Yunfeng Wan",
+      "Kaibo Yang",
+      "Zhan Chen",
+      "Xiaoxuan Liu",
+      "Lei Wang"
+    ],
+    "published": "2026-12-07",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "CrossSeg3D先用当前深度分布校正物体尺度，再估计历史物体在下一帧应出现的位置和特征。新观测与预测对上以后，系统按置信度更新三维实例记忆。",
+    "source": "https://arxiv.org/abs/2612.10305",
+    "arxiv": "2612.10305",
+    "doi": null,
+    "code": null,
+    "project": "https://enzezhu2001.github.io/CrossSeg3D",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-07T04:19:24Z",
+    "model_types": [
+      "在线三维实例分割"
+    ],
+    "tags": [
+      "单环节方法",
+      "空间记忆",
+      "跨视图关联"
+    ],
+    "added_at": "2026-12-21T03:46:01Z"
+  },
+  {
+    "id": "2612.09874",
+    "title": "3D Consistency Tokens: Explicit Geometric Anchors for Feedforward 3D Gaussian Splatting",
+    "authors": [
+      "Seungtae Nam",
+      "Jungwoo Kim",
+      "Gyeongjin Kang",
+      "Younggeun Lee",
+      "Seungkwon Yang",
+      "Eunbyung Park"
+    ],
+    "published": "2026-12-06",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "作者把场景点云按空间邻近关系分组，得到跨视图共享的三维锚点。不同图像的特征通过锚点交换信息，最后仍由图像分支逐像素生成高斯，所以没有采到点的区域也能得到表面表示。",
+    "source": "https://arxiv.org/abs/2612.09874",
+    "arxiv": "2612.09874",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-06T16:52:26Z",
+    "model_types": [
+      "前馈高斯重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "多视图重建",
+      "三维锚点"
+    ],
+    "added_at": "2026-12-21T03:46:01Z"
+  },
+  {
+    "id": "2612.09495",
+    "title": "From Unified Scene Tokens to Adaptive Gaussians for Compact 3D Reconstruction and Understanding",
+    "authors": [
+      "Renhe Zhang",
+      "Jiabao Xu",
+      "Jie Sun",
+      "Lizhuang Ma",
+      "Xin Tan"
+    ],
+    "published": "2026-12-06",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "USTAG先找出三维位置接近、又像是同一物体的图块，跨视角合并重复观测。解码时给纹理复杂的区域分配更多高斯，平坦区域保留较少高斯，并保留物体查询与高斯的对应。",
+    "source": "https://arxiv.org/abs/2612.09495",
+    "arxiv": "2612.09495",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-06T08:05:19Z",
+    "model_types": [
+      "紧凑三维场景表示"
+    ],
+    "tags": [
+      "单环节方法",
+      "多视图重建",
+      "实例分割"
+    ],
+    "added_at": "2026-12-21T03:46:01Z"
+  },
+  {
+    "id": "2612.10215",
+    "title": "T-LRM: teporal-aware LRM for multi-view dynamic scene reconstruction",
+    "authors": [
+      "Jiahao Wu",
+      "Jie Liang",
+      "Zhipeng Cheng",
+      "Rui Peng",
+      "Zhanke Wang",
+      "Jiayu Yang",
+      "Xiang Li",
+      "Yuchen Xiong",
+      "Chao Wang",
+      "Ronggang Wang"
+    ],
+    "published": "2026-12-07",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "T-LRM在同步固定机位的视频中比较同一位置的图块。稳定的背景只参与一次全局信息交换，运动区域保留逐帧特征，解码前再把共享背景分回每一帧。",
+    "source": "https://arxiv.org/abs/2612.10215",
+    "arxiv": "2612.10215",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-07T02:31:48Z",
+    "model_types": [
+      "多机位动态重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "动态场景重建",
+      "时序压缩"
+    ],
+    "added_at": "2026-12-21T03:46:01Z"
+  },
+  {
+    "id": "2612.10864",
+    "title": "DMVA-GS: Depth-guided Generalizable 3D Gaussian Splatting with Multi-scale Voxel Attention Fusion",
+    "authors": [
+      "Shu Chen",
+      "Wanli He",
+      "Jianbiao Zhu"
+    ],
+    "published": "2026-12-07",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "DMVA-GS先由粗到细估计深度，把其他机位的特征投回当前视角，再对同一空间体素中的高斯按权重合并。训练时VGGT提供伪深度，让模型从稀疏照片恢复更稳定的几何。",
+    "source": "https://arxiv.org/abs/2612.10864",
+    "arxiv": "2612.10864",
+    "doi": null,
+    "code": "https://github.com/XTU-PR-LAB/DMVA-GS",
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-07T11:26:21Z",
+    "model_types": [
+      "深度引导高斯重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "多视图重建",
+      "深度估计"
+    ],
+    "added_at": "2026-12-21T03:46:01Z"
+  },
+  {
+    "id": "2612.09386",
+    "title": "EgoMax3D: Evidence-Guided Correction of High-Uncertainty Joints for Egocentric Full-Body 3D Reconstruction",
+    "authors": [
+      "Lu Dong",
+      "Junwen Wang",
+      "Ling Bao",
+      "Qingya Zhao",
+      "Xiao Wang",
+      "Kun Wang",
+      "Yicheng Li",
+      "Chao Li",
+      "Ifeoma Nwogu"
+    ],
+    "published": "2026-12-06",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "EgoMax3D用头戴相机的多视角画面先估计人体姿态，并标出把握较小的关节。第二阶段用独立的二维检测和设备SLAM给出的地面高度引导姿态采样，让可信关节尽量留在原位。",
+    "source": "https://arxiv.org/abs/2612.09386",
+    "arxiv": "2612.09386",
+    "doi": null,
+    "code": null,
+    "project": "https://dongludeeplearning.github.io/EgoMax3D.html",
+    "arxiv_version": 2,
+    "revised_at": "2026-12-09T16:02:45Z",
+    "model_types": [
+      "第一人称三维人体重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "多视图重建",
+      "人体姿态"
+    ],
+    "added_at": "2026-12-21T03:46:01Z"
+  },
+  {
+    "id": "2612.09997",
+    "title": "Uncertainty-Aware 3D Reconstruction of Planetary Surfaces from Descent-Phase Imagery",
+    "authors": [
+      "Melonie de Almeida",
+      "George Brydon",
+      "Divya Persaud",
+      "John Williamson",
+      "Paul Henderson"
+    ],
+    "published": "2026-12-06",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "作者从下降相机拍摄的多幅广角图像联合推断地表高度与反照率。相邻网格点的高度可以一起变化，模型据此生成多幅与观测相容的地形，检查哪些区域的高度仍难确定。",
+    "source": "https://arxiv.org/abs/2612.09997",
+    "arxiv": "2612.09997",
+    "doi": null,
+    "code": null,
+    "project": "https://meloniedealmeida.github.io/prob_3d_planets/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-06T20:22:03Z",
+    "model_types": [
+      "概率地形重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "多视图重建",
+      "不确定性"
+    ],
+    "added_at": "2026-12-21T03:46:01Z"
+  },
+  {
+    "id": "2611.36206",
+    "title": "ReWorldBench: Evaluating Code-Based Reconstruction and Editing of Realistic 3D Scenes",
+    "authors": [
+      "Ruibing Wang",
+      "Congyue Zhou",
+      "Zhen Fang",
+      "Xinge Peng",
+      "Yongxuan Lv",
+      "Haodong Li",
+      "Guohui Zhang",
+      "Xiaoxiao Ma",
+      "Lin Chen",
+      "Jie Huang",
+      "Feng Zhao"
+    ],
+    "published": "2026-11-26",
+    "group": "code",
+    "representation": "program",
+    "summary": "ReWorldBench把每个物体所属的网格明确写进Blender场景，分别要求智能体看图重建、用给定物体重新布局或按指令修改场景。实际运行代码后，评测器能按物体检查支撑和穿插，定位画面看不出的错误。",
+    "source": "https://arxiv.org/abs/2611.36206",
+    "arxiv": "2611.36206",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-11-26T15:03:36Z",
+    "model_types": [
+      "专题评测",
+      "可执行世界模型评测"
+    ],
+    "tags": [],
+    "added_at": "2026-12-21T03:46:01Z"
+  },
+  {
+    "id": "2611.33457",
+    "title": "Playfulness as Feedback for Agentic Game Development",
+    "authors": [
+      "Weijia Mao",
+      "Kevin Qinghong Lin",
+      "Zhen Fang",
+      "Danze Chen",
+      "Dongxing Mao",
+      "Mike Zheng Shou"
+    ],
+    "published": "2026-11-24",
+    "group": "code",
+    "representation": "program",
+    "summary": "Play2Evolve让智能体实际操作生成的游戏，按录像修复失效的交互，再为新玩法改写程序和素材。每次更新都让新旧版本重做核心操作和新任务，由对照评审决定保留哪一个版本。",
+    "source": "https://arxiv.org/abs/2611.33457",
+    "arxiv": "2611.33457",
+    "doi": null,
+    "code": "https://github.com/showlab/Play2Evolve",
+    "project": "https://showlab.github.io/Play2Evolve/",
+    "arxiv_version": 1,
+    "revised_at": "2026-11-24T21:30:09Z",
+    "model_types": [
+      "核心方法",
+      "可执行世界模型"
+    ],
+    "tags": [],
+    "added_at": "2026-12-21T03:46:01Z"
+  },
+  {
+    "id": "2611.38800",
+    "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
+    "authors": [
+      "Pengfei Zhou",
+      "Yixing Ma",
+      "Weidong Tang",
+      "Hexin Wang",
+      "Shuo Liang",
+      "Yi Zhang",
+      "Ruizhi Qiu",
+      "Meng Luo",
+      "Yanlin Li",
+      "Hongzhan Lin",
+      "Bowen Li",
+      "Jiancheng Pan",
+      "Zhongjie Lao",
+      "Qinglong Cao",
+      "Zhengfeiyang Zhang",
+      "Haoyuan Chen",
+      "Bin Xu",
+      "Yingxuan Ren",
+      "Xiaoda Yang",
+      "Yuhui Xie",
+      "Jianye Pang",
+      "Siyao Wang",
+      "Chongbin Yu",
+      "Siyuan Ma",
+      "Jiachen Luo",
+      "Jiaqi Lang",
+      "Run Liu",
+      "Longtao Wu",
+      "Shusheng Li",
+      "Zeyu Yan",
+      "Da Peng",
+      "Xiao Cui",
+      "Zhaokai Wang",
+      "Mingyang Wang",
+      "Suhan Duan",
+      "Anqi Li",
+      "Jiangming Wang",
+      "Yixu Huang",
+      "Lekang Jiang",
+      "Yaxi Qu",
+      "Wentong Zhao",
+      "Chunlin Liu",
+      "Mo Zhang",
+      "Shengrui Han",
+      "Xinfeng Yang",
+      "Ruilin Tang",
+      "Zhenglin Wan",
+      "Yeying Jin",
+      "Kaipeng Zhang",
+      "Wangbo Zhao",
+      "Yang You"
+    ],
+    "published": "2026-11-28",
+    "group": "code",
+    "representation": "program",
+    "summary": "AAAWorld让玩家对照参照游戏，实际操作智能体生成的浏览器版本，记录按键、画面和评分。作者从同一初版分出四条修订路径，检验程序检查清单、开发者意见或玩家反馈能否改善多轮后的可玩性。",
+    "source": "https://arxiv.org/abs/2611.38800",
+    "arxiv": "2611.38800",
+    "doi": null,
+    "code": "https://github.com/InfRec-Cardinal/AAAWorld",
+    "project": "https://bench.cardinal-agi.com/aaaworld",
+    "arxiv_version": 2,
+    "revised_at": "2026-12-16T02:51:46Z",
+    "model_types": [
+      "专题评测",
+      "可执行世界模型评测"
+    ],
+    "tags": [],
+    "added_at": "2026-12-21T03:46:01Z"
+  },
+  {
+    "id": "2611.24073",
+    "title": "3D GameDev Arena: Benchmarking Coding Agents That Plan, Build, and Playtest extreme Long-Horizon Browser Games",
+    "authors": [
+      "Bizhe Bai",
+      "Jiliang Jian",
+      "Yuqing Yan",
+      "Tao Chen",
+      "Ying Wen"
+    ],
+    "published": "2026-11-18",
+    "group": "code",
+    "representation": "program",
+    "summary": "3D GameDev Arena让编程智能体从空目录建造浏览器游戏。评测器保持玩法判据不变，按每个项目的接口编写测试，检查输入如何改变游戏状态。另用录像评估实际试玩表现，再让玩家匿名比较同一任务的两个版本。",
+    "source": "https://arxiv.org/abs/2611.24073",
+    "arxiv": "2611.24073",
+    "doi": null,
+    "code": null,
+    "project": "https://baibizhe.github.io/gamearena/",
+    "arxiv_version": 1,
+    "revised_at": "2026-11-18T09:03:53Z",
+    "model_types": [
+      "专题评测",
+      "可执行世界模型评测"
+    ],
+    "tags": [],
+    "added_at": "2026-12-21T03:46:01Z"
+  },
+  {
+    "id": "2611.09017",
+    "title": "Frontier3DBench: Benchmarking Coding Agents for 3D Creation across Objects, Scenes, and Interactive Open Worlds",
+    "authors": [
+      "Xinjie Lin",
+      "Qingle Liu",
+      "Wenyi Li",
+      "John Lam",
+      "Xiaoqiu Wang",
+      "Deyao Hong",
+      "Mingju Gao",
+      "Zheng Jiang",
+      "Yizhe Chi",
+      "Youjie Zheng",
+      "Calvin Xiao",
+      "Kaisen Yang",
+      "Huan-ang Gao"
+    ],
+    "published": "2026-11-06",
+    "group": "code",
+    "representation": "program",
+    "summary": "Frontier3DBench让智能体把指令和可选参考图写成三维工程。交互部分要求用虚幻引擎连接多个区域，玩家跨区操作后，机关和物体仍要保持先前状态。作者把这项能力与单物体建模、场景布置分别评分。",
+    "source": "https://arxiv.org/abs/2611.09017",
+    "arxiv": "2611.09017",
+    "doi": null,
+    "code": null,
+    "project": "https://lab.einsia.ai/frontier3dbench",
+    "arxiv_version": 1,
+    "revised_at": "2026-11-06T05:45:31Z",
+    "model_types": [
+      "专题评测",
+      "可执行世界模型评测"
+    ],
+    "tags": [],
+    "added_at": "2026-12-21T03:46:01Z"
+  },
+  {
+    "id": "2612.10899",
+    "title": "Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction",
+    "authors": [
+      "Cheng Wan",
+      "Yongsen Mao",
+      "Zhiyang Dou",
+      "Haiping Wang",
+      "Yiheng Zhang",
+      "Guanghui Ma",
+      "Minhua Xu",
+      "Yuanzhi Gan",
+      "Yuan Liu",
+      "Wenping Wang"
+    ],
+    "published": "2026-12-07",
+    "group": "code",
+    "representation": "program",
+    "summary": "Mathes从单张照片出发，让编程智能体用脚本逐次修改Blender场景。辅助智能体组合几何工具，检查真实网格有没有穿插。系统比较修改前后的场景，记录哪种修法有效，再决定下一轮先改哪里。",
+    "source": "https://arxiv.org/abs/2612.10899",
+    "arxiv": "2612.10899",
+    "doi": null,
+    "code": "https://github.com/adamcwan/mathes",
+    "project": "https://adamcwan.github.io/mathes-page/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-07T11:59:22Z",
+    "model_types": [
+      "核心方法",
+      "可执行世界模型"
+    ],
+    "tags": [],
+    "added_at": "2026-12-21T03:46:01Z"
+  },
+  {
+    "id": "2612.09794",
+    "title": "Decoupling Spatial Memory in Navigation World Models",
+    "authors": [
+      "Wangtian Shen",
+      "Mingkun Zhang",
+      "Zihao Pei",
+      "Haijian Qin",
+      "Ziyang Meng",
+      "Wei Min"
+    ],
+    "published": "2026-12-06",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "DS-NWM用一个小网络从视频预测模型的中间特征猜房间身份和绝对位置。小网络学习定位，共享主干则沿相反方向更新，减少依赖熟悉房间的布局。若要重访旧环境，另一条独立分支可以保留该场景的信息。",
+    "source": "https://arxiv.org/abs/2612.09794",
+    "arxiv": "2612.09794",
+    "doi": null,
+    "code": "https://github.com/robotnav-bot/DS-NWM",
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-06T15:04:53Z",
+    "model_types": [
+      "导航世界模型"
+    ],
+    "tags": [
+      "单环节方法",
+      "空间记忆",
+      "位置探针"
+    ],
+    "added_at": "2026-12-21T03:46:01Z"
+  },
+  {
+    "id": "2612.24638",
+    "title": "Learning Motion Priors for Robust Human-Like Path-Conditioned Humanoid Whole-Body Control",
+    "authors": [
+      "Hang Zhou",
+      "Zhenqi Wei",
+      "Peiwen Lin",
+      "Chuang Wang"
+    ],
+    "published": "2026-12-15",
+    "group": "policy",
+    "representation": "continuous",
+    "summary": "作者将人体动捕序列和人形机器人当前状态压成32维运动码，同时训练它生成关节指令并还原全身参考动作。再让只看局部路径和本体信息的学生预测这个码，通过可微世界模型推演执行偏差，修正路径编码器和动作解码器。",
+    "source": "https://arxiv.org/abs/2612.24638",
+    "arxiv": "2612.24638",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-15T15:09:56Z",
+    "model_types": [
+      "策略模型",
+      "动作编码器"
+    ],
+    "tags": [
+      "跨具身迁移",
+      "运动先验"
+    ],
+    "added_at": "2026-12-21T03:46:01Z"
+  },
+  {
+    "id": "2612.24029",
+    "title": "NavDATA: Dynamic-Aware Trajectory Augmentation from Action-Free RGB Videos for Navigation Learning",
+    "authors": [
+      "Jiayi Zeng",
+      "Hao Su",
+      "Bingran Chen",
+      "Yuehao Huang",
+      "Kai Tang",
+      "Zonghui Hua",
+      "Xiaoman Wang",
+      "Yong Liu",
+      "Jiajun Lv"
+    ],
+    "published": "2026-12-15",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "NavDATA从第一人称视频的历史帧恢复米制几何，估计行人速度和位置的不确定性。规划器按机器人抵达每处的时间判断那里会不会有人，为同一段视频生成不同目标下的路线和速度，再让导航策略从这些轨迹学习。",
+    "source": "https://arxiv.org/abs/2612.24029",
+    "arxiv": "2612.24029",
+    "doi": null,
+    "code": null,
+    "project": "https://navdata.pages.dev/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-15T08:49:50Z",
+    "model_types": [
+      "动态场景重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "动态占据",
+      "视觉导航"
+    ],
+    "added_at": "2026-12-21T03:46:01Z"
   }
 ]
