@@ -1323,12 +1323,12 @@
     "source": "https://arxiv.org/abs/2608.24882",
     "arxiv": "2608.24882",
     "doi": null,
-    "arxiv_version": 2,
-    "revised_at": "2026-09-01T06:44:23Z",
+    "arxiv_version": 3,
+    "revised_at": "2026-12-19T17:26:10Z",
     "id": "2608.24882",
     "group": "policy",
     "representation": "other",
-    "summary": "LAWA从无动作标注的视频预训练离散动作编码器，策略以其码本为监督，同时预测连续的未来意图和可执行的动作序列。策略训练时联合去噪连续意图状态和真实动作块，并用分词器提供的目标约束意图。",
+    "summary": "LAWA让策略用一小串潜动作预想接下来的交互。训练时先从无动作标注的视频学习离散转移码，用手和机械臂掩码约束编码器。控制时保留连续的意图状态，与真实可执行的动作段一起去噪，省去逐帧生成未来画面的开销。",
     "model_types": [
       "策略模型",
       "动作编码器"
@@ -1336,7 +1336,7 @@
     "tags": [
       "少样本适配"
     ],
-    "code": null,
+    "code": "https://github.com/getterupper/LAWA",
     "project": null,
     "added_at": "2026-12-01T11:29:33Z"
   },
@@ -3864,12 +3864,12 @@
     "published": "2026-12-04",
     "group": "policy",
     "representation": "discrete",
-    "summary": "视觉编码器提供成对帧的特征，逆动力学分支将变化量化成离散码，前向分支重建未来特征。先训练辅助量化器吸收无关变化，再冻结它，用第二组量化码学习剩余转移。策略预测第二组码，据此生成未来特征并通过门控融合。动作段和真实末帧分别监督控制与未来预测，教师看到真实末帧，给门控提供一致性目标。",
+    "summary": "Φ-WAM先用两组离散码分解视频前后帧的差异，让第一组吸收背景变化，再用剩余转移监督策略。执行时，模型从当前画面和指令预测第二组码，推演动作段结束时的视觉特征。门控根据训练时学到的可靠程度，调节这些预测对连续动作的影响。",
     "source": "https://arxiv.org/abs/2612.06836",
     "arxiv": "2612.06836",
     "doi": null,
-    "project": null,
-    "code": null,
+    "project": "https://phi-wam.netlify.app/",
+    "code": "https://github.com/xieshuaiyang02/Phi-WAM",
     "arxiv_version": 2,
     "revised_at": "2026-12-18T06:59:17Z",
     "added_at": "2026-12-08T02:52:00Z",
@@ -4380,7 +4380,7 @@
     "source": "https://arxiv.org/abs/2609.25652",
     "arxiv": "2609.25652",
     "doi": null,
-    "code": null,
+    "code": "https://github.com/Jimntu/GameDirector_code",
     "project": "https://jimntu.github.io/gamedirector/",
     "arxiv_version": 1,
     "revised_at": "2026-09-22T04:03:27Z",
@@ -4411,14 +4411,14 @@
     "published": "2026-09-22",
     "group": "code",
     "representation": "program",
-    "summary": "Creator写程序，Executor运行世界，Traveler选取轨迹，Artist依据白模渲染。作者在代理里加入可读视觉线索，并把生成观察重新登记到世界以约束随后画面。",
+    "summary": "CoDeR把文字或图像设定拆成共享规则和可执行模块。程序在镜头外继续运行，视频生成器按白模渲染外观，再用深度把已生成的部分像素投回场景，供下次回看。",
     "source": "https://arxiv.org/abs/2609.26458",
     "arxiv": "2609.26458",
     "doi": null,
-    "code": null,
+    "code": "https://github.com/BecauseImBatman0/CoDeR",
     "project": "https://becauseimbatman0.github.io/CoDeR",
-    "arxiv_version": 1,
-    "revised_at": "2026-09-22T14:12:15Z",
+    "arxiv_version": 2,
+    "revised_at": "2026-12-19T04:48:05Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
       "核心方法",
@@ -4426,7 +4426,10 @@
     ],
     "tags": [
       "交互状态"
-    ]
+    ],
+    "openreview": "https://openreview.net/forum?id=im5vpNvaeG",
+    "openreview_date": "2026-10-03",
+    "publication_status": "ICLR 2027 公开投稿 · arXiv公开稿"
   },
   {
     "id": "2610.01614",
@@ -4451,7 +4454,7 @@
     "source": "https://arxiv.org/abs/2610.01614",
     "arxiv": "2610.01614",
     "doi": null,
-    "code": null,
+    "code": "https://github.com/Madaoer/Oneira",
     "project": "https://madaoer.github.io/projects/oneira/",
     "arxiv_version": 1,
     "revised_at": "2026-10-01T12:52:47Z",
@@ -4797,7 +4800,7 @@
     "source": "https://arxiv.org/abs/2610.40339",
     "arxiv": "2610.40339",
     "doi": null,
-    "code": null,
+    "code": "https://github.com/YeyingLab/Wizard",
     "project": "https://wyzardwu.github.io/wizard/",
     "arxiv_version": 2,
     "revised_at": "2026-11-17T09:05:28Z",
@@ -5183,7 +5186,7 @@
     "source": "https://arxiv.org/abs/2610.32433",
     "arxiv": "2610.32433",
     "doi": null,
-    "code": null,
+    "code": "https://github.com/Alchemist-Jo/tempo-zero-code",
     "project": "https://alchemist-jo.github.io/tempo-zero/",
     "arxiv_version": 2,
     "revised_at": "2026-11-18T02:13:44Z",
@@ -6101,7 +6104,7 @@
     "source": "https://arxiv.org/abs/2611.40749",
     "arxiv": "2611.40749",
     "doi": null,
-    "code": null,
+    "code": "https://github.com/AIGeeksGroup/Code2RSI",
     "project": "https://aigeeksgroup.github.io/Code2RSI/",
     "arxiv_version": 1,
     "revised_at": "2026-11-30T09:19:33Z",
@@ -6509,7 +6512,7 @@
     "source": "https://arxiv.org/abs/2611.41729",
     "arxiv": "2611.41729",
     "doi": null,
-    "code": null,
+    "code": "https://github.com/chenhongjin811/NavCWM-Code",
     "project": "https://chenhongjin811.github.io/NavCWM/",
     "arxiv_version": 4,
     "revised_at": "2026-12-07T18:33:31Z",
@@ -6766,7 +6769,7 @@
     "source": "https://arxiv.org/abs/2612.02403",
     "arxiv": "2612.02403",
     "doi": null,
-    "code": null,
+    "code": "https://github.com/inFaaa/DominoPlanner",
     "project": "https://infaaa.github.io/DominoPlanner",
     "arxiv_version": 1,
     "revised_at": "2026-12-01T18:46:16Z",
@@ -7065,7 +7068,7 @@
     "source": "https://arxiv.org/abs/2612.05429",
     "arxiv": "2612.05429",
     "doi": null,
-    "code": null,
+    "code": "https://github.com/shengshu-ai/Vidu-S3",
     "project": "https://vidu.com/vidu-stream",
     "arxiv_version": 3,
     "revised_at": "2026-12-09T13:18:57Z",
@@ -7556,7 +7559,7 @@
     "source": "https://arxiv.org/abs/2608.05747",
     "arxiv": "2608.05747",
     "doi": null,
-    "code": null,
+    "code": "https://github.com/qwerirwq/GST-Bench",
     "project": "https://qwerirwq.github.io/GST-Bench/",
     "arxiv_version": 1,
     "revised_at": "2026-08-06T08:33:13Z",
@@ -7662,7 +7665,7 @@
     "source": "https://arxiv.org/abs/2609.09145",
     "arxiv": "2609.09145",
     "doi": null,
-    "code": null,
+    "code": "https://github.com/point-4d/Point4D",
     "project": "https://point-4d.github.io",
     "arxiv_version": 1,
     "revised_at": "2026-09-08T17:58:35Z",
@@ -11608,7 +11611,7 @@
     "source": "https://arxiv.org/abs/2612.26544",
     "arxiv": "2612.26544",
     "doi": null,
-    "code": null,
+    "code": "https://github.com/cvg/MemFrontier",
     "project": "https://xanderyap.com/memfrontier/",
     "arxiv_version": 1,
     "revised_at": "2026-12-16T13:18:20Z",
@@ -11889,8 +11892,8 @@
     "doi": null,
     "code": null,
     "project": null,
-    "arxiv_version": 1,
-    "revised_at": "2026-12-17T08:41:12Z",
+    "arxiv_version": 2,
+    "revised_at": "2026-12-19T18:48:50Z",
     "model_types": [
       "航拍与卫星联合重建"
     ],
@@ -14444,7 +14447,7 @@
     "source": "https://arxiv.org/abs/2611.09017",
     "arxiv": "2611.09017",
     "doi": null,
-    "code": null,
+    "code": "https://github.com/Einsia/Frontier3D",
     "project": "https://lab.einsia.ai/frontier3dbench",
     "arxiv_version": 1,
     "revised_at": "2026-11-06T05:45:31Z",
@@ -14584,5 +14587,1067 @@
       "视觉导航"
     ],
     "added_at": "2026-12-21T03:46:01Z"
+  },
+  {
+    "id": "2612.30758",
+    "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
+    "authors": [
+      "Pengfei Wang",
+      "Zhenwei Wang",
+      "Yijia Guo",
+      "Yang Liu",
+      "Hao Yu",
+      "Junta Wu",
+      "Penghao Zhao",
+      "Jinhao Zhang",
+      "Tengfei Wang",
+      "Lei Zhang",
+      "Chunchao Guo"
+    ],
+    "published": "2026-12-18",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "WorldMirror 3先让不同视角交换场景概况，在中间层对所有图块做匹配。模型据此估计相机和深度，把图块投到同一三维空间。后几层只在空间邻域内细化图块，同时通过少数全局词元联系远处视角，最终输出相机与深度。",
+    "source": "https://arxiv.org/abs/2612.30758",
+    "arxiv": "2612.30758",
+    "doi": null,
+    "code": null,
+    "project": "https://wang-pengfei.github.io/WorldMirror3_page/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-18T13:37:53Z",
+    "model_types": [
+      "几何引导的稀疏多视图重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "多视图重建",
+      "相机位姿",
+      "深度估计"
+    ],
+    "added_at": "2026-12-22T04:54:24Z"
+  },
+  {
+    "id": "2612.31363",
+    "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+    "authors": [
+      "Yang Liu",
+      "Zhenwei Wang",
+      "Yijia Guo",
+      "Pengfei Wang",
+      "Chenjie Cao",
+      "Junta Wu",
+      "Penghao Zhao",
+      "Jinhao Zhang",
+      "Junran Peng",
+      "Tengfei Wang",
+      "Chunchao Guo",
+      "Zhaoxiang Zhang"
+    ],
+    "published": "2026-12-18",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "Delta3R让一帧内的所有图块同时检查旧记忆，根据预测误差和各自的写入权重一起修正固定大小的状态。局部窗口保留近期匹配，开头几帧提供尺度参照。模型逐帧输出深度和相机位姿，再累积成点云。",
+    "source": "https://arxiv.org/abs/2612.31363",
+    "arxiv": "2612.31363",
+    "doi": null,
+    "code": null,
+    "project": "https://dekuliutesla.github.io/delta3r.github.io/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-18T18:59:56Z",
+    "model_types": [
+      "帧级递归几何记忆"
+    ],
+    "tags": [
+      "单环节方法",
+      "流式重建",
+      "相机位姿",
+      "空间记忆"
+    ],
+    "added_at": "2026-12-22T04:54:24Z"
+  },
+  {
+    "id": "2612.32227",
+    "title": "Relay3R: Rethinking Frame Participation in Feed-Forward 3D Reconstruction",
+    "authors": [
+      "Lanbo Xu",
+      "Liang Guo",
+      "Caigui Jiang",
+      "Cheng Wang"
+    ],
+    "published": "2026-12-19",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "Relay3R只把约三分之一的视频帧送入冻结的重建模型。其余帧分别与前后锚帧匹配，通过光流找到已知三维位置，用两边的对应点解出相机，再按可靠性融合深度，逐帧保留完整的几何输出。",
+    "source": "https://arxiv.org/abs/2612.32227",
+    "arxiv": "2612.32227",
+    "doi": null,
+    "code": null,
+    "project": "https://relay-3r.github.io/Relay3R.io/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-19T14:41:35Z",
+    "model_types": [
+      "双锚帧几何恢复"
+    ],
+    "tags": [
+      "单环节方法",
+      "多视图重建",
+      "相机位姿"
+    ],
+    "added_at": "2026-12-22T04:54:24Z"
+  },
+  {
+    "id": "2612.29812",
+    "title": "C4RT: Complete 4D Reconstruction and Tracking, No Surface Left Behind",
+    "authors": [
+      "Tuan Duc Ngo",
+      "Ahan Shabanov",
+      "Adam W. Harley",
+      "Jonathon Luiten",
+      "Peter Hedman",
+      "You Xie",
+      "Tuotuo Li",
+      "Lei Luo",
+      "Chuang Gan",
+      "Evangelos Kalogerakis",
+      "Bo Zhu",
+      "Numair Khan"
+    ],
+    "published": "2026-12-18",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "C4RT从单目视频生成一组跨帧一致的三维特征。射线解码器先判断每个像素沿途穿过多少层表面，再逐层预测深度和法线。运动解码器复用这些特征，查询任意两帧间的三维位移，连起始时被挡住的表面也能跟踪。",
+    "source": "https://arxiv.org/abs/2612.29812",
+    "arxiv": "2612.29812",
+    "doi": null,
+    "code": null,
+    "project": "https://c4rt-project.github.io/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-18T00:20:35Z",
+    "model_types": [
+      "生成式四维表面重建与跟踪"
+    ],
+    "tags": [
+      "单环节方法",
+      "视频重建",
+      "四维重建",
+      "三维跟踪"
+    ],
+    "added_at": "2026-12-22T04:54:24Z"
+  },
+  {
+    "id": "2612.30103",
+    "title": "DriveDiffuse: Iterative Multi-Camera Diffusion Feedback for Structured Driving Scene Reconstruction",
+    "authors": [
+      "Jia Zhou",
+      "Yifei Wang",
+      "Hong Cai",
+      "Wei Tian",
+      "Anchun Zhang",
+      "Bingzhao Gao"
+    ],
+    "published": "2026-12-18",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "DriveDiffuse先用已标定的多机位视频拟合街景高斯，再将虚拟相机轨迹横向平移，联合修复同一时刻三个镜头的渲染图。修复图随对应相机参数返回训练集，反复修正三维场景，供之后从其他轨迹渲染。",
+    "source": "https://arxiv.org/abs/2612.30103",
+    "arxiv": "2612.30103",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-18T06:01:19Z",
+    "model_types": [
+      "多机位扩散反馈重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "多视图重建",
+      "新视角合成"
+    ],
+    "added_at": "2026-12-22T04:54:24Z"
+  },
+  {
+    "id": "2612.29510",
+    "title": "InstantGS: Redesigning 3D Gaussian Splatting for Subsecond Training",
+    "authors": [
+      "Jongyoon Kim",
+      "Jungdam Won"
+    ],
+    "published": "2026-12-17",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "InstantGS用多视角照片逐场景拟合三维高斯，在每个高斯内部布置探测点，只在纹理复杂且误差仍大的位置生成子高斯。它复用优化器统计量删减贡献小的高斯，合并多视角渲染与梯度计算，让拍摄者更快看到重建效果。",
+    "source": "https://arxiv.org/abs/2612.29510",
+    "arxiv": "2612.29510",
+    "doi": null,
+    "code": "https://github.com/jonggul2/InstantGS",
+    "project": "https://jonggul2.github.io/instantgs/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-17T19:00:03Z",
+    "model_types": [
+      "逐场景三维高斯优化"
+    ],
+    "tags": [
+      "单环节方法",
+      "多视图重建",
+      "新视角合成"
+    ],
+    "added_at": "2026-12-22T04:54:24Z"
+  },
+  {
+    "id": "2612.32275",
+    "title": "AquaStream: Feedforward Streaming 3D Reconstruction in Underwater Environments",
+    "authors": [
+      "Cunhao Zhu",
+      "Zhiheng Zhang",
+      "Dongliang Xu",
+      "Yanzhe Ji",
+      "Zihao Tang",
+      "Tianyu Wang",
+      "Yue Yao",
+      "Chi Harold Liu"
+    ],
+    "published": "2026-12-19",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "AquaStream从水下视频逐帧估计位姿与深度。模型根据水体清晰度调整特征修复强度，在片段尺度不稳定时沿边界传递深度比例，再过滤只有水体、看不到表面的像素，避免点云里出现悬空的墙。",
+    "source": "https://arxiv.org/abs/2612.32275",
+    "arxiv": "2612.32275",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-19T15:19:22Z",
+    "model_types": [
+      "水下流式几何重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "流式重建",
+      "相机位姿"
+    ],
+    "added_at": "2026-12-22T04:54:24Z"
+  },
+  {
+    "id": "2612.30223",
+    "title": "LSM-VLM: Combining Long- and Short-Term Memory with a World Model for 3D Spatial Reasoning",
+    "authors": [
+      "Jiageng Liu",
+      "Nirav Savaliya",
+      "Faizan Siddiqui",
+      "Sahith Reddy Chada",
+      "Enna Sachdeva"
+    ],
+    "published": "2026-12-18",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "LSM-VLM从室内视频重建物体关系图和局部俯视图。模型按问题选取观察位置，优先找真实帧，缺少合适视角才沿规划路径合成画面。地图按几何置信度更新，物体只有得到地图支持才写入长期记忆。",
+    "source": "https://arxiv.org/abs/2612.30223",
+    "arxiv": "2612.30223",
+    "doi": null,
+    "code": null,
+    "project": "https://lsm-vlm.github.io/demo/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-18T07:33:49Z",
+    "model_types": [
+      "层级空间记忆与定位问答"
+    ],
+    "tags": [
+      "联合方法",
+      "空间记忆",
+      "新视角合成",
+      "空间问答"
+    ],
+    "added_at": "2026-12-22T04:54:24Z"
+  },
+  {
+    "id": "2612.30876",
+    "title": "SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency",
+    "authors": [
+      "Yunheng Li",
+      "Hao Li",
+      "Yi Zhang",
+      "Yanqing Sheng",
+      "Qibin Hou",
+      "Ming-Ming Cheng"
+    ],
+    "published": "2026-12-18",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "SpaceNeXt让视觉语言模型在多帧中框出问题所指的同一物体。冻结的SAM 3.1传播掩码，DA3估计度量深度与相机参数，系统把物体表面合到同一坐标系，用固定函数计算距离与朝向。计数则单独学习。",
+    "source": "https://arxiv.org/abs/2612.30876",
+    "arxiv": "2612.30876",
+    "doi": null,
+    "code": null,
+    "project": "https://spacenext-si.github.io/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-18T14:41:39Z",
+    "model_types": [
+      "对象级几何推理"
+    ],
+    "tags": [
+      "联合方法",
+      "多视图问答",
+      "跨视图一致性",
+      "显式几何"
+    ],
+    "added_at": "2026-12-22T04:54:24Z"
+  },
+  {
+    "id": "2612.30357",
+    "title": "LR-Bench: Diagnosing and Mitigating Left-Right Confusion in MLLMs for Human-Centric Spatial Understanding",
+    "authors": [
+      "Jiahang Zhang",
+      "Yushuo Guan",
+      "Yuanxing Zhang",
+      "Shuai Yang",
+      "Jiaying Liu"
+    ],
+    "published": "2026-10-03",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "LR-Bench把人物图像和视频水平翻转，要求同一问题在原版与镜像上都答对。作者用人体网格把解剖部位投影回画面，给冻结视觉词元添加部位身份和相对人体的位置，让模型区分画面左侧与人物左手。",
+    "source": "https://arxiv.org/abs/2612.30357",
+    "arxiv": "2612.30357",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-18T09:17:13Z",
+    "model_types": [
+      "人体参照系评测",
+      "人体结构提示"
+    ],
+    "tags": [
+      "专项评测",
+      "单环节方法",
+      "参考系变换",
+      "人体姿态",
+      "视频空间推理"
+    ],
+    "openreview_date": "2026-10-03",
+    "published_source": "https://openreview.net/forum?id=ZAAw3xpEYj",
+    "openreview": "https://openreview.net/forum?id=ZAAw3xpEYj",
+    "publication_status": "OpenReview公开投稿 · arXiv公开稿",
+    "added_at": "2026-12-22T04:54:24Z"
+  },
+  {
+    "id": "2612.30950",
+    "title": "SpatialAfford: Unified Spatial Context Parsing for 3D Affordance Grounding",
+    "authors": [
+      "Zengran Wang",
+      "Huiqun Wang",
+      "Chunjie Wang",
+      "Xiao Liu",
+      "Di Huang"
+    ],
+    "published": "2026-12-18",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "SpatialAfford在已有三维点云中对齐多视角RGB-D观测，用物体间关系排除同类干扰。模型先圈出可能操作的部位，再找能看清该处的真实帧，最后从补充投影视角细化三维掩码。",
+    "source": "https://arxiv.org/abs/2612.30950",
+    "arxiv": "2612.30950",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-18T15:14:39Z",
+    "model_types": [
+      "三维功能区域定位"
+    ],
+    "tags": [
+      "单环节方法",
+      "多视图定位",
+      "视觉消歧",
+      "多视图语义融合"
+    ],
+    "added_at": "2026-12-22T04:54:24Z"
+  },
+  {
+    "id": "2612.31692",
+    "title": "FLaME: Grounding Large Language Models for Embodied Reasoning of Spatial Processes",
+    "authors": [
+      "Sai Krishna Ghanta",
+      "Ramvyas Parasuraman"
+    ],
+    "published": "2026-12-18",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "FLaME把机器人沿途构建的RGB-D场景图和稀疏WiFi读数放进同一份分层记忆。高斯过程估计未测区域的信号及不确定性。语言模型能选择下一处测量点，也能在记忆中模拟移动信号源后再答题。",
+    "source": "https://arxiv.org/abs/2612.31692",
+    "arxiv": "2612.31692",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-18T21:47:09Z",
+    "model_types": [
+      "场景图与连续场问答"
+    ],
+    "tags": [
+      "联合方法",
+      "空间记忆",
+      "主动感知",
+      "空间问答"
+    ],
+    "added_at": "2026-12-22T04:54:24Z"
+  },
+  {
+    "id": "2612.30970",
+    "title": "Onboard 3D Spatial Reasoning for Safe and Interactive Language-Guided UAV Planning",
+    "authors": [
+      "Rongqian Chen",
+      "Beomyeol Yu",
+      "Jingshuo Li",
+      "Ruijie Li",
+      "Zeyu Fang",
+      "Yiwen Liang",
+      "Chuchu Chen",
+      "Weidong Cao",
+      "Taeyoung Lee",
+      "Mahdi Imani",
+      "Tian Lan"
+    ],
+    "published": "2026-12-18",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "SARA-3D把预扫描房间编码成描述空闲空间的场景词元和描述各实例的物体词元。语言模型先学读图答题，再生成目标与分段航点。多个计划难以区分时先向用户澄清，最后由几何模块检查整条路径。",
+    "source": "https://arxiv.org/abs/2612.30970",
+    "arxiv": "2612.30970",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-18T15:26:39Z",
+    "model_types": [
+      "三维地图问答与航迹规划"
+    ],
+    "tags": [
+      "联合方法",
+      "空间问答",
+      "具身导航",
+      "室内场景"
+    ],
+    "added_at": "2026-12-22T04:54:24Z"
+  },
+  {
+    "id": "2612.33040",
+    "title": "SpecuSpace: A Controlled Benchmark for Spatial Reasoning with Mirror Reflections",
+    "authors": [
+      "Qingzheng Xu",
+      "Chen Liu",
+      "Ru Cao",
+      "Tianqing Zhu",
+      "Ling Chen",
+      "Xin Yu"
+    ],
+    "published": "2026-12-20",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "SpecuSpace固定桌上物体摆法，逐次改变镜子夹角或相机视角，分别问模型能否认出反射、数出真实物体。GeoProbe再给同一模型不同线索，检验深度、轮廓或遮掉虚像能否减少重复计数。",
+    "source": "https://arxiv.org/abs/2612.33040",
+    "arxiv": "2612.33040",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-20T09:05:34Z",
+    "model_types": [
+      "镜面场景空间推理评测"
+    ],
+    "tags": [
+      "专项评测",
+      "空间推理",
+      "物体身份"
+    ],
+    "added_at": "2026-12-22T04:54:24Z"
+  },
+  {
+    "id": "2612.32280",
+    "title": "MiroHOI: From Multi-View Human-Object Interaction to Cross-Embodiment Robot Learning",
+    "authors": [
+      "Zhouyingcheng Liao",
+      "Kaiyang Ji",
+      "Boran Wang",
+      "Jiting Liu",
+      "Zhen Yuan",
+      "Jun Ma",
+      "Yuyang Yang",
+      "Ruize Yang",
+      "Zijing Yang",
+      "Jianwei Feng",
+      "Yifan Wu",
+      "Huaijin Pi",
+      "Taku Komura",
+      "Wenjia Wang"
+    ],
+    "published": "2026-12-19",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "MiroHOI用固定双目相机和第一视角双目视频恢复人、物与环境的共同坐标。立体深度约束相机标定，多视图重投影引导扩散模型恢复身体和手指。物体网格与轨迹随后用于把接触关系转给机器人。",
+    "source": "https://arxiv.org/abs/2612.32280",
+    "arxiv": "2612.32280",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-19T15:23:18Z",
+    "model_types": [
+      "多视图人景联合重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "多视图重建",
+      "人体运动",
+      "手物交互"
+    ],
+    "added_at": "2026-12-22T04:54:24Z"
+  },
+  {
+    "id": "2612.33069",
+    "title": "EvUBody: Resolving Kinematic Ambiguity in Event-Assisted Joint Upper-Body and Hand Reconstruction",
+    "authors": [
+      "Xiaopeng Lin",
+      "Aobotao Dai",
+      "Ruoqi Yang",
+      "Shijie Lian",
+      "Bin Yu",
+      "Zhaolong Shen",
+      "Weiming Zhang",
+      "Zhirui Zhang",
+      "Kai Chen",
+      "Zeke Xie",
+      "Bojun Cheng"
+    ],
+    "published": "2026-10-03",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "EvUBody用最近一帧RGB估计手部区域，结合此后发生的全局与局部亮度变化，在当前时刻恢复上身和双手共57个三维节点。手与身体共用腕部坐标，评测专门留出缺少当前RGB的时刻。",
+    "source": "https://arxiv.org/abs/2612.33069",
+    "arxiv": "2612.33069",
+    "doi": null,
+    "code": null,
+    "project": "https://xplin13.github.io/EvUBody/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-20T09:38:21Z",
+    "model_types": [
+      "事件辅助人体重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "专项评测",
+      "事件相机",
+      "人体运动"
+    ],
+    "openreview_date": "2026-10-03",
+    "published_source": "https://openreview.net/forum?id=2YtEGorbS3",
+    "openreview": "https://openreview.net/forum?id=2YtEGorbS3",
+    "publication_status": "OpenReview公开投稿 · arXiv公开稿",
+    "added_at": "2026-12-22T04:54:24Z"
+  },
+  {
+    "id": "2612.32905",
+    "title": "Mind the Space: Benchmarking Spatial State Evolution in Video World Models",
+    "authors": [
+      "Xinyun Liu",
+      "Mingyang Wu",
+      "Yi Nian",
+      "Siyuan Yang",
+      "Fangzhou Lin",
+      "Zhengzhong Tu"
+    ],
+    "published": "2026-10-03",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "MTS-Bench把初始场景与干预写进提示，留出应随之发生的空间变化让视频生成器推断。评分器逐项判断动作是否执行、相对位置是否按要求演变，并用匿名人工评分检查机器判断。",
+    "source": "https://arxiv.org/abs/2612.32905",
+    "arxiv": "2612.32905",
+    "doi": null,
+    "code": "https://github.com/XinyunLiu123/MTS-Bench",
+    "project": "https://mts-bench.github.io/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-20T05:57:42Z",
+    "model_types": [
+      "视频空间变化评测"
+    ],
+    "tags": [
+      "专项评测",
+      "视频空间推理",
+      "时变物体状态"
+    ],
+    "openreview_date": "2026-10-03",
+    "published_source": "https://openreview.net/forum?id=Kff8gFq3Ea",
+    "openreview": "https://openreview.net/forum?id=Kff8gFq3Ea",
+    "publication_status": "OpenReview公开投稿 · arXiv公开稿",
+    "added_at": "2026-12-22T04:54:24Z"
+  },
+  {
+    "id": "2612.32128",
+    "title": "Ego-LAM: Learning Action-Grounded Latent Actions from Egocentric Human Videos for Robot Manipulation",
+    "authors": [
+      "Xiang Liu",
+      "Jun Lei",
+      "Liulong Ma",
+      "Shuyan Zhang"
+    ],
+    "published": "2026-12-19",
+    "arxiv": "2612.32128",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.32128",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-19T13:14:55Z",
+    "group": "representation",
+    "representation": "discrete",
+    "tags": [
+      "跨具身迁移"
+    ],
+    "model_types": [
+      "动作编码器"
+    ],
+    "project": null,
+    "code": null,
+    "summary": "Ego-LAM把人手视频重定向到不同机械臂，给同一段操作配上机器人轨迹，再用轨迹学出的离散码监督视频编码器。输入前后两帧，模型预测能由机器人动作解码器读出的码。作者检验的是从视频还原动作的精度，策略执行留给后续研究。",
+    "added_at": "2026-12-22T04:54:24Z"
+  },
+  {
+    "id": "2608.29937",
+    "title": "AcrossWAM1.0:A Modular Latent World-Action Stack for Compact Robot Policies",
+    "authors": [
+      "Yafei Zhang",
+      "Nan Wu"
+    ],
+    "published": "2026-08-30",
+    "arxiv": "2608.29937",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.29937",
+    "arxiv_version": 1,
+    "revised_at": "2026-08-30T18:09:17Z",
+    "group": "policy",
+    "representation": "continuous",
+    "tags": [
+      "规划控制"
+    ],
+    "model_types": [
+      "策略模型",
+      "潜动作特征世界模型"
+    ],
+    "project": null,
+    "code": null,
+    "summary": "AcrossWAM1.0先用两帧视觉特征学一个32维潜动作。执行时由轻量视觉语言模型从当前观测和指令估计该动作，世界模型将它展开成空间子目标，再由动作专家生成控制序列。作者把两种查询分开，让替换主干与裁掉训练教师可以分别验证。",
+    "openreview_date": "2026-10-03",
+    "openreview": "https://openreview.net/forum?id=4nBhL538uK",
+    "publication_status": "ICLR 2027初审拒稿 · arXiv公开稿",
+    "added_at": "2026-12-22T04:54:24Z"
+  },
+  {
+    "id": "2608.07619",
+    "title": "GWM-VLA: Geometry-Aware Latent World Modeling for Vision-Language-Action Learning",
+    "authors": [
+      "Yanping Zhao",
+      "Hang Yu",
+      "Yiwei Wang",
+      "Chen Ye",
+      "Siyu Tian",
+      "Di Zhang",
+      "Qingjun Wang",
+      "Qian Chen",
+      "Junqiao Zhao",
+      "Chen Ye",
+      "Guang Chen"
+    ],
+    "published": "2026-08-07",
+    "arxiv": "2608.07619",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.07619",
+    "arxiv_version": 1,
+    "revised_at": "2026-08-07T06:41:51Z",
+    "group": "policy",
+    "representation": "continuous",
+    "tags": [
+      "规划控制",
+      "多视图"
+    ],
+    "model_types": [
+      "策略模型",
+      "潜动作特征世界模型"
+    ],
+    "project": null,
+    "code": null,
+    "summary": "GWM-VLA从当前多视图图像和指令生成按时间排列的潜动作。同一组词元既要帮助预测下一时刻的腕部视角特征，又要引导动作头输出控制量。训练时，冻结的VGGT-Ω将各个机位的信息合进预测目标。部署时无需再计算世界模型损失。",
+    "openreview_date": "2026-10-03",
+    "openreview": "https://openreview.net/forum?id=Ira9Ki6nJG",
+    "publication_status": "ICLR 2027公开投稿 · arXiv公开稿",
+    "added_at": "2026-12-22T04:54:24Z"
+  },
+  {
+    "id": "2610.03391",
+    "title": "Native Action-Prior Learning from Videos for World Action Models",
+    "authors": [
+      "Zhaochong An",
+      "Fei Zhang",
+      "Menglin Jia",
+      "Duncan Frost",
+      "Zijian Zhou",
+      "Yikai Wang",
+      "Xudong Wang",
+      "Aditya Patel",
+      "Belinda Zeng",
+      "Tao Xiang",
+      "Serge Belongie",
+      "Amir Bar",
+      "Sen He"
+    ],
+    "published": "2026-10-02",
+    "arxiv": "2610.03391",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.03391",
+    "arxiv_version": 2,
+    "revised_at": "2026-11-10T21:24:35Z",
+    "group": "policy",
+    "representation": "continuous",
+    "tags": [
+      "规划控制",
+      "少样本适配"
+    ],
+    "model_types": [
+      "策略模型",
+      "潜动作视频世界模型"
+    ],
+    "project": "https://zhaochongan.github.io/projects/NAVA-WAM/",
+    "code": null,
+    "summary": "NAVA-WAM用没有动作标签的视频预训练控制分支。它让Action-DiT读取前一状态与加噪的后一状态，形成隐式转移表示，再由冻结的视频模型借助该表示预测未来。视频预测误差只更新动作分支。加入机器人示范后，模型学习实际控制，执行时缓存视觉信息，只生成动作。",
+    "openreview_date": "2026-10-03",
+    "openreview": "https://openreview.net/forum?id=iXRlVykyko",
+    "publication_status": "OpenReview投稿已撤回 · arXiv公开稿",
+    "added_at": "2026-12-22T04:54:24Z"
+  },
+  {
+    "id": "2609.33419",
+    "title": "TT-VidT: Decoupling the Temporal Axis for Efficient Motion-Centric Video Pretraining",
+    "authors": [
+      "Shih-Ying Yeh",
+      "Daniel Z. Kaplan",
+      "Xuehai Wang",
+      "Fu-En Yang",
+      "Min-Hung Chen",
+      "Shang-Hong Lai"
+    ],
+    "published": "2026-09-27",
+    "arxiv": "2609.33419",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.33419",
+    "arxiv_version": 2,
+    "revised_at": "2026-09-29T05:59:33Z",
+    "group": "representation",
+    "representation": "continuous",
+    "tags": [
+      "运动表示"
+    ],
+    "model_types": [
+      "动作编码器"
+    ],
+    "project": "https://kohakublueleaf.github.io/TTVidT/",
+    "code": "https://github.com/KohakuBlueleaf/TTVidT",
+    "summary": "TT-VidT把首帧的空间特征留给解码器，再让每帧8个运动词元传递相对首帧的变化。训练时用这两部分重建后续画面。作者把动作视频倒放，再检查识别器是否跟着改判为反方向动作，以区分识别运动与记住场景。",
+    "publication_status": "NeurIPS 2026 接收",
+    "added_at": "2026-12-22T04:54:24Z"
+  },
+  {
+    "id": "2612.29870",
+    "title": "SampleVGGT: Breaking the Eviction Bias for Accurate and Efficient Long-Horizon Visual Geometry Streaming",
+    "authors": [
+      "Tho Mai",
+      "Yi Chen",
+      "Gyeongrok Yang",
+      "Adiwena Putra",
+      "Joo-Young Kim"
+    ],
+    "published": "2026-12-18",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "SampleVGGT给流式重建器设定固定缓存。它按新旧帧应占的份额随机保留视觉词元，发现视野变化大时再为下一帧保留完整几何。整个过程沿用已有模型权重。",
+    "source": "https://arxiv.org/abs/2612.29870",
+    "arxiv": "2612.29870",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-18T01:48:46Z",
+    "model_types": [
+      "流式几何记忆"
+    ],
+    "tags": [
+      "单环节方法",
+      "流式重建",
+      "空间记忆",
+      "相机位姿"
+    ],
+    "added_at": "2026-12-22T04:54:24Z"
+  },
+  {
+    "id": "2612.32264",
+    "title": "HO4RT: Entity-Aware 4D Reconstruction of Egocentric Hand-Object Interactions",
+    "authors": [
+      "Liang Guo",
+      "Lanbo Xu",
+      "Cheng Wang",
+      "Caigui Jiang"
+    ],
+    "published": "2026-12-19",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "HO4RT从第一人称视频中分出手和物体，把实体身份写进三维查询点。先按目标帧的局部外观、深度校正轨迹，遮挡时再借同一实体邻点的运动估计进行修正。",
+    "source": "https://arxiv.org/abs/2612.32264",
+    "arxiv": "2612.32264",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-19T15:13:29Z",
+    "model_types": [
+      "手物交互四维跟踪"
+    ],
+    "tags": [
+      "单环节方法",
+      "四维重建",
+      "手物交互",
+      "三维跟踪"
+    ],
+    "added_at": "2026-12-22T04:54:24Z"
+  },
+  {
+    "id": "2612.31825",
+    "title": "4DSplatTracker: Self-Supervised Image-Conditioned 4D Gaussian Splatting for Behavioral Tracking of Freely Moving Animals",
+    "authors": [
+      "Kyung Chul Lee",
+      "Yuchen Wang",
+      "Vu Trung Nghia Nguyen",
+      "Roarke Horstmeyer",
+      "Kevin C. Zhou"
+    ],
+    "published": "2026-12-19",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "4DSplatTracker给每段多机位动物视频拟合一套共享高斯。运动网络读取当前多视图证据，先移动控制节点，再修正局部高斯，让同一颗高斯在不同时间始终对应同一处身体表面。",
+    "source": "https://arxiv.org/abs/2612.31825",
+    "arxiv": "2612.31825",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-19T01:32:46Z",
+    "model_types": [
+      "多视图动态重建与跟踪"
+    ],
+    "tags": [
+      "单环节方法",
+      "多视图重建",
+      "三维跟踪",
+      "三维高斯"
+    ],
+    "added_at": "2026-12-22T04:54:24Z"
+  },
+  {
+    "id": "2612.32768",
+    "title": "PhysLift: Monocular 3D Tennis Trajectory Reconstruction with Event-Conditioned Physical Constraints",
+    "authors": [
+      "Hongkang Cui",
+      "Kaiyan Zhang",
+      "Jianwei Liu"
+    ],
+    "published": "2026-12-17",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "PhysLift先用单目球迹和球场标志点预测三维轨迹，再检测落地与击球时刻。它把这些接触当成飞行分段的边界，结合相机标定做弹道拟合，约束不足时保留初始预测。",
+    "source": "https://arxiv.org/abs/2612.32768",
+    "arxiv": "2612.32768",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-17T09:54:14Z",
+    "model_types": [
+      "单目轨迹重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "视频重建",
+      "三维跟踪"
+    ],
+    "added_at": "2026-12-22T04:54:24Z"
+  },
+  {
+    "id": "2612.23870",
+    "title": "LargeGS: Efficient Gaussian Splatting Training for Large-Scale UAV Scene Reconstruction",
+    "authors": [
+      "Lin Chen",
+      "Yuhang Guo",
+      "Zhenyu Xia",
+      "Pengcheng Han",
+      "Shuhui Bu"
+    ],
+    "published": "2026-12-15",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "LargeGS把航拍场景的几何保留在显卡上，外观参数和对应的优化器状态留在主存。每个视角只传输被选高斯的更新因子，细分时根据来源索引恢复外观，减少大数组搬运。",
+    "source": "https://arxiv.org/abs/2612.23870",
+    "arxiv": "2612.23870",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-15T06:55:06Z",
+    "model_types": [
+      "大场景多视图重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "多视图重建",
+      "三维高斯",
+      "新视角合成"
+    ],
+    "added_at": "2026-12-22T04:54:24Z"
+  },
+  {
+    "id": "2612.32778",
+    "title": "On-Demand Feed-Forward 4D Gaussian Splatting",
+    "authors": [
+      "Ruxiao Duan",
+      "Daniel Wang",
+      "Patrick Rim",
+      "Qian Zhang",
+      "Zhengyang Shen",
+      "Eric Turner",
+      "Federico Tombari",
+      "Alex Wong",
+      "Dongxu Zhao"
+    ],
+    "published": "2026-12-20",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "作者用冻结的D4RT从未标定视频查询三维轨迹。只在覆盖不足的区域增加高斯，按运动复杂度选取时间采样点，再用样条连接轨迹，供新视角渲染。",
+    "source": "https://arxiv.org/abs/2612.32778",
+    "arxiv": "2612.32778",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-20T03:10:34Z",
+    "model_types": [
+      "动态新视角合成"
+    ],
+    "tags": [
+      "单环节方法",
+      "四维重建",
+      "三维高斯",
+      "新视角合成"
+    ],
+    "added_at": "2026-12-22T04:54:24Z"
+  },
+  {
+    "id": "2612.19785",
+    "title": "BlenderArena: A Professional-Pipeline Benchmark for 3D Agents",
+    "authors": [
+      "Mingjing Yi",
+      "Yu Zhu",
+      "Baolin Liu",
+      "Zongyuan Yang",
+      "Yuke Lou",
+      "Yang Han",
+      "Shimu Wang",
+      "Zhengdong Guo"
+    ],
+    "published": "2026-12-12",
+    "group": "code",
+    "representation": "program",
+    "summary": "BlenderArena让智能体在Blender里完成建模、装配或绑定等制作任务，再重开交付文件，检查几何结构与下游可用性。对同一批任务改变工具要求和视觉反馈，观察智能体何时能发现交付缺陷。",
+    "source": "https://arxiv.org/abs/2612.19785",
+    "arxiv": "2612.19785",
+    "doi": null,
+    "code": "https://github.com/SeeleAI/BlenderArena",
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-12T09:09:50Z",
+    "model_types": [
+      "专题评测",
+      "可编辑场景交付评测"
+    ],
+    "tags": [],
+    "added_at": "2026-12-22T04:54:24Z"
+  },
+  {
+    "id": "2612.32424",
+    "title": "VibeArena: Self-Evolving Executable Worlds for Embodied Agents",
+    "authors": [
+      "Dongli Wu",
+      "Hongye Hou",
+      "Yi Rong",
+      "Tongyan Hua",
+      "Jing OU",
+      "Zhuoxiao Li",
+      "Shuai Zhang",
+      "Fangneng Zhan",
+      "Wufan Zhao"
+    ],
+    "published": "2026-10-03",
+    "group": "code",
+    "representation": "program",
+    "summary": "VibeArena把房间布局、物体关节与交互要求写入同一个世界程序。模拟执行失败时，系统沿依赖找到需要重建的部件，把通过跨场景验证的修复经验用于后续生成。",
+    "source": "https://arxiv.org/abs/2612.32424",
+    "arxiv": "2612.32424",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-19T17:23:07Z",
+    "model_types": [
+      "核心方法",
+      "可执行世界构建"
+    ],
+    "tags": [],
+    "openreview": "https://openreview.net/forum?id=64gLvkbg9D",
+    "openreview_date": "2026-10-03",
+    "publication_status": "ICLR 2027 公开投稿 · arXiv公开稿",
+    "published_source": "https://openreview.net/forum?id=64gLvkbg9D",
+    "added_at": "2026-12-22T04:54:24Z"
+  },
+  {
+    "id": "2612.22347",
+    "title": "Code-as-VAE: Executable Program Latents for Video Reconstruction",
+    "authors": [
+      "Hongzhu Yi",
+      "Yujia Yang",
+      "Yuanxiang Wang",
+      "Tong Li",
+      "Zhenyu Guan",
+      "Tianyu Zong",
+      "Jiahuan Chen",
+      "Chenxi Bao",
+      "Tiankun Yang",
+      "Xinming Wang",
+      "Ruilin Gao",
+      "BingKang Shi",
+      "Zining Wang",
+      "Yibo Wang",
+      "Hao Liu",
+      "Jungang Xu"
+    ],
+    "published": "2026-12-14",
+    "group": "code",
+    "representation": "program",
+    "summary": "Code-as-VAE让视觉语言模型写出帧引用关系和纹理刷新预算，再用确定性搜索填充块运动与纹理。固定解释器逐帧执行程序，能在给定时间窗内改画面并核对窗外像素是否变化。",
+    "source": "https://arxiv.org/abs/2612.22347",
+    "arxiv": "2612.22347",
+    "doi": null,
+    "code": "https://github.com/yhz5613813/Code-as-VAE",
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-14T14:30:49Z",
+    "model_types": [
+      "核心方法",
+      "可执行视频表示"
+    ],
+    "tags": [],
+    "added_at": "2026-12-22T04:54:24Z"
   }
 ]

@@ -395,9 +395,9 @@
     "alt": "LAPT从第一人称视频学习潜动作的训练过程"
   },
   "2608.24882": {
-    "url": "https://arxiv.org/html/2608.24882v2/main.png",
-    "source": "https://arxiv.org/html/2608.24882v2#S2.F2",
-    "alt": "LAWA的三条分支与推理时联合生成潜在意图和动作片段的流程。"
+    "url": "https://arxiv.org/html/2608.24882v3/main.png",
+    "source": "https://arxiv.org/html/2608.24882v3#Sx2.F2",
+    "alt": "LAWA让策略用一小串潜动作预想接下来的交互。训练时先从无动作标注的视频学习离散转移码，用手和机械臂掩码约束编码器。控制时保留连续的意图状态，与真实可执行的动作段一起去噪，省去逐帧生成未来画面的开销。"
   },
   "2610.20604": {
     "url": "https://arxiv.org/html/2610.20604v2/vital_method_v2.png",
@@ -525,9 +525,9 @@
     "alt": "图2比较标准潜动作重建与StaDy。新增约束比较无起始画面时，给动作码和不给动作码的两次目标预测。"
   },
   "2612.06836": {
-    "url": "https://arxiv.org/html/2612.06836v1/framework.png",
-    "source": "https://arxiv.org/html/2612.06836v1#S1.F2",
-    "alt": "图2。左侧从视频帧对学习转移码，右侧按可信程度将预测的未来特征补入当前观测，再产生动作。"
+    "url": "https://arxiv.org/html/2612.06836v2/framework.png",
+    "source": "https://arxiv.org/html/2612.06836v2#S1.F2",
+    "alt": "Φ-WAM先用两组离散码分解视频前后帧的差异，让第一组吸收背景变化，再用剩余转移监督策略。执行时，模型从当前画面和指令预测第二组码，推演动作段结束时的视觉特征。门控根据训练时学到的可靠程度，调节这些预测对连续动作的影响。"
   },
   "2610.02205": {
     "url": "https://arxiv.org/html/2610.02205v2/figures/pipeline.png",
@@ -600,9 +600,9 @@
     "alt": " Data Collection Pipeline. An automated gameplay agent collects keyboard and mouse inputs, gameplay recordings, and temporally aligned state information across three games, followed by filtering, synchronizatio"
   },
   "2609.26458": {
-    "url": "https://arxiv.org/html/2609.26458v1/method.png",
-    "source": "https://arxiv.org/html/2609.26458v1#S3.F2",
-    "alt": " Method Overview. Left: The pipeline of our CoDeR. The God of Concepts conveys its intent to the Creator. The Creator (LLM) orchestrates the entire world, while the Executors (coding agents) implement the white"
+    "url": "https://arxiv.org/html/2609.26458v2/method.png",
+    "source": "https://arxiv.org/html/2609.26458v2#S3.F2",
+    "alt": "CoDeR把文字或图像设定拆成共享规则和可执行模块。程序在镜头外继续运行，视频生成器按白模渲染外观，再用深度把已生成的部分像素投回场景，供下次回看。"
   },
   "2610.01614": {
     "url": "https://arxiv.org/html/2610.01614v1/pipeline.png",
@@ -1670,8 +1670,8 @@
     "alt": "MoWorld-1.5从一张照片补出全景和粗点云，沿规划路线生成视频。重建阶段把这些生成的画面用作多视图观测，逐帧估计深度和位姿，校正点云错位，再拟合可以反复换视角浏览的三维高斯场景。"
   },
   "2612.28188": {
-    "url": "https://arxiv.org/html/2612.28188v1/method.png",
-    "source": "https://arxiv.org/html/2612.28188v1#S4.F4",
+    "url": "https://arxiv.org/html/2612.28188v2/method.png",
+    "source": "https://arxiv.org/html/2612.28188v2#S4.F4",
     "alt": "SkyVGGT从航拍图预测相机和深度，从卫星图估计地面上方的高度及屋顶偏移。再用预测的点对应拟合坐标变换，把两种表面放进首台航拍相机的坐标系，借卫星图给出的地面采样距离恢复米制尺度。"
   },
   "2612.25898": {
@@ -1730,8 +1730,8 @@
     "alt": "作者把房间、角色的关节和运动时序写成同一份三维程序。智能体按身体结构检索动作代码，调整接触时刻与位置，渲染出运动参考，再交给视频模型补外观。用户改动作时，系统保留上一版程序，只改涉及的片段。"
   },
   "2612.27224": {
-    "url": "https://arxiv.org/html/2612.27224v1/overview-streaming.png",
-    "source": "https://arxiv.org/html/2612.27224v1#S1.F2",
+    "url": "https://arxiv.org/html/2612.27224v2/overview-streaming.png",
+    "source": "https://arxiv.org/html/2612.27224v2#S1.F2",
     "alt": "NanoRelive从录像预测深度和相机位姿，按录制时间保存能编辑的三维高斯，并把全局外观压缩成一组可复用的词元。用户选择时刻、移动物体或换机位时，系统先重渲染修改后的场景，再用一步生成补足细节。"
   },
   "2612.24861": {
@@ -2053,5 +2053,145 @@
     "url": "https://arxiv.org/html/2612.24638v1/figures/framework_overview_state_inputs.png",
     "source": "https://arxiv.org/html/2612.24638v1#S1.F1",
     "alt": "作者将人体动捕序列和人形机器人当前状态压成32维运动码，同时训练它生成关节指令并还原全身参考动作。再让只看局部路径和本体信息的学生预测这个码，通过可微世界模型推演执行偏差，修正路径编码器和动作解码器。"
+  },
+  "2612.30758": {
+    "url": "https://arxiv.org/html/2612.30758v1/architecture.png",
+    "source": "https://arxiv.org/html/2612.30758v1#S2.F2",
+    "alt": "WorldMirror 3先让不同视角交换场景概况，在中间层对所有图块做匹配。模型据此估计相机和深度，把图块投到同一三维空间。后几层只在空间邻域内细化图块，同时通过少数全局词元联系远处视角，最终输出相机与深度。"
+  },
+  "2612.31363": {
+    "url": "https://arxiv.org/html/2612.31363v1/pipeline_draft.png",
+    "source": "https://arxiv.org/html/2612.31363v1#S1.F2",
+    "alt": "Delta3R让一帧内的所有图块同时检查旧记忆，根据预测误差和各自的写入权重一起修正固定大小的状态。局部窗口保留近期匹配，开头几帧提供尺度参照。模型逐帧输出深度和相机位姿，再累积成点云。"
+  },
+  "2612.32227": {
+    "url": "https://arxiv.org/html/2612.32227v1/fig3.png",
+    "source": "https://arxiv.org/html/2612.32227v1#S3.F4",
+    "alt": "Relay3R只把约三分之一的视频帧送入冻结的重建模型。其余帧分别与前后锚帧匹配，通过光流找到已知三维位置，用两边的对应点解出相机，再按可靠性融合深度，逐帧保留完整的几何输出。"
+  },
+  "2612.29812": {
+    "url": "https://arxiv.org/html/2612.29812v1/pipeline.png",
+    "source": "https://arxiv.org/html/2612.29812v1#S2.F2",
+    "alt": "C4RT从单目视频生成一组跨帧一致的三维特征。射线解码器先判断每个像素沿途穿过多少层表面，再逐层预测深度和法线。运动解码器复用这些特征，查询任意两帧间的三维位移，连起始时被挡住的表面也能跟踪。"
+  },
+  "2612.30103": {
+    "url": "https://arxiv.org/html/2612.30103v1/1.png",
+    "source": "https://arxiv.org/html/2612.30103v1#S3.F2",
+    "alt": "DriveDiffuse先用已标定的多机位视频拟合街景高斯，再将虚拟相机轨迹横向平移，联合修复同一时刻三个镜头的渲染图。修复图随对应相机参数返回训练集，反复修正三维场景，供之后从其他轨迹渲染。"
+  },
+  "2612.30223": {
+    "url": "https://arxiv.org/html/2612.30223v1/pipeline_v6.png",
+    "source": "https://arxiv.org/html/2612.30223v1#S3.F2",
+    "alt": "LSM-VLM从室内视频重建物体关系图和局部俯视图。模型按问题选取观察位置，优先找真实帧，缺少合适视角才沿规划路径合成画面。地图按几何置信度更新，物体只有得到地图支持才写入长期记忆。"
+  },
+  "2612.30876": {
+    "url": "https://arxiv.org/html/2612.30876v1/framework_ppt.png",
+    "source": "https://arxiv.org/html/2612.30876v1#S2.F3",
+    "alt": "SpaceNeXt让视觉语言模型在多帧中框出问题所指的同一物体。冻结的SAM 3.1传播掩码，DA3估计度量深度与相机参数，系统把物体表面合到同一坐标系，用固定函数计算距离与朝向。计数则单独学习。"
+  },
+  "2612.30357": {
+    "url": "https://arxiv.org/html/2612.30357v1/framework.png",
+    "source": "https://arxiv.org/html/2612.30357v1#S4.F3",
+    "alt": "LR-Bench把人物图像和视频水平翻转，要求同一问题在原版与镜像上都答对。作者用人体网格把解剖部位投影回画面，给冻结视觉词元添加部位身份和相对人体的位置，让模型区分画面左侧与人物左手。"
+  },
+  "2612.30950": {
+    "url": "https://arxiv.org/html/2612.30950v1/fig2_crc_v0.png",
+    "source": "https://arxiv.org/html/2612.30950v1#Sx3.F2",
+    "alt": "SpatialAfford在已有三维点云中对齐多视角RGB-D观测，用物体间关系排除同类干扰。模型先圈出可能操作的部位，再找能看清该处的真实帧，最后从补充投影视角细化三维掩码。"
+  },
+  "2612.31692": {
+    "url": "https://arxiv.org/html/2612.31692v1/Introduction.png",
+    "source": "https://arxiv.org/html/2612.31692v1#Sx1.F1",
+    "alt": "FLaME把机器人沿途构建的RGB-D场景图和稀疏WiFi读数放进同一份分层记忆。高斯过程估计未测区域的信号及不确定性。语言模型能选择下一处测量点，也能在记忆中模拟移动信号源后再答题。"
+  },
+  "2612.30970": {
+    "url": "https://arxiv.org/html/2612.30970v1/overview.png",
+    "source": "https://arxiv.org/html/2612.30970v1#S2.F1",
+    "alt": "SARA-3D把预扫描房间编码成描述空闲空间的场景词元和描述各实例的物体词元。语言模型先学读图答题，再生成目标与分段航点。多个计划难以区分时先向用户澄清，最后由几何模块检查整条路径。"
+  },
+  "2612.33040": {
+    "url": "https://arxiv.org/html/2612.33040v1/method.png",
+    "source": "https://arxiv.org/html/2612.33040v1#S4.F4",
+    "alt": "SpecuSpace固定桌上物体摆法，逐次改变镜子夹角或相机视角，分别问模型能否认出反射、数出真实物体。GeoProbe再给同一模型不同线索，检验深度、轮廓或遮掉虚像能否减少重复计数。"
+  },
+  "2612.32280": {
+    "url": "https://arxiv.org/html/2612.32280v1/fig2.png",
+    "source": "https://arxiv.org/html/2612.32280v1#S3.F2",
+    "alt": "MiroHOI用固定双目相机和第一视角双目视频恢复人、物与环境的共同坐标。立体深度约束相机标定，多视图重投影引导扩散模型恢复身体和手指。物体网格与轨迹随后用于把接触关系转给机器人。"
+  },
+  "2612.33069": {
+    "url": "https://arxiv.org/html/2612.33069v1/Network.png",
+    "source": "https://arxiv.org/html/2612.33069v1#S4.F2",
+    "alt": "EvUBody用最近一帧RGB估计手部区域，结合此后发生的全局与局部亮度变化，在当前时刻恢复上身和双手共57个三维节点。手与身体共用腕部坐标，评测专门留出缺少当前RGB的时刻。"
+  },
+  "2612.32905": {
+    "url": "https://arxiv.org/html/2612.32905v1/mts_overview.png",
+    "source": "https://arxiv.org/html/2612.32905v1#S1.F1",
+    "alt": "MTS-Bench把初始场景与干预写进提示，留出应随之发生的空间变化让视频生成器推断。评分器逐项判断动作是否执行、相对位置是否按要求演变，并用匿名人工评分检查机器判断。"
+  },
+  "2612.32128": {
+    "url": "https://arxiv.org/html/2612.32128v1/fig/fig4.png",
+    "source": "https://arxiv.org/html/2612.32128v1#S3.F2",
+    "alt": "Ego-LAM把人手视频重定向到不同机械臂，给同一段操作配上机器人轨迹，再用轨迹学出的离散码监督视频编码器。输入前后两帧，模型预测能由机器人动作解码器读出的码。作者检验的是从视频还原动作的精度，策略执行留给后续研究。"
+  },
+  "2608.29937": {
+    "url": "https://arxiv.org/html/2608.29937v1/acrosswam_1_0_pipeline_editable.png",
+    "source": "https://arxiv.org/html/2608.29937v1#S1.F1",
+    "alt": "AcrossWAM1.0先用两帧视觉特征学一个32维潜动作。执行时由轻量视觉语言模型从当前观测和指令估计该动作，世界模型将它展开成空间子目标，再由动作专家生成控制序列。作者把两种查询分开，让替换主干与裁掉训练教师可以分别验证。"
+  },
+  "2608.07619": {
+    "url": "https://arxiv.org/html/2608.07619v1/architecture.png",
+    "source": "https://arxiv.org/html/2608.07619v1#Sx2.F2",
+    "alt": "GWM-VLA从当前多视图图像和指令生成按时间排列的潜动作。同一组词元既要帮助预测下一时刻的腕部视角特征，又要引导动作头输出控制量。训练时，冻结的VGGT-Ω将各个机位的信息合进预测目标。部署时无需再计算世界模型损失。"
+  },
+  "2610.03391": {
+    "url": "https://arxiv.org/html/2610.03391v2/main.png",
+    "source": "https://arxiv.org/html/2610.03391v2#S3.F2",
+    "alt": "NAVA-WAM用没有动作标签的视频预训练控制分支。它让Action-DiT读取前一状态与加噪的后一状态，形成隐式转移表示，再由冻结的视频模型借助该表示预测未来。视频预测误差只更新动作分支。加入机器人示范后，模型学习实际控制，执行时缓存视觉信息，只生成动作。"
+  },
+  "2609.33419": {
+    "url": "https://arxiv.org/html/2609.33419v2/TTVidT-arch-diagram.png",
+    "source": "https://arxiv.org/html/2609.33419v2#S3.F2",
+    "alt": "TT-VidT把首帧的空间特征留给解码器，再让每帧8个运动词元传递相对首帧的变化。训练时用这两部分重建后续画面。作者把动作视频倒放，再检查识别器是否跟着改判为反方向动作，以区分识别运动与记住场景。"
+  },
+  "2612.29870": {
+    "url": "https://arxiv.org/html/2612.29870v1/SampleVGGT_visual.png",
+    "source": "https://arxiv.org/html/2612.29870v1#S4.F3",
+    "alt": "SampleVGGT给流式重建器设定固定缓存。它按新旧帧应占的份额随机保留视觉词元，发现视野变化大时再为下一帧保留完整几何。整个过程沿用已有模型权重。"
+  },
+  "2612.32264": {
+    "url": "https://arxiv.org/html/2612.32264v1/pipeline3.png",
+    "source": "https://arxiv.org/html/2612.32264v1#S3.F2",
+    "alt": "HO4RT从第一人称视频中分出手和物体，把实体身份写进三维查询点。先按目标帧的局部外观、深度校正轨迹，遮挡时再借同一实体邻点的运动估计进行修正。"
+  },
+  "2612.31825": {
+    "url": "https://arxiv.org/html/2612.31825v1/fig_overview.png",
+    "source": "https://arxiv.org/html/2612.31825v1#S0.F2",
+    "alt": "4DSplatTracker给每段多机位动物视频拟合一套共享高斯。运动网络读取当前多视图证据，先移动控制节点，再修正局部高斯，让同一颗高斯在不同时间始终对应同一处身体表面。"
+  },
+  "2612.32768": {
+    "url": "https://arxiv.org/html/2612.32768v1/full_pipeline.png",
+    "source": "https://arxiv.org/html/2612.32768v1#S3.F1",
+    "alt": "PhysLift先用单目球迹和球场标志点预测三维轨迹，再检测落地与击球时刻。它把这些接触当成飞行分段的边界，结合相机标定做弹道拟合，约束不足时保留初始预测。"
+  },
+  "2612.23870": {
+    "url": "https://arxiv.org/html/2612.23870v1/uav_qualitative.png",
+    "source": "https://arxiv.org/html/2612.23870v1#S4.F4",
+    "alt": "LargeGS把航拍场景的几何保留在显卡上，外观参数和对应的优化器状态留在主存。每个视角只传输被选高斯的更新因子，细分时根据来源索引恢复外观，减少大数组搬运。"
+  },
+  "2612.32778": {
+    "url": "https://arxiv.org/html/2612.32778v1/figures/method.jpg",
+    "source": "https://arxiv.org/html/2612.32778v1#S1.F2",
+    "alt": "作者用冻结的D4RT从未标定视频查询三维轨迹。只在覆盖不足的区域增加高斯，按运动复杂度选取时间采样点，再用样条连接轨迹，供新视角渲染。"
+  },
+  "2612.19785": {
+    "url": "https://arxiv.org/html/2612.19785v1/figures/fig_benchmark.jpg",
+    "source": "https://arxiv.org/html/2612.19785v1#S2.F2",
+    "alt": "BlenderArena让智能体在Blender里完成建模、装配或绑定等制作任务，再重开交付文件，检查几何结构与下游可用性。对同一批任务改变工具要求和视觉反馈，观察智能体何时能发现交付缺陷。"
+  },
+  "2612.32424": {
+    "url": "https://arxiv.org/html/2612.32424v1/figures/pipevibe.png",
+    "source": "https://arxiv.org/html/2612.32424v1#S3.F3",
+    "alt": "VibeArena把房间布局、物体关节与交互要求写入同一个世界程序。模拟执行失败时，系统沿依赖找到需要重建的部件，把通过跨场景验证的修复经验用于后续生成。"
   }
 }

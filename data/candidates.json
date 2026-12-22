@@ -487,15 +487,6 @@
     "reason": "基于有标注的动作或运动轨迹学习控制码，未把视频状态转移编码为可重用动作。"
   },
   {
-    "title": "GWM-VLA: Geometry-Aware Latent World Modeling for Vision-Language-Action Learning",
-    "arxiv": "2608.07619",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2608.07619",
-    "published": "2026-08-07",
-    "status": "dismissed",
-    "reason": "动作查询由当前观测和指令生成，用未来变化作为监督；没有从示范转移编码出的动作接口。"
-  },
-  {
     "title": "Vid2WAM: Distilling Video Diffusion Priors into World Action Models",
     "arxiv": "2608.08558",
     "doi": null,
@@ -710,15 +701,6 @@
     "published": "2026-08-30",
     "status": "dismissed",
     "reason": "研究动作边界、运动对应或状态表征，没有用推断的潜动作驱动预测或策略。"
-  },
-  {
-    "title": "AcrossWAM1.0:A Modular Latent World-Action Stack for Compact Robot Policies",
-    "arxiv": "2608.29937",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2608.29937",
-    "published": "2026-08-30",
-    "status": "dismissed",
-    "reason": "动作生成条件来自当前观察，世界解码器预测未来子目标。"
   },
   {
     "title": "ZimaBlue: Evolving Generalizable World Action Models through Scalable Video Pre-training",
@@ -1187,15 +1169,6 @@
     "published": "2026-10-02",
     "status": "dismissed",
     "reason": "以显式控制量驱动环境预测或规划，潜变量对应环境状态。"
-  },
-  {
-    "title": "Native Action-Prior Learning from Videos for World Action Models",
-    "arxiv": "2610.03391",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2610.03391",
-    "published": "2026-10-02",
-    "status": "dismissed",
-    "reason": "预训练策略从无动作视频学习动作先验，明确省去独立的潜动作接口。"
   },
   {
     "title": "Frozen in a Frame: The Velocity Blind Spot in JEPA World Models",
@@ -3661,49 +3634,14 @@
     "status": "pending"
   },
   {
-    "title": "InstantGS: Redesigning 3D Gaussian Splatting for Subsecond Training",
-    "arxiv": "2612.29510",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.29510",
-    "published": "2026-12-17",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "C4RT: Complete 4D Reconstruction and Tracking, No Surface Left Behind",
-    "arxiv": "2612.29812",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.29812",
-    "published": "2026-12-18",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "DriveDiffuse: Iterative Multi-Camera Diffusion Feedback for Structured Driving Scene Reconstruction",
-    "arxiv": "2612.30103",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.30103",
-    "published": "2026-12-18",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "LSM-VLM: Combining Long- and Short-Term Memory with a World Model for 3D Spatial Reasoning",
-    "arxiv": "2612.30223",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.30223",
-    "published": "2026-12-18",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
     "title": "TTT-360: Geometry-Guided Test-Time Training for Zero-Shot Panoramic Depth Estimation",
     "arxiv": "2612.30232",
     "doi": null,
     "source": "https://arxiv.org/abs/2612.30232",
     "published": "2026-12-18",
-    "status": "pending",
-    "review_topic": "spatial"
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "TTT-360从同一张全景照片重投影出若干共光心裁片，以重叠处的一致性校正单张全景深度。评测没有涉及跨位置多视图或视频重建。"
   },
   {
     "title": "Code as Policies via Geometry-Conditioned Branching and Evolution",
@@ -3711,44 +3649,9 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2612.30258",
     "published": "2026-12-18",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "LR-Bench: Diagnosing and Mitigating Left-Right Confusion in MLLMs for Human-Centric Spatial Understanding",
-    "arxiv": "2612.30357",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.30357",
-    "published": "2026-12-18",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
-    "arxiv": "2612.30758",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.30758",
-    "published": "2026-12-18",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency",
-    "arxiv": "2612.30876",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.30876",
-    "published": "2026-12-18",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "SpatialAfford: Unified Spatial Context Parsing for 3D Affordance Grounding",
-    "arxiv": "2612.30950",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.30950",
-    "published": "2026-12-18",
-    "status": "pending",
-    "review_topic": "spatial"
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "LOGIC借助外部仿真器优化机器人控制程序，仅用几何约束合成策略，未学习场景演化程序或评测重建问答。"
   },
   {
     "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
@@ -3756,17 +3659,9 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2612.31362",
     "published": "2026-12-18",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
-    "arxiv": "2612.31363",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.31363",
-    "published": "2026-12-18",
-    "status": "pending",
-    "review_topic": "spatial"
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "跨领域空间智能综述手册，未报告独立重建方法或专项评测。"
   },
   {
     "title": "Masked Video-Action Prediction",
@@ -3774,7 +3669,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2612.29977",
     "published": "2026-12-18",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "第2.1节用有标签的标准化原始动作做掩码预测，未从视频学习可作为动力学条件的潜动作。"
   },
   {
     "title": "TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models",
@@ -3782,7 +3678,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2612.30045",
     "published": "2026-12-18",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "第3节将已有VLA生成的动作块反演为噪声，通过触觉校正，编码来自控制量。"
   },
   {
     "title": "Can Action-Free Vision Mislead World-Action Models?",
@@ -3790,7 +3687,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2612.30659",
     "published": "2026-12-18",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "评估无控制标签视频的静态未来监督如何影响策略，未提取或专项检验潜动作。"
   },
   {
     "title": "Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs",
@@ -3798,6 +3696,55 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2612.30683",
     "published": "2026-12-18",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "在动作扩散网络中选择视觉上下文，动作词元来自加噪控制序列。"
+  },
+  {
+    "title": "WorldZero: Mastering Camera Control from Its Own Dreams",
+    "arxiv": "2612.31390",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.31390",
+    "published": "2026-12-18",
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "WorldZero以几何重投影监督生成视频的镜头控制，考察生成轨迹服从度，未独立检验观测重建或空间问答。"
+  },
+  {
+    "title": "MapFlâneur: Non-Visual Maps for Mental Spatial Modelling and Free Exploration",
+    "arxiv": "2612.32368",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.32368",
+    "published": "2026-12-19",
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "非视觉地图与听触交互的用户研究，未涉及视觉几何恢复或模型空间问答。"
+  },
+  {
+    "title": "Differential Radiation Observations Enable Decoupling of Absorption and Scattering in Water",
+    "arxiv": "2612.33055",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.33055",
+    "published": "2026-12-20",
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "测量水体的吸收与散射参数，未评估从视频恢复场景结构或空间问答。"
+  },
+  {
+    "title": "UniTra: Learning Unified Transition Representations for Latent World Models",
+    "arxiv": "2612.31430",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.31430",
+    "published": "2026-12-18",
+    "status": "dismissed",
+    "reason": "第3节学习的是含有已知动作的完整转移共享表示。逆向分支回归动作，正向模型仍输入真实动作，未使用从前后帧提取的潜动作作条件。"
+  },
+  {
+    "title": "Act by Drawing: Robot Actions as Pixels for World Action Models",
+    "arxiv": "2612.32223",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.32223",
+    "published": "2026-12-19",
+    "status": "dismissed",
+    "reason": "把已有的机器人状态和末端位姿按规则编码到像素，再从生成图像解析位姿，动作表示由人工指定。"
   }
 ]
