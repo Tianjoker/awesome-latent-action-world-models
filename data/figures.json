@@ -890,8 +890,8 @@
     "alt": "DriveBlox把道路布局、每辆车的运动和观察车的轨迹写成可编辑代码，先渲染几何代理，再生成街景视频。每个对象只缓存看得最完整时的外观特征，重新出现时按它在新画面中的投影位置旋转位置编码，帮助渲染器找回同一辆车。"
   },
   "2612.01144": {
-    "url": "https://arxiv.org/html/2612.01144v3/overview.png",
-    "source": "https://arxiv.org/html/2612.01144v3#S1.F2",
+    "url": "https://arxiv.org/html/2612.01144v4/overview.png",
+    "source": "https://arxiv.org/html/2612.01144v4#S1.F2",
     "alt": "FastCWM每17帧执行一段代码补丁。渲染器复用已生成画面的缓存，用户中途改动作时，控制器从当下的物理状态往后续写。训练时保留已验证的前缀，重采样首次出错后的程序，用仿真与画面反馈筛选修复轨迹，再蒸馏回控制器。"
   },
   "2611.41729": {
@@ -965,8 +965,8 @@
     "alt": "SceneFabric把语言要求编译成场景演化程序，显式写出事件触发条件、状态转移和终止条件。混合运行时从MuJoCo读出物理事件，执行语义规则后再发出控制动作；程序修订可以沿失败的执行轨迹回溯。"
   },
   "2612.10888": {
-    "url": "https://arxiv.org/html/2612.10888v1/fig2_overview_graphic.png",
-    "source": "https://arxiv.org/html/2612.10888v1#S3.F2",
+    "url": "https://arxiv.org/html/2612.10888v2/fig2_overview_graphic.png",
+    "source": "https://arxiv.org/html/2612.10888v2#S2.F2",
     "alt": "ProxyEditor只为需要修改的场景部分编写Three.js程序，用它描述动作时间、接触与目标几何。编码代理检查代理帧并修补，再让视频生成器读取局部结构和源片外观。渲染器只用时间编辑数据训练，还可测试未训练过的编辑类型。"
   },
   "2612.10094": {
@@ -1725,8 +1725,8 @@
     "alt": "GameEvoBench让智能体在同一个Godot项目里逐轮增加、修改或撤销游戏规则。每次提交都在引擎中重放操作，核查所有仍然有效的规则，再检查玩家能看到的反馈。作者还测试了显式列出当前规则能减少多少错误。"
   },
   "2612.25288": {
-    "url": "https://arxiv.org/html/2612.25288v1/Method_v8.png",
-    "source": "https://arxiv.org/html/2612.25288v1#S3.F2",
+    "url": "https://arxiv.org/html/2612.25288v2/method_v8.png",
+    "source": "https://arxiv.org/html/2612.25288v2#S3.F2",
     "alt": "作者把房间、角色的关节和运动时序写成同一份三维程序。智能体按身体结构检索动作代码，调整接触时刻与位置，渲染出运动参考，再交给视频模型补外观。用户改动作时，系统保留上一版程序，只改涉及的片段。"
   },
   "2612.27224": {
@@ -1970,8 +1970,8 @@
     "alt": "PhysQuant把物体尺寸、移动距离与摆放间隔写进任务指令。模拟器自动生成满足要求的轨迹，再按实际执行结果检查每一项数值约束。额外提供三维场景信息，检验策略在哪一步丢失尺度。"
   },
   "2612.09451": {
-    "url": "https://arxiv.org/html/2612.09451v1/figures/tro/01_overview.png",
-    "source": "https://arxiv.org/html/2612.09451v1#S2.F2",
+    "url": "https://arxiv.org/html/2612.09451v2/figures/tro/01_overview.jpg",
+    "source": "https://arxiv.org/html/2612.09451v2#S2.F2",
     "alt": "SMART把激光雷达地图与RGB-D相机看到的物体对应起来。系统合并同一物体的碎片，记录哪些区域已经看过、哪些身份仍有疑问，再据此选择下一次观测的位置。"
   },
   "2612.09524": {
@@ -2193,5 +2193,160 @@
     "url": "https://arxiv.org/html/2612.32424v1/figures/pipevibe.png",
     "source": "https://arxiv.org/html/2612.32424v1#S3.F3",
     "alt": "VibeArena把房间布局、物体关节与交互要求写入同一个世界程序。模拟执行失败时，系统沿依赖找到需要重建的部件，把通过跨场景验证的修复经验用于后续生成。"
+  },
+  "2612.34265": {
+    "url": "https://arxiv.org/html/2612.34265v1/fig/overview.png",
+    "source": "https://arxiv.org/html/2612.34265v1#S3.F2",
+    "alt": "ReSegMap把有位姿的RGB-D视频逐帧融合到可修改的表面地图。多次观测支持同一实例就合并，持续冲突就切开。新深度还能清掉物体搬走后留在原处的表面。"
+  },
+  "2612.35528": {
+    "url": "https://arxiv.org/html/2612.35528v1/atlas_method_v2.png",
+    "source": "https://arxiv.org/html/2612.35528v1#S3.F2",
+    "alt": "Atlas用最近的第一人称画面、俯视图和动作同时生成下一帧与新地图。它从图中读出玩家位置，用这个位置存取外观特征。再走回来时，地图提供旧布局，特征补上物体长相。"
+  },
+  "2612.35960": {
+    "url": "https://arxiv.org/html/2612.35960v1/method_architecture.png",
+    "source": "https://arxiv.org/html/2612.35960v1#S3.F2",
+    "alt": "StatefulSplats把重访照片定位到原来的三维高斯场景。视觉语言模型先圈出变化，再从分割候选里选定物体。系统联合多视角估计物体的刚体运动或关节变化，只更新受影响的高斯。"
+  },
+  "2612.33028": {
+    "url": "https://arxiv.org/html/2612.33028v1/fig1.png",
+    "source": "https://arxiv.org/html/2612.33028v1#S1.F1",
+    "alt": "SGAMP把机器人一路拍到的视频按时间分段。它从部分画面建场景图，生成可核对的问题，找出本机记忆中漏记的物体关系，再按传输预算把最值得重看的片段交给边缘端大模型。"
+  },
+  "2612.30012": {
+    "url": "https://arxiv.org/html/2612.30012v1/pipeline.png",
+    "source": "https://arxiv.org/html/2612.30012v1#S4.F4",
+    "alt": "ESQA给定室内点云和机器人位姿，检验模型能否按自身位置与尺寸判断距离和可行性。SelfRel-a2o先学每个物体相对机器人的几何关系，再用关系编码调节物体的图像与三维特征，交给语言模型答题。"
+  },
+  "2612.26485": {
+    "url": "https://arxiv.org/html/2612.26485v1/pipeline.png",
+    "source": "https://arxiv.org/html/2612.26485v1#Sx2.F2",
+    "alt": "RASplat从相邻两台相机的图像估计人体深度。每个像素只选一个主要深度，同时保留候选分布和左右匹配的一致性。相邻体素按这些线索共享信息，预测高斯属性供新视角渲染。"
+  },
+  "2612.33552": {
+    "url": "https://arxiv.org/html/2612.33552v1/overview.png",
+    "source": "https://arxiv.org/html/2612.33552v1#S1.F2",
+    "alt": "ZIPP把初步重建中的三维点投到目标照片，围绕投影位置从粗到细寻找对应像素。再按匹配置信度联合调整三维结构与相机参数，把小幅错位校回来。"
+  },
+  "2612.33755": {
+    "url": "https://arxiv.org/html/2612.33755v1/spot_views/fig_spot_views_main.jpg",
+    "source": "https://arxiv.org/html/2612.33755v1#S2.F2",
+    "alt": "WalkHazard在同一处人行道采集手机视频与测量级激光扫描。作者分别替换尺度和位姿，检查融合表面是否保留危险台阶，再让同一机器人策略在不同重建表面上通行。"
+  },
+  "2612.33895": {
+    "url": "https://arxiv.org/html/2612.33895v1/VGGT_DAC_architecture_large.png",
+    "source": "https://arxiv.org/html/2612.33895v1#S3.F1",
+    "alt": "GeoPrune用完整VGGT的几何预测作参照，估计删掉一组注意力头后深度或位姿会改变多少。作者减弱少量标定图像造成的交互估计噪声，再按目标任务与预算裁剪整头。"
+  },
+  "2612.33904": {
+    "url": "https://arxiv.org/html/2612.33904v1/Figure_MainV6.png",
+    "source": "https://arxiv.org/html/2612.33904v1#S2.F3",
+    "alt": "GAIN-GS从已重建的三维高斯和各视角实例掩码出发，按渲染深度将每个像素关联到表面附近的高斯。跨视角投票先确定高置信实例，再用这些标签训练场景内分类器，给物体内部及遮挡处的高斯补上归属。"
+  },
+  "2612.34562": {
+    "url": "https://arxiv.org/html/2612.34562v1/cvpr2027-page14-pixel-space-dit-original-pixels.png",
+    "source": "https://arxiv.org/html/2612.34562v1#S1.F2",
+    "alt": "PixWorld4D读取稀疏单目帧与各时刻相机参数，用同一网络补视频、估光流，再从共享特征还原逐像素深度与三维高斯。光流给出相邻帧对应点，两端深度把位移还原到三维，让搬移后的高斯渲染参与后续去噪。"
+  },
+  "2612.34595": {
+    "url": "https://arxiv.org/html/2612.34595v1/fig/pipeline.jpg",
+    "source": "https://arxiv.org/html/2612.34595v1#S3.F3",
+    "alt": "SampleSplat从无标定图片估计相机与深度，将像素还原成三维锚点。点云网络为锚点分配采样概率，并学习高斯中心相对锚点的偏移分布。指定高斯总数后，纹理复杂处能分到更多表示细节的机会。"
+  },
+  "2612.35100": {
+    "url": "https://arxiv.org/html/2612.35100v1/overviewV3.png",
+    "source": "https://arxiv.org/html/2612.35100v1#S3.F1",
+    "alt": "CodecSplat读取多相机视频码流，按编码残差找出多个视角都难预测的高斯。它把各相机的块运动向量合成三维位移，剔除几何矛盾的观测，沿编码参考关系搬移旧高斯，再用当前图像修正位置和外观。"
+  },
+  "2612.35478": {
+    "url": "https://arxiv.org/html/2612.35478v1/overview_img.png",
+    "source": "https://arxiv.org/html/2612.35478v1#S3.F2",
+    "alt": "DMap让冻结的多视图网络同时给出粗相机、深度和匹配特征。解码器从多张照片中找对应点，再在局部细化坐标。优化器把每个像素的深度暂时消去，先解较小的相机方程，再反求稠密几何。"
+  },
+  "2612.36604": {
+    "url": "https://arxiv.org/html/2612.36604v1/figures/event4d_architecture_v3.png",
+    "source": "https://arxiv.org/html/2612.36604v1#S3.F2",
+    "alt": "Neuro4D在两次RGB曝光之间持续编码亮度变化事件。每个重建时刻都沿用最近的RGB图像，按图像距今多久调整事件特征的注入量，更新相机表示，联合输出该时刻的深度、三维点图与相机位姿。"
+  },
+  "2612.33834": {
+    "url": "https://arxiv.org/html/2612.33834v1/fig_jepa_architecture.png",
+    "source": "https://arxiv.org/html/2612.33834v1#S4.F2",
+    "alt": "作者冻结π0.5和视频编码器，分别把逆动力学潜动作或预测表征送入动作专家。用同一批模拟厨房任务比较两者，看哪种表征能让机器人接着上一步改变的场景完成后续操作。"
+  },
+  "2612.34555": {
+    "url": "https://arxiv.org/html/2612.34555v1/framework.png",
+    "source": "https://arxiv.org/html/2612.34555v1#S3.F2",
+    "alt": "MirrorMan把单目视频编码为人形机器人能执行的运动向量。训练时冻结跟踪控制器，让可微世界模型推演向量会驱动机器人做出什么动作，用执行误差校正视觉编码器。实机只需摄像头和机载反馈。"
+  },
+  "2612.33195": {
+    "url": "https://arxiv.org/html/2612.33195v1/MapMT_overview.png",
+    "source": "https://arxiv.org/html/2612.33195v1#S1.F1",
+    "alt": "MapMT用车载环视图像重建车道线等矢量地图元素。教师先在清晰图像上预测折线，按置信度和几何距离去重，学生从受遮挡的画面恢复这些线，并对齐俯视特征。部署沿用原建图网络。"
+  },
+  "2612.36406": {
+    "url": "https://arxiv.org/html/2612.36406v1/shared_harness.png",
+    "source": "https://arxiv.org/html/2612.36406v1#S3.F5",
+    "alt": "RoamBench让模型在实景重建的三维环境里边走边记，依据当前画面和历史记忆更新路线与地点记录。评测把到达目的地、交出可行路线、重建沿途地点分别计分，再固定行走轨迹改变定位信息，定位记忆出错的环节。"
+  },
+  "2611.02474": {
+    "url": "https://arxiv.org/html/2611.02474v3/ljt_method_overview.png",
+    "source": "https://arxiv.org/html/2611.02474v3#S3.F3",
+    "alt": "Gnomon4D从人手和物体的表面轨迹学习像素位移与深度变化，把这种运动场当作人机共享的动作线索。模型同时预测未来视频与运动场，控制分支聚焦接触区域和抓放转换时刻，生成下一段机器人动作。"
+  },
+  "2609.14965": {
+    "url": "https://arxiv.org/html/2609.14965v1/pipeline_NEW_n6.png",
+    "source": "https://arxiv.org/html/2609.14965v1#S2.F1",
+    "alt": "MoVT先把三维动作捕捉学到的基础码本映射到二维，再用视频里的姿态轨迹学习补充动作码。新码映回三维并入原码本，文本生成器从扩充后的词表选择动作，解码为单人的三维运动序列。"
+  },
+  "2610.20610": {
+    "url": "https://arxiv.org/html/2610.20610v2/3D_UMM_main_arch_rose.png",
+    "source": "https://arxiv.org/html/2610.20610v2#S3.F3",
+    "alt": "Ask4NV把相机射线写入图像生成和理解两路特征，生成新视图时联合读取纹理与物体关系。训练时再让理解分支回答三维问题并定位物体，让生成器从共享注意力里学到跨视角保持身份与位置的线索。"
+  },
+  "2612.32404": {
+    "url": "https://arxiv.org/html/2612.32404v1/pipeline.png",
+    "source": "https://arxiv.org/html/2612.32404v1#S3.F4",
+    "alt": "DF³-3DGS从六幅没有相机位姿的照片恢复静态三维高斯。训练时留出一个视角，用其余视图解释这幅图，找出路人等短暂出现的区域。教师限制这些区域在视图间传播，并降低对应高斯的不透明度，学生蒸馏后一次前向即可重建。"
+  },
+  "2612.36366": {
+    "url": "https://arxiv.org/html/2612.36366v1/code-as-memory-online-offline.png",
+    "source": "https://arxiv.org/html/2612.36366v1#S3.F2",
+    "alt": "Code as Memory把探索途中看见的场景写入一份Blender脚本。沿相机轨迹渲染出粗略视图，冻结的SolarRenderer据此生成新片段，编程智能体再把新出现的结构补回脚本。探索结束后冻结脚本，换条路径也能反复取景。"
+  },
+  "2612.34577": {
+    "url": "https://arxiv.org/html/2612.34577v1/figures/cover.jpg",
+    "source": "https://arxiv.org/html/2612.34577v1#S0.F1",
+    "alt": "LLScenes给编程智能体多视图照片和相机参数，让它写Python脚本，在Blender里逐件搭建网格、设置材质。智能体对照拍摄视角与偏移视角的渲染图反复修正，经人工复核后交付可单独移除物体或重新布光的场景。"
+  },
+  "2612.34164": {
+    "url": "https://arxiv.org/html/2612.34164v1/figure1.png",
+    "source": "https://arxiv.org/html/2612.34164v1#S1.F1",
+    "alt": "GRACE-Bench让智能体修改已有Godot游戏，用可复现的运行测试分层判断项目能否启动、单项规则能否触发。最后让几条规则同时作用于同一个游戏状态，检查跨系统交互是否满足任务约定。"
+  },
+  "2612.33100": {
+    "url": "https://arxiv.org/html/2612.33100v1/ak_coverage_main_short.png",
+    "source": "https://arxiv.org/html/2612.33100v1#S3.F3",
+    "alt": "ScenePress把自然语言要求改写成有行号的物体关系。语言模型决定椅子配哪张桌子，布局编译器沿关系求解位姿，发现碰撞或开合受阻时把问题定位到原语句。PartKit按部件模板生成可活动的资产，场景可交给物理仿真器执行。"
+  },
+  "2612.33372": {
+    "url": "https://arxiv.org/html/2612.33372v1/construction_evaluation.png",
+    "source": "https://arxiv.org/html/2612.33372v1#S3.F2",
+    "alt": "FrontierAnimation让智能体编写并执行二维或三维动画程序，观看渲染结果再修订。评测先检查事件发生所需的前提，再沿时间轴核对接触与因果顺序，同时给画面质量单独计分，区分生成效果与程序行为。"
+  },
+  "2608.04575": {
+    "url": "https://arxiv.org/html/2608.04575v2/figures/2_overview.png",
+    "source": "https://arxiv.org/html/2608.04575v2#S1.F2",
+    "alt": "PhysMind在读到问题之前，先从视频追踪每个物体的六自由度位姿，用连续时间方程拟合两次接触间的运动，再由碰撞响应估计质量比与恢复系数。问到移走某个物体会怎样时，它复制这个场景，删掉目标并重新计算余下轨迹，让视觉语言模型根据新的碰撞记录作答。"
+  },
+  "2608.07012": {
+    "url": "https://arxiv.org/html/2608.07012v1/main_figure_v2.png",
+    "source": "https://arxiv.org/html/2608.07012v1#S1.F2",
+    "alt": "Scenix让LayoutVLM一次读入几张未标定的室内照片，写出房间边界与每个物体的位姿、尺寸。Asset Grounder跨视角清点实例，把可见证据配到程序中的对象，再生成对应资产。最后按俯视投影逐件校正摆放，导出可单独修改物体的三维场景。"
+  },
+  "2611.16221": {
+    "url": "https://arxiv.org/html/2611.16221v1/Fig2.png",
+    "source": "https://arxiv.org/html/2611.16221v1#S3.F2",
+    "alt": "BWM-Forge读取机器人资产与任务说明，结合初始图、运动轨迹或人类示范，在Blender程序中设置物体位置与机器人关节运动。同一段动作从多个机位渲染出同步参考视频，再由视频模型补全材质。要换镜头或改动作时，只需修改程序中相应的参数并重新渲染。"
   }
 }

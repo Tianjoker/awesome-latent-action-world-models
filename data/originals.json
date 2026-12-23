@@ -3304,22 +3304,22 @@
       }
     },
     "2612.01144": {
-      "version": "arXiv v3",
-      "source": "https://arxiv.org/html/2612.01144v3",
-      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "version": "arXiv v4",
+      "source": "https://arxiv.org/html/2612.01144v4",
       "abstract": {
-        "text": "existing pipelines compile full scripts before offline rendering",
-        "source": "https://arxiv.org/abs/2612.01144v3",
+        "text": "Code world models combine executable scene programs with video diffusion for",
+        "source": "https://arxiv.org/abs/2612.01144v4",
         "excerpt": true
       },
       "contributions": {
         "items": [
-          "Synchronizing incremental code patches with KV-cached rendering enables mid-stream branching"
+          "FastCWM couples incremental executable 3D updates with 4-step shared-cache rendering"
         ],
+        "source": "https://arxiv.org/html/2612.01144v4#S1.I2.i1.p1.1",
         "status": "passage",
-        "source": "https://arxiv.org/html/2612.01144v3#S1.I1.i1.p1.1",
         "excerpt": true
-      }
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
     },
     "2611.41729": {
       "version": "arXiv v4",
@@ -3558,21 +3558,22 @@
       }
     },
     "2612.10888": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2612.10888v1",
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.10888v2",
       "abstract": {
-        "text": "While modern video editors reliably handle conventional spatial and appearance edits, even frontier closed-source systems struggle on harder tasks requiring temporal choreography, causal reasoning, or reference-guided structural transfer. End-to-end text-to-pixel editors entangle spatio-temporal planning with pixel synthesis, impeding multi-step motion and 3D physical changes from text alone. We present ProxyEditor, which decouples planning from rendering via executable 3D visual proxies: a multimodal coding agent plans timing, motion trajectories, physical contacts, and target geometry in explicit 3D code, rendering a proxy video conditioning a pretrained video generator for photorealistic, source-consistent synthesis. Rather than reconstructing full 3D scenes, which is redundant and cost-prohibitive for source-grounded editing, we leverage the source video's invariant appearance to model only the edit-local structural delta. We therefore design a structured Edit-Local Proxy Compiler via a plan-compile-verify-patch pipeline cutting proxy cost over 20x below full-scene reconstruction, paired with a video generator adapted for structural rendering. Trained solely on temporal corpus ProxyTemp-5K, ProxyEditor improves open-weight INT8 MiniMax-H3 on OmniEdit-Bench by 27.2% overall, 93.2% on temporal, and zero-shot by 45.8% on reasoning and 25.1% on reference, surpassing commercial editors including MiniMax-H3 (Proprietary), Wan 3.0, and Seedance 2.5. Rather than scaling multi-domain corpora per task, our results point to a modular paradigm where low-cost 3D programs handle open-world planning and a video generator learns general structural rendering once.",
-        "source": "https://arxiv.org/abs/2612.10888v1"
+        "text": "While modern video editors reliably handle conventional spatial and appearance edits, even frontier closed-source systems struggle on harder tasks requiring temporal choreography, causal reasoning, or reference-guided structural transfer. End-to-end editors entangle spatio-temporal planning with pixel synthesis, making it difficult to coordinate multi-step motion, physical interactions, and 3D structural changes directly in pixel space. We present ProxyEditor, which decouples planning from rendering via executable 3D visual proxies: a multimodal coding agent plans timing, motion trajectories, physical contacts, and target geometry in explicit 3D code, rendering a proxy video that conditions a pretrained video generator for photorealistic, source-consistent synthesis. Because video editing is grounded in a source video, full 3D scene reconstruction is redundant and cost-prohibitive, and we instead model only the edit-local structural delta. We therefore design a structured Edit-Local Proxy Compiler via a plan-compile-verify-patch pipeline that cuts proxy cost by over 20x relative to full-scene reconstruction, paired with a video generator adapted for structural rendering. Trained solely on temporal corpus ProxyTemp-5K, ProxyEditor improves open-weight INT8 MiniMax-H3 on OmniEdit-Bench by 27.2% overall, 93.2% on Temporal, and zero-shot by 45.8% on Reasoning and 25.1% on Reference, surpassing commercial editors including MiniMax-H3 (Proprietary), Wan 3.0, and Seedance 2.5. It further generalizes zero-shot, achieving state-of-the-art performance on the physical benchmark PhyCoVE and competitive results against leading closed-source models on CoVEBench. Rather than scaling paired editing data for every task, our results point to a modular paradigm where lightweight edit-local 3D programs handle open-world planning and a video generator learns source-grounded structural rendering once.",
+        "source": "https://arxiv.org/abs/2612.10888v2"
       },
       "contributions": {
         "items": [
           "Edit-local 3D proxies and structured proxy compiler. We decouple open-world planning from pixel synthesis via a source-grounded structural delta representation paired with our Edit-Local Proxy Compiler, a plan-compile-verify-patch pipeline that lowers proxy generation cost by over an order of magnitude.",
-          "Task-agnostic structural rendering and cross-track generalization. We show through identical-data controls that single-track temporal proxy adaptation yields a task-agnostic structural renderer that substantially improves in-domain temporal editing while transferring zero-shot to unseen reasoning and reference tasks.",
-          "Open-weight video generator surpassing closed-source editors. We demonstrate on OmniEdit-Bench that an open-weight INT8 MiniMax-H3 generator adapted solely on ProxyTemp-5K outperforms MiniMax-H3 (Proprietary), Wan 3.0, and Seedance 2.5 at low per-video proxy cost."
+          "Task-agnostic structural rendering and zero-shot generalization. We show through identical-data controls that single-track temporal proxy adaptation yields a task-agnostic structural renderer, substantially improving in-domain temporal editing while transferring zero-shot across unseen editing tasks and benchmarks.",
+          "Open-weight video generator surpassing closed-source editors. We demonstrate that an open-weight INT8 MiniMax-H3 generator adapted solely on ProxyTemp-5K outperforms MiniMax-H3 (Proprietary), Wan 3.0, and Seedance 2.5 on OmniEdit-Bench, achieves state-of-the-art zero-shot performance on PhyCoVE, and remains competitive with leading closed-source editors on CoVEBench at low proxy cost."
         ],
-        "source": "https://arxiv.org/html/2612.10888v1#S1.I1",
+        "source": "https://arxiv.org/html/2612.10888v2#S1.I1.i1.p1.1",
         "status": "explicit"
-      }
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/"
     },
     "2612.10094": {
       "version": "arXiv v1",
@@ -6430,22 +6431,22 @@
       }
     },
     "2612.25288": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2612.25288v1",
-      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.25288v2",
       "abstract": {
-        "text": "Recent video generation models can produce compelling motion",
-        "source": "https://arxiv.org/abs/2612.25288v1",
-        "excerpt": true
+        "text": "Recent video generation models can produce compelling motion from images and language, yet following precise sequences of articulated actions within a scene remains challenging. Existing motion controls such as 3D bounding boxes do not specify the relative motion of articulated parts, while direct video editing can alter motion and scene content that should remain unchanged or simply fail to perform the edit. We present a method that represents the scene and motion as an executable 3D program and retains it across edits. Given a scene photograph, an actor image, and a motion description, a vision tool-aided LLM agent constructs the scene and authors the actor's articulated motion. A video model synthesizes the final video from a render of the program and a scene reference. Subsequent instructions revise the same program before rendering the video again, enabling localized changes to the underlying motion. To help the agent write motions with appropriate contact and timing, we retrieve procedural motion code as in-context examples, which the agent adapts to the actor and scene. To evaluate our method, we present ComplexMotionIndoors, a new benchmark for scene-based motion generation and successive editing with diverse articulated subjects. In a user study, our method improves generation prompt following from 81.9% to 91.5% and edit success from 21.0% to 78.1% over direct video generation and editing, while better preserving unaffected video content. Compared with bounding-box control and neural motion authoring, our method achieves substantially higher geometric control adherence and motion naturalness, respectively.",
+        "source": "https://arxiv.org/abs/2612.25288v2"
       },
       "contributions": {
         "items": [
-          "A vision-grounded authoring agent that retrieves and adapts procedural motion code"
+          "An agentic programming formulation for scene-based articulated motion generation and editing, retaining an executable motion program as persistent state.",
+          "A vision-grounded authoring agent that retrieves and adapts procedural motion code to diverse subjects and scene interactions.",
+          "ComplexMotionIndoors, a benchmark for scene-based motion generation and successive editing, and comprehensive evaluations demonstrating the advantages of our representation."
         ],
-        "status": "passage",
-        "source": "https://arxiv.org/html/2612.25288v1#S1.I1.i2.p1.1",
-        "excerpt": true
-      }
+        "source": "https://arxiv.org/html/2612.25288v2#S1.I1.i1.p1.1",
+        "status": "explicit"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/"
     },
     "2612.27224": {
       "version": "arXiv v2",
@@ -7383,19 +7384,19 @@
       }
     },
     "2612.09451": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2612.09451v1",
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.09451v2",
       "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
       "abstract": {
         "text": "Persistent scene memory that organizes spatial and semantic knowledge",
-        "source": "https://arxiv.org/abs/2612.09451v1",
+        "source": "https://arxiv.org/abs/2612.09451v2",
         "excerpt": true
       },
       "contributions": {
         "items": [
           "Hierarchical memory-driven active sensing."
         ],
-        "source": "https://arxiv.org/html/2612.09451v1#S1.I1.i3.p1.1",
+        "source": "https://arxiv.org/html/2612.09451v2#S1.I1.i3.p1.1",
         "status": "passage",
         "excerpt": true
       }
@@ -8224,6 +8225,578 @@
         "source": "https://arxiv.org/pdf/2612.22347v1#page=2",
         "status": "explicit"
       }
+    },
+    "2612.34265": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.34265v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Online zero-shot 3D instance segmentation enables embodied agents to build instance maps",
+        "source": "https://arxiv.org/abs/2612.34265v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We present a revisable surfel-based framework for online zero-shot 3D instance segmentation"
+        ],
+        "source": "https://arxiv.org/html/2612.34265v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.35528": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.35528v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Recent developments in video world modeling allow for interactive exploration of generated",
+        "source": "https://arxiv.org/abs/2612.35528v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "A world model generating its own spatial state."
+        ],
+        "source": "https://arxiv.org/html/2612.35528v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.35960": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.35960v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "3D change detection is traditionally presented as a binary masking problem where",
+        "source": "https://arxiv.org/abs/2612.35960v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "an agentic, object-centric method for change detection in 3DGS"
+        ],
+        "source": "https://arxiv.org/html/2612.35960v1#S1.p6.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.33028": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.33028v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Embodied question answering (EQA) suffers from limited onboard reasoning capacity, leading to",
+        "source": "https://arxiv.org/abs/2612.33028v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "SGAMP constructs scene graphs from a small pilot subset"
+        ],
+        "source": "https://arxiv.org/html/2612.33028v1#S1.p3.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.30012": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.30012v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Understanding a 3D scene alone does not tell an embodied agent what",
+        "source": "https://arxiv.org/abs/2612.30012v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce ESQA, a benchmark for systematically evaluating situated perception"
+        ],
+        "source": "https://arxiv.org/html/2612.30012v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.26485": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.26485v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Generalizable human novel-view synthesis aims to generate RGB images of unseen humans",
+        "source": "https://arxiv.org/abs/2612.26485v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose RASplat, a geometry reliability propagation framework for human Gaussian Splatting"
+        ],
+        "source": "https://arxiv.org/html/2612.26485v1#Sx1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.33552": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.33552v1",
+      "abstract": {
+        "text": "Feed-forward models reconstruct 3D scenes from hundreds of images in a",
+        "source": "https://arxiv.org/abs/2612.33552v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce ZIPP (Zoom-In Pixel-Precise alignment)"
+        ],
+        "source": "https://arxiv.org/html/2612.33552v1#S1.p4.1",
+        "status": "passage",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2612.33755": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.33755v1",
+      "abstract": {
+        "text": "Real-world sidewalks are full of hazards, such as lifted slabs, wide cracks, and broken pavement, which significantly affect the safety and comfort of walking pedestrians as well as micromobility vehicles including delivery robots and powered wheelchairs. Reconstructing and measuring these hazards is crucial for urban infrastructure inspection, accessibility compliance, and stress testing sidewalk robots in simulation. Survey-grade laser scanning can provide accurate reconstruction, but it is slow to deploy and process. Consumer phone captures offer a more accessible alternative, yet existing 3D reconstruction benchmarks average error over the whole scene without scoring the hazards. We introduce WalkHazard, a benchmark for sidewalk hazard reconstruction, consisting of twelve Los Angeles sites with 17 hazard spots, each scanned with a multi-station terrestrial laser scanner to provide ground truth. We capture the same spots using an iPhone and evaluate twelve reconstruction methods. We further propose a Hazard Index that scores whether a reconstruction recovers the hazards without false alarms, and a Traversal Success Rate that measures how a delivery robot fares on each reconstruction in simulation. Our findings show that current models lack consistent metric scale and accurate camera poses on sidewalks; with the phone's LiDAR scale and ARKit poses, the best multi-view models match the phone's LiDAR with fewer false alarms. However, even the best methods still find only about half of the laser-measured hazards, and geometry scores do not predict the robot's outcome at a given spot. Code and data will be released for future research.",
+        "source": "https://arxiv.org/abs/2612.33755v1"
+      },
+      "contributions": {
+        "items": [
+          "In summary, we contribute (1) a new benchmark, WalkHazard, for sidewalk hazard reconstruction with ADA-derived tiers, pairing a survey-grade laser reference with consumer phone capture at 17 hazard spots; (2) two new measures, a Hazard Index and a Traversal Success Rate, and an evaluation of twelve reconstruction methods on single frames, fused surfaces and simulated traversal; and (3) the finding that current models lack consistent metric scale and accurate poses on sidewalks, that a phone’s LiDAR and ARKit supply both, and that a substantial gap to the TLS reference remains."
+        ],
+        "source": "https://arxiv.org/html/2612.33755v1#S1.p7.1",
+        "status": "explicit"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "2612.33895": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.33895v1",
+      "abstract": {
+        "text": "Feed-forward 3D reconstruction models such as the Visual Geometry Grounded Transformer (VGGT) use a single network to predict camera pose, depth, and point maps. However, their deployment has been constrained by the billion-scale parameter and quadratic complexity. Existing VGGT acceleration methods mainly reduce tokens or sparsify attention entries, while the redundancy and task-dependent roles of complete attention heads remain underexplored. We instead ask whether a frozen visual geometry transformer contains smaller, structurally executable subnetworks specialized for different geometric task sets. To investigate this question, we present GeoPrune, which instruments both frame and global attention with complete-head gates and treats the pretrained model as a frozen parent network of candidate geometric subnetworks. Using dense-model predictions as label-free task teachers, GeoPrune estimates task-aware gate Gauss-Newton matrices and applies shrinkage to preserve useful cross-head interactions while suppressing estimation noise. Given a target head retention ratio, GeoPrune directly selects a fixed-budget subnet through a normalized multi-task objective, producing subnetworks of different sizes without fine-tuning. With 50% of heads retained, GeoPrune outperforms state-of-the-art methods at the corresponding retention setting by 5.93 percentage points on camera pose estimation and improves the point map estimation results by 43.5%. Code will be available after acceptance.",
+        "source": "https://arxiv.org/abs/2612.33895v1"
+      },
+      "contributions": {
+        "items": [
+          "We formulate VGGT efficiency as task-aware structured head pruning. This formulation treats a frozen VGGT as a parent network containing candidate head subnetworks and considers complete heads across both frame and global attention.",
+          "We introduce a label-free and training-free head pruning estimator based on gate-space generalized Gauss–Newton matrices. Our shrinkage formulation uses cross-head interactions while reducing the effect of noise from limited calibration data.",
+          "We develop a fixed-budget selector that extracts subnetworks for individual geometric tasks or a requested combination of tasks. The selected subnetworks can be structurally packed for efficient execution without fine-tuning the original model.",
+          "We evaluate the extracted subnetworks through end-to-end task accuracy, interaction-aware versus independent selection, cross-task subnetwork transfer, and measured hardware efficiency."
+        ],
+        "source": "https://arxiv.org/html/2612.33895v1#S1.I1",
+        "status": "explicit"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "2612.33904": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.33904v1",
+      "abstract": {
+        "text": "3D Gaussian Splatting delivers real-time, high-fidelity view synthesis but lacks explicit",
+        "source": "https://arxiv.org/abs/2612.33904v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We formulate in-scene Gaussian identity completion"
+        ],
+        "source": "https://arxiv.org/html/2612.33904v1#S1.I1",
+        "status": "passage",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2612.34562": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.34562v1",
+      "abstract": {
+        "text": "Video generation and 4D Gaussian reconstruction provide complementary capabilities for modeling",
+        "source": "https://arxiv.org/abs/2612.34562v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We natively unify video generation and 4D reconstruction within a single model"
+        ],
+        "source": "https://arxiv.org/html/2612.34562v1#S1.I1",
+        "status": "passage",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2612.34595": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.34595v1",
+      "abstract": {
+        "text": "Feed-forward 3D Gaussian Splatting enables rapid scene reconstruction, but pixel-aligned Gaussian allocation couples representation capacity to input resolution and view count, preventing adaptive allocation of the Gaussian budget according to scene complexity. To address this limitation, we present SampleSplat, a feed-forward framework that decouples Gaussian generation from the input pixel grid through scene-aware probabilistic sampling. Given 3D anchors constructed from image features and estimated geometry, our sampling module jointly learns anchor selection and spatial offsets, enabling Gaussians to be adaptively allocated and positioned under a shared budget. The module is trained end-to-end using only reconstruction supervision, without handcrafted complexity measures or auxiliary allocation labels. As a result, SampleSplat supports variable-view inputs, including monocular input, and flexible input resolutions within a single model, while enabling adaptive allocation under a controllable Gaussian budget. Experiments on DL3DV-10K demonstrate state-of-the-art novel view synthesis performance across these settings, with monocular reconstruction taking $90.97$~ms at the native resolution of $540\\times960$.",
+        "source": "https://arxiv.org/abs/2612.34595v1"
+      },
+      "contributions": {
+        "items": [
+          "We propose SampleSplat, a unified feed-forward framework for uncalibrated 3D scene reconstruction. One model supports variable-view inputs, including monocular input, accommodates flexible image sizes and allows explicit control over the Gaussian budget.",
+          "We design an anchor selection and conditional spatial sampling module that jointly allocates and positions Gaussians according to local reconstruction demands under a controllable budget. By fully utilizing the representational capacity of each Gaussian, the module enables fast, high-fidelity reconstruction with far fewer Gaussians than existing approaches.",
+          "We achieve state-of-the-art performance on multiple metrics in monocular, sparse-view, and dense-view settings on DL3DV-10K, reaching 25.09 dB with only two input views. At 540×960 resolution, monocular reconstruction takes only 90.97 ms."
+        ],
+        "source": "https://arxiv.org/html/2612.34595v1#S1.I1",
+        "status": "explicit"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "2612.35100": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.35100v1",
+      "abstract": {
+        "text": "Online dynamic scene reconstruction updates a 3D Gaussian scene frame by",
+        "source": "https://arxiv.org/abs/2612.35100v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "Codec-evidence-driven update allocation."
+        ],
+        "source": "https://arxiv.org/html/2612.35100v1#S1.I1",
+        "status": "passage",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2612.35478": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.35478v1",
+      "abstract": {
+        "text": "Deep 3D models provide remarkable global robustness, but direct regression acts",
+        "source": "https://arxiv.org/abs/2612.35478v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "A lightweight multi-view match decoder."
+        ],
+        "source": "https://arxiv.org/html/2612.35478v1#S1.I1",
+        "status": "passage",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2612.36604": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.36604v1",
+      "abstract": {
+        "text": "Reconstructing dynamic 3D scenes over time (4D reconstruction) from a single",
+        "source": "https://arxiv.org/abs/2612.36604v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We present Neuro4D, the first feed-forward event- and RGB-based 4D reconstruction model"
+        ],
+        "source": "https://arxiv.org/html/2612.36604v1#S1.I1",
+        "status": "passage",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2612.33834": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.33834v1",
+      "abstract": {
+        "text": "Vision--language--action (VLA) models often rely on the current observation to generate",
+        "source": "https://arxiv.org/abs/2612.33834v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We compare the effects of different pretrained video representations on robot control."
+        ],
+        "source": "https://arxiv.org/html/2612.33834v1#S1.I1",
+        "status": "passage",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2612.34555": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.34555v1",
+      "abstract": {
+        "text": "Monocular video-driven humanoid imitation typically chains human pose estimation, motion retargeting,",
+        "source": "https://arxiv.org/abs/2612.34555v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "replacing separate module-level objectives with one system-level objective directly on executed robot motion"
+        ],
+        "source": "https://arxiv.org/html/2612.34555v1#S1.I1",
+        "status": "passage",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2612.33195": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.33195v1",
+      "abstract": {
+        "text": "Online HD map construction predicts vectorized map elements from onboard camera",
+        "source": "https://arxiv.org/abs/2612.33195v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "transfers generic semi-supervised learning principles to vectorized online HD map construction"
+        ],
+        "source": "https://arxiv.org/html/2612.33195v1#S1.I1",
+        "status": "passage",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2612.36406": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.36406v1",
+      "abstract": {
+        "text": "How close are general vision-language models (VLMs) to supporting the long-horizon",
+        "source": "https://arxiv.org/abs/2612.36406v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "Scene set of 90 large real-world 3DGS scenes in eight venue categories"
+        ],
+        "source": "https://arxiv.org/html/2612.36406v1#S1.I1",
+        "status": "passage",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2611.02474": {
+      "version": "arXiv v3",
+      "source": "https://arxiv.org/html/2611.02474v3",
+      "abstract": {
+        "text": "World-action models (WAMs) predict scene changes to guide robot actions, yet",
+        "source": "https://arxiv.org/abs/2611.02474v3",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "Gnomon4D, a WAM that jointly generates future video, GeoDelta, and actions"
+        ],
+        "source": "https://arxiv.org/html/2611.02474v3#S1.I1",
+        "status": "passage",
+        "excerpt": true
+      },
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+    },
+    "2609.14965": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2609.14965v1",
+      "abstract": {
+        "text": "Text-driven 3D human motion generation models face significant challenges in responding to diverse and unconstrained textual prompts, primarily due to the limited availability of 3D motion training data. To address this, we introduce MoVT, a novel framework that effectively leverages the extensive range of human action videos to enhance text-to-motion generation. At the core of our approach is the cross-modal augmented motion tokenizer, which projects discrete 3D motion tokens into the 2D domain. This projection allows us to enrich the motion codebook with complex, real-world motion patterns derived from videos. The enriched discrete tokens are then mapped back to the 3D domain, resulting in aligned 3D and 2D codebooks with an enhanced capacity to represent intricate motions. These enhanced codebooks are integrated into a generative masked transformer, which predicts masked motion token indices in a modality-agnostic manner. This enables the use of text-index pairs, generated from the 2D codebook and annotated motion videos, to further enhance the generator. Extensive empirical evaluations show that MoVT performs favorably against prior state-of-the-art methods across multiple key metrics.",
+        "source": "https://arxiv.org/abs/2609.14965v1"
+      },
+      "contributions": {
+        "items": [
+          "In summary, this paper makes the following key contributions: 1) We propose MoVT, a novel framework that leverages large-scale human action videos to enhance text-to-motion generation; 2) we introduce an effective cross-domain codebook mapping scheme that improves the representation capability of the 3D motion codebook; and 3) we develop a domain-agnostic training strategy for a masked transformer by jointly exploiting video-language pairs and 3D motion-text pairs."
+        ],
+        "source": "https://arxiv.org/html/2609.14965v1#S1.p6.1",
+        "status": "explicit"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "2610.20610": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2610.20610v2",
+      "abstract": {
+        "text": "Generating novel views from limited observations requires preserving both the appearance and spatial structure of a scene. Although recent approaches exploit fine-grained geometric cues, they do not explicitly model high-level semantic and spatial properties such as object identity, attributes, and inter-object relationships. In this work, we investigate whether 3D language understanding can provide complementary supervision for novel-view generation. We introduce Ask4NV, built on a pretrained unified multimodal model with a Mixture-of-Transformers (MoT) architecture. Our model incorporates camera geometry into both VAE and ViT representations and leverages understanding features during generation through joint self-attention with a modality-aware attention masking strategy. Experiments demonstrate strong image quality and geometric consistency in novel-view generation, alongside competitive 3D language understanding. Further analysis shows that joint training improves cross-view correspondence in VAE representations and richer spatial information.",
+        "source": "https://arxiv.org/abs/2610.20610v2"
+      },
+      "contributions": {
+        "items": [
+          "We propose Ask4NV, a framework that jointly learns novel-view generation and 3D language understanding to improve generation, with camera control and attention masking.",
+          "We analyze how joint learning changes the model’s internal visual representations through correspondence and depth probing.",
+          "We demonstrate through extensive experiments that learning 3D language understanding enhances novel-view generation."
+        ],
+        "source": "https://arxiv.org/html/2610.20610v2#S1.I1",
+        "status": "explicit"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "2612.32404": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.32404v1",
+      "abstract": {
+        "text": "Existing geometry backbone-based feed-forward neural rendering methods exhibit strong geometric modeling",
+        "source": "https://arxiv.org/abs/2612.32404v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "recovers a static 3D Gaussian representation from unposed multi-view images containing distractors."
+        ],
+        "source": "https://arxiv.org/html/2612.32404v1#S1.p4.1",
+        "status": "passage",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2612.36366": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.36366v1",
+      "abstract": {
+        "text": "Existing video generation models remain constrained in maintaining long-horizon consistency, frequently",
+        "source": "https://arxiv.org/abs/2612.36366v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "represents persistent scene state through compact scene code as an Implicit World Memory"
+        ],
+        "source": "https://arxiv.org/html/2612.36366v1#S1.p3.1",
+        "status": "passage",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2612.34577": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.34577v1",
+      "abstract": {
+        "text": "We present LLScenes, a collection of editable 3D scenes reconstructed from images of real environments. The models reproduce the captured views and provide a starting point for physical simulation. The first release includes 1,000 outdoor scenes from DL3DV and 1,000 indoor scenes from ScanNet++. For each scene, a coding agent estimates the layout from multiple views and writes Python code to construct the geometry, assign materials, and set up lighting. It then renders the scene from the original camera viewpoints and compares the results with the source images to guide further revisions. We review every scene manually before release. Each Blender project preserves the camera trajectory alongside the geometry, materials, and lighting. Users can edit individual objects, add joints and physical properties, and render the resulting changes from the original viewpoints.",
+        "source": "https://arxiv.org/abs/2612.34577v1"
+      },
+      "contributions": {
+        "items": [
+          "Recent work has shown that multimodal coding agents can construct and refine 3D scenes by writing and executing Blender scripts (Hu et al., 2024; Xue et al., 2026). In our workflow, the agent uses multiple views to establish the layout and build an initial model. It then renders the model from the estimated camera poses and compares the results with the corresponding photographs. Differences in contours, surface appearance, and shadows guide revisions to the geometry, materials, and lighting.",
+          "The first release of LLScenes includes 1,000 outdoor scenes from DL3DV and 1,000 indoor scenes from ScanNet++ (Ling et al., 2024; Yeshwanth et al., 2023). We manually review each scene before releasing its Blender project, GLB model, camera trajectory, and rendered video. Each project retains the meshes, materials, lighting, camera trajectory, and any volumetric objects used in the scene. In future releases, we plan to refine existing models and add new scenes."
+        ],
+        "source": "https://arxiv.org/html/2612.34577v1#S1.p5.1",
+        "status": "passage"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "2612.34164": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.34164v1",
+      "abstract": {
+        "text": "Coding agents are increasingly used to implement features and repair defects",
+        "source": "https://arxiv.org/abs/2612.34164v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "A benchmark for complete game-development requirements."
+        ],
+        "source": "https://arxiv.org/html/2612.34164v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      },
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    "2612.33100": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.33100v1",
+      "abstract": {
+        "text": "Robot policies need varied indoor worlds for training and unfamiliar layouts",
+        "source": "https://arxiv.org/abs/2612.33100v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "Naming the support preserves that intent when the furniture moves."
+        ],
+        "source": "https://arxiv.org/html/2612.33100v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2612.33372": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.33372v1",
+      "abstract": {
+        "text": "Coding agents create editable animations via iterative code-render-inspect loops, yet sustaining",
+        "source": "https://arxiv.org/abs/2612.33372v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce FrontierAnimation, a benchmark of 115 2D and 3D animation tasks"
+        ],
+        "source": "https://arxiv.org/html/2612.33372v1#S1.p6.1",
+        "status": "passage",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2612.35255": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.35255v1",
+      "abstract": {
+        "text": "Simulation question answering (QA) tests which properties of a simulated",
+        "source": "https://arxiv.org/abs/2612.35255v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "Our proposal is to make possible uses of the model explicit through question imagination."
+        ],
+        "source": "https://arxiv.org/html/2612.35255v1#S1.p4.1",
+        "status": "passage",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2608.04575": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2608.04575v2",
+      "abstract": {
+        "text": "Reliable physical reasoning from video requires understanding how objects move, interact,",
+        "source": "https://arxiv.org/abs/2608.04575v2",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "a training-free agentic framework that turns video into a reusable executable world"
+        ],
+        "source": "https://arxiv.org/html/2608.04575v2#S1.p6.1",
+        "status": "passage",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2608.07012": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2608.07012v1",
+      "abstract": {
+        "text": "Synthesizing a structured and editable 3D indoor scene from a few",
+        "source": "https://arxiv.org/html/2608.07012v1#abstract1.1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "infers executable structured scene programs from uncalibrated RGB images."
+        ],
+        "source": "https://arxiv.org/html/2608.07012v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2611.16221": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2611.16221v1",
+      "abstract": {
+        "text": "Generating diverse robot videos requires control over scene geometry, robot motion,",
+        "source": "https://arxiv.org/abs/2611.16221v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "a framework that converts multimodal task inputs into executable scene programs"
+        ],
+        "source": "https://arxiv.org/html/2611.16221v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      },
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/"
     }
   }
 }

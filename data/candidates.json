@@ -3746,5 +3746,93 @@
     "published": "2026-12-19",
     "status": "dismissed",
     "reason": "把已有的机器人状态和末端位姿按规则编码到像素，再从生成图像解析位姿，动作表示由人工指定。"
+  },
+  {
+    "title": "SpaCE-Eval: A Benchmark for Real-World Multi-Modal Reasoning",
+    "arxiv": "2612.33932",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.33932",
+    "published": "2026-12-21",
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "SpaCE-Eval已于2025年10月8日在OpenReview公开，早于本轮回查起点。https://openreview.net/forum?id=VAEkLS9VBr"
+  },
+  {
+    "title": "MultiLive: On-Policy Distillation of Video and Multi-View Priors for Multi-View Video Generation",
+    "arxiv": "2612.33958",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.33958",
+    "published": "2026-12-21",
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "MultiLive从相互独立的视频与多视图先验合成同步画面，未单独评估观测几何恢复或空间问答。"
+  },
+  {
+    "title": "ReFOCUS: Object-Centric Learning and Reframing for Multi-View Object Insertion",
+    "arxiv": "2612.33982",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.33982",
+    "published": "2026-12-21",
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "ReFOCUS在多视图编辑中保持插入物体的外观与位置，任务不检验由观测恢复场景几何或空间问答。"
+  },
+  {
+    "title": "A Mobility-Centered Survey of Federated Learning in Mobile Networks: Challenges, Taxonomy, Applications, and Open Issues",
+    "arxiv": "2612.34170",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.34170",
+    "published": "2026-12-21",
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "移动网络联邦学习综述。"
+  },
+  {
+    "title": "EXIST: Explicit-Guided Spatiotemporal Supervision for EEG Emotion Recognition",
+    "arxiv": "2612.34412",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.34412",
+    "published": "2026-12-21",
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "从脑电识别情绪。"
+  },
+  {
+    "title": "Angular Low-Frequency Modeling and Action Refinement for General Vision-and-Language Navigation",
+    "arxiv": "2612.34667",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.34667",
+    "published": "2026-12-21",
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "FLARE-Nav第3节的低频目标来自全景视觉特征，第四节检验导航控制，未单独评估几何重建或空间问答。"
+  },
+  {
+    "title": "MindShape: Superquadric-Constrained High-Fidelity 3D Reconstruction from fMRI",
+    "arxiv": "2612.35022",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.35022",
+    "published": "2026-12-21",
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "从脑成像信号解码形状，缺少视频或多视图观测。"
+  },
+  {
+    "title": "DR-JEPA: Dead Reckoning with JEPA World Models for Long-Horizon Manipulation under Unreliable Vision",
+    "arxiv": "2612.35193",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.35193",
+    "published": "2026-12-21",
+    "status": "dismissed",
+    "reason": "DR-JEPA第3节学习信念状态和子目标，逆动力学输出五步真实控制量，未从观测提取潜动作。"
+  },
+  {
+    "title": "PIVOT: Reference-Calibrated Progress from Vision-Language-Action Representations",
+    "arxiv": "2612.36440",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.36440",
+    "published": "2026-12-22",
+    "status": "dismissed",
+    "reason": "PIVOT第3节用冻结VLA的观测特征比对参考轨迹，输出进度分数，未学习动作表示。"
   }
 ]
