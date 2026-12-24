@@ -1,7 +1,7 @@
 "use strict";
 
 const groupNames = {
-  all: "全部论文", world: "潜动作世界模型", representation: "潜动作表示学习", policy: "潜动作策略与控制", code: "Code World Models", spatial: "空间重建与推理",
+  all: "全部论文", world: "潜动作世界模型", representation: "潜动作表示学习", policy: "潜动作策略与控制", code: "Code World Models", spatial: "空间重建与推理", related: "CWM相关工作",
 };
 const representations = { discrete: "离散动作", continuous: "连续动作", program: "可执行世界状态", other: "其他或未注明" };
 const catalog = document.querySelector("#paper-list");
@@ -172,9 +172,11 @@ function readStoredState() {
   }
 }
 
-function queueFor(name, paper) {
-  if (name === "inbox") return Date.parse(paper.added_at) >= Date.parse(readerState.since) && !readerState.processed[paper.id];
+/** Related work is available by explicit topic or bookmark, outside the main queues and counts. */
+function queueFor(name, paper, topic = "all") {
   if (name === "saved") return Boolean(readerState.saved[paper.id]);
+  if (paper.group === "related") return name === "all" && topic === "related";
+  if (name === "inbox") return Date.parse(paper.added_at) >= Date.parse(readerState.since) && !readerState.processed[paper.id];
   if (name === "latest") return latestIds.has(paper.id);
   return true;
 }
@@ -231,7 +233,7 @@ function paperRow(paper) {
     ? paper.tags?.filter(tag => ["联合方法", "单环节方法", "专项评测"].includes(tag)).join(" · ")
     : null;
   const topic = element("span", "row-topic " + paper.group,
-    scope || {world: "世界模型", representation: "表示学习", policy: "策略与控制", code: "代码世界模型", spatial: "空间重建与推理"}[paper.group]);
+    scope || {world: "世界模型", representation: "表示学习", policy: "策略与控制", code: "代码世界模型"}[paper.group] || groupNames[paper.group]);
   const authors = paper.authors;
   const anonymous = authors.length > 0 && anonymousAuthors(authors);
   const byline = anonymous ? "匿名投稿" : authors.length ? authors[0] + (authors.length > 1 ? " 等" : "") : "作者待核实";
@@ -292,7 +294,7 @@ function renderDetail() {
   save.setAttribute("aria-pressed", String(saved));
   save.textContent = saved ? "已留待精读" : "留待精读";
   const process = document.querySelector("#process-paper");
-  process.hidden = Date.parse(paper.added_at) < Date.parse(readerState.since);
+  process.hidden = paper.group === "related" || Date.parse(paper.added_at) < Date.parse(readerState.since);
   process.disabled = Boolean(readerState.processed[selectedId]);
   process.textContent = process.disabled ? "已处理" : "处理完，下一篇";
   document.querySelector("#read-fulltext").href = "./assets/fulltext.html?paper=" + encodeURIComponent(paper.id);
@@ -304,7 +306,7 @@ function render(preferredIndex = 0) {
   if (!catalogReady || desk.hidden) return;
   if (catalog.clientHeight) listScroll = catalog.scrollTop;
   const terms = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
-  visiblePapers = papers.filter(paper => queueFor(currentView, paper) && matches(paper, terms)).sort(comparePapers);
+  visiblePapers = papers.filter(paper => queueFor(currentView, paper, group.value) && matches(paper, terms)).sort(comparePapers);
   if (!visiblePapers.some(paper => paper.id === selectedId)) {
     selectedId = visiblePapers[Math.min(preferredIndex, visiblePapers.length - 1)]?.id ?? null;
   }
@@ -341,6 +343,7 @@ function catalogueRoute() {
 }
 
 function changeFilter() {
+  if (group.value === "related" && currentView !== "saved") currentView = "all";
   desk.classList.remove("detail-open");
   render();
   catalog.scrollTop = 0;
@@ -500,6 +503,11 @@ function restoreRoute() {
   }
   const topic = location.hash.match(/^#\/topic\/([a-z]+)$/)?.[1];
   if (topic && Object.hasOwn(groupNames, topic)) group.value = topic;
+  // Old paper links can carry the previous CWM filter or an inbox entry in browser history.
+  if (papersById.get(id)?.group === "related") {
+    if (currentView !== "saved" || !readerState.saved[id]) currentView = "all";
+    if (currentView === "all" || group.value === "code") group.value = "related";
+  }
   setSort(state?.sort ?? defaultSort[currentView]);
   selectedId = id || state?.id || null;
   desk.classList.toggle("detail-open", Boolean(id || state?.open));
@@ -674,10 +682,11 @@ async function loadPapers() {
   }
 
   // Each catalogue entry carries its admission time, including papers added by manual review.
-  const times = papers.map(paper => Date.parse(paper.added_at)).filter(Number.isFinite);
+  const mainPapers = papers.filter(paper => queueFor("all", paper));
+  const times = mainPapers.map(paper => Date.parse(paper.added_at)).filter(Number.isFinite);
   const newest = times.length ? Math.max(...times) : null;
   const latestAddedAt = newest === null ? null : new Date(newest).toISOString();
-  latestIds = new Set(papers.filter(paper => Date.parse(paper.added_at) === newest).map(paper => paper.id));
+  latestIds = new Set(mainPapers.filter(paper => Date.parse(paper.added_at) === newest).map(paper => paper.id));
   latestButton.hidden = !latestAddedAt;
   if (latestAddedAt) latestButton.textContent = "最近收录 " + dateFormat.format(new Date(latestAddedAt)) + " · " + latestIds.size + " 篇";
   const checkedAt = status.value?.last_checked_at;
@@ -692,7 +701,7 @@ async function loadPapers() {
   migratePreviewState();
   catalogReady = true;
   paperLoadFailed = false;
-  document.querySelector("#paper-total").textContent = " / " + numbers.format(papers.length);
+  document.querySelector("#paper-total").textContent = " / " + numbers.format(mainPapers.length);
   restoreRoute();
 }
 function hasStars(repo) {

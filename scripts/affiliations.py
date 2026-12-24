@@ -16,7 +16,7 @@ import time
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
-from collect import ROOT, atomic_write, read_json
+from collect import ACTIVE_GROUPS, ROOT, atomic_write, read_json
 
 
 class AuthorBlock(HTMLParser):
@@ -83,7 +83,7 @@ def enrich(root, wanted):
     entries = read_json(data / "affiliations.json", {})
     papers = read_json(data / "papers.json", [])
     known = {item["name"].casefold(): item for record in entries.values() for item in record["institutions"]}
-    missing = [p for p in papers if p.get("arxiv") and p["id"] not in entries
+    missing = [p for p in papers if p["group"] in ACTIVE_GROUPS and p.get("arxiv") and p["id"] not in entries
                and not any(re.search(r"\banonymous\b", a, re.I) for a in p.get("authors", []))
                and (not wanted or p["id"] in wanted)]
     added = 0

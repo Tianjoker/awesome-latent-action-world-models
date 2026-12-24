@@ -12,7 +12,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-from collect import GROUPS
+from collect import ACTIVE_GROUPS
 
 
 def check(briefs, papers):
@@ -75,8 +75,10 @@ def check(briefs, papers):
 
 def queue(papers, briefs, latest):
     """Show uncovered papers and flag an arXiv version newer than the reviewed one."""
-    backlog = {group: [] for group in GROUPS}
+    backlog = {group: [] for group in ACTIVE_GROUPS}
     for paper in sorted(papers.values(), key=lambda p: (p["added_at"], p["published"]), reverse=True):
+        if paper["group"] not in ACTIVE_GROUPS:
+            continue
         key = paper["id"]
         brief = briefs.get(key)
         if brief:

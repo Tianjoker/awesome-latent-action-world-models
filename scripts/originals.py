@@ -15,7 +15,7 @@ from urllib.error import URLError
 from urllib.parse import parse_qs, urlencode, urlsplit
 from urllib.request import Request, urlopen
 
-from collect import ROOT, atomic_write, canonical_arxiv, read_json
+from collect import ACTIVE_GROUPS, ROOT, atomic_write, canonical_arxiv, read_json
 
 DATA = ROOT / "data"
 OUTPUT = DATA / "originals.json"
@@ -107,6 +107,8 @@ def identity(paper, brief):
 def update(papers, briefs, records):
     """Enrich missing or revised papers; retain old excerpts under their original version."""
     for paper in papers:
+        if paper["group"] not in ACTIVE_GROUPS:
+            continue
         key = paper["id"]
         version, full, landing = identity(paper, briefs.get(key))
         old = records.get(key)

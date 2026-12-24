@@ -2,9 +2,13 @@
 
 [浏览论文网站](https://tianjoker.github.io/awesome-latent-action-world-models/) · [GitHub Stars 榜单](https://tianjoker.github.io/awesome-latent-action-world-models/#/leaderboard) · [推荐论文](https://github.com/Tianjoker/awesome-latent-action-world-models/issues/new)
 
-论文库跟踪潜动作、代码世界模型与视频空间理解，按每篇论文主要回答的问题分专题。**潜动作世界模型** 关注用动作预测未来画面或状态。**潜动作表示学习** 关注动作如何学出来、保留了哪些运动信息。**潜动作策略与控制** 关注机器人如何利用这些表示做规划或选动作。 **Code World Models** 收录以程序维护世界状态的方法，以及专门检验状态执行、干预或渲染忠实度的评测。按首次公开日期从2026年8月1日回查。
+论文库每日更新Code World Models与空间重建与推理两个专题。三个潜动作专题保留已收录论文与原文导读，暂停更新。
 
-[打开Code World Models专题](https://tianjoker.github.io/awesome-latent-action-world-models/#/topic/code)。选题从[参考目录](https://github.com/kj-chen666/Awesome-Code-World-Models)起步，交叉核对[可执行世界模型书目](https://github.com/yifliu3/awesome-code-world-models)和[另一份专题索引](https://github.com/FreedomIntelligence/Awesome-Code-World-Model)，以作者公开稿判断。程序应能执行世界规则、维护可编辑的状态，或生成随状态演进的渲染条件。专门评测这些环节的论文用「专题评测」标记，纯项目演示、通用代码测试与综述留在参考目录。此专题仅更新网站。
+[Code World Models主库](https://tianjoker.github.io/awesome-latent-action-world-models/#/topic/code) 收录由程序维护世界状态并驱动生成式画面的方法。审稿时先找出程序记录的对象与规则，再核实动作或时间如何改变它们，最后追踪生成模型怎样根据执行结果出图。专项评测须检验生成画面是否遵守程序状态，例如物体离开视野后再次出现，位置和外观能否延续。
+
+[CWM相关工作](https://tianjoker.github.io/awesome-latent-action-world-models/#/topic/related) 单独保留纯仿真、游戏开发评测等邻近研究。可从研究专题下拉菜单打开，原链接与收藏继续可用。默认列表、收件箱和榜单只展示主库。
+
+选题参考[代码世界模型目录](https://github.com/kj-chen666/Awesome-Code-World-Models)，交叉核对[可执行世界模型书目](https://github.com/yifliu3/awesome-code-world-models)和[另一份专题索引](https://github.com/FreedomIntelligence/Awesome-Code-World-Model)，以作者公开稿判断。
 
 [空间重建与推理专题](https://tianjoker.github.io/awesome-latent-action-world-models/#/topic/spatial) 从2026年8月1日回查公开视频与多视图研究。「联合方法」从视觉观测建立或提取几何信息，并在同一系统中用它回答空间问题，包括联合训练和外部几何工具两种做法。「单环节方法」聚焦几何重建或空间推理中的一项能力。「专项评测」提供检验这些能力的任务与评分规则，同一篇方法论文也可附此标签。逐篇说明模型能看到哪些帧、如何保存几何信息，以及实验如何检验空间理解。
 
@@ -186,63 +190,26 @@
 - 2023-12-17 · [Learning to Act without Actions](<https://arxiv.org/abs/2312.10812>) · [Code](<https://github.com/schmidtdominik/LAPO>)
 - 2018-05-21 · [Imitating Latent Policies from Observation](<https://arxiv.org/abs/1805.07914>) · [Code](<https://github.com/ashedwards/ILPO>)
 
-### Code World Models（162）
+### Code World Models（68）
 
-- 2026-12-23 · [Litchi: A Multiscale Agentic Simulator for Physical AI](<https://arxiv.org/pdf/2612.38163v1>) · [Project](<https://litchibot.com/world>) · 团队白皮书 · arXiv公开稿
 - 2026-12-22 · [Code as Memory: Succinct World Modeling for Long-Horizon Video Generation](<https://arxiv.org/abs/2612.36366>)
 - 2026-12-22 · [VoxWM: A Self-Evolving Voxel World Model](<https://arxiv.org/abs/2612.37697>)
-- 2026-12-21 · [LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans](<https://arxiv.org/abs/2612.34577>)
-- 2026-12-21 · [From Imagining Questions to Imagining Tools: Building Executable World Models for Simulation Question Answering](<https://arxiv.org/abs/2612.35255>) · [Code](<https://github.com/kauroy1994/imagine-tools>) · [Project](<https://kauroy1994.github.io/imagine-tools/>)
-- 2026-12-20 · [ScenePress: Fast, Low-Cost, Simulation-Ready Indoor Worlds from Lightweight LLMs](<https://arxiv.org/abs/2612.33100>)
-- 2026-12-20 · [FrontierAnimation: Benchmarking the Limits of Coding Agents on Complex 2D and 3D Animation Tasks](<https://arxiv.org/abs/2612.33372>)
-- 2026-12-18 · [ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback](<https://arxiv.org/abs/2612.31059>) · [Project](<https://execworld.github.io/>)
-- 2026-12-17 · [DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language](<https://arxiv.org/abs/2612.29442>) · [Code](<https://github.com/H-EmbodVis/DriveMirror>) · [Project](<https://h-embodvis.github.io/DriveMirror/>)
-- 2026-12-17 · [GameEvoBench: Evaluating Multimodal Coding Agents under Evolving Game Requirements](<https://arxiv.org/abs/2612.28293>) · [Project](<https://zhouthic13.github.io/GameEvoBench-website/>)
-- 2026-12-17 · [Do LLMs Need a Domain? Learning Action Models for Generalized Planning](<https://arxiv.org/abs/2612.28069>)
-- 2026-12-17 · [Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra](<https://arxiv.org/abs/2612.28251>) · [Code](<https://github.com/spencerjlsun/ego2robot-sim>) · [Project](<https://spencerjlsun.github.io/ego2robot-sim/>)
 - 2026-12-16 · [AuraWorld: An Agent Harness for Self-Evolving Code to World](<https://arxiv.org/abs/2612.26709>) · [Code](<https://github.com/NoizAI/AuraWorld>) · [Project](<https://auraworld-project.github.io/>)
 - 2026-12-16 · [WorldMax: Agentic Long Video Generation from a Code World](<https://arxiv.org/abs/2612.25832>) · [Code](<https://github.com/jankinf/WorldMax>)
-- 2026-12-16 · [3DSceneBench: Can Coding Agents Build Functional and Versatile 3D Worlds?](<https://arxiv.org/abs/2612.25847>) · [Code](<https://github.com/PranaLabs/3DSceneBench>) · [Project](<https://pranalabs.github.io/3DSceneBench/>)
 - 2026-12-15 · [CSVR: Code as a World Simulator, Video Models as Real-Time Renderers](<https://arxiv.org/abs/2612.25010>) · [Code](<https://github.com/yisuanwang/CSVR>) · [Project](<https://yisuanwang.github.io/CSVR>)
 - 2026-12-15 · [Film World Model: Films as Observations of Executable Worlds](<https://arxiv.org/abs/2612.24488>) · [Project](<https://filmworldmodel.github.io>)
-- 2026-12-15 · [Design2Real: Programmable Indoor Walkthrough Video Generation from Floor Plans](<https://arxiv.org/abs/2612.24569>) · [Code](<https://github.com/Westlake-AGI-Lab/Design2Real>) · [Project](<https://chenxi-song.github.io/design2real/>)
-- 2026-12-15 · [From Manuals to Worlds: Synthesizing Executable Enterprise Environments for LLM Agents](<https://arxiv.org/abs/2612.23819>)
 - 2026-12-15 · [Agentic Programming of Articulated Motion for Video Authoring and Editing](<https://arxiv.org/abs/2612.25288>) · [Project](<https://maxwelljon.es/agentic-motion/>)
-- 2026-12-14 · [4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling](<https://arxiv.org/abs/2612.22564>)
 - 2026-12-14 · [Just-in-Time Worlds: An Agentic World Model That Grows Where You Go](<https://arxiv.org/abs/2612.22951>) · [Code](<https://github.com/TencentARC/JiT-World>) · [Project](<https://volcverse.github.io/JiT-World/>)
 - 2026-12-14 · [HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds](<https://arxiv.org/abs/2612.22396>)
-- 2026-12-14 · [MARCS: Multi-Agent Reasoning for CARLA Simulations of Autonomous Driving from the Waymo Open Motion Dataset](<https://arxiv.org/abs/2612.22690>)
-- 2026-12-14 · [Code-as-VAE: Executable Program Latents for Video Reconstruction](<https://arxiv.org/abs/2612.22347>) · [Code](<https://github.com/yhz5613813/Code-as-VAE>)
 - 2026-12-13 · [EvolveWM: Sustaining Continuous World State Evolution in World Models](<https://arxiv.org/abs/2612.20739>) · [Project](<https://sanity2023.github.io/EvolveWM_Webpage/>)
-- 2026-12-13 · [ArtiLogic: Manual-Grounded Generation of 3D Appliances with Physically Executable Logic](<https://arxiv.org/abs/2612.20635>) · [Project](<https://jz-wu.github.io/artilogic/>)
-- 2026-12-13 · [CoReGen: Coupled Planning and Hierarchical Revision for Physically Interactive Building-Scale Scene Generation](<https://arxiv.org/abs/2612.21056>)
-- 2026-12-12 · [CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication](<https://arxiv.org/abs/2612.19738>) · [Code](<https://github.com/lzhangbj/CAESR-Bench>) · [Project](<https://caesr-bench.github.io>)
-- 2026-12-12 · [BlenderArena: A Professional-Pipeline Benchmark for 3D Agents](<https://arxiv.org/abs/2612.19785>) · [Code](<https://github.com/SeeleAI/BlenderArena>)
-- 2026-12-10 · [PhysCoder: Monocular Video-to-Simulation via Agentic Algorithm Discovery](<https://arxiv.org/abs/2612.16566>) · [Code](<https://github.com/davidfox-66/PhysCoder>) · [Project](<https://davidfox-66.github.io/PhysCoder>)
 - 2026-12-10 · [DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation](<https://arxiv.org/abs/2612.17071>) · [Code](<https://github.com/young-tianyi/driveverse>) · [Project](<https://young-tianyi.github.io/driveverse/>)
 - 2026-12-09 · [WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction](<https://arxiv.org/abs/2612.15307>)
-- 2026-12-09 · [MetaEnv: Scaling World Complexity in Tool Environment Synthesis](<https://arxiv.org/abs/2612.17495>)
 - 2026-12-08 · [WorldRehearsal: A Training-Free Agent System for Control and Memory in Video World Models](<https://arxiv.org/abs/2612.13168>) · [Code](<https://github.com/byb-eng/WorldRehearsal>) · [Project](<https://worldrehearsal.github.io/>)
-- 2026-12-08 · [SimNet++: From Real Captures to Physically Interactive Worlds](<https://arxiv.org/abs/2612.13621>) · [Project](<https://kaldir.vc.cit.tum.de/simnetpp>)
-- 2026-12-08 · [Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models](<https://arxiv.org/abs/2612.13701>) · [Project](<https://twin-in-the-loop.github.io/>)
-- 2026-12-07 · [RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation](<https://arxiv.org/abs/2612.10470>) · [Code](<https://github.com/Adonis-galaxy/RoboCodeVerse>) · [Project](<https://adonis-galaxy.github.io/RoboCodeVerse/>)
 - 2026-12-07 · [From Editable Task Rules to Robot Videos: A Spatiotemporal Code World Model](<https://arxiv.org/abs/2612.10326>) · [Code](<https://github.com/AricLau07/ST-CWM-A-Spatiotemporal-Code-World-Mode>) · [Project](<https://ariclau07.github.io/ST-CWM/>)
 - 2026-12-07 · [Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds](<https://arxiv.org/abs/2612.11222>) · [Project](<https://seoul-drive-model.github.io/>)
-- 2026-12-07 · [SceneFabric: Compiling Language into Executable Dynamic Scenes](<https://arxiv.org/abs/2612.11115>)
-- 2026-12-07 · [ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies](<https://arxiv.org/abs/2612.10888>) · [Code](<https://github.com/Yuanhong-Zheng/proxyeditor>) · [Project](<https://yuanhong-zheng.github.io/proxyeditor/>)
-- 2026-12-07 · [WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling](<https://arxiv.org/abs/2612.11702>) · [Code](<https://github.com/TencentARC/WorldRender>) · [Project](<https://luocfprime.github.io/WorldRender/>)
-- 2026-12-07 · [Programmatic Discovery of Physical Dynamics](<https://arxiv.org/abs/2612.11280>) · [Code](<https://github.com/SakanaAI/AutoSim>)
-- 2026-12-07 · [WorldBind: Explicit Correspondence Makes 4D Composition Easy](<https://arxiv.org/abs/2612.11686>) · [Project](<https://worldbind.github.io/>)
-- 2026-12-07 · [LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction](<https://arxiv.org/abs/2612.11071>) · [Code](<https://github.com/LynnReal-AI/LynnReal>)
-- 2026-12-07 · [Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction](<https://arxiv.org/abs/2612.10899>) · [Code](<https://github.com/adamcwan/mathes>) · [Project](<https://adamcwan.github.io/mathes-page/>)
-- 2026-12-07 · [UniGameBench: Unified Benchmark for Diverse Game Generation with Fine-Grained Vision-Grounded Verification](<https://arxiv.org/abs/2612.10323>)
 - 2026-12-06 · [Learning to Intervene: Execution-Grounded Policies for Counterfactual Traffic Video Editing](<https://arxiv.org/abs/2612.10094>)
-- 2026-12-06 · [Learning First-Order Symbolic Visual World Models for Multi-Skill Robot Manipulation](<https://arxiv.org/abs/2612.09464>)
-- 2026-12-05 · [GameRecon: Benchmarking and Advancing Interactive World Reconstruction through Recursive Self-Improvement](<https://arxiv.org/abs/2612.08539>) · [Project](<https://github.com/learnmorezhan/GameRecon>)
-- 2026-12-05 · [Harness4D: Closed-Loop 4D Perception, Physical Verification, and Interaction-Specific Refinement for Agentic Monocular Real2Sim](<https://arxiv.org/abs/2612.08678>) · [Code](<https://github.com/zcychar/Harness4D>)
 - 2026-12-04 · [Code-As-Policy Towards Agentic Generative Intelligence](<https://arxiv.org/abs/2612.06940>)
 - 2026-12-04 · [CodeV: Taming Video Generation via Agentic Coding](<https://arxiv.org/abs/2612.07890>) · [Code](<https://github.com/robingg1/CodeV>) · [Project](<https://codev-project.github.io/>)
-- 2026-12-04 · [EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model](<https://arxiv.org/abs/2612.07016>) · [Project](<https://li-yitong.github.io/EleNav/>)
 - 2026-12-04 · [Being Before Seeing: Persistent Video Worlds on Geometric Scaffolds](<https://arxiv.org/abs/2612.07009>) · [Project](<https://yihua7.github.io/OnTo-website/>)
 - 2026-12-03 · [Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming](<https://arxiv.org/abs/2612.05429>) · [Code](<https://github.com/shengshu-ai/Vidu-S3>) · [Project](<https://vidu.com/vidu-stream>)
 - 2026-12-03 · [MemCWM: Memory for Revisits in Code World Models](<https://arxiv.org/abs/2612.06486>) · [Code](<https://github.com/leduy99/MemCWM>) · [Project](<https://leduy99.github.io/MemCWM/>)
@@ -252,104 +219,47 @@
 - 2026-12-02 · [Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics](<https://arxiv.org/abs/2612.03471>) · [Code](<https://github.com/LiXin97/PhysVideo>) · [Project](<https://lixin.ai/PhysVideo/>)
 - 2026-12-02 · [UnboundRun: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory](<https://arxiv.org/abs/2612.02942>) · [Code](<https://github.com/YeyingLab/UnboundRun>) · [Project](<https://yeyinglab.github.io/UnboundRun/>)
 - 2026-12-01 · [PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization](<https://arxiv.org/abs/2612.02018>) · [Code](<https://github.com/PrevisWorld/PrevisWorld>) · [Project](<https://previsworld.github.io/>)
-- 2026-12-01 · [RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?](<https://arxiv.org/abs/2612.00957>) · [Code](<https://github.com/RoboSimReady/code>) · [Project](<https://robosimready.github.io>)
-- 2026-12-01 · [Loop2Scenic: A Self-Refining Agentic Framework with Closed-Loop Visual Feedback for Multimodal Safety-Critical Driving Scenario Generation](<https://arxiv.org/abs/2612.02878>) · [Project](<https://tum-avs.github.io/Loop2Scenic/>)
 - 2026-12-01 · [FastCWM: Streaming Code World Models That Learn from Their Own Renders](<https://arxiv.org/abs/2612.01144>) · [Code](<https://github.com/TingtingLiao/streaming-code-world-model>)
 - 2026-12-01 · [DominoPlanner: Making Physical Dynamics Programmable in Video Generation](<https://arxiv.org/abs/2612.02403>) · [Code](<https://github.com/inFaaa/DominoPlanner>) · [Project](<https://infaaa.github.io/DominoPlanner>)
-- 2026-11-30 · [Code2RSI: Towards Recursive Self-Improvement for Real-to-Sim Code World Models](<https://arxiv.org/abs/2611.40749>) · [Code](<https://github.com/AIGeeksGroup/Code2RSI>) · [Project](<https://aigeeksgroup.github.io/Code2RSI/>)
-- 2026-11-30 · [GameRecreationBench: Can Multimodal Coding Agents Recreate Games through Interactive Play?](<https://arxiv.org/abs/2611.41733>) · [Code](<https://github.com/GameRecreationBench/GameRecreationBench>) · [Project](<https://GameRecreationBench.github.io>)
-- 2026-11-30 · [RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?](<https://arxiv.org/abs/2611.41314>) · [Code](<https://github.com/JunhaoWu7/RIFT>) · [Project](<https://rift-team.github.io>)
-- 2026-11-30 · [Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds](<https://arxiv.org/abs/2611.41277>) · [Project](<https://aawangas.github.io/ref-renderer/>)
 - 2026-11-30 · [Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering](<https://arxiv.org/abs/2611.41729>) · [Code](<https://github.com/chenhongjin811/NavCWM-Code>) · [Project](<https://chenhongjin811.github.io/NavCWM/>)
 - 2026-11-30 · [StateStream: Agentic World-State Reasoning and Control for Interactive Long Video Generation](<https://arxiv.org/abs/2611.40451>) · [Code](<https://github.com/Colezwhy/StateStream>) · [Project](<https://colezwhy.github.io/statestream-page/>)
 - 2026-11-29 · [CineCoder: Training Visual Coding Agents via Agentic RL for Consistent Multi-Shot Video Generation](<https://arxiv.org/abs/2611.39699>)
-- 2026-11-28 · [AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?](<https://arxiv.org/abs/2611.38800>) · [Code](<https://github.com/InfRec-Cardinal/AAAWorld>) · [Project](<https://bench.cardinal-agi.com/aaaworld>)
-- 2026-11-27 · [Predictive Code Worlds: Write the World First, Then Predict It, for Robot Code Agents](<https://arxiv.org/abs/2611.36808>)
 - 2026-11-27 · [VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation](<https://arxiv.org/abs/2611.38151>) · [Code](<https://github.com/Steller-Chen/VideoRSI-code>) · [Project](<https://steller-chen.github.io/VideoRSI/>)
 - 2026-11-27 · [Mundo: Towards Customizable World Models](<https://arxiv.org/abs/2611.37932>) · [Code](<https://github.com/Luo-Yihang/Mundo>) · [Project](<https://mundo-world-model.github.io/>)
 - 2026-11-27 · [MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory](<https://arxiv.org/abs/2611.37359>) · [Project](<https://dantargaryen.github.io/memorenderer-project-page/>)
-- 2026-11-26 · [VideoCoS: When Do Executable World States Help Video Reasoning and Generation?](<https://arxiv.org/abs/2611.35375>) · [Code](<https://github.com/Yui010206/VideoCoS-code>) · [Project](<https://videocos.github.io/>)
-- 2026-11-26 · [From Watching to Playing: Auto-Playing Video Games with a Self-Constructed Code World Model](<https://arxiv.org/abs/2611.35702>)
-- 2026-11-26 · [EnRealWorld: 4D World Creation as Agentic Engineering](<https://arxiv.org/abs/2611.36327>) · [Code](<https://github.com/ZihanGuo1024/EnRealWorld>) · [Project](<https://zihanguo1024.github.io/EnRealWorld/>)
 - 2026-11-26 · [MaLiang: Painting Playable Game Worlds from Numbers](<https://arxiv.org/abs/2611.35782>) · [Code](<https://github.com/YeyingLab/MaLiang>) · [Project](<https://yeyinglab.github.io/MaLiang/>)
-- 2026-11-26 · [ReWorldBench: Evaluating Code-Based Reconstruction and Editing of Realistic 3D Scenes](<https://arxiv.org/abs/2611.36206>)
-- 2026-11-26 · [PlayCompass: Recursive Self-Improvement for Game Generation with Visually Grounded Evolving Rubrics](<https://arxiv.org/abs/2611.36378>) · [Code](<https://github.com/fuxiangzhai/PlayCompass>) · [Project](<https://fuxiangzhai.github.io/PlayCompass/>)
-- 2026-11-25 · [ProxyGenBench: Benchmarking Proxy-Guided Video Generation](<https://arxiv.org/abs/2611.34457>) · [Code](<https://github.com/2kxx/ProxyGenBench>) · [Project](<https://2kxx.github.io/ProxyGenBench/>)
-- 2026-11-25 · [Neural Rendering Compiler: Generative Video Models as Programmable Renderers](<https://arxiv.org/abs/2611.34680>) · [Project](<https://openraiser.github.io/NeurCo>)
 - 2026-11-25 · [DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering](<https://arxiv.org/abs/2611.34671>) · [Code](<https://github.com/RobbinW/DemoFoundry>) · [Project](<https://robbinw.github.io/DemoFoundry-Web/>)
-- 2026-11-25 · [WorldInteract: Controllable Streaming Video Generation for Multi-Material Interactions](<https://arxiv.org/abs/2611.34730>)
-- 2026-11-25 · [Rehearse in 3D, Render in 2D: Physically Consistent and Editable Robot World Models](<https://arxiv.org/abs/2611.34288>) · [Project](<https://metaengine-world.github.io/RehearsalWorld/>)
 - 2026-11-25 · [Toward Social World Models: Emergent Stories and Playable Cinematic Worlds](<https://arxiv.org/abs/2611.35062>) · [Project](<https://research.zoooo.ai/Zoooo-WM>)
 - 2026-11-24 · [A Mesh to Remember: Persistent Appearance for Interactive Video Worlds](<https://arxiv.org/abs/2611.32445>) · [Project](<https://research.nvidia.com/labs/sil/projects/m2r/>)
 - 2026-11-24 · [PhysMend: Verification-Guided Program Refinement for Physics-Aware Video Generation](<https://arxiv.org/abs/2611.32821>)
 - 2026-11-24 · [Simulator-as-Proxy World Model for Robot Manipulation](<https://arxiv.org/abs/2611.32786>) · [Code](<https://github.com/TingtingLiao/SimPWM>)
-- 2026-11-24 · [CodeWAM: A Code World Action Model for End-to-End Autonomous Driving](<https://arxiv.org/abs/2611.32483>)
-- 2026-11-24 · [Playfulness as Feedback for Agentic Game Development](<https://arxiv.org/abs/2611.33457>) · [Code](<https://github.com/showlab/Play2Evolve>) · [Project](<https://showlab.github.io/Play2Evolve/>)
-- 2026-11-23 · [CineAct: Interaction-State Agents for Playable, Branching Film Generation](<https://arxiv.org/abs/2611.30613>)
 - 2026-11-21 · [Eidetic Code World Model](<https://arxiv.org/abs/2611.28878>) · [Project](<https://gabrielinger.github.io/Eidetic-Code-World-Model/>)
 - 2026-11-20 · [Zing-1.0: A Playable World System Built on Controllable Rendering](<https://arxiv.org/abs/2611.27336>)
-- 2026-11-20 · [SceneRuler: Measuring Physical Quantities in Video via Minimal Sufficient Reconstruction](<https://arxiv.org/abs/2611.26994>)
-- 2026-11-19 · [SceneAnything: Agentic Reconstruction of Large-Scale Mesh Scenes from a Single Video](<https://arxiv.org/abs/2611.25340>)
 - 2026-11-18 · [WorldRuler: Interactive World Modeling under Configurable Rules](<https://arxiv.org/abs/2611.24869>) · [Project](<https://alaya-lab.github.io/WorldRuler>)
-- 2026-11-18 · [3D GameDev Arena: Benchmarking Coding Agents That Plan, Build, and Playtest extreme Long-Horizon Browser Games](<https://arxiv.org/abs/2611.24073>) · [Project](<https://baibizhe.github.io/gamearena/>)
 - 2026-11-17 · [Code World Model 2.0: Towards Infinite Controllable Video Generation](<https://arxiv.org/abs/2611.22925>) · [Code](<https://github.com/inclusionAI/CodeWorldModel>)
 - 2026-11-14 · [GameWM: Toward Next-Generation Video Games with Interaction-Centric World Models](<https://arxiv.org/abs/2611.19247>) · [Code](<https://github.com/hebing-sjtu/GameWM>) · [Project](<https://game-world-model.github.io/>)
-- 2026-11-13 · [OCTAVE: A Capability-Resolved Benchmark for End-to-End HTML5 Game Generation](<https://arxiv.org/abs/2611.17681>) · [Code](<https://github.com/rezona-ai/octave-bench>)
 - 2026-11-12 · [WorldDraft: If Code Builds the World, Can Video Models Just Render It?](<https://arxiv.org/abs/2611.16217>) · [Code](<https://github.com/KevinHuge/WorldDraft>) · [Project](<https://haroldchen19.github.io/WorldDraft-site/>)
 - 2026-11-12 · [BWM-Forge: Agentic World Programming for Embodied Intelligence](<https://arxiv.org/abs/2611.16221>) · [Code](<https://github.com/Lcixs/BWM-Forge>) · [Project](<https://bwm-forge.github.io/>)
 - 2026-11-11 · [CoCode-World: Shared 3D Proxy Representation for Multi-Player World Models](<https://arxiv.org/abs/2611.15602>) · [Project](<https://iapple233.github.io/CCW/>)
-- 2026-11-11 · [VibePrevisBench: Evaluating Agentic Coding for 4D Scene Generation in Blender](<https://arxiv.org/abs/2611.15789>) · [Code](<https://github.com/vibeprevisbench/vibeprevisbench>) · [Project](<https://vibeprevisbench.github.io/>)
-- 2026-11-08 · [Spatial Harness: Grounding Spatial Reasoning in Executable World States with Physics Engines](<https://arxiv.org/abs/2611.11344>) · [Code](<https://github.com/tmlr-group/Spatial-Harness>)
 - 2026-11-06 · [Video-Coder: Reinforcing Agentic Coding for Video Generation](<https://arxiv.org/abs/2611.09894>) · [Code](<https://github.com/CYWang735/Video-Coder>)
-- 2026-11-06 · [Frontier3DBench: Benchmarking Coding Agents for 3D Creation across Objects, Scenes, and Interactive Open Worlds](<https://arxiv.org/abs/2611.09017>) · [Code](<https://github.com/Einsia/Frontier3D>) · [Project](<https://lab.einsia.ai/frontier3dbench>)
 - 2026-10-29 · [Wizard: Manipulate Any World in Real Time via Agentic Control](<https://arxiv.org/abs/2610.40339>) · [Code](<https://github.com/YeyingLab/Wizard>) · [Project](<https://wyzardwu.github.io/wizard/>)
 - 2026-10-29 · [Fight World Model: Customizable Combat through Visual Interaction Proxies](<https://arxiv.org/abs/2610.40607>) · [Project](<https://fight-world-model.github.io/>)
-- 2026-10-29 · [Algebraic World Model: From Exploration to Proofs](<https://arxiv.org/abs/2610.40503>) · [Project](<https://ephemeral6.github.io/awm-site/>)
-- 2026-10-28 · [Cinematize from Unreal: Agentic Choreography for Controllable World Simulation](<https://arxiv.org/abs/2610.38468>)
 - 2026-10-26 · [BoxWorld: Let World Engines Control and Video Generators Render](<https://arxiv.org/abs/2610.36371>) · [Project](<https://boxworld-web.github.io>)
-- 2026-10-26 · [PhysEvolve: Verifier-grounded Self-evolution for Physical Reasoning with Executable Worlds](<https://arxiv.org/abs/2610.34921>) · [Code](<https://github.com/yelonhu/PhysEvolve>) · [Project](<https://yelonhu.github.io/physevolve-page/>)
-- 2026-10-24 · [Build, Don&#x27;t Play: Self-Improving LLM Research Agents Develop a Hearthstone Battlegrounds AI That Rivals Top Players](<https://arxiv.org/abs/2610.33845>)
-- 2026-10-23 · [Tempo-Zero: Recursive Self-Play in Executable Worlds for Video Reasoning](<https://arxiv.org/abs/2610.32433>) · [Code](<https://github.com/Alchemist-Jo/tempo-zero-code>) · [Project](<https://alchemist-jo.github.io/tempo-zero/>)
-- 2026-10-22 · [AnyGameRenderer: Entity-Consistent Generative Rendering Across Games and an Entity-Level Benchmark](<https://arxiv.org/abs/2610.31466>) · [Code](<https://github.com/AlayaLab/AnyGameRenderer>) · [Project](<https://alaya-lab.github.io/AnyGameRenderer/>)
-- 2026-10-22 · [WorldMirror: Agentic Real-to-Sim Generation of Interactive Worlds from In-the-Wild Robot Demonstrations](<https://arxiv.org/abs/2610.31834>) · [Project](<https://worldmirror-page.github.io/>)
 - 2026-10-20 · [Matrix-Game 4.0: Harnessing Video Models for Real-Time Playable Game Worlds](<https://arxiv.org/abs/2610.27999>) · [Code](<https://github.com/SkyworkAI/Matrix-Game>) · [Project](<https://matrix-game-v4-0.github.io/page/>)
-- 2026-10-20 · [SolarRenderer: Few-Step Generative Reference Rendering](<https://arxiv.org/abs/2610.28630>) · [Code](<https://github.com/Enderfga/SolarRenderer>) · [Project](<https://enderfga.cn/SolarRenderer>)
 - 2026-10-19 · [State World Models: Execute the Rules, Generate the Pixels](<https://arxiv.org/abs/2610.26811>) · [Code](<https://github.com/Zhangyr2022/StateWorldModel>) · [Project](<https://ivg-yanranzhang.github.io/StateWorldModel/>)
 - 2026-10-19 · [EdenLive: Real-Time Generative Rendering from Any Visual Reference](<https://arxiv.org/abs/2612.11880>) · [Code](<https://github.com/VAST-AI-Research/EdenLive>) · [Project](<https://vast-eden.ai/?p=edenlive>)
 - 2026-10-15 · [Mallea: Building, Steering, and Memorizing Worlds with Coding Agent](<https://arxiv.org/abs/2610.21283>) · [Project](<https://lxycopper.github.io/Mallea>)
 - 2026-10-14 · [Generative World Simulation with DAO and JING](<https://arxiv.org/abs/2610.19726>) · [Project](<https://xgenlabs.ai/research/generative-world-simulation>)
-- 2026-10-13 · [A Declared World Model: Language Models Write the Rules of the Scene They are Shown](<https://www.preprints.org/manuscript/202610.1139/v1>)
 - 2026-10-13 · [From Pixels to Executable Physics: Behavior-Grounded World Models for Embodied Action Consequence Prediction](<https://arxiv.org/abs/2610.17630>)
-- 2026-10-13 · [Write Once, Plan Many: Building Reusable Visual Planning Systems from One Scene](<https://arxiv.org/abs/2610.19234>)
-- 2026-10-13 · [Code2Worlds-2: Physically Plausible Agent Harness for Embodied World Simulation](<https://arxiv.org/abs/2610.17651>) · [Code](<https://github.com/AIGeeksGroup/Code2Worlds-2>) · [Project](<https://aigeeksgroup.github.io/Code2Worlds-2>)
-- 2026-10-10 · [ExeWorldBench: Benchmarking Code-Based Executable 3D World Modeling](<https://arxiv.org/abs/2610.15166>) · [Project](<https://helen1p.github.io/ExeWorldBench/>)
-- 2026-10-09 · [RoleWorld: Knowledge Transfer in World Modeling with Functional Role Abstractions](<https://arxiv.org/abs/2610.13172>)
 - 2026-10-08 · [AgentGarten: Code Worlds for Evolving Agents](<https://arxiv.org/abs/2610.12374>) · [Code](<https://github.com/MirroS-Lab/AgentGarten>) · [Project](<https://mirros-lab.github.io/agent-garten>)
-- 2026-10-08 · [Memento 3: Model-Based Recursive Self-Improvement through Reflective Rulebooks](<https://arxiv.org/abs/2610.11794>)
-- 2026-10-04 · [Code2Games: Enabling Coding Agents for Gaming World Generation](<https://arxiv.org/abs/2610.05033>) · [Code](<https://github.com/AIGeeksGroup/Code2Games>) · [Project](<https://aigeeksgroup.github.io/Code2Games>)
-- 2026-10-03 · [Video2World: Benchmarking Coding Agents for Interactive World Modeling from Embodied Videos](<https://arxiv.org/abs/2610.04432>) · [Code](<https://github.com/AetherLabsAI/Video2World>)
-- 2026-10-03 · [VibeArena: Self-Evolving Executable Worlds for Embodied Agents](<https://arxiv.org/abs/2612.32424>) · [OpenReview](<https://openreview.net/forum?id=64gLvkbg9D>) · ICLR 2027 公开投稿 · arXiv公开稿
-- 2026-10-03 · [GRACE-Bench: Can Coding Agents Make Game Systems Work Together?](<https://arxiv.org/abs/2612.34164>) · [Project](<https://huggingface.co/datasets/skylenage-ai/GraceBench>) · [OpenReview](<https://openreview.net/forum?id=KjHrTL5pzx>) · ICLR 2027 公开投稿 · arXiv公开稿
 - 2026-10-03 · [World Before Pixels: Agentic Physical Simulation for Text-to-Video Synthesis](<https://arxiv.org/abs/2612.37228>) · [Project](<https://generative-physics.github.io/world-before-pixels/>) · [OpenReview](<https://openreview.net/forum?id=p9iUCwQasD>) · ICLR 2027 公开投稿 · arXiv公开稿
-- 2026-10-03 · [GameCrafter: An Agentic Framework for Multi-Gameplay Game World Generation](<https://arxiv.org/abs/2612.31544>) · [OpenReview](<https://openreview.net/forum?id=4tTlL9JPPy>) · ICLR 2027 投稿已撤回 · arXiv公开稿
-- 2026-10-03 · [BlenderWorld: Benchmarking Visual Agents for 3D Creation from Real-World References](<https://arxiv.org/abs/2610.23986>) · [Code](<https://github.com/QwenLM/BlenderWorld>) · [Project](<https://blenderworld.github.io/>) · [OpenReview](<https://openreview.net/forum?id=Nim9ZlB2Tu>) · ICLR 2027 公开投稿 · arXiv公开稿
 - 2026-10-01 · [PROWBench: Do Video Models Render What the Program Specifies?](<https://arxiv.org/abs/2610.02205>) · [Code](<https://github.com/alaya-lab/PROWBench>)
 - 2026-10-01 · [Oneira: From Open-Ended Generation to Open-World Interaction in Video World Models](<https://arxiv.org/abs/2610.01614>) · [Code](<https://github.com/Madaoer/Oneira>) · [Project](<https://madaoer.github.io/projects/oneira/>)
-- 2026-10-01 · [World Editing: Intervening on Executable Worlds at Increasing Depth](<https://arxiv.org/abs/2610.02331>)
-- 2026-09-30 · [Schema: Discovering Unknown Environments via Agentic Program Induction](<https://arxiv.org/abs/2609.39140>) · [Project](<https://schema-harness.github.io/>)
-- 2026-09-30 · [Kepler: Auditable World Models for ARC-AGI-3](<https://arxiv.org/abs/2610.00834>)
-- 2026-09-28 · [EMPIRIC: Experiment-Driven Learning of Residual World Models for Robot Planning](<https://arxiv.org/abs/2609.35047>) · [Project](<https://yichao-liang.github.io/empiric>)
 - 2026-09-22 · [GameDirector: Decoupling Gameplay Logic from Rendering for Player-Configurable Game World Models](<https://arxiv.org/abs/2609.25652>) · [Code](<https://github.com/Jimntu/GameDirector_code>) · [Project](<https://jimntu.github.io/gamedirector/>)
 - 2026-09-22 · [Code Plans, Diffusion Renders: Open-Ended Generative World Modeling](<https://arxiv.org/abs/2609.26458>) · [Code](<https://github.com/BecauseImBatman0/CoDeR>) · [Project](<https://becauseimbatman0.github.io/CoDeR>) · [OpenReview](<https://openreview.net/forum?id=im5vpNvaeG>) · ICLR 2027 公开投稿 · arXiv公开稿
-- 2026-09-10 · [Recursive Code World Models: Building Complex Worlds through Recursive Scene Programs](<https://arxiv.org/abs/2609.11499>) · [Code](<https://github.com/ZhiqiLi-CG/RecursiveCWM_code>) · [Project](<https://zhiqili-cg.github.io/RecursiveCWM>)
 - 2026-09-09 · [Programmable World Model](<https://arxiv.org/abs/2609.10540>) · [Project](<https://alaya-lab.github.io/pwm>)
 - 2026-08-27 · [Magpie: Real-Time World Renderer for Interactive Games](<https://arxiv.org/abs/2608.27168>)
-- 2026-08-27 · [Code as Worlds: Agentic Discovery of Executable World Representations for Physical Reasoning](<https://arxiv.org/abs/2608.27549>) · [Code](<https://github.com/mirros-lab/code-as-world>) · [Project](<https://mirros-lab.github.io/code-as-world/>)
 - 2026-08-26 · [Code World Model: Coding Agent as World Brain](<https://arxiv.org/abs/2608.25927>) · [Code](<https://github.com/buaacyw/code-world-model>) · [Project](<https://buaacyw.github.io/cwm/>)
-- 2026-08-14 · [Twin: Playing an Unknown Game with a Test-Time Digital Twin](<https://arxiv.org/abs/2608.14490>)
-- 2026-08-07 · [Scenix: Sparse-View 3D Scene Reconstruction via Executable Scene Programs](<https://arxiv.org/abs/2608.07012>)
-- 2026-08-06 · [AppDeltaWorld: Transition-Grounded Delta Code World Model for Mobile GUI Agents](<https://arxiv.org/abs/2608.05891>)
-- 2026-08-05 · [PhysMind: From Video to Executable Worlds for Training-Free Physical Reasoning](<https://arxiv.org/abs/2608.04575>) · [Code](<https://github.com/PIER-Lab/PhysMind>) · [Project](<https://physmind.github.io/>) · AAAI 2027录用
 
 ### 空间重建与推理（231）
 
@@ -585,27 +495,124 @@
 - 2026-08-11 · [Multi-View Relational Distillation for Spatial Reasoning with Vision-Language Models](<https://arxiv.org/abs/2608.10864>) · [Code](<https://github.com/kietngt00/MVRD>) · [OpenReview](<https://openreview.net/forum?id=VZx7BlptSD>) · NeurIPS 2026 Poster · arXiv公开稿
 - 2026-08-06 · [GST-Bench: Can VLMs Develop Global Spatial Awareness from Video?](<https://arxiv.org/abs/2608.05747>) · [Code](<https://github.com/qwerirwq/GST-Bench>) · [Project](<https://qwerirwq.github.io/GST-Bench/>)
 
+### CWM相关工作（94）
+
+- 2026-12-23 · [Litchi: A Multiscale Agentic Simulator for Physical AI](<https://arxiv.org/pdf/2612.38163v1>) · [Project](<https://litchibot.com/world>) · 团队白皮书 · arXiv公开稿
+- 2026-12-21 · [LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans](<https://arxiv.org/abs/2612.34577>)
+- 2026-12-21 · [From Imagining Questions to Imagining Tools: Building Executable World Models for Simulation Question Answering](<https://arxiv.org/abs/2612.35255>) · [Code](<https://github.com/kauroy1994/imagine-tools>) · [Project](<https://kauroy1994.github.io/imagine-tools/>)
+- 2026-12-20 · [ScenePress: Fast, Low-Cost, Simulation-Ready Indoor Worlds from Lightweight LLMs](<https://arxiv.org/abs/2612.33100>)
+- 2026-12-20 · [FrontierAnimation: Benchmarking the Limits of Coding Agents on Complex 2D and 3D Animation Tasks](<https://arxiv.org/abs/2612.33372>)
+- 2026-12-18 · [ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback](<https://arxiv.org/abs/2612.31059>) · [Project](<https://execworld.github.io/>)
+- 2026-12-17 · [DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language](<https://arxiv.org/abs/2612.29442>) · [Code](<https://github.com/H-EmbodVis/DriveMirror>) · [Project](<https://h-embodvis.github.io/DriveMirror/>)
+- 2026-12-17 · [GameEvoBench: Evaluating Multimodal Coding Agents under Evolving Game Requirements](<https://arxiv.org/abs/2612.28293>) · [Project](<https://zhouthic13.github.io/GameEvoBench-website/>)
+- 2026-12-17 · [Do LLMs Need a Domain? Learning Action Models for Generalized Planning](<https://arxiv.org/abs/2612.28069>)
+- 2026-12-17 · [Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra](<https://arxiv.org/abs/2612.28251>) · [Code](<https://github.com/spencerjlsun/ego2robot-sim>) · [Project](<https://spencerjlsun.github.io/ego2robot-sim/>)
+- 2026-12-16 · [3DSceneBench: Can Coding Agents Build Functional and Versatile 3D Worlds?](<https://arxiv.org/abs/2612.25847>) · [Code](<https://github.com/PranaLabs/3DSceneBench>) · [Project](<https://pranalabs.github.io/3DSceneBench/>)
+- 2026-12-15 · [Design2Real: Programmable Indoor Walkthrough Video Generation from Floor Plans](<https://arxiv.org/abs/2612.24569>) · [Code](<https://github.com/Westlake-AGI-Lab/Design2Real>) · [Project](<https://chenxi-song.github.io/design2real/>)
+- 2026-12-15 · [From Manuals to Worlds: Synthesizing Executable Enterprise Environments for LLM Agents](<https://arxiv.org/abs/2612.23819>)
+- 2026-12-14 · [4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling](<https://arxiv.org/abs/2612.22564>)
+- 2026-12-14 · [MARCS: Multi-Agent Reasoning for CARLA Simulations of Autonomous Driving from the Waymo Open Motion Dataset](<https://arxiv.org/abs/2612.22690>)
+- 2026-12-14 · [Code-as-VAE: Executable Program Latents for Video Reconstruction](<https://arxiv.org/abs/2612.22347>) · [Code](<https://github.com/yhz5613813/Code-as-VAE>)
+- 2026-12-13 · [ArtiLogic: Manual-Grounded Generation of 3D Appliances with Physically Executable Logic](<https://arxiv.org/abs/2612.20635>) · [Project](<https://jz-wu.github.io/artilogic/>)
+- 2026-12-13 · [CoReGen: Coupled Planning and Hierarchical Revision for Physically Interactive Building-Scale Scene Generation](<https://arxiv.org/abs/2612.21056>)
+- 2026-12-12 · [CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication](<https://arxiv.org/abs/2612.19738>) · [Code](<https://github.com/lzhangbj/CAESR-Bench>) · [Project](<https://caesr-bench.github.io>)
+- 2026-12-12 · [BlenderArena: A Professional-Pipeline Benchmark for 3D Agents](<https://arxiv.org/abs/2612.19785>) · [Code](<https://github.com/SeeleAI/BlenderArena>)
+- 2026-12-10 · [PhysCoder: Monocular Video-to-Simulation via Agentic Algorithm Discovery](<https://arxiv.org/abs/2612.16566>) · [Code](<https://github.com/davidfox-66/PhysCoder>) · [Project](<https://davidfox-66.github.io/PhysCoder>)
+- 2026-12-09 · [MetaEnv: Scaling World Complexity in Tool Environment Synthesis](<https://arxiv.org/abs/2612.17495>)
+- 2026-12-08 · [SimNet++: From Real Captures to Physically Interactive Worlds](<https://arxiv.org/abs/2612.13621>) · [Project](<https://kaldir.vc.cit.tum.de/simnetpp>)
+- 2026-12-08 · [Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models](<https://arxiv.org/abs/2612.13701>) · [Project](<https://twin-in-the-loop.github.io/>)
+- 2026-12-07 · [RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation](<https://arxiv.org/abs/2612.10470>) · [Code](<https://github.com/Adonis-galaxy/RoboCodeVerse>) · [Project](<https://adonis-galaxy.github.io/RoboCodeVerse/>)
+- 2026-12-07 · [SceneFabric: Compiling Language into Executable Dynamic Scenes](<https://arxiv.org/abs/2612.11115>)
+- 2026-12-07 · [ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies](<https://arxiv.org/abs/2612.10888>) · [Code](<https://github.com/Yuanhong-Zheng/proxyeditor>) · [Project](<https://yuanhong-zheng.github.io/proxyeditor/>)
+- 2026-12-07 · [WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling](<https://arxiv.org/abs/2612.11702>) · [Code](<https://github.com/TencentARC/WorldRender>) · [Project](<https://luocfprime.github.io/WorldRender/>)
+- 2026-12-07 · [Programmatic Discovery of Physical Dynamics](<https://arxiv.org/abs/2612.11280>) · [Code](<https://github.com/SakanaAI/AutoSim>)
+- 2026-12-07 · [WorldBind: Explicit Correspondence Makes 4D Composition Easy](<https://arxiv.org/abs/2612.11686>) · [Project](<https://worldbind.github.io/>)
+- 2026-12-07 · [LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction](<https://arxiv.org/abs/2612.11071>) · [Code](<https://github.com/LynnReal-AI/LynnReal>)
+- 2026-12-07 · [Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction](<https://arxiv.org/abs/2612.10899>) · [Code](<https://github.com/adamcwan/mathes>) · [Project](<https://adamcwan.github.io/mathes-page/>)
+- 2026-12-07 · [UniGameBench: Unified Benchmark for Diverse Game Generation with Fine-Grained Vision-Grounded Verification](<https://arxiv.org/abs/2612.10323>)
+- 2026-12-06 · [Learning First-Order Symbolic Visual World Models for Multi-Skill Robot Manipulation](<https://arxiv.org/abs/2612.09464>)
+- 2026-12-05 · [GameRecon: Benchmarking and Advancing Interactive World Reconstruction through Recursive Self-Improvement](<https://arxiv.org/abs/2612.08539>) · [Project](<https://github.com/learnmorezhan/GameRecon>)
+- 2026-12-05 · [Harness4D: Closed-Loop 4D Perception, Physical Verification, and Interaction-Specific Refinement for Agentic Monocular Real2Sim](<https://arxiv.org/abs/2612.08678>) · [Code](<https://github.com/zcychar/Harness4D>)
+- 2026-12-04 · [EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model](<https://arxiv.org/abs/2612.07016>) · [Project](<https://li-yitong.github.io/EleNav/>)
+- 2026-12-01 · [RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?](<https://arxiv.org/abs/2612.00957>) · [Code](<https://github.com/RoboSimReady/code>) · [Project](<https://robosimready.github.io>)
+- 2026-12-01 · [Loop2Scenic: A Self-Refining Agentic Framework with Closed-Loop Visual Feedback for Multimodal Safety-Critical Driving Scenario Generation](<https://arxiv.org/abs/2612.02878>) · [Project](<https://tum-avs.github.io/Loop2Scenic/>)
+- 2026-11-30 · [Code2RSI: Towards Recursive Self-Improvement for Real-to-Sim Code World Models](<https://arxiv.org/abs/2611.40749>) · [Code](<https://github.com/AIGeeksGroup/Code2RSI>) · [Project](<https://aigeeksgroup.github.io/Code2RSI/>)
+- 2026-11-30 · [GameRecreationBench: Can Multimodal Coding Agents Recreate Games through Interactive Play?](<https://arxiv.org/abs/2611.41733>) · [Code](<https://github.com/GameRecreationBench/GameRecreationBench>) · [Project](<https://GameRecreationBench.github.io>)
+- 2026-11-30 · [RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?](<https://arxiv.org/abs/2611.41314>) · [Code](<https://github.com/JunhaoWu7/RIFT>) · [Project](<https://rift-team.github.io>)
+- 2026-11-30 · [Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds](<https://arxiv.org/abs/2611.41277>) · [Project](<https://aawangas.github.io/ref-renderer/>)
+- 2026-11-28 · [AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?](<https://arxiv.org/abs/2611.38800>) · [Code](<https://github.com/InfRec-Cardinal/AAAWorld>) · [Project](<https://bench.cardinal-agi.com/aaaworld>)
+- 2026-11-27 · [Predictive Code Worlds: Write the World First, Then Predict It, for Robot Code Agents](<https://arxiv.org/abs/2611.36808>)
+- 2026-11-26 · [VideoCoS: When Do Executable World States Help Video Reasoning and Generation?](<https://arxiv.org/abs/2611.35375>) · [Code](<https://github.com/Yui010206/VideoCoS-code>) · [Project](<https://videocos.github.io/>)
+- 2026-11-26 · [From Watching to Playing: Auto-Playing Video Games with a Self-Constructed Code World Model](<https://arxiv.org/abs/2611.35702>)
+- 2026-11-26 · [EnRealWorld: 4D World Creation as Agentic Engineering](<https://arxiv.org/abs/2611.36327>) · [Code](<https://github.com/ZihanGuo1024/EnRealWorld>) · [Project](<https://zihanguo1024.github.io/EnRealWorld/>)
+- 2026-11-26 · [ReWorldBench: Evaluating Code-Based Reconstruction and Editing of Realistic 3D Scenes](<https://arxiv.org/abs/2611.36206>)
+- 2026-11-26 · [PlayCompass: Recursive Self-Improvement for Game Generation with Visually Grounded Evolving Rubrics](<https://arxiv.org/abs/2611.36378>) · [Code](<https://github.com/fuxiangzhai/PlayCompass>) · [Project](<https://fuxiangzhai.github.io/PlayCompass/>)
+- 2026-11-25 · [ProxyGenBench: Benchmarking Proxy-Guided Video Generation](<https://arxiv.org/abs/2611.34457>) · [Code](<https://github.com/2kxx/ProxyGenBench>) · [Project](<https://2kxx.github.io/ProxyGenBench/>)
+- 2026-11-25 · [Neural Rendering Compiler: Generative Video Models as Programmable Renderers](<https://arxiv.org/abs/2611.34680>) · [Project](<https://openraiser.github.io/NeurCo>)
+- 2026-11-25 · [WorldInteract: Controllable Streaming Video Generation for Multi-Material Interactions](<https://arxiv.org/abs/2611.34730>)
+- 2026-11-25 · [Rehearse in 3D, Render in 2D: Physically Consistent and Editable Robot World Models](<https://arxiv.org/abs/2611.34288>) · [Project](<https://metaengine-world.github.io/RehearsalWorld/>)
+- 2026-11-24 · [CodeWAM: A Code World Action Model for End-to-End Autonomous Driving](<https://arxiv.org/abs/2611.32483>)
+- 2026-11-24 · [Playfulness as Feedback for Agentic Game Development](<https://arxiv.org/abs/2611.33457>) · [Code](<https://github.com/showlab/Play2Evolve>) · [Project](<https://showlab.github.io/Play2Evolve/>)
+- 2026-11-23 · [CineAct: Interaction-State Agents for Playable, Branching Film Generation](<https://arxiv.org/abs/2611.30613>)
+- 2026-11-20 · [SceneRuler: Measuring Physical Quantities in Video via Minimal Sufficient Reconstruction](<https://arxiv.org/abs/2611.26994>)
+- 2026-11-19 · [SceneAnything: Agentic Reconstruction of Large-Scale Mesh Scenes from a Single Video](<https://arxiv.org/abs/2611.25340>)
+- 2026-11-18 · [3D GameDev Arena: Benchmarking Coding Agents That Plan, Build, and Playtest extreme Long-Horizon Browser Games](<https://arxiv.org/abs/2611.24073>) · [Project](<https://baibizhe.github.io/gamearena/>)
+- 2026-11-13 · [OCTAVE: A Capability-Resolved Benchmark for End-to-End HTML5 Game Generation](<https://arxiv.org/abs/2611.17681>) · [Code](<https://github.com/rezona-ai/octave-bench>)
+- 2026-11-11 · [VibePrevisBench: Evaluating Agentic Coding for 4D Scene Generation in Blender](<https://arxiv.org/abs/2611.15789>) · [Code](<https://github.com/vibeprevisbench/vibeprevisbench>) · [Project](<https://vibeprevisbench.github.io/>)
+- 2026-11-08 · [Spatial Harness: Grounding Spatial Reasoning in Executable World States with Physics Engines](<https://arxiv.org/abs/2611.11344>) · [Code](<https://github.com/tmlr-group/Spatial-Harness>)
+- 2026-11-06 · [Frontier3DBench: Benchmarking Coding Agents for 3D Creation across Objects, Scenes, and Interactive Open Worlds](<https://arxiv.org/abs/2611.09017>) · [Code](<https://github.com/Einsia/Frontier3D>) · [Project](<https://lab.einsia.ai/frontier3dbench>)
+- 2026-10-29 · [Algebraic World Model: From Exploration to Proofs](<https://arxiv.org/abs/2610.40503>) · [Project](<https://ephemeral6.github.io/awm-site/>)
+- 2026-10-28 · [Cinematize from Unreal: Agentic Choreography for Controllable World Simulation](<https://arxiv.org/abs/2610.38468>)
+- 2026-10-26 · [PhysEvolve: Verifier-grounded Self-evolution for Physical Reasoning with Executable Worlds](<https://arxiv.org/abs/2610.34921>) · [Code](<https://github.com/yelonhu/PhysEvolve>) · [Project](<https://yelonhu.github.io/physevolve-page/>)
+- 2026-10-24 · [Build, Don&#x27;t Play: Self-Improving LLM Research Agents Develop a Hearthstone Battlegrounds AI That Rivals Top Players](<https://arxiv.org/abs/2610.33845>)
+- 2026-10-23 · [Tempo-Zero: Recursive Self-Play in Executable Worlds for Video Reasoning](<https://arxiv.org/abs/2610.32433>) · [Code](<https://github.com/Alchemist-Jo/tempo-zero-code>) · [Project](<https://alchemist-jo.github.io/tempo-zero/>)
+- 2026-10-22 · [AnyGameRenderer: Entity-Consistent Generative Rendering Across Games and an Entity-Level Benchmark](<https://arxiv.org/abs/2610.31466>) · [Code](<https://github.com/AlayaLab/AnyGameRenderer>) · [Project](<https://alaya-lab.github.io/AnyGameRenderer/>)
+- 2026-10-22 · [WorldMirror: Agentic Real-to-Sim Generation of Interactive Worlds from In-the-Wild Robot Demonstrations](<https://arxiv.org/abs/2610.31834>) · [Project](<https://worldmirror-page.github.io/>)
+- 2026-10-20 · [SolarRenderer: Few-Step Generative Reference Rendering](<https://arxiv.org/abs/2610.28630>) · [Code](<https://github.com/Enderfga/SolarRenderer>) · [Project](<https://enderfga.cn/SolarRenderer>)
+- 2026-10-13 · [A Declared World Model: Language Models Write the Rules of the Scene They are Shown](<https://www.preprints.org/manuscript/202610.1139/v1>)
+- 2026-10-13 · [Write Once, Plan Many: Building Reusable Visual Planning Systems from One Scene](<https://arxiv.org/abs/2610.19234>)
+- 2026-10-13 · [Code2Worlds-2: Physically Plausible Agent Harness for Embodied World Simulation](<https://arxiv.org/abs/2610.17651>) · [Code](<https://github.com/AIGeeksGroup/Code2Worlds-2>) · [Project](<https://aigeeksgroup.github.io/Code2Worlds-2>)
+- 2026-10-10 · [ExeWorldBench: Benchmarking Code-Based Executable 3D World Modeling](<https://arxiv.org/abs/2610.15166>) · [Project](<https://helen1p.github.io/ExeWorldBench/>)
+- 2026-10-09 · [RoleWorld: Knowledge Transfer in World Modeling with Functional Role Abstractions](<https://arxiv.org/abs/2610.13172>)
+- 2026-10-08 · [Memento 3: Model-Based Recursive Self-Improvement through Reflective Rulebooks](<https://arxiv.org/abs/2610.11794>)
+- 2026-10-04 · [Code2Games: Enabling Coding Agents for Gaming World Generation](<https://arxiv.org/abs/2610.05033>) · [Code](<https://github.com/AIGeeksGroup/Code2Games>) · [Project](<https://aigeeksgroup.github.io/Code2Games>)
+- 2026-10-03 · [Video2World: Benchmarking Coding Agents for Interactive World Modeling from Embodied Videos](<https://arxiv.org/abs/2610.04432>) · [Code](<https://github.com/AetherLabsAI/Video2World>)
+- 2026-10-03 · [VibeArena: Self-Evolving Executable Worlds for Embodied Agents](<https://arxiv.org/abs/2612.32424>) · [OpenReview](<https://openreview.net/forum?id=64gLvkbg9D>) · ICLR 2027 公开投稿 · arXiv公开稿
+- 2026-10-03 · [GRACE-Bench: Can Coding Agents Make Game Systems Work Together?](<https://arxiv.org/abs/2612.34164>) · [Project](<https://huggingface.co/datasets/skylenage-ai/GraceBench>) · [OpenReview](<https://openreview.net/forum?id=KjHrTL5pzx>) · ICLR 2027 公开投稿 · arXiv公开稿
+- 2026-10-03 · [GameCrafter: An Agentic Framework for Multi-Gameplay Game World Generation](<https://arxiv.org/abs/2612.31544>) · [OpenReview](<https://openreview.net/forum?id=4tTlL9JPPy>) · ICLR 2027 投稿已撤回 · arXiv公开稿
+- 2026-10-03 · [BlenderWorld: Benchmarking Visual Agents for 3D Creation from Real-World References](<https://arxiv.org/abs/2610.23986>) · [Code](<https://github.com/QwenLM/BlenderWorld>) · [Project](<https://blenderworld.github.io/>) · [OpenReview](<https://openreview.net/forum?id=Nim9ZlB2Tu>) · ICLR 2027 公开投稿 · arXiv公开稿
+- 2026-10-01 · [World Editing: Intervening on Executable Worlds at Increasing Depth](<https://arxiv.org/abs/2610.02331>)
+- 2026-09-30 · [Schema: Discovering Unknown Environments via Agentic Program Induction](<https://arxiv.org/abs/2609.39140>) · [Project](<https://schema-harness.github.io/>)
+- 2026-09-30 · [Kepler: Auditable World Models for ARC-AGI-3](<https://arxiv.org/abs/2610.00834>)
+- 2026-09-28 · [EMPIRIC: Experiment-Driven Learning of Residual World Models for Robot Planning](<https://arxiv.org/abs/2609.35047>) · [Project](<https://yichao-liang.github.io/empiric>)
+- 2026-09-10 · [Recursive Code World Models: Building Complex Worlds through Recursive Scene Programs](<https://arxiv.org/abs/2609.11499>) · [Code](<https://github.com/ZhiqiLi-CG/RecursiveCWM_code>) · [Project](<https://zhiqili-cg.github.io/RecursiveCWM>)
+- 2026-08-27 · [Code as Worlds: Agentic Discovery of Executable World Representations for Physical Reasoning](<https://arxiv.org/abs/2608.27549>) · [Code](<https://github.com/mirros-lab/code-as-world>) · [Project](<https://mirros-lab.github.io/code-as-world/>)
+- 2026-08-14 · [Twin: Playing an Unknown Game with a Test-Time Digital Twin](<https://arxiv.org/abs/2608.14490>)
+- 2026-08-07 · [Scenix: Sparse-View 3D Scene Reconstruction via Executable Scene Programs](<https://arxiv.org/abs/2608.07012>)
+- 2026-08-06 · [AppDeltaWorld: Transition-Grounded Delta Code World Model for Mobile GUI Agents](<https://arxiv.org/abs/2608.05891>)
+- 2026-08-05 · [PhysMind: From Video to Executable Worlds for Training-Free Physical Reasoning](<https://arxiv.org/abs/2608.04575>) · [Code](<https://github.com/PIER-Lab/PhysMind>) · [Project](<https://physmind.github.io/>) · AAAI 2027录用
+
 <!-- papers:end -->
 
 ## 推荐论文
 
-欢迎通过Issue提供论文原文，写一句话说明动作从哪里学来、后续模型用它做什么。有官方代码或项目页也可以附上。可以通过PR补充 [论文清单](data/papers.json) 和 [署名单位](data/affiliations.json)。每篇指定一个专题，模型类型与研究标签可以有多个。arXiv题录保留无版本号的编号，公开的OpenReview独立稿以论坛编号标识。
+欢迎通过Issue提供论文原文，说明程序怎样控制生成画面，或模型如何从视频或多视图重建空间、回答空间问题。有官方代码或项目页也可以附上。可以通过PR补充 [论文清单](data/papers.json) 和 [署名单位](data/affiliations.json)。每篇指定一个专题，模型类型与研究标签可以有多个。arXiv题录保留无版本号的编号，公开的OpenReview独立稿以论坛编号标识。
 
 ## 更新方式
 
-榜单按论文官方代码仓库的GitHub Stars降序排列。多篇论文共用一个仓库时合计为一行。每轮更新从GitHub读取星数并记录时间。遇到限流时保留上次成功读取的星数和日期，首次取数失败的仓库显示待获取。
+榜单按论文官方代码仓库的GitHub Stars降序排列。多篇论文共用一个仓库时合计为一行。每轮只为活跃专题从GitHub读取星数，潜动作独有仓库沿用最后快照。遇到限流时保留上次成功读取的星数和日期，首次取数失败的仓库显示待获取。
 
 arXiv请求超时后会重试一次，遇到HTTP 403则停止本轮请求。检索延期时保留原论文目录及上次成功检索时间，继续刷新星数。下一次到期检查会补查遗漏的时段。
 
-GitHub Actions计划每天北京时间09:15检索论文。当天已成功检索时，定时任务会跳过采集和发布。任务读取arXiv的标题和摘要，用动作推断与未来预测等表述搜寻名称不同的工作。Semantic Scholar补充代表论文的后续引用，限流后保留进度供后续重试。可选的仓库Secret `S2_API_KEY` 用于提高该来源的请求配额。
+GitHub Actions计划每天北京时间09:15检索论文。当天已成功检索时，定时任务会跳过采集和发布。任务按arXiv题名与摘要检索程序状态驱动生成渲染的工作。Semantic Scholar补充CWM代表论文的后续引用，限流后保留进度供后续重试。可选的仓库Secret `S2_API_KEY` 用于提高该来源的请求配额。
 
-空间重建与推理每天单独检索，时间从上次成功检索前7天起算。检索将视频或多视图等观测条件与空间推理或几何重建任务配对，结果进入 [待核对清单](data/candidates.json)，标记为 `review_topic=spatial`。同时命中潜动作检索的新稿也先复核。按原文核对首次公开日期与实验后，再将符合条件的论文和导读一同发布。
+空间重建与推理每天单独检索，时间从上次成功检索前7天起算。检索将视频或多视图等观测条件与空间推理或几何重建任务配对，结果进入 [待核对清单](data/candidates.json)，标记为 `review_topic=spatial`。同时命中两个专题的候选优先进入空间队列。按原文核对首次公开日期与实验后，再将符合条件的论文和导读一同发布。
 
 近期论文从2026年8月1日起回溯，另保留此前收录的经典工作。日期使用arXiv首版或已核实的OpenReview公开日期，同一篇论文取较早者。若会议官网有更早且可核实的公开记录，在 `published_source` 保存对应页面，后续arXiv修订沿用首次公开日期。公开投稿保留相应状态，撤回会议投稿也单独标注。匿名稿显示作者单位尚未公开，具名论文暂缺机构证据时显示待核实。单位可以引自论文首页、结构化作者栏或作者项目页的署名，致谢和资助单位不计入。
 
-脚本从arXiv摘要识别作者如何从观测学习动作，以及后续模型如何使用这些动作。两者均有依据时才自动收录。只有DOI的引用条目和方法尚待核实的论文进入 [待核对清单](data/candidates.json)。复核时回到论文原文，确认符合条件的工作再补入正式清单。贡献者也可按既有字段编辑清单并提交PR。确认无关的候选可将 `status` 设为 `dismissed`。arXiv修订版沿用已有条目，保留人工整理的方法说明与官方链接。网页的最近检索时间记录arXiv主源成功时间。
+CWM新稿标记为 `review_topic=code`，与空间专题一样先进入 [待核对清单](data/candidates.json)。复核时回到论文原文，确认符合条件的工作再补入正式清单。贡献者也可按既有字段编辑清单并提交PR。确认无关的候选可将 `status` 设为 `dismissed`。仅更新 `code` 和 `spatial` 的修订版，保留人工整理的方法说明与官方链接。网页的最近检索时间记录arXiv主源成功时间。
 
-2026年12月1日完成首次回溯，检索了arXiv和OpenReview的公开记录，并用Crossref出版记录核对重名与早期版本。检索词包含latent action及motion code、inverse dynamics等不同表述，收录时按正文判断动作表示的来源和用途。每日复核会补查新稿和此前漏收的论文。
+2026年12月1日完成首次回溯，检索了arXiv和OpenReview的公开记录，并用Crossref出版记录核对重名与早期版本。潜动作历史条目保持原样，旧队列中未标明活跃专题的候选暂停按编号复查。
 
 ## 本地使用
 
@@ -635,7 +642,7 @@ python3 scripts/collect.py render
 
 阅读时点工具栏的 **问AI**，或选中正文后点 **问这段**。在API设置中填写支持浏览器跨域的HTTPS Chat Completions接口地址、模型名和自己的Key，可使用服务商的API基础路径或完整请求地址。发送前可展开查看材料；回答中的编号链接可回到对应出处。每篇论文独立保留本次打开期间的对话。刷新或关闭页面后，需重新输入Key。
 
-每天北京时间09:15云端采集题录，10:15的原文复核任务整理新增导读并从历史队列继续回填。运行 `python3 scripts/briefs.py queue` 查看缺件与待复核的arXiv版本。按 `data/papers.json` 中稳定ID把核实后的条目加入 `data/briefs.json`。缺少全文依据时保留题录。更新已有导读前对照论文版本，保留读者收藏与笔记使用的ID。
+每天北京时间09:15云端采集题录，10:15的原文复核任务仅为CWM主库和空间专题整理新增导读并从历史队列回填。运行 `python3 scripts/briefs.py queue` 查看缺件与待复核的arXiv版本。按 `data/papers.json` 中稳定ID把核实后的条目加入 `data/briefs.json`。缺少全文依据时保留题录。更新已有导读前对照论文版本，保留读者收藏与笔记使用的ID。
 
 每篇笔记的 `question` 用于左栏扫读。逐段阅读该版本完整Introduction，将章节锚点或PDF起始页写入 `introduction_source`。在 `introduction` 写至少三个相互承接的中文段落。第一段交代引言开场的任务背景，以及读者理解它所需的已有做法。沿作者实际的论证顺序讲清哪个现象或不足引出了本文的问题，作者为什么采纳这一思路。段数随论文的论证而定。后一段承接前一段留下的疑问。若作者先肯定已有方法，就讲清它解决了哪一步，再用原文的任务或例子解释剩下的困难。若是评测论文，就交代作者为什么需要这组对照。开头保留理解问题所需的背景，性能数字随实验条件放在实验段。引言暂缺时留待核实。另在 `claim` 写一句有证据的研究发现。量化结果要带上任务或对照条件，区分整套方法相对基线的收益与单独组件的消融结果。只有定性证据时写具体观察。将最能支撑判断的实验列在 `experiments` 开头，把最能帮助理解本文差异的工作列在 `related` 开头。精读建议指向能核对判断的章节、图或表。
 

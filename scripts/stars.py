@@ -11,7 +11,7 @@ from urllib.error import HTTPError
 from urllib.parse import urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
-from collect import ROOT, atomic_write, iso, read_json
+from collect import ACTIVE_GROUPS, ROOT, atomic_write, iso, read_json
 
 
 def github_name(url):
@@ -77,18 +77,26 @@ def fetch_repository(name):
 
 
 def collect_stars(papers, previous, checked_at, fetch=fetch_repository):
-    """Resolve reviewed links, merging aliases and retaining dated counts on temporary errors."""
+    """Refresh active topics, keeping frozen snapshots unless an active paper shares the repo."""
     sources = {}
+    frozen = []
     for paper in papers:
+        if paper["group"] == "related":
+            continue
         name = github_name(paper.get("code"))
-        if name:
+        if not name:
+            continue
+        if paper["group"] in ACTIVE_GROUPS:
             sources.setdefault(name.lower(), (name, set()))[1].add(paper["id"])
+        else:
+            frozen.append((name, paper["id"]))
     history = {}
     for item in previous.get("repositories", []):
         for name in [item["full_name"], *item.get("aliases", [])]:
             history[name.lower()] = item
 
     results = {}
+    resolved = {}
     stopped = False
     for source, paper_ids in sources.values():
         prior = history.get(source.lower())
@@ -124,6 +132,22 @@ def collect_stars(papers, previous, checked_at, fetch=fetch_repository):
             item.update(full_name=name, html_url=f"https://github.com/{name}", stars=stars, checked_at=date, status=status)
         item["paper_ids"].update(paper_ids)
         if source.lower() != key:
+            item["aliases"].add(source)
+        resolved[source.lower()] = item
+        if prior:
+            resolved[prior["full_name"].lower()] = item
+
+    # Resolve frozen links after active requests so old aliases share refreshed counts.
+    for source, paper_id in frozen:
+        prior = history.get(source.lower())
+        key = prior["full_name"].lower() if prior else source.lower()
+        item = resolved.get(key) or results.get(key)
+        if not item:
+            if not prior:
+                continue
+            item = results[key] = {**prior, "paper_ids": set(), "aliases": set()}
+        item["paper_ids"].add(paper_id)
+        if source.lower() != item["full_name"].lower():
             item["aliases"].add(source)
 
     repositories = sorted(results.values(), key=lambda item: item["full_name"].lower())

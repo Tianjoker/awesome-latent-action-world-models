@@ -3933,7 +3933,7 @@
       "Biwei Huang"
     ],
     "published": "2026-10-03",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "Video2World把189段人或机器人示范整理成222个重建实例。智能体根据RGB视频编写场景与控制序列，用仿真反馈修改程序。评测重新运行提交的程序，分别比较几何误差、运动轨迹和任务是否达成。",
     "source": "https://arxiv.org/abs/2610.04432",
@@ -3944,7 +3944,7 @@
     "arxiv_version": 3,
     "revised_at": "2026-10-09T05:21:02Z",
     "model_types": [
-      "专题评测"
+      "相关评测"
     ],
     "tags": [
       "可执行场景"
@@ -3969,7 +3969,7 @@
       "Feng Zhao"
     ],
     "published": "2026-10-10",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "ExeWorldBench让模型把观测或高层目标写成可执行的三维场景。三组任务逐步从还原单一机构过渡到串联多段装置，再由目标反推结构。评测运行程序，分别检查能否执行、外形是否匹配以及实际的机械运动。",
     "source": "https://arxiv.org/abs/2610.15166",
@@ -3980,7 +3980,7 @@
     "arxiv_version": 2,
     "revised_at": "2026-10-31T15:24:20Z",
     "model_types": [
-      "专题评测"
+      "相关评测"
     ],
     "tags": [
       "可执行场景"
@@ -4076,7 +4076,7 @@
       "Jing Dong"
     ],
     "published": "2026-11-25",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "ProxyGenBench为每个场景编写专属核查清单，把生成结果拆成结构保留、缺失内容补全和条件绑定三项。相同场景可改变草模精度、文字细节或附加参考，借此判断改善来自结构提示，还是模型对提示内容的理解。",
     "source": "https://arxiv.org/abs/2611.34457",
@@ -4087,7 +4087,7 @@
     "arxiv_version": 1,
     "revised_at": "2026-11-25T14:31:23Z",
     "model_types": [
-      "专题评测"
+      "相关评测"
     ],
     "tags": [
       "代理引导渲染"
@@ -4182,7 +4182,7 @@
       "Kaipeng Zhang"
     ],
     "published": "2026-12-05",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "GameRecon让智能体通过统一的动作与画面接口探索32款游戏，并编写可独立运行的复刻版本。每款游戏都有功能核查树，分别衡量内部逻辑和外部渲染。ReconEvolve-rsi用复刻反馈迭代探索与构建策略，模型权重保持冻结。",
     "source": "https://arxiv.org/abs/2612.08539",
@@ -4193,10 +4193,10 @@
     "arxiv_version": 1,
     "revised_at": "2026-12-05T04:09:23Z",
     "model_types": [
-      "专题评测"
+      "相关评测"
     ],
     "tags": [
-      "代理引导渲染"
+      "游戏复刻"
     ],
     "added_at": "2026-12-09T09:15:07Z"
   },
@@ -4220,7 +4220,7 @@
       "Tong Zhang"
     ],
     "published": "2026-12-01",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "RoboSimReady把机器人能否使用重建结果写成可执行测试。在MuJoCo和Isaac Sim中，智能体分别重建场景、物体或演示。评测将视觉保真与加载、接触及操作结果分开，读者可追溯重建失败发生在哪一层。",
     "source": "https://arxiv.org/abs/2612.00957",
@@ -4231,10 +4231,10 @@
     "arxiv_version": 1,
     "revised_at": "2026-12-01T04:45:23Z",
     "model_types": [
-      "专题评测"
+      "相关评测"
     ],
     "tags": [
-      "代理引导渲染"
+      "仿真场景重建"
     ],
     "added_at": "2026-12-09T09:15:07Z"
   },
@@ -4249,13 +4249,13 @@
     "doi": "10.20944/preprints202610.1139.v1",
     "arxiv": null,
     "arxiv_version": null,
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "语言模型读取带类别和位置的场景图，写出包含对象、动作前提及状态更新的JSON规则。Polytrion逐步执行，每次动作返回是否允许、理由及下一状态。作者随后改变对象布局，用预先确定的动作逐条核验原规则能否迁移。",
     "project": null,
     "code": null,
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行世界模型"
     ],
     "tags": [
@@ -4702,7 +4702,7 @@
       "Mike Zheng Shou"
     ],
     "published": "2026-10-20",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "SolarRenderer沿冻结视频模型原有参考通道输入结构帧，把结构与目标噪声的时间位置对齐。先学习控制LoRA，再在相同结构条件下训练少步加速LoRA。",
     "source": "https://arxiv.org/abs/2610.28630",
@@ -4714,7 +4714,7 @@
     "revised_at": "2026-10-20T17:59:48Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "程序驱动的生成渲染器"
     ],
     "tags": [
@@ -4732,7 +4732,7 @@
       "Kaipeng Zhang"
     ],
     "published": "2026-10-22",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "AnyGameRenderer只读取粗糙游戏画面，利用三类配对数据对视频模型做LoRA适配。评测把输入和输出按实体跨帧匹配，分别统计出现时间、位置和数量变化。",
     "source": "https://arxiv.org/abs/2610.31466",
@@ -4744,7 +4744,7 @@
     "revised_at": "2026-10-28T08:17:57Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "程序驱动的生成渲染器"
     ],
     "tags": [
@@ -4907,7 +4907,7 @@
       "Jialong Wu"
     ],
     "published": "2026-08-27",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "智能体把物体、参数与演化规律写进程序，运行并渲染候选世界，将结果与文字或视频证据对照后反复修订。通过验证的程序可产生有数值标签的新数据，训练视觉语言模型做物理量估计。",
     "source": "https://arxiv.org/abs/2608.27549",
@@ -4919,7 +4919,7 @@
     "revised_at": "2026-10-26T07:16:07Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行世界模型"
     ],
     "tags": [
@@ -4938,7 +4938,7 @@
       "Iddo Drori"
     ],
     "published": "2026-08-14",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "Twin让编码智能体维护逐游戏的可执行副本，提交动作前用历史状态转移检查模型；新观察与预测不同，就将反例交给智能体修复，再在副本中搜索行动。",
     "source": "https://arxiv.org/abs/2608.14490",
@@ -4950,7 +4950,7 @@
     "revised_at": "2026-12-08T18:59:50Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行世界模型"
     ],
     "tags": [
@@ -4974,7 +4974,7 @@
       "Haiwen Feng"
     ],
     "published": "2026-09-30",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "Schema把对未知机制的假设写成持久程序，对照交互历史校验，在程序内搜索计划，再把计划送入真实游戏逐步核验；新冲突成为下一轮程序归纳的样本。",
     "source": "https://arxiv.org/abs/2609.39140",
@@ -4986,7 +4986,7 @@
     "revised_at": "2026-09-30T07:08:31Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行世界模型"
     ],
     "tags": [
@@ -5000,7 +5000,7 @@
       "Wensen Wu"
     ],
     "published": "2026-09-30",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "Kepler把环境假设写为可执行程序，回测历史转移，在行动前记录条件预测，然后在已校验模型内搜索。它保留实际动作记录以便同官方引擎复跑。",
     "source": "https://arxiv.org/abs/2610.00834",
@@ -5012,7 +5012,7 @@
     "revised_at": "2026-09-30T23:46:59Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行世界模型"
     ],
     "tags": [
@@ -5041,7 +5041,7 @@
       "Kevin Ellis"
     ],
     "published": "2026-09-28",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "EMPIRIC让智能体给基础仿真器写残差程序，例如增加力或持续变化的隐藏状态；以贝叶斯推断估计参数，再执行模型选择有区分力的实验并规划下一步。",
     "source": "https://arxiv.org/abs/2609.35047",
@@ -5053,7 +5053,7 @@
     "revised_at": "2026-09-28T12:42:51Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行世界模型"
     ],
     "tags": [
@@ -5070,7 +5070,7 @@
       "Yao-Xiang Ding"
     ],
     "published": "2026-10-09",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "RoleWorld把符号转移规则写在可复用的功能角色上。进入新环境后通过主动试验识别每个对象担任的角色并校准参数，再用这套模型预测和规划。",
     "source": "https://arxiv.org/abs/2610.13172",
@@ -5082,7 +5082,7 @@
     "revised_at": "2026-10-09T07:58:45Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行世界模型"
     ],
     "tags": [
@@ -5099,7 +5099,7 @@
       "Andrew Chi-Chih Yao"
     ],
     "published": "2026-10-29",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "AWM用Python写下可以测试的交互假设，依据真实反馈修订，再将规则整理为类型化对象与关系并翻译为Lean，用内核检验基于模型的可达性或不可达性证明。",
     "source": "https://arxiv.org/abs/2610.40503",
@@ -5111,7 +5111,7 @@
     "revised_at": "2026-10-30T07:09:07Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行世界模型"
     ],
     "tags": [
@@ -5142,7 +5142,7 @@
       "Ho Kei Cheng"
     ],
     "published": "2026-10-01",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "IGMWorld把编辑任务按干预深度分级，IGMBench在Minecraft和Terraria上提出110项修改。运行编辑后的游戏，依据1161条状态或行为判据判定整项任务是否通过。",
     "source": "https://arxiv.org/abs/2610.02331",
@@ -5154,8 +5154,7 @@
     "revised_at": "2026-10-01T18:05:47Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "专题评测",
-      "代码世界模型评测"
+      "相关评测"
     ],
     "tags": [
       "世界规则编辑"
@@ -5180,7 +5179,7 @@
       "Qiuhong Ke"
     ],
     "published": "2026-10-23",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "Tempo-Zero执行可改写规则的环境生成视频和事件真值。一个策略分别扮演出题者与解题者，依据执行证据给奖励，再由解题表现引导选择后续环境规则。",
     "source": "https://arxiv.org/abs/2610.32433",
@@ -5192,7 +5191,7 @@
     "revised_at": "2026-11-18T02:13:44Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行世界模型"
     ],
     "tags": [
@@ -5210,7 +5209,7 @@
       "Chuchu Fan"
     ],
     "published": "2026-10-13",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "作者让模型从领域描述和练习图生成状态解析器、渲染器与可执行动力学，用重绘核对读出的状态，再用模拟动作结果核对规则。通过反馈修订后冻结整套程序。",
     "source": "https://arxiv.org/abs/2610.19234",
@@ -5222,7 +5221,7 @@
     "revised_at": "2026-10-13T21:52:22Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行世界模型"
     ],
     "tags": [
@@ -5243,7 +5242,7 @@
       "Jun Wang"
     ],
     "published": "2026-10-08",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "Memento 3用外部文字规则簿表示可修订的假设，再编译成程序做预测与规划。发生偏差后同时修订两者，只有语义审查与历史状态逐格重放都通过才接受改动。",
     "source": "https://arxiv.org/abs/2610.11794",
@@ -5255,7 +5254,7 @@
     "revised_at": "2026-10-08T12:06:54Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行世界模型"
     ],
     "tags": [
@@ -5274,7 +5273,7 @@
       "Cairong Zhao"
     ],
     "published": "2026-10-28",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "CineU用Unreal项目保存场景和时间线，把自然语言分解成可执行的引擎操作。它按能力检索资源和接口，执行后检查运行状态，沿着依赖关系局部修复失败步骤。",
     "source": "https://arxiv.org/abs/2610.38468",
@@ -5286,7 +5285,7 @@
     "revised_at": "2026-10-28T08:44:32Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行世界模型"
     ],
     "tags": [
@@ -5308,7 +5307,7 @@
       "Bo An"
     ],
     "published": "2026-08-06",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "AppDeltaWorld按当前屏幕和动作约束检索应用的一级HTML参考，结合下一屏文字描述生成可在浏览器执行的二级HTML，补入图像资源后渲染。每个预测步骤都从当前转移出发。",
     "source": "https://arxiv.org/abs/2608.05891",
@@ -5320,7 +5319,7 @@
     "revised_at": "2026-08-06T11:15:41Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行世界模型"
     ],
     "tags": [
@@ -5339,7 +5338,7 @@
       "Hao Tang"
     ],
     "published": "2026-10-13",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "Code2Worlds-2把视觉场景编译成MuJoCo可运行的物体与约束，用凸分解生成碰撞体，估计物体属性并以重力使场景就位；再执行任务，根据仿真状态与渲染反馈修改程序。",
     "source": "https://arxiv.org/abs/2610.17651",
@@ -5351,7 +5350,7 @@
     "revised_at": "2026-10-13T03:30:40Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行世界模型"
     ],
     "tags": [
@@ -5369,7 +5368,7 @@
       "Hao Tang"
     ],
     "published": "2026-10-04",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "Code2Games先分析基础场景，给交互元素建立跨阶段对应，按玩法目标和几何约束生成对象与游戏逻辑，再用编译诊断和引擎运行反馈迭代修正。",
     "source": "https://arxiv.org/abs/2610.05033",
@@ -5381,7 +5380,7 @@
     "revised_at": "2026-10-04T07:54:45Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行世界模型"
     ],
     "tags": [
@@ -5406,7 +5405,7 @@
       "Yue Chen"
     ],
     "published": "2026-10-22",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "WorldMirror让编码智能体维护可执行的世界程序，以原相机位姿为基准拆开静态背景、支撑面与可操作资产。智能体调用生成工具逐个重建并验证，再用真机轨迹在所得仿真中重放。",
     "source": "https://arxiv.org/abs/2610.31834",
@@ -5418,7 +5417,7 @@
     "revised_at": "2026-10-22T19:13:05Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行世界模型"
     ],
     "tags": [
@@ -5437,7 +5436,7 @@
       "Xiangyu Yue"
     ],
     "published": "2026-10-26",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "PhysEvolve让视觉语言模型提出可执行的物理世界，确定性引擎冻结场景，分别运行基准和移除指定物体的分支。程序生成答案与证据，再把解题反馈用于更新出题和解题策略。",
     "source": "https://arxiv.org/abs/2610.34921",
@@ -5449,7 +5448,7 @@
     "revised_at": "2026-10-26T06:50:45Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行世界模型"
     ],
     "tags": [
@@ -5464,7 +5463,7 @@
       "Limin Wang"
     ],
     "published": "2026-10-24",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "AutoTavern让研究智能体共享结构化记录，按验证关口修订可执行TavernGym模拟器。真实对局分别校准规则和对手策略，再在模拟器中用PPO训练新策略。",
     "source": "https://arxiv.org/abs/2610.33845",
@@ -5476,7 +5475,7 @@
     "revised_at": "2026-10-24T18:33:51Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行世界模型"
     ],
     "tags": [
@@ -5495,7 +5494,7 @@
       "Mohit Bansal"
     ],
     "published": "2026-11-26",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "VideoCoS把视频理解拆给两个智能体。感知智能体从关键帧估计物体与相机的空间关系，写成可执行的Blender场景。推理智能体只读这份场景程序，可计算距离、变换坐标，也可设定新视角，渲染后再回答问题。",
     "source": "https://arxiv.org/abs/2611.35375",
@@ -5507,8 +5506,7 @@
     "revised_at": "2026-11-26T00:51:31Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
-      "代码世界模型"
+      "相关方法"
     ],
     "tags": [
       "可执行场景推理"
@@ -5532,7 +5530,7 @@
       "Cheng Tan"
     ],
     "published": "2026-11-25",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "NeurCo先以小任务探测冻结视频模型能执行哪些控制要求，再将用户要求拆成带对象和时序参数的中间表示。编译器按能力记录保留可靠指令，对薄弱要求改写文本、构造首帧或生成运动代理，再调用选定的视频后端。",
     "source": "https://arxiv.org/abs/2611.34680",
@@ -5544,8 +5542,7 @@
     "revised_at": "2026-11-25T16:44:16Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
-      "代码世界模型"
+      "相关方法"
     ],
     "tags": [
       "可编程生成渲染"
@@ -5792,7 +5789,7 @@
       "Chengyu Zhang"
     ],
     "published": "2026-12-05",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "Harness4D从单目交互视频抽取深度、实例与点轨迹，给遮挡位置显式标记未知，再让智能体写Blender程序重建物体和运动。程序执行后检验物体穿插、实体包含及轮廓可见性，按失败位置修正。后续按抓取或切割等交互细化，出现回退就保留父版本。",
     "source": "https://arxiv.org/abs/2612.08678",
@@ -5804,8 +5801,7 @@
     "revised_at": "2026-12-11T07:32:01Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
-      "代码世界模型"
+      "相关方法"
     ],
     "tags": [
       "可执行场景重建"
@@ -5826,7 +5822,7 @@
       "Johannes Betz"
     ],
     "published": "2026-12-01",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "Loop2Scenic把文字、图片或视频中的驾驶情境拆成可检查的条件，检索相近的Scenic程序作起点，通过CARLA执行交通参与者的运动。视觉语言模型对照渲染画面和车辆轨迹，决定保留、局部修改或重新生成程序，反复执行直到场景满足输入要求。",
     "source": "https://arxiv.org/abs/2612.02878",
@@ -5838,8 +5834,7 @@
     "revised_at": "2026-12-01T23:04:31Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
-      "代码世界模型"
+      "相关方法"
     ],
     "tags": [
       "可执行驾驶场景生成"
@@ -5866,7 +5861,7 @@
       "Daniel Rakita"
     ],
     "published": "2026-12-07",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "RoboCodeVerse让模型写出带关节和抓取区域的物体程序，用物理模拟器真正执行操作，检查夹爪能否进入、部件能否沿指定关节运动。失败诊断反馈给编程模型逐轮修订，通过检查的资产同时提供接触与部件运动监督，可生成机器人操作演示。",
     "source": "https://arxiv.org/abs/2612.10470",
@@ -5878,8 +5873,7 @@
     "revised_at": "2026-12-13T19:08:26Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
-      "代码世界模型"
+      "相关方法"
     ],
     "tags": [
       "可执行铰接物体"
@@ -5903,7 +5897,7 @@
       "Peter Yichen Chen"
     ],
     "published": "2026-11-25",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "WorldInteract用统一的速度增量表示外力推动和物体间的碰撞冲量。程序从历史画面估计接触，将质量与恢复系数换算成物体速度改变量。因果生成器只须学会不同材质如何响应这个改变量，就能重用单物体视频学来的形变与运动。",
     "source": "https://arxiv.org/abs/2611.34730",
@@ -5915,8 +5909,7 @@
     "revised_at": "2026-11-25T17:14:27Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
-      "代码世界模型"
+      "相关方法"
     ],
     "tags": [
       "可执行物理控制"
@@ -5937,7 +5930,7 @@
       "Hanwei Liu"
     ],
     "published": "2026-11-25",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "RehearsalWorld先用预训练点流模型根据初始RGB-D和机器人动作预测三维轨迹，再用对象分组、持续抓取记忆与接触约束修正轨迹。将修正后的三维排演投影为视频条件，生成器负责补出真实画面，同一排演也可换相机重渲染。",
     "source": "https://arxiv.org/abs/2611.34288",
@@ -5949,8 +5942,7 @@
     "revised_at": "2026-12-10T02:30:37Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
-      "代码世界模型"
+      "相关方法"
     ],
     "tags": [
       "可编辑机器人世界"
@@ -6032,7 +6024,7 @@
       "Vivian W. H. Wong"
     ],
     "published": "2026-11-24",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "CodeWAM为每个驾驶候选计划运行车辆动力学程序，从当前状态推演车辆真正能够做出的运动，再同上一计划与已观测轨迹比较。另一路视觉模型用多视图相机评估该计划对周围场景的影响，规划器将两项后果合并评分，选出的计划进入下一时刻的执行上下文。",
     "source": "https://arxiv.org/abs/2611.32483",
@@ -6044,8 +6036,7 @@
     "revised_at": "2026-11-24T12:11:29Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
-      "代码世界模型"
+      "相关方法"
     ],
     "tags": [
       "可执行驾驶规划"
@@ -6068,7 +6059,7 @@
       "Weidong Zhang"
     ],
     "published": "2026-11-23",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "CineAct先把故事目标落实成带固定机位的布局、物体素材与跨空间场景图。每轮把用户操作映射为状态变化，检查前提和目标可达性，再生成候选末帧逐项核验。通过检查后才生成从当前帧到新状态的视频，下一轮继承变化。",
     "source": "https://arxiv.org/abs/2611.30613",
@@ -6080,8 +6071,7 @@
     "revised_at": "2026-11-25T03:10:09Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
-      "代码世界模型"
+      "相关方法"
     ],
     "tags": [
       "可执行叙事状态"
@@ -6098,7 +6088,7 @@
       "Hao Tang"
     ],
     "published": "2026-11-30",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "Code2RSI让编程智能体写出可运行的场景或控制程序，交给渲染器与物理模拟器，按任务检查画面、状态轨迹或接触结果。内循环修当前程序；外循环把本次建模中的经验更新为后续任务可复用的操作规则，再执行新一轮。",
     "source": "https://arxiv.org/abs/2611.40749",
@@ -6110,8 +6100,7 @@
     "revised_at": "2026-11-30T09:19:33Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
-      "代码世界模型"
+      "相关方法"
     ],
     "tags": [
       "可验证世界程序"
@@ -6223,7 +6212,7 @@
       "Chenfanfu Jiang"
     ],
     "published": "2026-11-20",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "SceneRuler从问题出发只重建测量所需的对象、支撑关系和相机。它将物体运动按时间分段，从预设运动规律中选择解释，用视频轨迹和已知尺度约束拟合参数，再检查问题所问的物理量能否唯一确定，把重建证据交给回答模型。",
     "source": "https://arxiv.org/abs/2611.26994",
@@ -6235,8 +6224,7 @@
     "revised_at": "2026-11-20T02:24:50Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
-      "代码世界模型"
+      "相关方法"
     ],
     "tags": [
       "可度量的场景程序"
@@ -6254,7 +6242,7 @@
       "Zhen Li"
     ],
     "published": "2026-11-27",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "PCW先让编程智能体为任务写可执行世界：记录测量事实、预测每一步动作会改变什么，并判断目标进度，然后再写操作技能。开发期间主动注入错误给预测器标注，只有通过认证的失败判断才获准在真实执行回路中回滚和重试。",
     "source": "https://arxiv.org/abs/2611.36808",
@@ -6266,8 +6254,7 @@
     "revised_at": "2026-11-27T02:29:54Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
-      "代码世界模型"
+      "相关方法"
     ],
     "tags": [
       "预测式机器人程序"
@@ -6284,7 +6271,7 @@
       "Jianqiang Huang"
     ],
     "published": "2026-11-26",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "PlaySmith先从游戏画面编译出对象观测器，再通过比较不同按键下的轨迹，区分玩家控制与游戏自身的运动，并编写可执行的转移预测器。部署时控制器只在预测器中向前模拟候选按键序列，选好当前动作后才回到真实游戏。",
     "source": "https://arxiv.org/abs/2611.35702",
@@ -6296,8 +6283,7 @@
     "revised_at": "2026-11-26T07:46:29Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
-      "代码世界模型"
+      "相关方法"
     ],
     "tags": [
       "游戏动力学程序"
@@ -6313,7 +6299,7 @@
       "Guo Chen"
     ],
     "published": "2026-11-30",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "GameRecreationBench让智能体先操作100个参考游戏，通过画面与按键发现规则，再分别写成Godot工程。评测器在原游戏与复刻版中运行匹配情境，按可见行为评分，并区分智能体在探索中见过多少规则、已见规则又复刻成功多少。",
     "source": "https://arxiv.org/abs/2611.41733",
@@ -6325,11 +6311,10 @@
     "revised_at": "2026-11-30T17:46:11Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "专题评测",
-      "代码世界模型"
+      "相关评测"
     ],
     "tags": [
-      "代码世界模型评测"
+      "游戏复刻"
     ]
   },
   {
@@ -6343,7 +6328,7 @@
       "Yongchao Chen"
     ],
     "published": "2026-11-30",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "RIFT要求编码智能体根据一张普通照片在物理引擎中重建可交互场景。评测器分别检查物体外观、尺度及关节，再实际运行接触和机器人操作，将生成的场景程序跨模拟器重建，衡量视觉相似与能否操作之间的差距。",
     "source": "https://arxiv.org/abs/2611.41314",
@@ -6355,11 +6340,10 @@
     "revised_at": "2026-12-01T16:59:09Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
-      "代码世界模型"
+      "相关方法"
     ],
     "tags": [
-      "代码世界模型评测"
+      "仿真场景重建"
     ]
   },
   {
@@ -6378,7 +6362,7 @@
       "Yuan Liu"
     ],
     "published": "2026-11-30",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "Ref-Renderer把连续几何代理与各实例的外观参考分开编码。运动、遮挡和相机由几何序列约束；每个外观素材只选一个锚帧，在骨干的三维旋转位置编码中对齐目标框。生成器由此可在任意视角取用同一个实例的外观，参考token数也不再随片段时长增长。",
     "source": "https://arxiv.org/abs/2611.41277",
@@ -6390,8 +6374,7 @@
     "revised_at": "2026-11-30T14:28:44Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
-      "代码世界模型"
+      "相关方法"
     ],
     "tags": [
       "程序驱动的外观渲染"
@@ -6408,7 +6391,7 @@
       "Hang Li"
     ],
     "published": "2026-11-08",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "Spatial Harness用感知器从问题与图像提取几何约束，将对象和相机安放在同一个坐标系中并实例化为物理引擎状态。推理器按问题在引擎里换视角或测量，再结合渲染画面回答。相同坐标也可交给语言模型心算，从而分辨重建和执行各自的误差。",
     "source": "https://arxiv.org/abs/2611.11344",
@@ -6420,8 +6403,7 @@
     "revised_at": "2026-11-08T12:43:14Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
-      "代码世界模型"
+      "相关方法"
     ],
     "tags": [
       "可执行空间推理"
@@ -6676,7 +6658,7 @@
       "Weinan Zhang"
     ],
     "published": "2026-11-26",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "EnRealWorld将建造场景和检验场景交给不同代理。工程代理编写可运行的世界，研究代理自行设计干预并观察响应，把暴露的问题交回修订。验证过的修改经验还能在后续场景中复用。",
     "source": "https://arxiv.org/abs/2611.36327",
@@ -6688,8 +6670,7 @@
     "revised_at": "2026-11-26T16:14:28Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
-      "代码世界模型"
+      "相关方法"
     ],
     "tags": []
   },
@@ -6916,7 +6897,7 @@
       "Guang Kou"
     ],
     "published": "2026-12-07",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "SceneFabric把语言要求编译成场景演化程序，显式写出事件触发条件、状态转移和终止条件。混合运行时从MuJoCo读出物理事件，执行语义规则后再发出控制动作；程序修订可以沿失败的执行轨迹回溯。",
     "source": "https://arxiv.org/abs/2612.11115",
@@ -6928,8 +6909,7 @@
     "revised_at": "2026-12-07T13:54:27Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
-      "代码世界模型"
+      "相关方法"
     ],
     "tags": []
   },
@@ -6949,7 +6929,7 @@
       "Wentao Zhang"
     ],
     "published": "2026-12-07",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "ProxyEditor只为需要修改的场景部分编写Three.js程序，用它描述动作时间、接触与目标几何。编码代理检查代理帧并修补，再让视频生成器读取局部结构和源片外观。渲染器只用时间编辑数据训练，还可测试未训练过的编辑类型。",
     "source": "https://arxiv.org/abs/2612.10888",
@@ -6961,8 +6941,7 @@
     "revised_at": "2026-12-21T07:02:03Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
-      "代码世界模型"
+      "相关方法"
     ],
     "tags": []
   },
@@ -7105,7 +7084,7 @@
       "Ruigang Yang"
     ],
     "published": "2026-12-04",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "EleNav用场景程序控制行人、轿门及机器人示范，训练融合视觉与激光雷达的动作片段策略。部署时通过短期行人预测与运动学推演检查候选动作，再执行符合通行和避让要求的方案。",
     "source": "https://arxiv.org/abs/2612.07016",
@@ -7117,8 +7096,7 @@
     "revised_at": "2026-12-04T07:45:31Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
-      "代码世界模型"
+      "相关方法"
     ],
     "tags": []
   },
@@ -7191,7 +7169,7 @@
       "Yanyong Zhang"
     ],
     "published": "2026-12-07",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "WorldRender把同一条相机轨迹对齐到多种几何精度的可执行Blender代理及真实感视频，保存同步深度与材质等几何信息。作者用这样的重访数据训练渲染器，按当前可见表面选取互补的过去视角，恢复离开视野后的外观。",
     "source": "https://arxiv.org/abs/2612.11702",
@@ -7203,8 +7181,7 @@
     "revised_at": "2026-12-07T18:57:21Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
-      "代码世界模型"
+      "相关方法"
     ],
     "tags": []
   },
@@ -7218,7 +7195,7 @@
       "Stefania Druga"
     ],
     "published": "2026-12-07",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "AutoSim搜索能复现观测轨迹的完整仿真程序。编码代理执行候选，根据数据误差修改状态表示、物理机制或求解器，并保留版本历史。得到的模型可逐步运行，也可检查哪些边界条件或方程项支撑了预测。",
     "source": "https://arxiv.org/abs/2612.11280",
@@ -7230,8 +7207,7 @@
     "revised_at": "2026-12-09T00:43:16Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
-      "代码世界模型"
+      "相关方法"
     ],
     "tags": []
   },
@@ -7309,7 +7285,7 @@
       "Anand Bhattad"
     ],
     "published": "2026-12-07",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "WorldBind让代理在Blender编排可执行的四维场景，渲染随时间变化的控制视频。每份参考和控制帧都携带共享世界坐标，将移动的目标区域绑定到正确外观；训练仅用单目录像跨时间重投影构造监督。",
     "source": "https://arxiv.org/abs/2612.11686",
@@ -7321,8 +7297,7 @@
     "revised_at": "2026-12-07T18:53:34Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
-      "代码世界模型"
+      "相关方法"
     ],
     "tags": []
   },
@@ -7338,7 +7313,7 @@
       "Weijie Ma"
     ],
     "published": "2026-12-07",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "LynnReal-Omni 2.0中的导演模型可调用代码工具构造白模三维代理，统一视频渲染器读取代理的镜头、运动与仿真时序，再按文本及外观参考生成画面。区域参考监督与训练混合用于减少白模材质泄漏，WorldDraft单独检查代码代理分支。",
     "source": "https://arxiv.org/abs/2612.11071",
@@ -7350,8 +7325,7 @@
     "revised_at": "2026-12-07T13:38:56Z",
     "added_at": "2026-12-09T09:15:07Z",
     "model_types": [
-      "核心方法",
-      "代码世界模型"
+      "相关方法"
     ],
     "tags": []
   },
@@ -7496,7 +7470,7 @@
       "Angela Dai"
     ],
     "published": "2026-12-08",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "SimNet++用多模态编码代理从多视图扫描编写可编辑的部件场景程序，为对象配置关节与物理属性。几何对齐先拟合位置和关节角度，仿真随后暴露穿透、失稳和运动干涉，再将修正后的程序用于物理互动。",
     "source": "https://arxiv.org/abs/2612.13621",
@@ -7508,7 +7482,7 @@
     "revised_at": "2026-12-08T18:09:38Z",
     "added_at": "2026-12-09T09:29:13Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行世界模型"
     ],
     "tags": [
@@ -7527,7 +7501,7 @@
       "Hanbyul Joo"
     ],
     "published": "2026-12-08",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "Twin-in-the-Loop先用共享三维孪生体给出两人的视角，再由视频模型共同生成交互。几何解释器从结果中识别对象，并用对象坐标与深度反算新位姿，将变化写回孪生体。下一位观察者看到的代理图因此继承先前交互。",
     "source": "https://arxiv.org/abs/2612.13701",
@@ -7539,7 +7513,7 @@
     "revised_at": "2026-12-08T18:59:59Z",
     "added_at": "2026-12-09T09:29:13Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行世界模型"
     ],
     "tags": [
@@ -9560,7 +9534,7 @@
       "Constantinos Chamzas"
     ],
     "published": "2026-12-06",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "作者从技能执行前后的RGB-D观测中分出物体，把物体变化编码为离散状态。约束求解器从技能编号和状态变化中一起学出作用对象与执行规则，再从起点和目标图像搜索操作序列。",
     "source": "https://arxiv.org/abs/2612.09464",
@@ -9571,7 +9545,7 @@
     "arxiv_version": 1,
     "revised_at": "2026-12-06T06:58:23Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "符号世界模型"
     ],
     "tags": [
@@ -9866,7 +9840,7 @@
       "Mengyue Yang"
     ],
     "published": "2026-12-10",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "PhysCoder让编程智能体为每段单目视频修改重建算法。数值模块据此拟合相机与物体参数，再将模拟结果投回视频。智能体根据局部误差调整计算步骤，输出能重演物体运动的仿真场景。",
     "source": "https://arxiv.org/abs/2612.16566",
@@ -9877,7 +9851,7 @@
     "arxiv_version": 1,
     "revised_at": "2026-12-10T11:27:14Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "程序化物理仿真"
     ],
     "tags": [
@@ -10942,7 +10916,7 @@
       "Lifeng Sun"
     ],
     "published": "2026-12-14",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "4DCodeArena给编程智能体一张图片或视频开头，要求它在Blender中还原场景，再沿用原场景完成指定变化。隐藏的验证程序检查场景结构、偏轴视图与过渡过程，分别判定目标是否完成、哪些属性应当保持。",
     "source": "https://arxiv.org/abs/2612.22564",
@@ -10953,7 +10927,7 @@
     "arxiv_version": 1,
     "revised_at": "2026-12-14T15:55:56Z",
     "model_types": [
-      "专题评测"
+      "相关评测"
     ],
     "tags": [],
     "added_at": "2026-12-16T07:16:33Z"
@@ -11130,7 +11104,7 @@
       "Wentao Zhu"
     ],
     "published": "2026-12-13",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "ArtiLogic从家电说明书和产品图生成可操作的三维家电。两组智能体分别编写功能测试和构建装配体，控制程序读取部件状态后发出命令，物理仿真负责实际运动。独立测试据此检查模式切换和操作条件。",
     "source": "https://arxiv.org/abs/2612.20635",
@@ -11141,8 +11115,7 @@
     "arxiv_version": 1,
     "revised_at": "2026-12-13T10:48:04Z",
     "model_types": [
-      "核心方法",
-      "代码世界模型"
+      "相关方法"
     ],
     "tags": [],
     "added_at": "2026-12-16T07:16:33Z"
@@ -11156,7 +11129,7 @@
       "Ayush Pandey"
     ],
     "published": "2026-12-14",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "MARCS用四个语言模型智能体从Waymo驾驶标注中分别读取道路与车辆交互，缺失项先留空。固定规则补齐仿真参数并记下假设，第五个智能体调用经过测试的驾驶行为库，写出可在CARLA中运行的Scenic场景。",
     "source": "https://arxiv.org/abs/2612.22690",
@@ -11167,8 +11140,7 @@
     "arxiv_version": 1,
     "revised_at": "2026-12-14T17:00:15Z",
     "model_types": [
-      "核心方法",
-      "代码世界模型"
+      "相关方法"
     ],
     "tags": [],
     "added_at": "2026-12-16T07:16:33Z"
@@ -11185,7 +11157,7 @@
       "Chi Zhang"
     ],
     "published": "2026-12-15",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "Design2Real把室内平面图编译成可检查、可编辑的三维场景程序。沿相机路线渲染代理条件，用对象编号把家具参考图对齐到对应区域。家具离开视野再出现时，生成器重新读取该对象的外观记忆。",
     "source": "https://arxiv.org/abs/2612.24569",
@@ -11196,8 +11168,7 @@
     "arxiv_version": 1,
     "revised_at": "2026-12-15T14:35:10Z",
     "model_types": [
-      "核心方法",
-      "代码世界模型"
+      "相关方法"
     ],
     "tags": [],
     "added_at": "2026-12-16T07:16:33Z"
@@ -11223,7 +11194,7 @@
       "Hiromichi Kobashi"
     ],
     "published": "2026-12-15",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "EES把企业软件手册里的文字和截图还原为业务流程图，将每一步对应到API及数据表，再生成带初始记录的可运行后端。智能体调用工具会改变数据库状态。系统逐条执行流程，核查返回值和数据变化，再修正缺失的业务规则。",
     "source": "https://arxiv.org/abs/2612.23819",
@@ -11234,7 +11205,7 @@
     "arxiv_version": 1,
     "revised_at": "2026-12-15T06:07:53Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行世界模型"
     ],
     "tags": [
@@ -11255,7 +11226,7 @@
       "Wei Hu"
     ],
     "published": "2026-12-13",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "CoReGen把自然语言中的建筑要求写进共享空间图。仿真发现柜门打不开或跨层连桥碰到雕塑时，控制器沿依赖关系找到可改的家具或建筑构件，局部更新三维场景，只重新计算受影响的楼层和物理检查。",
     "source": "https://arxiv.org/abs/2612.21056",
@@ -11266,7 +11237,7 @@
     "arxiv_version": 1,
     "revised_at": "2026-12-13T18:40:47Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行世界模型"
     ],
     "tags": [],
@@ -12171,7 +12142,7 @@
       "Xiang Bai"
     ],
     "published": "2026-12-17",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "DriveMirror让智能体用Blender程序重建行车视频，或根据首帧、文字与未来自车轨迹推演交通。评测先从前视画面核对关键事件，再切到俯视视角检查参与者之间的位置与通行关系，另用真实轨迹和深度量出几何误差。",
     "source": "https://arxiv.org/abs/2612.29442",
@@ -12182,7 +12153,7 @@
     "arxiv_version": 1,
     "revised_at": "2026-12-17T18:59:50Z",
     "model_types": [
-      "专题评测",
+      "相关评测",
       "可执行世界模型评测"
     ],
     "tags": [],
@@ -12205,7 +12176,7 @@
       "Yi Zhu"
     ],
     "published": "2026-12-16",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "3DSceneBench让编程智能体根据带位姿的室内照片和任务说明搭建一间MuJoCo房间。提交后冻结场景，在它和人工核验的参照房间执行相同的隐藏操作，检查同一个物体能否完成多种用途。",
     "source": "https://arxiv.org/abs/2612.25847",
@@ -12216,7 +12187,7 @@
     "arxiv_version": 1,
     "revised_at": "2026-12-16T03:59:56Z",
     "model_types": [
-      "专题评测",
+      "相关评测",
       "可执行世界模型评测"
     ],
     "tags": [],
@@ -12237,7 +12208,7 @@
       "Hongcheng Gao"
     ],
     "published": "2026-12-17",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "GameEvoBench让智能体在同一个Godot项目里逐轮增加、修改或撤销游戏规则。每次提交都在引擎中重放操作，核查所有仍然有效的规则，再检查玩家能看到的反馈。作者还测试了显式列出当前规则能减少多少错误。",
     "source": "https://arxiv.org/abs/2612.28293",
@@ -12248,7 +12219,7 @@
     "arxiv_version": 1,
     "revised_at": "2026-12-17T09:55:12Z",
     "model_types": [
-      "专题评测",
+      "相关评测",
       "可执行世界模型评测"
     ],
     "tags": [],
@@ -12662,7 +12633,7 @@
       "Peng Tang"
     ],
     "published": "2026-12-09",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "MetaEnv从接口文档推断后台要保存哪些记录、一次写操作要检查哪些关联条件。元智能体按服务分派建库与编程任务，执行验证后用合成后台训练工具调用策略。",
     "source": "https://arxiv.org/abs/2612.17495",
@@ -12673,7 +12644,7 @@
     "arxiv_version": 1,
     "revised_at": "2026-12-09T19:32:27Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行世界模型"
     ],
     "tags": [],
@@ -12695,7 +12666,7 @@
       "Yin Li"
     ],
     "published": "2026-12-12",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "CAESR-Bench让编程智能体根据演示补写仿真器，再给程序施加演示之外的控制，逐时比较响应。另设独立任务测场景重建、执行目标与物理参数变化后的修正能力。",
     "source": "https://arxiv.org/abs/2612.19738",
@@ -12706,7 +12677,7 @@
     "arxiv_version": 1,
     "revised_at": "2026-12-12T07:51:26Z",
     "model_types": [
-      "专题评测",
+      "相关评测",
       "可执行世界模型评测"
     ],
     "tags": [],
@@ -12721,7 +12692,7 @@
       "Roni Stern"
     ],
     "published": "2026-12-17",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "作者从小问题轨迹学习可执行的PDDL动作前提与状态更新规则。模型读规则编写通用规划程序，验证器逐步执行动作并回传错误。最终用真实规则检查程序在更大问题上给出的计划。",
     "source": "https://arxiv.org/abs/2612.28069",
@@ -12732,7 +12703,7 @@
     "arxiv_version": 1,
     "revised_at": "2026-12-17T07:13:01Z",
     "model_types": [
-      "专题评测",
+      "相关评测",
       "可执行世界模型评测"
     ],
     "tags": [],
@@ -13530,7 +13501,7 @@
       "Yonglin Tian"
     ],
     "published": "2026-12-17",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "Ego2Robot从单目操作视频抽取关键帧，让视觉语言模型写出物体应如何移动的程序。系统只把参与接触的物体和支撑面编译成MuJoCo场景，按机器人手型重新求解抓法，再用接触仿真筛掉无效示范。",
     "source": "https://arxiv.org/abs/2612.28251",
@@ -13541,7 +13512,7 @@
     "arxiv_version": 1,
     "revised_at": "2026-12-17T09:27:23Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行世界模型"
     ],
     "tags": [],
@@ -14284,7 +14255,7 @@
       "Feng Zhao"
     ],
     "published": "2026-11-26",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "ReWorldBench把每个物体所属的网格明确写进Blender场景，分别要求智能体看图重建、用给定物体重新布局或按指令修改场景。实际运行代码后，评测器能按物体检查支撑和穿插，定位画面看不出的错误。",
     "source": "https://arxiv.org/abs/2611.36206",
@@ -14295,7 +14266,7 @@
     "arxiv_version": 1,
     "revised_at": "2026-11-26T15:03:36Z",
     "model_types": [
-      "专题评测",
+      "相关评测",
       "可执行世界模型评测"
     ],
     "tags": [],
@@ -14313,7 +14284,7 @@
       "Mike Zheng Shou"
     ],
     "published": "2026-11-24",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "Play2Evolve让智能体实际操作生成的游戏，按录像修复失效的交互，再为新玩法改写程序和素材。每次更新都让新旧版本重做核心操作和新任务，由对照评审决定保留哪一个版本。",
     "source": "https://arxiv.org/abs/2611.33457",
@@ -14324,7 +14295,7 @@
     "arxiv_version": 1,
     "revised_at": "2026-11-24T21:30:09Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行世界模型"
     ],
     "tags": [],
@@ -14387,7 +14358,7 @@
       "Yang You"
     ],
     "published": "2026-11-28",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "AAAWorld让玩家对照参照游戏，实际操作智能体生成的浏览器版本，记录按键、画面和评分。作者从同一初版分出四条修订路径，检验程序检查清单、开发者意见或玩家反馈能否改善多轮后的可玩性。",
     "source": "https://arxiv.org/abs/2611.38800",
@@ -14398,7 +14369,7 @@
     "arxiv_version": 2,
     "revised_at": "2026-12-16T02:51:46Z",
     "model_types": [
-      "专题评测",
+      "相关评测",
       "可执行世界模型评测"
     ],
     "tags": [],
@@ -14415,7 +14386,7 @@
       "Ying Wen"
     ],
     "published": "2026-11-18",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "3D GameDev Arena让编程智能体从空目录建造浏览器游戏。评测器保持玩法判据不变，按每个项目的接口编写测试，检查输入如何改变游戏状态。另用录像评估实际试玩表现，再让玩家匿名比较同一任务的两个版本。",
     "source": "https://arxiv.org/abs/2611.24073",
@@ -14426,7 +14397,7 @@
     "arxiv_version": 1,
     "revised_at": "2026-11-18T09:03:53Z",
     "model_types": [
-      "专题评测",
+      "相关评测",
       "可执行世界模型评测"
     ],
     "tags": [],
@@ -14451,7 +14422,7 @@
       "Huan-ang Gao"
     ],
     "published": "2026-11-06",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "Frontier3DBench让智能体把指令和可选参考图写成三维工程。交互部分要求用虚幻引擎连接多个区域，玩家跨区操作后，机关和物体仍要保持先前状态。作者把这项能力与单物体建模、场景布置分别评分。",
     "source": "https://arxiv.org/abs/2611.09017",
@@ -14462,7 +14433,7 @@
     "arxiv_version": 1,
     "revised_at": "2026-11-06T05:45:31Z",
     "model_types": [
-      "专题评测",
+      "相关评测",
       "可执行世界模型评测"
     ],
     "tags": [],
@@ -14484,7 +14455,7 @@
       "Wenping Wang"
     ],
     "published": "2026-12-07",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "Mathes从单张照片出发，让编程智能体用脚本逐次修改Blender场景。辅助智能体组合几何工具，检查真实网格有没有穿插。系统比较修改前后的场景，记录哪种修法有效，再决定下一轮先改哪里。",
     "source": "https://arxiv.org/abs/2612.10899",
@@ -14495,7 +14466,7 @@
     "arxiv_version": 1,
     "revised_at": "2026-12-07T11:59:22Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行世界模型"
     ],
     "tags": [],
@@ -15568,7 +15539,7 @@
       "Zhengdong Guo"
     ],
     "published": "2026-12-12",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "BlenderArena让智能体在Blender里完成建模、装配或绑定等制作任务，再重开交付文件，检查几何结构与下游可用性。对同一批任务改变工具要求和视觉反馈，观察智能体何时能发现交付缺陷。",
     "source": "https://arxiv.org/abs/2612.19785",
@@ -15579,7 +15550,7 @@
     "arxiv_version": 1,
     "revised_at": "2026-12-12T09:09:50Z",
     "model_types": [
-      "专题评测",
+      "相关评测",
       "可编辑场景交付评测"
     ],
     "tags": [],
@@ -15600,7 +15571,7 @@
       "Wufan Zhao"
     ],
     "published": "2026-10-03",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "VibeArena把房间布局、物体关节与交互要求写入同一个世界程序。模拟执行失败时，系统沿依赖找到需要重建的部件，把通过跨场景验证的修复经验用于后续生成。",
     "source": "https://arxiv.org/abs/2612.32424",
@@ -15611,7 +15582,7 @@
     "arxiv_version": 1,
     "revised_at": "2026-12-19T17:23:07Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行世界构建"
     ],
     "tags": [],
@@ -15643,7 +15614,7 @@
       "Jungang Xu"
     ],
     "published": "2026-12-14",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "Code-as-VAE让视觉语言模型写出帧引用关系和纹理刷新预算，再用确定性搜索填充块运动与纹理。固定解释器逐帧执行程序，能在给定时间窗内改画面并核对窗外像素是否变化。",
     "source": "https://arxiv.org/abs/2612.22347",
@@ -15654,7 +15625,7 @@
     "arxiv_version": 1,
     "revised_at": "2026-12-14T14:30:49Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行视频表示"
     ],
     "tags": [],
@@ -16461,11 +16432,11 @@
     "source": "https://arxiv.org/abs/2612.34577",
     "arxiv_version": 1,
     "revised_at": "2026-12-21T11:39:05Z",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "LLScenes给编程智能体多视图照片和相机参数，让它写Python脚本，在Blender里逐件搭建网格、设置材质。智能体对照拍摄视角与偏移视角的渲染图反复修正，经人工复核后交付可单独移除物体或重新布光的场景。",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行世界构建"
     ],
     "tags": [],
@@ -16491,11 +16462,11 @@
     "source": "https://arxiv.org/abs/2612.34164",
     "arxiv_version": 1,
     "revised_at": "2026-12-21T06:58:14Z",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "GRACE-Bench让智能体修改已有Godot游戏，用可复现的运行测试分层判断项目能否启动、单项规则能否触发。最后让几条规则同时作用于同一个游戏状态，检查跨系统交互是否满足任务约定。",
     "model_types": [
-      "专题评测",
+      "相关评测",
       "可执行世界模型评测"
     ],
     "tags": [],
@@ -16527,11 +16498,11 @@
     "source": "https://arxiv.org/abs/2612.33100",
     "arxiv_version": 1,
     "revised_at": "2026-12-20T10:22:09Z",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "ScenePress把自然语言要求改写成有行号的物体关系。语言模型决定椅子配哪张桌子，布局编译器沿关系求解位姿，发现碰撞或开合受阻时把问题定位到原语句。PartKit按部件模板生成可活动的资产，场景可交给物理仿真器执行。",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行世界构建"
     ],
     "tags": [],
@@ -16557,11 +16528,11 @@
     "source": "https://arxiv.org/abs/2612.33372",
     "arxiv_version": 1,
     "revised_at": "2026-12-20T15:13:28Z",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "FrontierAnimation让智能体编写并执行二维或三维动画程序，观看渲染结果再修订。评测先检查事件发生所需的前提，再沿时间轴核对接触与因果顺序，同时给画面质量单独计分，区分生成效果与程序行为。",
     "model_types": [
-      "专题评测",
+      "相关评测",
       "可执行世界模型评测"
     ],
     "tags": [],
@@ -16592,11 +16563,11 @@
     "source": "https://arxiv.org/abs/2612.35255",
     "arxiv_version": 1,
     "revised_at": "2026-12-21T17:16:30Z",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "作者把可执行世界模型拆成推进状态的操作与读取结果的操作。智能体只看局部观测，先猜后续会问什么，再从目录选工具或写出缺少的程序。新程序通过独立样例核验后才可加入，问题揭晓后用已经选定的工具预测答案。",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行世界模型"
     ],
     "tags": [],
@@ -16618,11 +16589,11 @@
     "source": "https://arxiv.org/abs/2608.04575",
     "arxiv_version": 2,
     "revised_at": "2026-12-14T17:41:44Z",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "PhysMind在读到问题之前，先从视频追踪每个物体的六自由度位姿，用连续时间方程拟合两次接触间的运动，再由碰撞响应估计质量比与恢复系数。问到移走某个物体会怎样时，它复制这个场景，删掉目标并重新计算余下轨迹，让视觉语言模型根据新的碰撞记录作答。",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行世界模型"
     ],
     "tags": [],
@@ -16652,11 +16623,11 @@
     "source": "https://arxiv.org/abs/2608.07012",
     "arxiv_version": 1,
     "revised_at": "2026-08-07T09:24:56Z",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "Scenix让LayoutVLM一次读入几张未标定的室内照片，写出房间边界与每个物体的位姿、尺寸。Asset Grounder跨视角清点实例，把可见证据配到程序中的对象，再生成对应资产。最后按俯视投影逐件校正摆放，导出可单独修改物体的三维场景。",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行世界构建"
     ],
     "tags": [],
@@ -17654,7 +17625,7 @@
       "Yiming Li"
     ],
     "published": "2026-12-23",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "Litchi按机器人交互尺度和决策频率分配仿真精度。编程智能体从实测和人工反馈中定位缺失的物理机制，写成Warp求解器，在任务中验证后存入共享库。城市导航与指尖操作由此可以各取所需。",
     "source": "https://arxiv.org/pdf/2612.38163v1",
@@ -17665,7 +17636,7 @@
     "arxiv_version": 1,
     "revised_at": "2026-12-23T02:03:42Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可编程物理仿真与求解器复用"
     ],
     "tags": [],
@@ -17746,7 +17717,7 @@
       "Wangmeng Zuo"
     ],
     "published": "2026-12-18",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "ExecWorld从人或机器人操作视频生成场景资产与机器人配置，并写出操作策略和进度检查程序。代理在仿真中试做任务，根据渲染偏差、关节状态和任务约束定位失败原因，再决定修场景还是改策略。",
     "source": "https://arxiv.org/abs/2612.31059",
@@ -17757,7 +17728,7 @@
     "arxiv_version": 1,
     "revised_at": "2026-12-18T16:07:50Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "操作视频到可执行仿真"
     ],
     "tags": [],
@@ -17772,7 +17743,7 @@
       "Yeying Jin"
     ],
     "published": "2026-10-03",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "GameCrafter把一句场景描述拆成共享规格，按依赖关系生成地形与角色，再把探索和近战写进同一个Unreal关卡。自动试玩发现通路或交互故障后，只重做相关环节。验收通过的世界还能输出同步的多视角数据。",
     "source": "https://arxiv.org/abs/2612.31544",
@@ -17783,7 +17754,7 @@
     "arxiv_version": 1,
     "revised_at": "2026-11-23T06:48:03Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "可执行游戏世界与自动试玩"
     ],
     "tags": [],
@@ -17803,7 +17774,7 @@
       "Milos Hasan"
     ],
     "published": "2026-11-19",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "SceneAnything先从一段连续视频估计相机与几何。负责全局布局的智能体把场景拆成部件，分派给其他智能体编写参数化Blender生成器。系统只为看得清的细节单独建模，组合后用新渲染结果复核修改。",
     "source": "https://arxiv.org/abs/2611.25340",
@@ -17814,7 +17785,7 @@
     "arxiv_version": 1,
     "revised_at": "2026-11-19T01:26:02Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "视频到可编辑场景程序"
     ],
     "tags": [],
@@ -17847,7 +17818,7 @@
       "Jiale Cao"
     ],
     "published": "2026-11-11",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "VibePrevisBench让编程智能体根据剧本、照片或视频在Blender中生成四维场景。程序读取场景文件，核对人物路线与相机运动。视觉语言模型再看渲染出的白模视频，检查要求的事件能否在画面中辨认。",
     "source": "https://arxiv.org/abs/2611.15789",
@@ -17858,7 +17829,7 @@
     "arxiv_version": 2,
     "revised_at": "2026-11-18T18:56:21Z",
     "model_types": [
-      "专题评测",
+      "相关评测",
       "可执行四维场景与镜头评测"
     ],
     "tags": [],
@@ -17885,7 +17856,7 @@
       "Dayiheng Liu"
     ],
     "published": "2026-10-03",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "BlenderWorld给视觉智能体一份建模或修改要求，让它提交Blender工程。评审代理能打开文件，自选视角检查物体与材质，再把逐条需求的满足程度和八维作品质量等权汇总。",
     "source": "https://arxiv.org/abs/2610.23986",
@@ -17896,7 +17867,7 @@
     "arxiv_version": 1,
     "revised_at": "2026-10-14T12:46:54Z",
     "model_types": [
-      "专题评测",
+      "相关评测",
       "可编辑三维工程评测"
     ],
     "tags": [],
@@ -18015,7 +17986,7 @@
       "Bo Zhu"
     ],
     "published": "2026-09-10",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "RCWM把单张参考图写成能执行的场景程序。先定街道与地形，父程序给建筑分配位置和尺度，子程序再看局部图补上门窗。把子程序装回整图检查，继续细分仍有偏差的区域，编辑建筑时可保留全城布局。",
     "source": "https://arxiv.org/abs/2609.11499",
@@ -18026,7 +17997,7 @@
     "arxiv_version": 2,
     "revised_at": "2026-09-13T02:25:35Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "递归场景编程"
     ],
     "tags": [],
@@ -18046,7 +18017,7 @@
       "Zhicheng Zhao"
     ],
     "published": "2026-12-07",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "UniGameBench给编程智能体游戏需求，保留隐藏检查点。执行智能体实际游玩，用带时间戳的画面与操作记录说明规则在哪一步触发，另一名评审逐条判定。分开统计游戏能否启动和交互能否持续成立。",
     "source": "https://arxiv.org/abs/2612.10323",
@@ -18057,7 +18028,7 @@
     "arxiv_version": 1,
     "revised_at": "2026-12-07T04:37:46Z",
     "model_types": [
-      "专题评测",
+      "相关评测",
       "游戏规则执行评测"
     ],
     "tags": [],
@@ -18073,7 +18044,7 @@
       "Lei Zhu"
     ],
     "published": "2026-11-26",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "PlayCompass让编程智能体按游戏需求生成Godot项目。每轮保留必须满足的玩法规则，让游玩智能体查看实际画面，发现新问题后调整下一轮改进目标。保存可运行版本，据此继续修改场景和交互代码。",
     "source": "https://arxiv.org/abs/2611.36378",
@@ -18084,7 +18055,7 @@
     "arxiv_version": 1,
     "revised_at": "2026-11-26T16:53:18Z",
     "model_types": [
-      "核心方法",
+      "相关方法",
       "交互规则迭代"
     ],
     "tags": [],
@@ -18109,7 +18080,7 @@
       "Zihao Wang"
     ],
     "published": "2026-11-13",
-    "group": "code",
+    "group": "related",
     "representation": "program",
     "summary": "OCTAVE把HTML5游戏需求拆成完成度和丰富度条目，为每条标出主要考查能力。评审先查提交物是否有效，再静态检查代码能否实现规定的状态变化。无效提交也计入分母，按能力汇总每种开发系统容易漏掉的要求。",
     "source": "https://arxiv.org/abs/2611.17681",
@@ -18120,7 +18091,7 @@
     "arxiv_version": 1,
     "revised_at": "2026-11-13T02:48:04Z",
     "model_types": [
-      "专题评测",
+      "相关评测",
       "游戏程序能力诊断"
     ],
     "tags": [],

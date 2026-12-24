@@ -29,30 +29,25 @@ ROOT = Path(__file__).resolve().parents[1]
 SHANGHAI = timezone(timedelta(hours=8))
 ARXIV = "https://export.arxiv.org/api/query"
 GRAPH = "https://api.semanticscholar.org/graph/v1/paper/"
-SEEDS = ("2402.15391", "2503.18938", "2410.11758")
+# Coding Agent as World Brain, Programmable World Model, Code World Model 2.0
+SEEDS = ("2608.25927", "2609.10540", "2611.22925")
 NS = {"a": "http://www.w3.org/2005/Atom", "o": "http://a9.com/-/spec/opensearch/1.1/",
       "x": "http://arxiv.org/schemas/atom"}
 ARXIV_ID = re.compile(r"(?:\d{4}\.\d{4,5}|[a-z-]+(?:\.[a-z]+)?/\d{7})(?:v(\d+))?$", re.I)
 DATE_FORMAT = "%Y%m%d%H%M"
-PAPER_FIELDS = ("title", "authors", "published", "source", "arxiv", "doi")
-GROUPS = {"world": "潜动作世界模型", "representation": "潜动作表示学习", "policy": "潜动作策略与控制", "code": "Code World Models", "spatial": "空间重建与推理"}
+GROUPS = {"world": "潜动作世界模型", "representation": "潜动作表示学习", "policy": "潜动作策略与控制", "code": "Code World Models", "spatial": "空间重建与推理", "related": "CWM相关工作"}
+ACTIVE_GROUPS = ("code", "spatial")
 
 # Search both explicit terms and combinations describing a differently named method.
 def terms(*phrases):
     return "(" + " OR ".join(f'{field}:"{phrase}"' for phrase in phrases for field in ("ti", "abs")) + ")"
 
 
-EXPLICIT = terms("latent action", "latent actions", "pseudo-action", "pseudo-actions",
-                 "unsupervised action discovery", "action-free video", "actionless video")
-METHOD = terms("inverse dynamics", "action token", "action tokens", "latent controls",
-               "action representation", "action representations", "action codebook",
-               "motion tokens", "motion codes", "inferred actions", "action discovery",
-               "visual action tokens", "implicit actions", "transition tokens")
-APPLICATION = terms("world model", "world models", "video prediction", "video generation",
-                    "visual dynamics", "robot policy", "policy pretraining", "future observations",
-                    "action transfer", "imitation learning", "robot manipulation")
-CODE_WORLD = terms("code world model", "code world models", "executable world state", "programmable world model", "code-driven generative rendering")
-QUERY = f"({EXPLICIT} OR {CODE_WORLD} OR ({METHOD} AND {APPLICATION})) AND (cat:cs.* OR cat:stat.ML OR cat:eess.IV)"
+CODE_WORLD = terms("code world model", "code world models", "executable world state",
+                   "programmable world model", "code-driven generative rendering")
+EXECUTION = terms("executable scene", "world simulator", "game engine", "scene program", "code world")
+RENDERING = terms("generative rendering", "generative renderer", "video diffusion", "video renderer")
+QUERY = f"({CODE_WORLD} OR ({EXECUTION} AND {RENDERING})) AND (cat:cs.* OR cat:stat.ML OR cat:eess.IV)"
 
 # Pair each task with an observation or modeling context. A generic mention of spatial memory,
 # a video or a benchmark on its own should not place a paper in the review queue.
@@ -70,23 +65,8 @@ SPATIAL_CONTEXT = terms("video", "videos", "multi-view", "multiview", "cross-vie
 SPATIAL_QUERY = (f"(({SPATIAL_TASK} OR {RECONSTRUCTION}) AND {SPATIAL_CONTEXT}) "
                  "AND (cat:cs.* OR cat:eess.IV)")
 
-# Only auto-publish when the authors describe both learning an action AND using it.
-# Other wording and conflicting accounts go into the review queue.
-ACTION = r"(?:latent actions?|pseudo[- ]actions?|action tokens?|latent controls?|action representations?)\b"
-VISION = r"\b(?:videos?|(?:image|video|consecutive|adjacent|successive) frames?|(?:visual|adjacent|consecutive|successive|point[- ]cloud) observations?)\b"
-LEARN = r"\b(?:extract(?:s|ed|ing)?|infer(?:s|red|ring)?|learn(?:s|ed|ing)?|discover(?:s|ed|ing)?|deriv(?:e|es|ed|ing))\b"
-GENERATION = [
-    rf"(?:world|dynamics|video prediction) model[^.!?]{{0,90}}(?:condition(?:s|ed|ing)? on|takes? as input|driven by)[^.!?]{{0,40}}{ACTION}",
-    rf"(?:us(?:e|es|ing)|condition(?:s|ed|ing)? on|given) (?:these |the |our |learned |inferred |discrete |continuous )*{ACTION}[^.!?]{{0,110}}(?:predict|generat|roll out)[^.!?]{{0,50}}(?:frames?|observations?|states?|videos?)",
-    rf"(?:predict|generat)[^.!?]{{0,50}}(?:next|future|subsequent)[^.!?]{{0,45}}(?:frames?|observations?|states?|videos?)[^.!?]{{0,65}}(?:condition(?:s|ed|ing)? on|from|given|using)[^.!?]{{0,28}}{ACTION}",
-]
-POLICY = [
-    rf"(?:pretrain|train|teach)[^.!?]{{0,55}}(?:vla|polic(?:y|ies)|vision[- ]language[- ]action model)[^.!?]{{0,65}}(?:predict|imitate)[^.!?]{{0,40}}{ACTION}",
-    rf"(?:us(?:e|es|ing)|on) (?:these |the |our |learned |inferred |discrete |continuous )*{ACTION}[^.!?]{{0,50}}(?:pretrain|to train|to supervise)[^.!?]{{0,60}}(?:polic(?:y|ies)|vla|vision[- ]language[- ]action model)",
-]
-BACKGROUND = re.compile(r"\b(?:prior|previous|existing|earlier|other) (?:work|studies|methods?|approaches?|models?)|\b(?:baselines?|unlike|rather than|instead of|fails? to|do(?:es)? not|cannot|survey|future work)\b")
-OWN = re.compile(r"\b(?:this (?:paper|work) (?:introduces|proposes|presents)|we (?:first |then |further |also )?(?:propose|introduce|present|develop|train|pretrain|use|learn|infer|extract|design|build)|our (?:method|approach|model|framework|policy|system))\b")
-CITATION_SIGNAL = re.compile(r"latent[- ]actions?|pseudo[- ]actions?|inverse dynamics|action (?:tokens?|representations?|discovery|codebooks?)|latent controls?|action[- ]free|actionless|(?:infer|learn|extract)\w*[^.!?]{0,55}(?:control signals?|actions?)[^.!?]{0,55}(?:frames?|videos?)", re.I)
+CITATION_SIGNAL = re.compile(
+    r"code[- ]world|executable world state|programmable world model|generative render|video render", re.I)
 SOURCE_ERRORS = (URLError, TimeoutError, OSError, ValueError, ET.ParseError)
 
 
@@ -99,77 +79,6 @@ def temporary_source_failure(error):
     if isinstance(error, socket.gaierror):
         return error.errno == socket.EAI_AGAIN
     return isinstance(error, (TimeoutError, socket.timeout, ConnectionError, IncompleteRead))
-
-
-def classify(abstract):
-    """Return a supported public annotation, or None when an editor must decide."""
-    text = " ".join(abstract.lower().replace("–", "-").split())
-    text = text.replace("latent-action", "latent action")
-    if not OWN.search(text):
-        return None
-    sentences = re.split(r"(?<=[.!?])\s+", text)
-    for index, sentence in enumerate(sentences):
-        if BACKGROUND.search(sentence):
-            continue
-        # Policy papers sometimes state the visual source and training objective in one claim.
-        if (OWN.search(sentence) and "video demonstrations" in sentence and
-            re.search(r"via latent actions? jointly optimiz\w* for policy learning and action decoding", sentence)):
-            return {"group": "policy", "representation": "other", "model_types": ["策略模型"], "tags": [],
-                    "summary": "从视频示范学习潜动作，用策略学习和动作解码共同训练动作表示。"}
-        # One sentence must explicitly connect visual evidence, inference and actions.
-        if not (re.search(LEARN, sentence) and re.search(ACTION, sentence) and re.search(VISION, sentence)):
-            continue
-        evidence = re.search(rf"{LEARN}[^.!?;]{{0,85}}{ACTION}[^.!?;]{{0,45}}(?:from|between|across|using|in) [^.!?;]{{0,45}}{VISION}", sentence)
-        if not evidence:
-            continue
-        # A conventional representation of labeled actions is insufficient evidence of latent action learning.
-        if ("action representation" in evidence.group() and
-            not re.search(r"latent action|without (?:recorded |ground.truth )?actions?|action[- ]free|unlabel(?:l)?ed", text)):
-            continue
-        preceding = sentences[max(0, index - 2):index]
-        if not (OWN.search(sentence) or any(OWN.search(s) and not BACKGROUND.search(s) for s in preceding)):
-            continue
-        nearby = [s for s in sentences[index:index + 3] if not BACKGROUND.search(s)]
-        world = any(re.search(pattern, s) for s in nearby for pattern in GENERATION)
-        policy = any(re.search(pattern, s) for s in nearby for pattern in POLICY)
-        observation = "观测序列" if "observations" in evidence.group() else "视频观测"
-        use = None
-        model_type = "潜动作世界模型"
-        tags = []
-        if world:
-            use = "用学到的动作作为条件预测后续观测"
-        elif ("world model" in text and
-              re.search(r"latent actions? condition [^.!?]{0,45}future predictions?", " ".join(nearby))):
-            observation = "点云观测" if "point-cloud observations" in evidence.group() else observation
-            model_type = "潜动作状态世界模型"
-            world, use = True, "以学到的动作为条件预测未来状态"
-        elif ("world model" in " ".join(preceding + [sentence]) and
-              re.search(r"through visual prediction pretraining", sentence)):
-            world, use = True, "通过视觉预测训练世界模型"
-            model_type = "潜动作视频世界模型"
-        elif (re.search(r"latent world model [^.!?]{0,40}predicts? [^.!?]{0,40}future [^.!?]{0,30}features", sentence)
-              and re.search(r"errors?[^.!?]{0,100}backpropagate[^.!?]{0,75}latent actions?", " ".join(nearby))):
-            world, use = True, "让世界模型递推未来特征，并用多步预测误差训练动作表示"
-            model_type = "潜动作特征世界模型"
-            tags = ["多步预测"]
-        elif policy:
-            use = "用学到的动作训练策略"
-        elif any(re.search(r"(?:latent space|action representations?) (?:supports?|enables?) [^.!?]{0,90}action transfer", s)
-                 for s in sentences[index:index + 7] if not BACKGROUND.search(s)):
-            use = "用学到的表示迁移动作"
-        if not use:
-            continue
-        representation = "other"
-        for name in ("discrete", "continuous"):
-            if re.search(rf"\b{name}\s+{ACTION}", evidence.group()):
-                representation = name
-        kind = {"discrete": "离散", "continuous": "连续", "other": ""}[representation]
-        group = "world" if world else ("policy" if policy else "representation")
-        if not world:
-            model_type = "策略模型" if policy else "动作编码器"
-        return {"group": group, "representation": representation, "model_types": [model_type], "tags": tags,
-                "summary": f"从{observation}中学习{kind}动作表示，{use}。"}
-    return None
 
 
 class Sources:
@@ -212,10 +121,10 @@ class Sources:
             stop = min(now, start + timedelta(days=30) - timedelta(minutes=1))
             date_range = f"submittedDate:[{start:{DATE_FORMAT}} TO {stop:{DATE_FORMAT}}]"
             order = {"sortBy": "submittedDate", "sortOrder": "ascending"}
-            yield from self.arxiv_pages({**order, "search_query": f"{QUERY} AND {date_range}"})
-            for paper in self.arxiv_pages({**order, "search_query": f"{SPATIAL_QUERY} AND {date_range}"}):
-                paper["review_topic"] = "spatial"
-                yield paper
+            for topic, query in (("code", QUERY), ("spatial", SPATIAL_QUERY)):
+                for paper in self.arxiv_pages({**order, "search_query": f"{query} AND {date_range}"}):
+                    paper["review_topic"] = topic
+                    yield paper
             start = (stop + timedelta(minutes=1)).replace(second=0, microsecond=0)
 
     def by_id(self, ids):
@@ -337,42 +246,30 @@ def merge(papers, candidates, entries):
     backlog = identity_index(candidates)
     # An editor may admit a queued article by adding its verified record to papers.json.
     added = [p["id"] for p in papers if lookup(backlog, p)]
-    # A review match must reach the backlog before any duplicate can auto-publish.
-    for item in sorted(entries, key=lambda entry: not entry.get("review_topic")):
+    # Both active topics require editorial review. A by-ID refresh carries no topic.
+    for item in entries:
         existing = lookup(public, item)
-        pending = lookup(backlog, item)
         if existing:
-            revise(existing, item)
-            public.update(identity_index([existing]))
+            if existing["group"] in ACTIVE_GROUPS:
+                revise(existing, item)
+                public.update(identity_index([existing]))
             continue
+        pending = lookup(backlog, item)
         if pending and pending.get("status") == "dismissed":
             continue
-        # Keep spatial candidates under editorial review on subsequent by-ID refreshes too.
-        topic = item.get("review_topic") or (pending and pending.get("review_topic"))
-        annotation = classify(item.get("abstract", "")) if item.get("arxiv_version") and not topic else None
-        if not annotation:
-            if pending:
-                if item.get("arxiv_version"):
-                    pending["title"] = item["title"]
-                    pending["source"] = item["source"]
-                    pending["arxiv"] = item["arxiv"]
-                    pending["doi"] = item.get("doi") or pending.get("doi")
-                    backlog.update(identity_index([pending]))
-            else:
-                pending = {name: item.get(name) for name in ("title", "arxiv", "doi", "source", "published")}
-                pending["status"] = "pending"
-                candidates.append(pending)
-                backlog.update(identity_index([pending]))
-            if topic:
-                pending["review_topic"] = topic
-            continue
-        record = {name: item.get(name) for name in PAPER_FIELDS}
-        record.update(annotation, id=item["arxiv"],
-                      arxiv_version=item["arxiv_version"], revised_at=item["revised_at"],
-                      code=None, project=None)
-        papers.append(record)
-        public.update(identity_index([record]))
-        added.append(record["id"])
+        if pending is None:
+            pending = {name: item.get(name) for name in ("title", "arxiv", "doi", "source", "published")}
+            pending["status"] = "pending"
+            candidates.append(pending)
+            backlog.update(identity_index([pending]))
+        elif item.get("arxiv_version"):
+            for key in ("title", "source", "arxiv", "doi"):
+                if item.get(key):
+                    pending[key] = item[key]
+            backlog.update(identity_index([pending]))
+        topic = item.get("review_topic")
+        if topic and pending.get("review_topic") != "spatial":
+            pending["review_topic"] = topic
     candidates[:] = [c for c in candidates if not lookup(public, c)]
     return added
 
@@ -429,7 +326,7 @@ def render_readme(path, papers):
 
 
 def save_catalogue(root, papers, status, now, candidates):
-    """Publish manual and automatic additions as one batch; keep discovery dates independent."""
+    """Publish reviewed additions as one batch; keep discovery dates independent."""
     data = root / "data"
     current_time = iso(now)
     legacy_ids = set(status.get("latest_added_ids") or [])
@@ -442,9 +339,10 @@ def save_catalogue(root, papers, status, now, candidates):
             else:
                 paper["added_at"] = current_time
                 added.append(paper["id"])
-    latest = max((p["added_at"] for p in papers), key=stamp, default=None)
+    main = [p for p in papers if p["group"] != "related"]
+    latest = max((p["added_at"] for p in main), key=stamp, default=None)
     status["latest_added_at"] = latest
-    status["latest_added_ids"] = [p["id"] for p in papers if p["added_at"] == latest]
+    status["latest_added_ids"] = [p["id"] for p in main if p["added_at"] == latest]
     status.setdefault("last_checked_at", None)
     # Validate the marker contract before writing any generated files.
     readme = render_readme(root / "README.md", papers)
@@ -475,8 +373,9 @@ def update(root, sources, now):
     try:
         fresh = list(sources.search(cutoff, now))
         seen_ids = {p["arxiv"] for p in fresh}
-        ids = {canonical_arxiv(p.get("arxiv")) for p in papers}
-        ids.update(canonical_arxiv(p.get("arxiv")) for p in candidates if p["status"] == "pending")
+        ids = {canonical_arxiv(p.get("arxiv")) for p in papers if p["group"] in ACTIVE_GROUPS}
+        ids.update(canonical_arxiv(p.get("arxiv")) for p in candidates
+                   if p["status"] == "pending" and p.get("review_topic") in ACTIVE_GROUPS)
         fresh.extend(sources.by_id(ids - seen_ids - {None}))
     except (OSError, IncompleteRead) as error:
         if isinstance(error, HTTPError) and error.code == 403:
@@ -499,7 +398,7 @@ def update(root, sources, now):
                 verified = list(sources.by_id(missing_ids))
                 fresh.extend(verified)
                 fetched.update(p["arxiv"] for p in verified)
-                citations.extend(batch)
+                citations.extend(dict(item, review_topic="code") for item in batch)
                 # Advance only after the entire page and its primary metadata were read.
                 state["offset"] = next_offset or 0
             audit[seed] = {"last_success_at": iso(now), "last_attempt_at": iso(now), "state": "ok"}
@@ -515,7 +414,7 @@ def update(root, sources, now):
     status["citation_sources"] = audit
     added = save_catalogue(root, papers, status, now, candidates)
     print(f"Checked {len(fresh)} arXiv entries, {len(citations)} citing candidates. "
-          f"Added {len(added)}; {sum(c['status'] == 'pending' for c in candidates)} pending.")
+          f"Added {len(added)}; {sum(c['status'] == 'pending' and c.get('review_topic') in ACTIVE_GROUPS for c in candidates)} pending.")
 
 
 def main():

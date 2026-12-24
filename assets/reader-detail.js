@@ -37,7 +37,7 @@ function renderPaperDetail(paper) {
   else if (figure) article.append(readerFigure(figure));
 
   const labels = element("div", "detail-section paper-labels");
-  const representationLabel = paper.group === "spatial" ? "空间表示" : paper.group === "code" ? "状态表示" : "动作表示";
+  const representationLabel = paper.group === "spatial" ? "空间表示" : ["code", "related"].includes(paper.group) ? "状态表示" : "动作表示";
   const representationValue = paper.group === "spatial" && paper.representation === "other" ? null : representations[paper.representation];
   for (const [caption, values] of [["模型类型", paper.model_types], [representationLabel, representationValue ? [representationValue] : []], ["研究标签", paper.tags]]) {
     if (!values?.length) continue;

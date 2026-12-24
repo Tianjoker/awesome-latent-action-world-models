@@ -2,16 +2,6 @@
   "checked_at": "2026-12-24T02:58:41Z",
   "repositories": [
     {
-      "full_name": "2kxx/ProxyGenBench",
-      "html_url": "https://github.com/2kxx/ProxyGenBench",
-      "stars": 16,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2611.34457"
-      ]
-    },
-    {
       "full_name": "819346675/Think-Capture",
       "html_url": "https://github.com/819346675/Think-Capture",
       "stars": 5,
@@ -19,66 +9,6 @@
       "status": "ok",
       "paper_ids": [
         "2610.29232"
-      ]
-    },
-    {
-      "full_name": "adamcwan/mathes",
-      "html_url": "https://github.com/adamcwan/mathes",
-      "stars": 81,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2612.10899"
-      ]
-    },
-    {
-      "full_name": "Adonis-galaxy/RoboCodeVerse",
-      "html_url": "https://github.com/Adonis-galaxy/RoboCodeVerse",
-      "stars": 57,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2612.10470"
-      ]
-    },
-    {
-      "full_name": "AetherLabsAI/Video2World",
-      "html_url": "https://github.com/AetherLabsAI/Video2World",
-      "stars": 233,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2610.04432"
-      ]
-    },
-    {
-      "full_name": "AIGeeksGroup/Code2Games",
-      "html_url": "https://github.com/AIGeeksGroup/Code2Games",
-      "stars": 92,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2610.05033"
-      ]
-    },
-    {
-      "full_name": "AIGeeksGroup/Code2RSI",
-      "html_url": "https://github.com/AIGeeksGroup/Code2RSI",
-      "stars": 13,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2611.40749"
-      ]
-    },
-    {
-      "full_name": "AIGeeksGroup/Code2Worlds-2",
-      "html_url": "https://github.com/AIGeeksGroup/Code2Worlds-2",
-      "stars": 7,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2610.17651"
       ]
     },
     {
@@ -109,26 +39,6 @@
       "status": "ok",
       "paper_ids": [
         "2610.02205"
-      ]
-    },
-    {
-      "full_name": "AlayaLab/AnyGameRenderer",
-      "html_url": "https://github.com/AlayaLab/AnyGameRenderer",
-      "stars": 58,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2610.31466"
-      ]
-    },
-    {
-      "full_name": "Alchemist-Jo/tempo-zero-code",
-      "html_url": "https://github.com/Alchemist-Jo/tempo-zero-code",
-      "stars": 6,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2610.32433"
       ]
     },
     {
@@ -392,16 +302,6 @@
       ]
     },
     {
-      "full_name": "davidfox-66/PhysCoder",
-      "html_url": "https://github.com/davidfox-66/PhysCoder",
-      "stars": 5,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2612.16566"
-      ]
-    },
-    {
       "full_name": "DingjieFu/ACT-LAM",
       "html_url": "https://github.com/DingjieFu/ACT-LAM",
       "stars": 1,
@@ -429,26 +329,6 @@
       "status": "ok",
       "paper_ids": [
         "2611.27290"
-      ]
-    },
-    {
-      "full_name": "Einsia/Frontier3D",
-      "html_url": "https://github.com/Einsia/Frontier3D",
-      "stars": 52,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2611.09017"
-      ]
-    },
-    {
-      "full_name": "Enderfga/SolarRenderer",
-      "html_url": "https://github.com/Enderfga/SolarRenderer",
-      "stars": 461,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2610.28630"
       ]
     },
     {
@@ -502,16 +382,6 @@
       ]
     },
     {
-      "full_name": "fuxiangzhai/PlayCompass",
-      "html_url": "https://github.com/fuxiangzhai/PlayCompass",
-      "stars": 3,
-      "checked_at": "2026-12-24T02:58:41Z",
-      "status": "ok",
-      "paper_ids": [
-        "2611.36378"
-      ]
-    },
-    {
       "full_name": "gallenszl/CountRnG",
       "html_url": "https://github.com/gallenszl/CountRnG",
       "stars": 2,
@@ -522,16 +392,6 @@
       ]
     },
     {
-      "full_name": "GameRecreationBench/GameRecreationBench",
-      "html_url": "https://github.com/GameRecreationBench/GameRecreationBench",
-      "stars": 2,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2611.41733"
-      ]
-    },
-    {
       "full_name": "getterupper/LAWA",
       "html_url": "https://github.com/getterupper/LAWA",
       "stars": 0,
@@ -539,16 +399,6 @@
       "status": "ok",
       "paper_ids": [
         "2608.24882"
-      ]
-    },
-    {
-      "full_name": "H-EmbodVis/DriveMirror",
-      "html_url": "https://github.com/H-EmbodVis/DriveMirror",
-      "stars": 66,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2612.29442"
       ]
     },
     {
@@ -612,16 +462,6 @@
       ]
     },
     {
-      "full_name": "InfRec-Cardinal/AAAWorld",
-      "html_url": "https://github.com/InfRec-Cardinal/AAAWorld",
-      "stars": 160,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2611.38800"
-      ]
-    },
-    {
       "full_name": "InitalZ/PointWM",
       "html_url": "https://github.com/InitalZ/PointWM",
       "stars": 3,
@@ -682,16 +522,6 @@
       ]
     },
     {
-      "full_name": "JunhaoWu7/RIFT",
-      "html_url": "https://github.com/JunhaoWu7/RIFT",
-      "stars": 8,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2611.41314"
-      ]
-    },
-    {
       "full_name": "KangLiao929/Puffin",
       "html_url": "https://github.com/KangLiao929/Puffin",
       "stars": 523,
@@ -699,16 +529,6 @@
       "status": "ok",
       "paper_ids": [
         "2609.04196"
-      ]
-    },
-    {
-      "full_name": "kauroy1994/imagine-tools",
-      "html_url": "https://github.com/kauroy1994/imagine-tools",
-      "stars": 0,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2612.35255"
       ]
     },
     {
@@ -862,26 +682,6 @@
       ]
     },
     {
-      "full_name": "LynnReal-AI/LynnReal",
-      "html_url": "https://github.com/LynnReal-AI/LynnReal",
-      "stars": 427,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2612.11071"
-      ]
-    },
-    {
-      "full_name": "lzhangbj/CAESR-Bench",
-      "html_url": "https://github.com/lzhangbj/CAESR-Bench",
-      "stars": 2,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2612.19738"
-      ]
-    },
-    {
       "full_name": "Madaoer/Oneira",
       "html_url": "https://github.com/Madaoer/Oneira",
       "stars": 47,
@@ -929,16 +729,6 @@
       "status": "ok",
       "paper_ids": [
         "2610.12374"
-      ]
-    },
-    {
-      "full_name": "MirroS-Lab/Code-as-World",
-      "html_url": "https://github.com/MirroS-Lab/Code-as-World",
-      "stars": 471,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2608.27549"
       ]
     },
     {
@@ -1012,16 +802,6 @@
       ]
     },
     {
-      "full_name": "PIER-Lab/PhysMind",
-      "html_url": "https://github.com/PIER-Lab/PhysMind",
-      "stars": 23,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2608.04575"
-      ]
-    },
-    {
       "full_name": "point-4d/Point4D",
       "html_url": "https://github.com/point-4d/Point4D",
       "stars": 115,
@@ -1049,16 +829,6 @@
       "status": "ok",
       "paper_ids": [
         "2612.37177"
-      ]
-    },
-    {
-      "full_name": "PranaLabs/3DSceneBench",
-      "html_url": "https://github.com/PranaLabs/3DSceneBench",
-      "stars": 48,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2612.25847"
       ]
     },
     {
@@ -1132,16 +902,6 @@
       ]
     },
     {
-      "full_name": "QwenLM/BlenderWorld",
-      "html_url": "https://github.com/QwenLM/BlenderWorld",
-      "stars": 374,
-      "checked_at": "2026-12-24T02:54:55Z",
-      "status": "ok",
-      "paper_ids": [
-        "2610.23986"
-      ]
-    },
-    {
       "full_name": "qwerirwq/GST-Bench",
       "html_url": "https://github.com/qwerirwq/GST-Bench",
       "stars": 0,
@@ -1149,16 +909,6 @@
       "status": "ok",
       "paper_ids": [
         "2608.05747"
-      ]
-    },
-    {
-      "full_name": "rezona-ai/octave-bench",
-      "html_url": "https://github.com/rezona-ai/octave-bench",
-      "stars": 4,
-      "checked_at": "2026-12-24T02:58:41Z",
-      "status": "ok",
-      "paper_ids": [
-        "2611.17681"
       ]
     },
     {
@@ -1189,16 +939,6 @@
       "status": "ok",
       "paper_ids": [
         "2612.07890"
-      ]
-    },
-    {
-      "full_name": "RoboSimReady/code",
-      "html_url": "https://github.com/RoboSimReady/code",
-      "stars": 7,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2612.00957"
       ]
     },
     {
@@ -1262,16 +1002,6 @@
       ]
     },
     {
-      "full_name": "SakanaAI/AutoSim",
-      "html_url": "https://github.com/SakanaAI/AutoSim",
-      "stars": 171,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2612.11280"
-      ]
-    },
-    {
       "full_name": "schmidtdominik/LAPO",
       "html_url": "https://github.com/schmidtdominik/LAPO",
       "stars": 150,
@@ -1279,16 +1009,6 @@
       "status": "ok",
       "paper_ids": [
         "2312.10812"
-      ]
-    },
-    {
-      "full_name": "SeeleAI/BlenderArena",
-      "html_url": "https://github.com/SeeleAI/BlenderArena",
-      "stars": 2,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2612.19785"
       ]
     },
     {
@@ -1332,16 +1052,6 @@
       ]
     },
     {
-      "full_name": "showlab/Play2Evolve",
-      "html_url": "https://github.com/showlab/Play2Evolve",
-      "stars": 15,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2611.33457"
-      ]
-    },
-    {
       "full_name": "siqiZ805/VCN-Bench",
       "html_url": "https://github.com/siqiZ805/VCN-Bench",
       "stars": 2,
@@ -1369,16 +1079,6 @@
       "status": "ok",
       "paper_ids": [
         "2612.06101"
-      ]
-    },
-    {
-      "full_name": "spencerjlsun/ego2robot-sim",
-      "html_url": "https://github.com/spencerjlsun/ego2robot-sim",
-      "stars": 1,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2612.28251"
       ]
     },
     {
@@ -1442,16 +1142,6 @@
       ]
     },
     {
-      "full_name": "TencentARC/WorldRender",
-      "html_url": "https://github.com/TencentARC/WorldRender",
-      "stars": 157,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2612.11702"
-      ]
-    },
-    {
       "full_name": "TingtingLiao/SimPWM",
       "html_url": "https://github.com/TingtingLiao/SimPWM",
       "stars": 13,
@@ -1469,16 +1159,6 @@
       "status": "ok",
       "paper_ids": [
         "2612.01144"
-      ]
-    },
-    {
-      "full_name": "tmlr-group/Spatial-Harness",
-      "html_url": "https://github.com/tmlr-group/Spatial-Harness",
-      "stars": 153,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2611.11344"
       ]
     },
     {
@@ -1519,16 +1199,6 @@
       "status": "ok",
       "paper_ids": [
         "2611.41722"
-      ]
-    },
-    {
-      "full_name": "vibeprevisbench/vibeprevisbench",
-      "html_url": "https://github.com/vibeprevisbench/vibeprevisbench",
-      "stars": 43,
-      "checked_at": "2026-12-24T02:54:55Z",
-      "status": "ok",
-      "paper_ids": [
-        "2611.15789"
       ]
     },
     {
@@ -1579,16 +1249,6 @@
       "status": "ok",
       "paper_ids": [
         "2612.16918"
-      ]
-    },
-    {
-      "full_name": "Westlake-AGI-Lab/Design2Real",
-      "html_url": "https://github.com/Westlake-AGI-Lab/Design2Real",
-      "stars": 7,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2612.24569"
       ]
     },
     {
@@ -1715,16 +1375,6 @@
       ]
     },
     {
-      "full_name": "yelonhu/PhysEvolve",
-      "html_url": "https://github.com/yelonhu/PhysEvolve",
-      "stars": 7,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2610.34921"
-      ]
-    },
-    {
       "full_name": "YeyingLab/GameDirector",
       "html_url": "https://github.com/YeyingLab/GameDirector",
       "stars": 9,
@@ -1768,16 +1418,6 @@
       ]
     },
     {
-      "full_name": "yhz5613813/Code-as-VAE",
-      "html_url": "https://github.com/yhz5613813/Code-as-VAE",
-      "stars": 2,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2612.22347"
-      ]
-    },
-    {
       "full_name": "yisuanwang/CSVR",
       "html_url": "https://github.com/yisuanwang/CSVR",
       "stars": 3,
@@ -1798,16 +1438,6 @@
       ]
     },
     {
-      "full_name": "Yuanhong-Zheng/proxyeditor",
-      "html_url": "https://github.com/Yuanhong-Zheng/proxyeditor",
-      "stars": 12,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2612.10888"
-      ]
-    },
-    {
       "full_name": "YueWangWE/WE-Dream",
       "html_url": "https://github.com/YueWangWE/WE-Dream",
       "stars": 24,
@@ -1815,26 +1445,6 @@
       "status": "ok",
       "paper_ids": [
         "2612.10741"
-      ]
-    },
-    {
-      "full_name": "Yui010206/VideoCoS-code",
-      "html_url": "https://github.com/Yui010206/VideoCoS-code",
-      "stars": 16,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2611.35375"
-      ]
-    },
-    {
-      "full_name": "zcychar/Harness4D",
-      "html_url": "https://github.com/zcychar/Harness4D",
-      "stars": 1,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2612.08678"
       ]
     },
     {
@@ -1858,16 +1468,6 @@
       ]
     },
     {
-      "full_name": "ZhiqiLi-CG/RecursiveCWM_code",
-      "html_url": "https://github.com/ZhiqiLi-CG/RecursiveCWM_code",
-      "stars": 14,
-      "checked_at": "2026-12-24T02:58:41Z",
-      "status": "ok",
-      "paper_ids": [
-        "2609.11499"
-      ]
-    },
-    {
       "full_name": "zhucezhanghao12345-source/DynaSlots-Anonymous",
       "html_url": "https://github.com/zhucezhanghao12345-source/DynaSlots-Anonymous",
       "stars": 0,
@@ -1875,16 +1475,6 @@
       "status": "ok",
       "paper_ids": [
         "2610.32330"
-      ]
-    },
-    {
-      "full_name": "ZihanGuo1024/EnRealWorld",
-      "html_url": "https://github.com/ZihanGuo1024/EnRealWorld",
-      "stars": 21,
-      "checked_at": "2026-12-24T02:42:59Z",
-      "status": "ok",
-      "paper_ids": [
-        "2611.36327"
       ]
     },
     {

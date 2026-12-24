@@ -9,14 +9,14 @@ from urllib.request import Request
 from stars import GitHubRedirect, RateLimited, collect_stars, fetch_repository, github_name
 
 
-def paper(paper_id, path):
-    return {"id": paper_id, "code": f"https://github.com/{path}"}
+def paper(paper_id, path, group="code"):
+    return {"id": paper_id, "group": group, "code": f"https://github.com/{path}"}
 
 
 class TestStars(unittest.TestCase):
     def test_reviewed_links_only_and_rename(self):
         papers = [paper("1", "old/model.git"), paper("2", "New/Model/tree/master"),
-                  {"id": "3", "project": "https://github.com/other/repo"}]
+                  {"id": "3", "group": "code", "project": "https://github.com/other/repo"}]
         fetch = Mock(return_value=("New/Model", 0))
         rows = collect_stars(papers, {}, "date1", fetch)["repositories"]
         fetch.assert_called_once_with("old/model")
@@ -25,6 +25,31 @@ class TestStars(unittest.TestCase):
                                  "paper_ids": ["1", "2"], "aliases": ["old/model"]}])
         self.assertIsNone(github_name("https://github.com.example.com/bad/name"))
         self.assertIsNone(github_name("https://github.com/owner"))
+
+    def test_frozen_topics_keep_snapshots_and_related_repositories_drop_out(self):
+        papers = [paper("1", "old/model"), paper("2", "demo/b"), paper("3", "demo/c"),
+                  paper("4", "demo/d"), paper("5", "demo/b")]
+        previous = collect_stars(papers, {}, "date1", lambda name: ("new/model" if name == "old/model" else name, 0))
+        for entry, group in zip(papers, ("world", "policy", "representation", "related", "related")):
+            entry["group"] = group
+        fetch = Mock()
+        rows = collect_stars(papers, previous, "date2", fetch)["repositories"]
+        fetch.assert_not_called()
+        self.assertEqual([row["paper_ids"] for row in rows], [["2"], ["3"], ["1"]])
+        self.assertEqual(rows[-1]["aliases"], ["old/model"])
+        for row in rows:
+            self.assertEqual((row["checked_at"], row["stars"]), ("date1", 0))
+
+    def test_shared_repository_refreshes_from_active_links_only(self):
+        papers = [paper("1", "old/model"), paper("2", "new/model", "spatial"),
+                  paper("3", "new/model", "related"), paper("4", "new/model", "policy")]
+        previous = collect_stars(papers[:1], {}, "date1", lambda name: ("new/model", 2))
+        papers[0]["group"] = "world"
+        fetch = Mock(return_value=("new/model", 9))
+        row, = collect_stars(papers, previous, "date2", fetch)["repositories"]
+        fetch.assert_called_once_with("new/model")
+        self.assertEqual(row["paper_ids"], ["1", "2", "4"])
+        self.assertEqual((row["checked_at"], row["stars"]), ("date2", 9))
 
     def test_rate_limit_preserves_zero_and_stops_requests(self):
         papers = [paper("1", "old/model"), paper("2", "brand/new")]
