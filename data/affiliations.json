@@ -5228,7 +5228,7 @@
         "type": "大学"
       }
     ],
-    "source": "https://arxiv.org/html/2612.22227v1"
+    "source": "https://arxiv.org/html/2612.22227v2"
   },
   "2612.22443": {
     "institutions": [
@@ -8227,6 +8227,629 @@
       {
         "name": "Harvard University",
         "type": "大学"
+      }
+    ]
+  },
+  "2612.37097": {
+    "source": "https://arxiv.org/html/2612.37097v1",
+    "institutions": [
+      {
+        "name": "Oakland University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.36761": {
+    "source": "https://arxiv.org/html/2612.36761v1",
+    "institutions": [
+      {
+        "name": "Tel Aviv University",
+        "type": "大学"
+      },
+      {
+        "name": "Google DeepMind",
+        "type": "企业"
+      },
+      {
+        "name": "Ben-Gurion University of the Negev",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.36775": {
+    "source": "https://arxiv.org/html/2612.36775v1",
+    "institutions": [
+      {
+        "name": "Binghamton University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.36647": {
+    "source": "https://arxiv.org/html/2612.36647v1",
+    "institutions": [
+      {
+        "name": "South China University of Technology",
+        "type": "大学"
+      },
+      {
+        "name": "ByteDance Seed",
+        "type": "企业"
+      },
+      {
+        "name": "GigaAI",
+        "type": "企业"
+      },
+      {
+        "name": "The Chinese University of Hong Kong, Shenzhen",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.38309": {
+    "source": "https://arxiv.org/pdf/2612.38309v1#page=1",
+    "institutions": [
+      {
+        "name": "Harbin Institute of Technology",
+        "type": "大学"
+      },
+      {
+        "name": "State Key Laboratory of Robotics and System",
+        "type": "研究机构"
+      }
+    ]
+  },
+  "2612.37715": {
+    "source": "https://arxiv.org/pdf/2612.37715v1#page=1",
+    "institutions": [
+      {
+        "name": "Amazon Prime Video",
+        "type": "企业"
+      },
+      {
+        "name": "The Hebrew University of Jerusalem",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.36778": {
+    "source": "https://arxiv.org/html/2612.36778v1",
+    "institutions": [
+      {
+        "name": "National University of Science and Technology POLITEHNICA Bucharest",
+        "type": "大学"
+      },
+      {
+        "name": "Institute of Mathematics Simion Stoilow of the Romanian Academy",
+        "type": "研究机构"
+      },
+      {
+        "name": "NORCE Norwegian Research Center",
+        "type": "研究机构"
+      }
+    ]
+  },
+  "2612.37792": {
+    "source": "https://arxiv.org/html/2612.37792v1",
+    "institutions": [
+      {
+        "name": "Beijing University of Posts and Telecommunications",
+        "type": "大学"
+      },
+      {
+        "name": "SenseTime Research",
+        "type": "企业"
+      },
+      {
+        "name": "ACE Robotics",
+        "type": "企业"
+      },
+      {
+        "name": "Nanyang Technological University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.30703": {
+    "source": "https://arxiv.org/html/2612.30703v1",
+    "institutions": [
+      {
+        "name": "IDSIA, SUPSI",
+        "type": "研究机构"
+      },
+      {
+        "name": "ETH Zürich",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.29443": {
+    "source": "https://arxiv.org/html/2612.29443v1",
+    "institutions": [
+      {
+        "name": "Johns Hopkins University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.36711": {
+    "source": "https://arxiv.org/html/2612.36711v1",
+    "institutions": [
+      {
+        "name": "Nanjing University of Information Science and Technology",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.36944": {
+    "source": "https://arxiv.org/html/2612.36944v1",
+    "institutions": [
+      {
+        "name": "Zhejiang University",
+        "type": "大学"
+      },
+      {
+        "name": "University of Pennsylvania",
+        "type": "大学"
+      },
+      {
+        "name": "Beihang University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.38240": {
+    "source": "https://arxiv.org/html/2612.38240v1",
+    "institutions": [
+      {
+        "name": "Yonsei University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.38305": {
+    "source": "https://arxiv.org/html/2612.38305v1",
+    "institutions": [
+      {
+        "name": "The Hong Kong University of Science and Technology",
+        "type": "大学"
+      },
+      {
+        "name": "Tsinghua University",
+        "type": "大学"
+      },
+      {
+        "name": "Xiamen University",
+        "type": "大学"
+      },
+      {
+        "name": "Primevision",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.37177": {
+    "source": "https://arxiv.org/html/2612.37177v1",
+    "institutions": [
+      {
+        "name": "The Hong Kong Polytechnic University",
+        "type": "大学"
+      },
+      {
+        "name": "Eastern Institute of Technology, Ningbo",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.37408": {
+    "source": "https://arxiv.org/html/2612.37408v1",
+    "institutions": [
+      {
+        "name": "The Chinese University of Hong Kong",
+        "type": "大学"
+      },
+      {
+        "name": "Shenzhen Loop Area Institute",
+        "type": "研究机构"
+      }
+    ]
+  },
+  "2612.37418": {
+    "source": "https://arxiv.org/html/2612.37418v1",
+    "institutions": [
+      {
+        "name": "Peking University",
+        "type": "大学"
+      },
+      {
+        "name": "Pengcheng Laboratory",
+        "type": "研究机构"
+      },
+      {
+        "name": "Guangdong Provincial Key Laboratory of Ultra High Definition Immersive Media Technology",
+        "type": "研究机构"
+      }
+    ]
+  },
+  "2612.37525": {
+    "source": "https://arxiv.org/html/2612.37525v2",
+    "institutions": [
+      {
+        "name": "Wuhan University",
+        "type": "大学"
+      },
+      {
+        "name": "Suzhou Institute of Wuhan University",
+        "type": "研究机构"
+      },
+      {
+        "name": "Huazhong University of Science and Technology",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.33696": {
+    "source": "https://arxiv.org/html/2612.33696v1",
+    "institutions": [
+      {
+        "name": "Technical University of Munich",
+        "type": "大学"
+      },
+      {
+        "name": "Munich Center for Machine Learning",
+        "type": "研究机构"
+      },
+      {
+        "name": "Karlsruhe University of Applied Sciences",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.34292": {
+    "source": "https://arxiv.org/html/2612.34292v1",
+    "institutions": [
+      {
+        "name": "Ocean University of China",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.34614": {
+    "source": "https://arxiv.org/html/2612.34614v1",
+    "institutions": [
+      {
+        "name": "Tsinghua University",
+        "type": "大学"
+      },
+      {
+        "name": "Harbin Institute of Technology",
+        "type": "大学"
+      },
+      {
+        "name": "Shanghai Qi Zhi Institute",
+        "type": "研究机构"
+      },
+      {
+        "name": "Shanghai Jiao Tong University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.36259": {
+    "source": "https://arxiv.org/html/2612.36259v1",
+    "institutions": [
+      {
+        "name": "Korea Advanced Institute of Science and Technology",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.37736": {
+    "source": "https://arxiv.org/html/2612.37736v1",
+    "institutions": [
+      {
+        "name": "LIX, École Polytechnique, CNRS, IPP",
+        "type": "大学"
+      },
+      {
+        "name": "Imperial College London",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.37691": {
+    "source": "https://arxiv.org/html/2612.37691v1",
+    "institutions": [
+      {
+        "name": "Stanford University",
+        "type": "大学"
+      },
+      {
+        "name": "Rovo Labs",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.37032": {
+    "source": "https://arxiv.org/pdf/2612.37032v1#page=1",
+    "institutions": [
+      {
+        "name": "Ant Digital Technologies, Ant Group",
+        "type": "企业"
+      },
+      {
+        "name": "Institute of Automation, Chinese Academy of Sciences",
+        "type": "研究机构"
+      },
+      {
+        "name": "CHINGMU Vision Technology",
+        "type": "企业"
+      },
+      {
+        "name": "Tachin Technology",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.16936": {
+    "source": "https://arxiv.org/html/2612.16936v1",
+    "institutions": [
+      {
+        "name": "TU Darmstadt",
+        "type": "大学"
+      },
+      {
+        "name": "Hessian.AI",
+        "type": "研究机构"
+      },
+      {
+        "name": "Lund University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.01596": {
+    "source": "https://arxiv.org/html/2612.01596v1",
+    "institutions": [
+      {
+        "name": "Yonsei University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.36781": {
+    "source": "https://arxiv.org/html/2612.36781v2",
+    "institutions": [
+      {
+        "name": "The University of Hong Kong",
+        "type": "大学"
+      },
+      {
+        "name": "The Chinese University of Hong Kong, Shenzhen",
+        "type": "大学"
+      },
+      {
+        "name": "VAST",
+        "type": "企业"
+      },
+      {
+        "name": "Southern University of Science and Technology",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.38163": {
+    "source": "https://arxiv.org/pdf/2612.38163v1#page=1",
+    "institutions": [
+      {
+        "name": "Litchi AI Team",
+        "type": "其他"
+      }
+    ]
+  },
+  "2612.37228": {
+    "source": "https://arxiv.org/html/2612.37228v1",
+    "institutions": [
+      {
+        "name": "Peking University",
+        "type": "大学"
+      },
+      {
+        "name": "Inria",
+        "type": "研究机构"
+      }
+    ]
+  },
+  "2612.37697": {
+    "source": "https://arxiv.org/html/2612.37697v1",
+    "institutions": [
+      {
+        "name": "Tsinghua University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.31059": {
+    "source": "https://arxiv.org/html/2612.31059v1",
+    "institutions": [
+      {
+        "name": "Harbin Institute of Technology",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.31544": {
+    "source": "https://arxiv.org/html/2612.31544v1",
+    "institutions": [
+      {
+        "name": "Tencent",
+        "type": "企业"
+      },
+      {
+        "name": "National University of Singapore",
+        "type": "大学"
+      }
+    ]
+  },
+  "2611.25340": {
+    "source": "https://arxiv.org/html/2611.25340v1",
+    "institutions": [
+      {
+        "name": "NVIDIA",
+        "type": "企业"
+      },
+      {
+        "name": "University of Manchester",
+        "type": "大学"
+      },
+      {
+        "name": "University of California, San Diego",
+        "type": "大学"
+      }
+    ]
+  },
+  "2611.15789": {
+    "source": "https://arxiv.org/html/2611.15789v2",
+    "institutions": [
+      {
+        "name": "KlingAI Research",
+        "type": "研究机构"
+      },
+      {
+        "name": "Zhongguancun Academy",
+        "type": "研究机构"
+      },
+      {
+        "name": "The Hong Kong Polytechnic University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2610.23986": {
+    "source": "https://arxiv.org/html/2610.23986v1",
+    "institutions": [
+      {
+        "name": "Zhejiang University",
+        "type": "大学"
+      },
+      {
+        "name": "Alibaba Group",
+        "type": "企业"
+      },
+      {
+        "name": "The Chinese University of Hong Kong",
+        "type": "大学"
+      },
+      {
+        "name": "Fudan University",
+        "type": "大学"
+      },
+      {
+        "name": "National University of Singapore",
+        "type": "大学"
+      }
+    ]
+  },
+  "2611.41722": {
+    "source": "https://arxiv.org/html/2611.41722v1",
+    "institutions": [
+      {
+        "name": "Zhejiang University",
+        "type": "大学"
+      },
+      {
+        "name": "AMAP, Alibaba",
+        "type": "企业"
+      }
+    ]
+  },
+  "2610.00970": {
+    "source": "https://arxiv.org/html/2610.00970v2",
+    "institutions": [
+      {
+        "name": "Yonsei University",
+        "type": "大学"
+      },
+      {
+        "name": "NVIDIA",
+        "type": "企业"
+      }
+    ]
+  },
+  "2608.10864": {
+    "source": "https://arxiv.org/html/2608.10864v3",
+    "institutions": [
+      {
+        "name": "Korea Advanced Institute of Science and Technology",
+        "type": "大学"
+      }
+    ]
+  },
+  "2609.11499": {
+    "source": "https://arxiv.org/html/2609.11499v2",
+    "institutions": [
+      {
+        "name": "Georgia Institute of Technology",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.10323": {
+    "source": "https://arxiv.org/html/2612.10323v1",
+    "institutions": [
+      {
+        "name": "Beijing University of Posts and Telecommunications",
+        "type": "大学"
+      },
+      {
+        "name": "Zhongguancun Academy",
+        "type": "研究机构"
+      },
+      {
+        "name": "The Hong Kong University of Science and Technology",
+        "type": "大学"
+      },
+      {
+        "name": "University of Science and Technology of China",
+        "type": "大学"
+      },
+      {
+        "name": "Key Laboratory of Interactive Technology and Experience System, Ministry of Culture and Tourism",
+        "type": "研究机构"
+      }
+    ]
+  },
+  "2611.36378": {
+    "source": "https://arxiv.org/html/2611.36378v1",
+    "institutions": [
+      {
+        "name": "The Hong Kong University of Science and Technology (Guangzhou)",
+        "type": "大学"
+      },
+      {
+        "name": "The Hong Kong University of Science and Technology",
+        "type": "大学"
+      }
+    ]
+  },
+  "2611.17681": {
+    "source": "https://arxiv.org/html/2611.17681v1",
+    "institutions": [
+      {
+        "name": "Shanghai Jiao Tong University",
+        "type": "大学"
+      },
+      {
+        "name": "Zhongguancun Academy",
+        "type": "研究机构"
+      },
+      {
+        "name": "Shandong University",
+        "type": "大学"
+      },
+      {
+        "name": "Rezona Lab",
+        "type": "研究机构"
       }
     ]
   }

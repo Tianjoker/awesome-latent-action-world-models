@@ -2973,7 +2973,8 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2612.01249",
     "published": "2026-12-01",
-    "status": "pending"
+    "status": "dismissed",
+    "reason": "代码世界模型综述，归纳已有工作与评测，未提出独立新方法或专项评测。"
   },
   {
     "title": "TASC: Trajectory-Aware Spatiotemporally Coherent Scene Evolution in Plan-Conditioned Driving World Models",
@@ -3834,5 +3835,34 @@
     "published": "2026-12-22",
     "status": "dismissed",
     "reason": "PIVOT第3节用冻结VLA的观测特征比对参考轨迹，输出进度分数，未学习动作表示。"
+  },
+  {
+    "title": "Scene-to-Scene Translation in 3D with Video Generative Priors",
+    "arxiv": "2612.36757",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.36757",
+    "published": "2026-12-22",
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "S2S3D用已有高斯场景传播外观编辑，主要检验风格与多视角编辑效果，未评测从观测恢复几何或基于几何的推理。"
+  },
+  {
+    "title": "Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate",
+    "arxiv": "2612.37772",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.37772",
+    "published": "2026-12-22",
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "在网格环境分析稳态奖励下循环状态编码的位置和生理需要，未从视频或多视图恢复场景几何。"
+  },
+  {
+    "title": "Ordered Action Transport for Generative Robot Policies",
+    "arxiv": "2612.37738",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.37738",
+    "published": "2026-12-22",
+    "status": "dismissed",
+    "reason": "AT-RoPE按带噪控制序列的执行顺序旋转注意力位置编码，未从观测转移另学动作表示。"
   }
 ]

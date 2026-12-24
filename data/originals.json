@@ -5497,12 +5497,12 @@
       }
     },
     "2612.22227": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2612.22227v1",
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.22227v2",
       "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
       "abstract": {
         "text": "Can these same priors guide iterative refinement of the reconstruction?",
-        "source": "https://arxiv.org/abs/2612.22227v1",
+        "source": "https://arxiv.org/abs/2612.22227v2",
         "excerpt": true
       },
       "contributions": {
@@ -5510,7 +5510,7 @@
           "We separate endpoint prediction from pose updates."
         ],
         "status": "passage",
-        "source": "https://arxiv.org/html/2612.22227v1#S1.I1.i2.p1.1",
+        "source": "https://arxiv.org/html/2612.22227v2#S1.I1.i2.p1.1",
         "excerpt": true
       }
     },
@@ -8797,6 +8797,776 @@
         "excerpt": true
       },
       "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "2612.37097": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.37097v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Multimodal large language models still struggle with spatial reasoning from video, most of",
+        "source": "https://arxiv.org/abs/2612.37097v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose RayCode, a training-free agent"
+        ],
+        "source": "https://arxiv.org/html/2612.37097v1#S1.I1.i2.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.36761": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.36761v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Generative video world models are emerging as a foundation for interactive agents, simulators,",
+        "source": "https://arxiv.org/abs/2612.36761v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "A learned spatial memory architecture."
+        ],
+        "source": "https://arxiv.org/html/2612.36761v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.36775": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.36775v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "SLAM pose revisions can change what a saved depth observation says about a",
+        "source": "https://arxiv.org/abs/2612.36775v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "Sufficient conditions for evidence reuse."
+        ],
+        "source": "https://arxiv.org/html/2612.36775v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.36647": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.36647v1",
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "abstract": {
+        "text": "Current 3D visual grounding approaches struggle in dynamic real-world scenarios where objects move",
+        "source": "https://arxiv.org/abs/2612.36647v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce visibility-aware neighbor attention into the 4D encoder"
+        ],
+        "source": "https://arxiv.org/html/2612.36647v1#S1.I1.i3.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.38309": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.38309v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Surgical instruments frequently obstruct the endoscopic field of view, impairing visualization and",
+        "source": "https://arxiv.org/abs/2612.38309v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "we propose a tracking-guided framework for online joint image and depth inpainting"
+        ],
+        "source": "https://arxiv.org/html/2612.38309v1#S1.p4.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.37715": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.37715v1",
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "abstract": {
+        "text": "Camera-controlled video diffusion models re-render a monocular video of a dynamic scene along",
+        "source": "https://arxiv.org/abs/2612.37715v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "we present Camsistency, a training-free framework for this task"
+        ],
+        "source": "https://arxiv.org/html/2612.37715v1#S1.p4.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.36778": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.36778v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "We present a low-cost, graph-based, vision-only navigation method for complex real-world environments, requiring",
+        "source": "https://arxiv.org/abs/2612.36778v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "A fast and low-memory vision-only graph-based solution"
+        ],
+        "source": "https://arxiv.org/html/2612.36778v1#S1.p4.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.37792": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.37792v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Completing a sequence of object searches requires more than choosing the next",
+        "source": "https://arxiv.org/abs/2612.37792v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce NavInOne, which jointly learns navigation actions and their supporting judgments"
+        ],
+        "source": "https://arxiv.org/html/2612.37792v1#S1.p5.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.30703": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.30703v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "We present MiND-SLAM, the first neural dense SLAM system that runs entirely on an ultra-low-power microcontroller unit (MCU): a device 3-4 orders of magnitude less capable than the GPUs required for existing approaches. Neural SLAM algorithms track camera poses and learn a signed distance function to encode the map implicitly in the network parameters, requiring up to several GB of memory. MiND-SLAM builds upon the state-of-the-art Co-SLAM and redefines it with several key contributions, from efficient keyframe selection and pixel sampling to backpropagation-free pose refinement and quantization-aware learning. Compared to Co-SLAM and tested on TUM RGB-D, Replica, and Synthetic datasets, our work achieves a massive reduction in the memory footprint (up to 437$\\times$ less) and in computation (up to 417$\\times$ fewer Ops/frame) with a small increase in trajectory error (worst case: from 0.9 to 2.2 cm on Replica) and map error (worst case: from 2.7 to 4.6 cm on Synthetic). Finally, deployed on a GWT GAP9 MCU, MiND-SLAM runs at 1.9 frame/s within only 56 mW, i.e., 5700$\\times$ smaller power envelope than an NVIDIA RTX4080 GPU (at peak), opening unprecedented research directions in resource-constrained robotics and battery-powered embedded systems.",
+        "source": "https://arxiv.org/abs/2612.30703v1"
+      },
+      "contributions": {
+        "items": [
+          "We present MiND-SLAM, the first neural dense 3D RGB-D simultaneous localization and mapping (SLAM) system that runs entirely on an MCU. Existing methods either require too much memory and computation to run on MCUs, or lack key functionality, such as estimating both the 3D camera trajectory and a dense 3D map of the scene. To achieve this goal, we build on Co-SLAM [47], a State-of-the-Art approach that is designed for GPUs, and adapt it in five main ways: i) relevance-based pixel sampling; ii) backpropagation-free camera tracking; iii) disjoint optimization of map and pose; iv) quantized storage of the learning state; v) gradient-informed keyframe storage and replacement strategy. Our main contribution is the design, implementation, and deployment on a GWT GAP9 MCU of the resulting system, which represents the first dense 3D neural SLAM running on an ULP processor with a small accuracy loss compared to GPU-class algorithms."
+        ],
+        "source": "https://arxiv.org/html/2612.30703v1#S1.p2.1",
+        "status": "passage"
+      }
+    },
+    "2612.29443": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.29443v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Recent feed-forward models have shown promise for novel view synthesis (NVS) from unconstrained photo collections. However, existing training setups offer limited coverage of real-world appearance variation, transient occlusion, or diverse source-view configurations, while differences in evaluation protocols complicate comparisons. We introduce the Wild-NVS dataset and benchmark, curated from internet photo collections, with a sampling strategy that constructs source--target view sets using bidirectional covisibility, joint target coverage, and viewpoint diversity. The benchmark provides scene-level splits and fixed evaluation protocols across multiple source-view counts. We also propose Wild-NVS, a feed-forward model that synthesizes target views from latent representations. It combines bottlenecked appearance conditioning with a learned transient prediction head that guides source-feature suppression before decoding. Experiments on Wild-NVS and PhotoTourism demonstrate consistent improvements over existing deterministic feed-forward methods for in-the-wild NVS, with improved appearance modeling and reduced transient artifacts. Our models and dataset will be made public.",
+        "source": "https://arxiv.org/abs/2612.29443v1"
+      },
+      "contributions": {
+        "items": [
+          "To address these limitations, we introduce the Wild-NVS dataset and benchmark for novel view synthesis from in-the-wild images. Built upon the scene reconstructions provided by MegaDepth-X (Li et al., 2026), Wild-NVS captures real variations in appearance and transient occlusion. Our sampling strategy constructs source–target view sets using bidirectional covisibility, joint target coverage, and viewpoint diversity, providing geometrically verified training examples with multiple source views. We establish scene-level training, validation, and test splits, together with explicit source-view selection and evaluation protocols for {4,6,8,10,12}\\{4,6,8,10,12\\} view inputs, providing a common benchmark for assessing feed-forward methods."
+        ],
+        "source": "https://arxiv.org/html/2612.29443v1#S1.p3.1",
+        "status": "passage"
+      }
+    },
+    "2612.36711": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.36711v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "source": "https://arxiv.org/abs/2612.36711v1",
+        "text": "Urban aerial multi-view stereo (MVS) requires coherent reconstruction of large planar surfaces",
+        "excerpt": true
+      },
+      "contributions": {
+        "excerpt": true,
+        "source": "https://arxiv.org/html/2612.36711v1#S1.I1.i2",
+        "items": [
+          "We propose a target-aligned decoupled plane-graph propagation mechanism"
+        ],
+        "status": "passage"
+      }
+    },
+    "2612.36944": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.36944v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "source": "https://arxiv.org/abs/2612.36944v1",
+        "text": "Feed-forward 3D reconstruction models such as Visual Geometry Grounded Transformer (VGGT) jointly",
+        "excerpt": true
+      },
+      "contributions": {
+        "excerpt": true,
+        "source": "https://arxiv.org/html/2612.36944v1#S1.I1.i2",
+        "items": [
+          "We develop a training-free mechanism that selects complementary support windows"
+        ],
+        "status": "passage"
+      }
+    },
+    "2612.38240": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.38240v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "source": "https://arxiv.org/abs/2612.38240v1",
+        "text": "Feed-forward 3D foundation models pretrained on perspective images rely on image-plane rotary position encoding, yet under fisheye and equirectangular projections, equal pixel offsets map to different viewing directions. In practice, they break scenes and lose consistent camera poses on wide-FoV inputs, which often lack the camera metadata needed to correct them. We present GRACE, an RGB-only framework that adapts a pretrained model to diverse camera projections. GRACE predicts a camera-local ray field from each image, and parallel adapters encode these rays alongside pixel positions in cross-view attention, without camera parameters at inference. Across pinhole, fisheye, and panoramic datasets, GRACE achieves the best results on nearly every metric of 3D reconstruction, depth, and camera pose estimation."
+      },
+      "contributions": {
+        "source": "https://arxiv.org/html/2612.38240v1#S1.I1",
+        "items": [
+          "Calibration-free ray-conditioned aggregation. We target the mismatch between image-plane positional encoding and viewing geometry in perspective-pretrained reconstruction models on wide-FoV inputs, and address it from RGB alone by conditioning cross-view attention on image-inferred camera-local rays.",
+          "Ray conditioning that preserves pretrained priors. A hybrid pixel–ray rotary operator, injected through zero-initialized parallel adapters, adds directional geometry while leaving the native pathway intact, outperforming LoRA under a matched budget and a 2D RoPE adapter.",
+          "Strong results across projections. GRACE outperforms the evaluated feed-forward baselines on nearly every reconstruction, depth, and pose metric across five test groups, including the unseen Stanford2D3D dataset."
+        ],
+        "status": "explicit"
+      }
+    },
+    "2612.38305": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.38305v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "source": "https://arxiv.org/abs/2612.38305v1",
+        "text": "High-speed 4D reconstruction demands high temporal resolution, yet standard",
+        "excerpt": true
+      },
+      "contributions": {
+        "excerpt": true,
+        "source": "https://arxiv.org/html/2612.38305v1#S1.p3.1",
+        "items": [
+          "we introduce a unified feed-forward framework that combines pretrained 3D priors with complementary CVS observations"
+        ],
+        "status": "passage"
+      }
+    },
+    "2612.37177": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.37177v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "source": "https://arxiv.org/abs/2612.37177v1",
+        "text": "Feed-forward 3D reconstruction models can efficiently recover camera motion and dense scene geometry, but their predictions deteriorate substantially when videos undergo unknown compound degradations. Fine-tuning on degraded data can impair performance on clean inputs, whereas restoration-based pre-processing often introduces artifacts into multi-view geometric reasoning. We present Robust3R, a framework that integrates pretrained geometric foundation models with video restoration priors to achieve resilient reconstruction while preserving clean-scene performance. Robust3R operates through three progressive stages: (1) Cross-Quality Camera Distillation transfers camera representations and relative motion from a frozen clean teacher, restoring the cross-view consistency disrupted by degradations; (2) Restoration-Guided Depth Distillation further injects multi-level spatiotemporal restoration features into geometric decoding, complementing these global relations with fine-grained surface geometry; and (3) Geometry-Guided Appearance Restoration uses the recovered geometry and its confidence to refine restoration latents, providing geometry-consistent appearance for colored 3D reconstruction. Robust3R requires neither ground-truth camera poses nor depth annotations during training. At inference, it jointly recovers camera motion, dense scene geometry, and a restored video sequence from a degraded video in a single forward pass. Experiments across synthetic and real-world degradations demonstrate Robust3R's robust reconstruction performance under varying degradation severities. The code and model are available at https://polyu-vclab.github.io/Robust3R/."
+      },
+      "contributions": {
+        "source": "https://arxiv.org/html/2612.37177v1#S1.I1",
+        "items": [
+          "We introduce Robust3R, a degradation-robust framework that synergistically couples feed-forward 3D foundation models with video restoration priors, enabling resilient 3D scene recovery under blind composite degradations while retaining performance comparable to the original model on pristine inputs.",
+          "We develop a hierarchical distillation scheme progressing from coarse to fine. At the coarse level, CQCD aligns high-level camera relations to establish global cross-view consistency; at the fine level, RGDD transfers restoration-aware details and distills clean-teacher depth to refine surface geometry. GGAR then feeds confidence-gated geometric guidance back to appearance restoration, completing the bidirectional restoration–geometry interaction.",
+          "Extensive evaluations across synthetic and real-world benchmarks demonstrate that Robust3R consistently maintains high-quality reconstruction across varying degradation severities, while retaining comparable accuracy on clean inputs."
+        ],
+        "status": "explicit"
+      }
+    },
+    "2612.37408": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.37408v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "source": "https://arxiv.org/abs/2612.37408v1",
+        "text": "Three-dimensional reconstruction from endoscopic video supports surgical planning, intraoperative navigation, augmented visualization,",
+        "excerpt": true
+      },
+      "contributions": {
+        "excerpt": true,
+        "source": "https://arxiv.org/html/2612.37408v1#S1.I1.i1",
+        "items": [
+          "We quantify the gap between conventional geometric accuracy and contact discrimination."
+        ],
+        "status": "passage"
+      }
+    },
+    "2612.37418": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.37418v1",
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "abstract": {
+        "source": "https://arxiv.org/abs/2612.37418v1",
+        "text": "Dynamic 3D Gaussian Splatting (3DGS) is becoming an important representation for dynamic",
+        "excerpt": true
+      },
+      "contributions": {
+        "excerpt": true,
+        "source": "https://arxiv.org/html/2612.37418v1#S1.I1.i1",
+        "items": [
+          "We present DyGS-Dataset, a native dynamic 3DGS dataset"
+        ],
+        "status": "passage"
+      }
+    },
+    "2612.37525": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.37525v2",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "source": "https://arxiv.org/abs/2612.37525v2",
+        "text": "3D Gaussian Splatting (3DGS) has emerged as a powerful scene representation for",
+        "excerpt": true
+      },
+      "contributions": {
+        "excerpt": true,
+        "source": "https://arxiv.org/html/2612.37525v2#S1.p4.1",
+        "items": [
+          "we propose ReCoLoc, a region-to-coordinate framework for 3DGS-based visual localization."
+        ],
+        "status": "passage"
+      }
+    },
+    "2612.33696": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.33696v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "source": "https://arxiv.org/abs/2612.33696v1",
+        "text": "Metric scale is what monocular SLAM lacks, and the usual remedy requires a second device. A focused plenoptic camera delivers images and decoded metric depth maps, yet the systems built on it stop at sparse odometry, and Gaussian splatting SLAM, which delivers dense and renderable maps, has no metric scale from a single camera. We present MPGS-SLAM, the first online metric Gaussian splatting SLAM for a single focused plenoptic camera. The plenoptic depth enters a metric bundle adjustment, a learned dense bundle adjustment with the depth as metric anchors, so poses and map are metric in every stage, and one scale per keyframe stops the depth's errors from bending the trajectory. This holds only if the depth's error is treated by its structure rather than as noise, so we model it hierarchically: a systematic bias calibrated once per camera, a per-frame scale error removed online by metric scale alignment while the prior's absolute scale is kept, and per-pixel noise entered as a weight. Guarded bundle-adjustment steps keep tracking stable on fast and low-texture stretches, where the image offers little to match and the depth few anchors. On LiFMCR, MPGS-SLAM lowers the metric trajectory error against the plenoptic odometry PRISM-VO from 84.86 to 7.06 mm, and from 413.97 to 11.55 mm on hard sequences, and it carries over to the SSPVO dataset. We also introduce LiFLab, to our knowledge the first dataset on which the depth of a plenoptic SLAM map can be evaluated against a reference depth sensor. On its four recordings MPGS-SLAM has the lowest trajectory error and the lowest depth error without scaling."
+      },
+      "contributions": {
+        "source": "https://arxiv.org/html/2612.33696v1#S1.I1",
+        "items": [
+          "System. MPGS-SLAM is the first online Gaussian splatting SLAM for a single focused plenoptic camera. It reconstructs the camera trajectory and a 3D Gaussian map in metric scale from one passive sensor.",
+          "Metric scale alignment. We propose metric scale alignment, which estimates per-keyframe scale error from the multi-view consistency of the correspondences and removes it from the depth prior while keeping the prior’s absolute scale, reducing the conflict between the metric scale of the prior and the shape of the reconstruction.",
+          "Hierarchical error model of the plenoptic depth. We find that the decoded depth carries a systematic bias, a per-frame scale error and per-pixel noise, and we treat each at its own extent: a radial correction calibrated once per camera, MSA online, and a noise model as the weight of each depth in the bundle adjustment.",
+          "Robust tracking. We add three safeguards so that the tracker keeps the pose on fast and low-texture stretches: motion extrapolation, a robust kernel on stored correspondences, and step control.",
+          "LiFLab dataset. We record a dataset of four indoor sequences with a plenoptic camera, a stereo pair and a time-of-flight camera, with pose and depth ground truth. To our knowledge it is the first dataset on which the depth of a plenoptic SLAM map can be evaluated."
+        ],
+        "status": "explicit"
+      }
+    },
+    "2612.34292": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.34292v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "source": "https://arxiv.org/html/2612.34292v1",
+        "text": "Underwater scattering, attenuation, weak texture, and limited visibility make cross-view depth estimation unreliable, even when incremental tracking remains feasible. In Gaussian SLAM, inconsistent depths can leave gaps or duplicate surfaces. We present HistGeo-SLAM, a monocular underwater Gaussian splatting SLAM system that decouples pose updates from historical geometry fusion. An underwater-adapted MASt3R front end maintains camera poses and local depth, while a covisibility memory retrieves earlier keyframes for multi-view depth inference with an adapted VGGT-Ω model. The mapper aligns multi-view depth to the tracker scale and admits it only when confidence, cross-model depth agreement, and historical reprojection checks pass; rejected pixels retain valid front-end depth. Verified non-water depth initializes Gaussians, and a calibrated frozen-depth prior regularizes rendered depth and relative surface ordering. On four SeaThru-NeRF scenes and common valid MIMIR-UW targets, HistGeo-SLAM achieves the best performance compared with the baselines."
+      },
+      "contributions": {
+        "source": "https://arxiv.org/html/2612.34292v1#S1.I1",
+        "items": [
+          "We separately fine-tune all parameters of MASt3R and VGGT-Ω on mixed real and synthetic underwater data. MASt3R learns local geometry and cross-view correspondences for tracking, while VGGT-Ω provides multi-view depth for mapping.",
+          "We retrieve historical keyframes by covisibility and viewing direction, align multi-view depth to the tracker scale, and fuse pixels supported by confidence, depth agreement, and reprojection.",
+          "We use water masks and local covariance to initialize Gaussians from the selected depths. A calibrated, frozen depth prior then constrains rendered depth and surface ordering during mapping."
+        ],
+        "status": "explicit"
+      }
+    },
+    "2612.34614": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.34614v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "source": "https://arxiv.org/abs/2612.34614v1",
+        "text": "When the world changes, sparse new observations reveal outdated geometry but cover only part of the previously mapped scene. Existing SLAM systems may retain obsolete geometry or discard valid structure when updating the map. We introduce RewriteSLAM, a visual SLAM framework that maintains a compact, evolving map by rewriting historical visual memory in place. Rather than accumulating redundant keyframes, it updates stored view features from new observations and relative poses while keeping the image encoder and SLAM backbone frozen. The rewritten memory continuously supports localization and mapping without revisiting historical viewpoints. RewriteSLAM updates both new foreground and exposed background from sparse observations, and outperforms full keyframe accumulation in changed-region reconstruction and revisit relocalization with fewer views and lower memory."
+      },
+      "contributions": {
+        "source": "https://arxiv.org/html/2612.34614v1#S1.I1",
+        "items": [
+          "Formulating a new task in a changing world for long-term SLAM. The key challenge is to keep maps up to date while reducing redundancy in visual memory.",
+          "RewriteSLAM, a visual SLAM framework that couples observation routing with a pose-conditioned decoder to infer updated historical features in place from sparse, off-pose observations.",
+          "A two-stage training strategy for feature alignment and 3D geometric accuracy: Stage 1 matches rewritten memory to current-scene encodings. Stage 2 supervises decoded geometry and poses alongside short rollouts for sequential consistency."
+        ],
+        "status": "explicit"
+      }
+    },
+    "2612.36259": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.36259v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "source": "https://arxiv.org/abs/2612.36259v1",
+        "text": "Multi-view 3D point tracking is an important prior to understand dynamic 3D scenes, but typically assumes temporally aligned input videos. Even small time offsets collapse the underlying epipolar geometry, disrupting cross-view feature aggregation and severely degrading tracking performance. We propose SyncTAP, the first unified tracking framework that jointly estimates sub-frame per-view time offsets and high-fidelity one-to-one correspondent 2D/3D trajectories from unsynchronized multi-view videos. First, our Epipolar-based Time Offset Initialization (EpiInit) analytically finds initial time offsets using an epipolar constraint and a 2nd-order Taylor approximation. Then, a transformer-based refinement stage alternates two operations: (i) an Epipolar-based Time Offset Refinement (EpiRef) module updates time offsets via Sampson error landscapes; (ii) a Spatio-Temporal-Cross-View (STCV) attention module refines 2D/3D trajectories by introducing novel attention layers for robust feature aggregation under temporal misalignment. This joint optimization yields a mutually beneficial cycle between synchronization accuracy and tracking accuracy. Extensive experiments demonstrate that our SyncTAP achieves sub-frame synchronization accuracy, significantly outperforming SOTA visual-based synchronization method and establishing a robust new baseline for multi-view tracking under unsynchronized conditions."
+      },
+      "contributions": {
+        "source": "https://arxiv.org/html/2612.36259v1#S1.I1",
+        "items": [
+          "We propose SyncTAP, the first unified tracking framework for joint estimation of sub-frame per-view time offsets and one-to-one correspondent 2D/3D trajectories from unsynchronized multi-view videos.",
+          "We present Epipolar-based time-offset Initialization (EpiInit), an analytic method using an epipolar constraint and a Taylor series approximation for robust time offset initialization.",
+          "Epipolar-based time offset Refinement (EpiRef) is proposed, which is a learning-based refinement that uses the Sampson error landscape for sub-frame time offset estimation.",
+          "Spatio-Temporal-Cross-View (STCV) attention is proposed to robustly aggregate multi-view features and improve 2D/3D tracking under temporally misaligned multi-view videos."
+        ],
+        "status": "explicit"
+      }
+    },
+    "2612.37736": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.37736v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Contact-rich interaction is central to physical assistance and close cooperation, yet poses a challenging coordination problem: agents must make intentional contact, avoid interpenetration, and continually adapt to one another while using only partial, egocentric observations. We formulate this problem as a decentralized multi-agent control task involving two virtual human agents. Each agent has access to partial egocentric observations and fine-grained contact goals specified by body-surface marker pairs. Collaboration emerges through online multi-agent reinforcement learning (MARL) of a single policy that serves both agents across all tasks. We learn this coordination without captured two-person interaction data by introducing a shared latent action space for planning and control. Both agents operate in this space, which is learned from single-human motion data. The same representation enables us to generate synthetic interaction demonstrations through centralized trajectory optimization in the joint latent action space of the two agents, and use these demonstrations to bootstrap online RL. Across nine tasks with variation in body shape and initial pose, this combination increases success over online RL from 40% to 82% on two-contact tasks and from 20% to 69% on four-contact tasks.",
+        "source": "https://arxiv.org/abs/2612.37736v1"
+      },
+      "contributions": {
+        "items": [
+          "To learn this policy without captured two-person interaction data, in Sec. 3.2 we use a latent action space learned from single-human motion. A causal VAE decoder supports both online policy execution by individual agents and centralized optimization of two-agent trajectories, allowing us to generate demonstrations directly in the policy’s action space through trajectory optimization. Behavior cloning of these demonstrations initializes both the actor and critic, providing structured interaction behavior before online MARL exposes the policy to errors and states encountered during closed-loop execution."
+        ],
+        "source": "https://arxiv.org/html/2612.37736v1#S1.p5.1",
+        "status": "passage"
+      }
+    },
+    "2612.37691": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.37691v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Recording human demonstrations for every new humanoid loco-manipulation task is costly. A video model can instead generate one from an image and an instruction. Errors in 3D reconstruction and retargeting can shift the hands away from the demonstrated contacts, leaving the policy to rediscover how to grasp each object. We present Keep-In-Touch (KIT), which represents when and where the body contacts objects and the floor in a generated demonstration. The same contacts guide 3D human reconstruction, retargeting to a humanoid with dexterous hands, and policy learning through a differentiable world model of the robot and multiple objects. We evaluate KIT on three multi-object tasks, each learned from one generated video. The humanoid loads a box onto a wheeled carrier and moves the carrier by its handle. The retargeted hands meet the reference proximity and penetration criteria in over 99% of evaluated hand-frames. Successful delivery alone can conceal substantial differences in grasp fidelity. On the suitcase task, policies trained on KIT and OmniRetarget references both deliver the load in 98.1% of trials, yet only 92.5% and 17.2%, respectively, also reproduce the demonstrated grasps. Across all three tasks, KIT achieves 83.8-92.5% success. Removing contact supervision during training lowers success on all three tasks. KIT averages 2.7 GPU hours per policy. With the same number of simulator steps, PPO completes no deliveries in testing. In extended runs with modified settings, PPO first delivers both objects in validation after 10-18 times as many steps. We demonstrate all three tasks on a real Unitree G1 humanoid. Project website: https://hojjunekim.github.io/kit",
+        "source": "https://arxiv.org/abs/2612.37691v1"
+      },
+      "contributions": {
+        "items": [
+          "We introduce KIT, a pipeline that represents grasp and support contacts relative to objects or the floor. KIT uses the same contact records for 3D human reconstruction from generated video, humanoid retargeting, and policy learning.",
+          "We extend SuperMimic to multi-object loco-manipulation with a differentiable world model that predicts coupled robot and object motion and contact loads. Gradients through these predictions train a residual policy.",
+          "We develop an evaluation protocol that separates object delivery from grasp fidelity. For each hold, we assess whether the hand sustains load and maintains the demonstrated contact geometry."
+        ],
+        "source": "https://arxiv.org/html/2612.37691v1#S1.I1",
+        "status": "explicit"
+      }
+    },
+    "2612.37032": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/pdf/2612.37032v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Human egocentric video captures dexterous manipulation at scale. Robots learning from it need supervision for",
+        "source": "https://arxiv.org/abs/2612.37032v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "the hand’s approach, contact onset, and sustained tactile response"
+        ],
+        "source": "https://arxiv.org/pdf/2612.37032v1#page=2",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.16936": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.16936v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Imitation from observation allows a robot to learn from demonstrations without",
+        "source": "https://arxiv.org/abs/2612.16936v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "the benchmark shares 2D actionless demonstrations and a scoring rule across target embodiments"
+        ],
+        "source": "https://arxiv.org/html/2612.16936v1#S1.p3.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.01596": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.01596v1",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "abstract": {
+        "text": "Discrete motion tokenization has been widely adopted for text-to-motion generation, enabling",
+        "source": "https://arxiv.org/abs/2612.01596v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose KATok, an arc-length-based motion tokenizer decoupling motion content and temporal pacing"
+        ],
+        "source": "https://arxiv.org/html/2612.01596v1#S1.I1.i1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.36781": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.36781v2",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Pretrained video diffusion models provide rich priors over motion and interaction, but low-dimensional,",
+        "source": "https://arxiv.org/abs/2612.36781v2",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce Mira-Action, a visual action representation that encodes robot motion"
+        ],
+        "source": "https://arxiv.org/html/2612.36781v2#S1.I1.i1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.38163": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/pdf/2612.38163v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Simulation is to physical AI what a coding environment is to software agents:",
+        "source": "https://arxiv.org/pdf/2612.38163v1#page=1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "a human-in-the-loop process that distills human sensory feedback into simulation models."
+        ],
+        "source": "https://arxiv.org/pdf/2612.38163v1#page=2",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.37228": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.37228v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Generative text-to-video synthesis has achieved striking visual realism, yet current models still struggle to ensure that scene geometry supports the requested interaction and that the resulting motion follows physical laws. Faithfully modeling the world requires understanding not only visual appearance, but also object geometry and material properties, physical states and interactions, and the causal dynamics that govern how these states evolve -- knowledge that is difficult to acquire implicitly from even massive collections of video data. We present an agentic framework that addresses these challenges by constructing, validating, and simulating an explicit physical world before synthesizing its appearance. Given a text prompt, our agent constructs a structured and executable scene whose geometry, materials, physical roles, and simulation parameters expose the variables governing the requested event. Simulation then turns these coupled choices into observable consequences, including rigid-body contact, deformation, and fluid motion, enabling a vision-language controller to assess the simulated outcome and revise the scene through validated edits and re-execution. This closed loop progressively aligns the constructed world with the intended event. Once a rollout is accepted, verified geometric priors are rendered from the simulated sequence, supplying aligned depth, contour, and material controls for a pretrained video model. This combines simulated dynamics with generative appearance synthesis without additional model training. Experiments across diverse physical scenarios show improved physical fidelity over direct text-to-video generation and ablated variants.",
+        "source": "https://arxiv.org/abs/2612.37228v1"
+      },
+      "contributions": {
+        "items": [
+          "• An agentic framework that translates text into an editable physical world through a structured, validated scene representation of interaction geometry, materials, and physical roles;",
+          "• A simulation-in-the-loop refinement mechanism combining visual inspection, additional frame requests, and validated scene revisions followed by renewed execution and review;",
+          "• An integration of reviewed simulation geometry with pretrained video synthesis, evaluated across diverse physical scenarios against direct generation baselines and ablated variants."
+        ],
+        "source": "https://arxiv.org/html/2612.37228v1#S1.I1",
+        "status": "explicit"
+      }
+    },
+    "2612.37697": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.37697v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Interactive world models struggle to combine unbounded spatial persistence, faithful",
+        "source": "https://arxiv.org/abs/2612.37697v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "offloading unbounded spatial storage and deterministic interaction to an external 3D Global Voxel Map"
+        ],
+        "source": "https://arxiv.org/html/2612.37697v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.31059": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.31059v1",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "abstract": {
+        "text": "Multimodal LLM agents offer a promising paradigm for building simulation-ready worlds from embodied manipulation videos via",
+        "source": "https://arxiv.org/abs/2612.31059v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We design a structured and quantified execution-feedback mechanism"
+        ],
+        "source": "https://arxiv.org/html/2612.31059v1#S1.I1.i2.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.31544": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.31544v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Recent advances in generative models and agentic workflows make it increasingly feasible to automate",
+        "source": "https://arxiv.org/abs/2612.31544v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "builds exploration and boss combat over one shared executable world"
+        ],
+        "source": "https://arxiv.org/html/2612.31544v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2611.25340": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2611.25340v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Reconstructing an editable 3D scene from video requires matching visible structure while",
+        "source": "https://arxiv.org/abs/2611.25340v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "An observation-grounded reconstruction framework that coordinates component authoring to produce editable scenes"
+        ],
+        "source": "https://arxiv.org/html/2611.25340v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2611.15789": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2611.15789v2",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Controllable real-world video generation models can condition on a rendered graybox proxy video, which fixes layout, motion and camera. Coding agents can build such videos by generating a 4D scene in Blender, yet no benchmark checks both these rendered proxy videos and the complex, multi-shot scenes behind them. We introduce VibePrevisBench, a benchmark for 4D scene generation: an agent turns a brief into an executable 4D scene and renders its proxy video. Its 242 tasks span four input kinds, including scripts, photos, continuations, and reference videos. Each delivery is scored along two evaluation dimensions. Rule-based Scene Check re-runs the code and compares the exported 4D scene with hidden ground truth facts in nine dimensions. VLM-based Screen Check asks a VLM judge whether facts that pass the rules are recognizable in the proxy video. We analyze the evaluation results and trajectories of 11 frontier coding agents and identify three key observations. First, multimodal understanding separates the agents, especially in understanding space and camera motion. Second, all agents seem to already master basic camera work and staging, and fail at challenging requests. Third, agents inspect their own renders but fail to correct their errors. Agents thus need better visual understanding of space and camera, explicit checks for challenging requests, and item-by-item verification of renders against the brief.",
+        "source": "https://arxiv.org/abs/2611.15789v2"
+      },
+      "contributions": {
+        "items": [
+          "• A benchmark for 4D scene generation. VibePrevisBench has 242 tasks over four input kinds: scripts, photos, continuations and reference videos, in seven scene domains. Most tasks stage several people in long, multi-shot scenes to jointly test routes, event timing, camera motion and cuts.",
+          "• Two evaluation dimensions. Rule-based Scene Check tests whether the 4D scene is right by checking it against hidden GT facts, and VLM-based Screen Check tests whether what is right can be seen in the proxy video.",
+          "• A diagnostic study of 11 coding agents. From their scores, trajectories and ablations, three observations show what separates the agents, where they all fail and why they do not correct themselves."
+        ],
+        "source": "https://arxiv.org/html/2611.15789v2#S1.I1",
+        "status": "explicit"
+      }
+    },
+    "2610.23986": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2610.23986v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Recent advances in multimodal large language models (MLLMs) have enabled them to act",
+        "source": "https://arxiv.org/abs/2610.23986v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce BlenderWorld, a comprehensive benchmark of 223 realistic Blender tasks"
+        ],
+        "source": "https://arxiv.org/html/2610.23986v1#S1.SS0.SSS0.Px1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2611.41722": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2611.41722v1",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "abstract": {
+        "source": "https://arxiv.org/abs/2611.41722v1",
+        "text": "Streaming 3D reconstruction has become a critical component for real-time applications. While recent advances have adapted large-scale offline feedforward models into streaming architectures via causal attention and KV-caching, we found they suffer from fundamental instability: the irreversible bias in early frames. This limitation stems from two coupled factors: (1) the existing KV-cache-based causal architecture strictly prohibits access to future information, resulting in information-poor early caches; and (2) current methods typically anchor the pose constraints to the initial frame, amplifying the early bias throughout the sequence. To address these challenges, we propose Stable3R, a holistic framework that establishes stable geometric references by refining historical caches and anchoring poses to prefixes rather than a single initial frame. Specifically, we first introduce a lookahead-augmented attention mechanism, integrating future observations into past caches. Second, we build on a frame-equivariant architecture and adapt relative-pose supervision to causal prefixes, alleviating the reliance on the biased initial frame. Extensive experiments across multiple benchmarks show that our method consistently boosts reconstruction quality within a strictly causal inference schedule."
+      },
+      "contributions": {
+        "source": "https://arxiv.org/html/2611.41722v1#S1.p3.1",
+        "items": [
+          "To overcome the aforementioned constraints, we propose Stable3R, a unified framework designed for stable streaming 3D reconstruction. We identify two key factors contributing to early-frame bias and mitigate their effects through complementary designs: First, we introduce lookahead attention to alleviate the information deficiency of causal caches, dynamically integrating future observations back into historical caches via a tailored parallel computation paradigm. Second, we adopt a frame-equivariant architecture where all frames share a unified token representation to eliminate structural asymmetry and replace absolute pose supervision with prefix-relative pose supervision, anchoring current estimates against preceding frames rather than a single initial noisy frame. Consequently, our model exhibits enhanced stability against historical observations (see Fig. 1 (a)). Comprehensive evaluations on various benchmarks further demonstrate that our method achieves superior performance in both accurate camera pose estimation and robust 3D reconstruction across Sparse, Mid-length, and Long-sequence settings."
+        ],
+        "status": "passage"
+      }
+    },
+    "2610.00970": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2610.00970v2",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "source": "https://arxiv.org/abs/2610.00970v2",
+        "text": "the model segments the target across views without receiving its category name.",
+        "excerpt": true
+      },
+      "contributions": {
+        "excerpt": true,
+        "source": "https://arxiv.org/html/2610.00970v2#S1.p7.1",
+        "items": [
+          "we formulate 3D spatial relation segmentation in a feed-forward, pose-free multi-view setting"
+        ],
+        "status": "passage"
+      }
+    },
+    "2608.10864": {
+      "version": "arXiv v3",
+      "source": "https://arxiv.org/html/2608.10864v3",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "source": "https://arxiv.org/abs/2608.10864v3",
+        "text": "Vision-language models (VLMs) have achieved strong image and video understanding, yet their visual-spatial representations remain geometrically fragile, leading to failures in spatial reasoning needed for embodied AI, robotics, and autonomous driving. Prior approaches to geometry grounding either fine-tune VLMs on spatial question answering, which can perpetuate spurious visual representations, or fuse features from large geometry-grounded vision models, which substantially increases model size at inference. Knowledge distillation from geometry-grounded vision models offers an alternative, but directly matching multi-view teacher features can disrupt the pretrained alignment between visual and textual representations, degrading object- and language-semantic capabilities. We propose multi-view relational distillation (MVRD), which distills patch-wise cosine similarities across views instead of the teacher features themselves. These relations encode geometric correspondences adequate for spatial understanding, while leaving the student representation underdetermined, allowing it to remain close to its pretrained vision- language space. Across representative VLMs, MVRD improves visual-spatial reasoning, outperforming supervised fine-tuning and feature distillation while approaching feature fusion methods with considerably fewer added parameters and lower latency. We show that MVRD makes visual representations more geometric while retaining language alignment, and generalizes to 3D scene understanding tasks such as object grounding, dense captioning, and question answering. Code is available at https://github.com/kietngt00/MVRD"
+      },
+      "contributions": {
+        "source": "https://arxiv.org/html/2608.10864v3#S1.I1",
+        "items": [
+          "(1) Failures of feature distillation. Through evaluations and representation probing, we uncover a previously undiagnosed failure mode of feature distillation, resulting in degradations in vision-language alignment and related tasks despite making VLMs more geometrically grounded.",
+          "(2) Multi-view relational distillation (MVRD). Motivated by adequacy and minimality aspects of relational visual representations, we propose MVRD, an approach that distills similarities within multi-view features from geometry-grounded vision models into VLMs for geometry grounding.",
+          "(3) Competitive performance. MVRD outperforms SFT and feature distillation at least by 2.2 points in accuracy on VSI-Bench, and its best setting narrows the gap to the feature fusion counterpart to 0.5 points. We show that MVRD meaningfully retains vision-language alignment.",
+          "(4) Computational efficiency. Being a distillation method, MVRD introduces less than 25% additional parameters and less than 16% runtime overhead compared to its feature fusion counterpart."
+        ],
+        "status": "explicit"
+      }
+    },
+    "2609.11499": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2609.11499v2",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Code world models represent worlds as executable programs, but this representation alone does not determine how to construct a complex world.",
+        "source": "https://arxiv.org/abs/2609.11499v2",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "Recursive Scene Programs."
+        ],
+        "source": "https://arxiv.org/html/2609.11499v2#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.10323": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.10323v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Large language models can generate increasingly complex games, yet evaluating whether these games function correctly throughout gameplay remains challenging. Successful execution and convincing visuals alone do not establish that interacting mechanics, state transitions, and multi-stage objectives are implemented as specified. To this end, we introduce UniGameBench, a unified benchmark for game generation with skill-guided, vision-grounded functional verification. UniGameBench comprises 100 human-reviewed, requirement-rich tasks spanning 18 genres, seven implementation technologies, and 2D, 2.5D, and 3D presentation formats. Task requirements are mapped to 782 interaction trajectories containing 2,198 checkpoints across nine diagnostic capabilities. Execution skills guide adaptive interaction and recovery, while checkpoints specify the observable behaviors to verify. An execution subagent collects timestamped gameplay evidence, which a separate review subagent assesses against fixed checkpoint criteria. Experiments across eight models and two agent harnesses show that configurations with 99% launch success can pass fewer than 60% of checkpoints, exposing a substantial gap between launchability and verified functionality. Functional performance and generation efficiency vary substantially across model-harness configurations. An ablation on DeepSeek V4 Flash further shows that increasing reasoning effort improves pass rates across all nine capabilities. Case analysis reveals inconsistent rule enforcement, incomplete state restoration, and broken state-dependent feedback during multi-stage gameplay. UniGameBench links task requirements to interaction evidence, enabling fine-grained assessment of generated games throughout gameplay.",
+        "source": "https://arxiv.org/abs/2612.10323v1"
+      },
+      "contributions": {
+        "items": [
+          "1. A unified benchmark for complex game generation. We construct 100 diverse tasks spanning game genres, implementation technologies, and presentation dimensions, with interconnected mechanics and comprehensive delivery requirements.",
+          "2. A skill-guided interactive verification framework. We combine requirement-aligned, long-horizon vision-guided gameplay interaction with structured checkpoints and independent visual evidence review to provide fine-grained, evidence-grounded assessment of game functionality.",
+          "3. A comprehensive evaluation across models and harnesses. We conduct extensive experiments across diverse models and agent harnesses, with detailed analyses of their performance and failure modes in complex game generation."
+        ],
+        "source": "https://arxiv.org/html/2612.10323v1#S1.I1",
+        "status": "explicit"
+      }
+    },
+    "2611.36378": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2611.36378v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Coding agents can turn text briefs into playable games whose initial builds often lack",
+        "source": "https://arxiv.org/abs/2611.36378v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce PlayCompass, a training-free framework for recursive game development"
+        ],
+        "source": "https://arxiv.org/html/2611.36378v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2611.17681": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2611.17681v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Complete game generation requires agents to coordinate rules, interactions, states, and presentation over a long development process. A single aggregate score",
+        "source": "https://arxiv.org/abs/2611.17681v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "Capability-first task organization."
+        ],
+        "source": "https://arxiv.org/html/2611.17681v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
     }
   }
 }
