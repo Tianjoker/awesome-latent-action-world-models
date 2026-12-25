@@ -5301,7 +5301,7 @@
         "type": "企业"
       }
     ],
-    "source": "https://arxiv.org/html/2612.25145v1"
+    "source": "https://arxiv.org/html/2612.25145v2"
   },
   "2612.24275": {
     "institutions": [
@@ -7848,7 +7848,7 @@
     ]
   },
   "2612.33028": {
-    "source": "https://arxiv.org/pdf/2612.33028v1#page=1",
+    "source": "https://arxiv.org/pdf/2612.33028v2#page=1",
     "institutions": [
       {
         "name": "Southern University of Science and Technology",
@@ -8197,7 +8197,7 @@
     ]
   },
   "2612.36406": {
-    "source": "https://arxiv.org/html/2612.36406v1",
+    "source": "https://arxiv.org/html/2612.36406v2#S8",
     "institutions": [
       {
         "name": "ZYT AI Team",
@@ -8206,7 +8206,7 @@
     ]
   },
   "2612.36604": {
-    "source": "https://arxiv.org/pdf/2612.36604v1#page=1",
+    "source": "https://arxiv.org/html/2612.36604v2",
     "institutions": [
       {
         "name": "Singapore-MIT Alliance for Research & Technology Centre",
@@ -8850,6 +8850,285 @@
       {
         "name": "Rezona Lab",
         "type": "研究机构"
+      }
+    ]
+  },
+  "2612.38685": {
+    "source": "https://arxiv.org/html/2612.38685v1",
+    "institutions": [
+      {
+        "name": "The Hong Kong University of Science and Technology (Guangzhou)",
+        "type": "大学"
+      },
+      {
+        "name": "Leapmotor",
+        "type": "企业"
+      },
+      {
+        "name": "The Hong Kong University of Science and Technology",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.38768": {
+    "source": "https://arxiv.org/html/2612.38768v1",
+    "institutions": [
+      {
+        "name": "Max Planck Institute for Informatics",
+        "type": "研究机构"
+      }
+    ]
+  },
+  "2612.38456": {
+    "source": "https://arxiv.org/html/2612.38456v1",
+    "institutions": [
+      {
+        "name": "Sogang University",
+        "type": "大学"
+      },
+      {
+        "name": "NAVER",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.39658": {
+    "source": "https://arxiv.org/html/2612.39658v1",
+    "institutions": [
+      {
+        "name": "New York University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.39740": {
+    "source": "https://arxiv.org/html/2612.39740v1",
+    "institutions": [
+      {
+        "name": "Westlake University",
+        "type": "大学"
+      },
+      {
+        "name": "Zhejiang University",
+        "type": "大学"
+      },
+      {
+        "name": "Huazhong University of Science and Technology",
+        "type": "大学"
+      },
+      {
+        "name": "Huawei Noah’s Ark Lab",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.38041": {
+    "source": "https://arxiv.org/html/2612.38041v1",
+    "institutions": [
+      {
+        "name": "FieldAI",
+        "type": "企业"
+      },
+      {
+        "name": "Carnegie Mellon University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.38470": {
+    "source": "https://arxiv.org/html/2612.38470v1",
+    "institutions": [
+      {
+        "name": "Hanyang University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.39578": {
+    "source": "https://arxiv.org/html/2612.39578v1",
+    "institutions": [
+      {
+        "name": "University of Chinese Academy of Sciences",
+        "type": "大学"
+      },
+      {
+        "name": "Institute of Automation, Chinese Academy of Sciences",
+        "type": "研究机构"
+      },
+      {
+        "name": "Tencent Hunyuan",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.39166": {
+    "source": "https://arxiv.org/html/2612.39166v1",
+    "institutions": [
+      {
+        "name": "Southern University of Science and Technology",
+        "type": "大学"
+      },
+      {
+        "name": "Shenzhen University of Advanced Technology",
+        "type": "大学"
+      },
+      {
+        "name": "Shanghai Jiao Tong University",
+        "type": "大学"
+      },
+      {
+        "name": "Nanjing University",
+        "type": "大学"
+      },
+      {
+        "name": "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences",
+        "type": "研究机构"
+      }
+    ]
+  },
+  "2612.38762": {
+    "source": "https://arxiv.org/html/2612.38762v1",
+    "institutions": [
+      {
+        "name": "University of Illinois Urbana-Champaign",
+        "type": "大学"
+      },
+      {
+        "name": "Westlake University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.38632": {
+    "source": "https://arxiv.org/html/2612.38632v1",
+    "institutions": [
+      {
+        "name": "Meta",
+        "type": "企业"
+      },
+      {
+        "name": "Carnegie Mellon University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.06016": {
+    "source": "https://arxiv.org/html/2612.06016v1",
+    "institutions": [
+      {
+        "name": "Institute of Automation, Chinese Academy of Sciences",
+        "type": "研究机构"
+      },
+      {
+        "name": "University of Chinese Academy of Sciences",
+        "type": "大学"
+      }
+    ]
+  },
+  "2610.36022": {
+    "source": "https://arxiv.org/pdf/2610.36022v1#page=1",
+    "institutions": [
+      {
+        "name": "The University of Hong Kong",
+        "type": "大学"
+      },
+      {
+        "name": "Shanghai Jiao Tong University",
+        "type": "大学"
+      },
+      {
+        "name": "ByteDance Seed",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.39090": {
+    "source": "https://arxiv.org/html/2612.39090v1",
+    "institutions": [
+      {
+        "name": "NVIDIA Research",
+        "type": "企业"
+      },
+      {
+        "name": "Imperial College London",
+        "type": "大学"
+      }
+    ]
+  },
+  "2611.25838": {
+    "source": "https://rainzor.github.io/contextrenderer/",
+    "institutions": [
+      {
+        "name": "University of Science and Technology of China",
+        "type": "大学"
+      },
+      {
+        "name": "Shanghai Jiao Tong University",
+        "type": "大学"
+      },
+      {
+        "name": "University of British Columbia",
+        "type": "大学"
+      },
+      {
+        "name": "Harbin Institute of Technology",
+        "type": "大学"
+      }
+    ]
+  },
+  "2611.40848": {
+    "source": "https://mrakas.github.io/claybench/",
+    "institutions": [
+      {
+        "name": "The Hong Kong University of Science and Technology",
+        "type": "大学"
+      },
+      {
+        "name": "Stanford University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.13678": {
+    "source": "https://program2video.github.io/",
+    "institutions": [
+      {
+        "name": "Adobe Research",
+        "type": "企业"
+      },
+      {
+        "name": "University College London",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.39604": {
+    "source": "https://nagara214.github.io/video-editing-as-coding/",
+    "institutions": [
+      {
+        "name": "Nanjing University",
+        "type": "大学"
+      },
+      {
+        "name": "ShanghaiTech University",
+        "type": "大学"
+      },
+      {
+        "name": "Tsinghua University",
+        "type": "大学"
+      },
+      {
+        "name": "The Hong Kong University of Science and Technology",
+        "type": "大学"
+      }
+    ]
+  },
+  "report-code-video-model": {
+    "source": "https://code-video-model.github.io/tech_report.pdf#page=1",
+    "institutions": [
+      {
+        "name": "Microsoft Research",
+        "type": "企业"
       }
     ]
   }

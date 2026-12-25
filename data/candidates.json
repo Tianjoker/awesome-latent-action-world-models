@@ -3864,5 +3864,185 @@
     "published": "2026-12-22",
     "status": "dismissed",
     "reason": "AT-RoPE按带噪控制序列的执行顺序旋转注意力位置编码，未从观测转移另学动作表示。"
+  },
+  {
+    "title": "ForceWorld: A Force World Simulator with Visual and Force Feedback",
+    "arxiv": "2612.30334",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.30334",
+    "published": "2026-12-18",
+    "status": "dismissed",
+    "review_topic": "code"
+  },
+  {
+    "title": "ComAgent3D: An Agentic System for Point Cloud Completion in the Wild",
+    "arxiv": "2612.38553",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.38553",
+    "published": "2026-12-23",
+    "status": "dismissed",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Point Dynamics as Proxy for Robotic World Models",
+    "arxiv": "2611.25946",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.25946",
+    "published": "2026-11-19",
+    "status": "dismissed",
+    "review_topic": "code"
+  },
+  {
+    "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+    "arxiv": "2612.14777",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.14777",
+    "published": "2026-12-09",
+    "status": "dismissed",
+    "review_topic": "code"
+  },
+  {
+    "title": "Memory Tree Guided Key Frame Querying for Efficient 3D Question Answering",
+    "arxiv": "2608.18009",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.18009",
+    "published": "2026-08-18",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Qwen-3D: A Generalist 3D Vision-Language Model for Spatial Understanding",
+    "arxiv": "2608.02980",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2608.02980",
+    "published": "2026-08-04",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Where Have I Been? Benchmarking Trajectory-Level Spatial Reasoning in Egocentric Walkthroughs",
+    "arxiv": "2611.40471",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.40471",
+    "published": "2026-11-30",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "SMVP: Multi-View Visual Token Pruning for Accelerating Vision-Language Spatial Understanding",
+    "arxiv": "2612.06846",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.06846",
+    "published": "2026-12-04",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "DeSpatial: The devil of Agentic Spatial Reasoning Lies in 3D Itself",
+    "arxiv": "2610.20990",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.20990",
+    "published": "2026-10-14",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "MV-STRIDE: Enabling MLLMs to Master Multi-View Spatial Reasoning via Hierarchical Capability Modeling",
+    "arxiv": "2609.07258",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.07258",
+    "published": "2026-09-07",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+    "arxiv": "2612.04338",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.04338",
+    "published": "2026-12-02",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "S-Mind: Internalizing Multi-View Geometry for Spatial Intelligence",
+    "arxiv": "2611.28649",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.28649",
+    "published": "2026-11-21",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Seek-and-View Reasoning for Multi-View Spatial Understanding",
+    "arxiv": "2610.11810",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.11810",
+    "published": "2026-10-08",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "GeoReader: Learning Latent Geometry for Spatial Reasoning in Vision-Language Models",
+    "arxiv": "2610.18694",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.18694",
+    "published": "2026-10-13",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+    "arxiv": "2612.02447",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.02447",
+    "published": "2026-12-01",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "ReTAC: Residual Test-Time Agentic Computation for Video Spatial Reasoning",
+    "arxiv": "2610.16315",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.16315",
+    "published": "2026-10-12",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "FrontierSpatial: Holistic Evaluation of Spatial Reasoning in Large Multimodal Models",
+    "arxiv": "2612.33522",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.33522",
+    "published": "2026-12-20",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "SIRA: Visibility-Coupled Memory for Grounded Reasoning in Long-Term Indoor Video",
+    "arxiv": "2612.37863",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.37863",
+    "published": "2026-12-22",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Gen-RSI: Recursive Self-Improvement of Physical Video Generators through World Proxies",
+    "arxiv": null,
+    "doi": null,
+    "source": "https://openreview.net/forum?id=noC2O6ZFgM",
+    "published": "2026-10-03",
+    "status": "pending",
+    "review_topic": "code"
+  },
+  {
+    "title": "CarPhy: A Carrier Physics Aware Pose Correction Agent for Interactive World Models",
+    "arxiv": null,
+    "doi": null,
+    "source": "https://openreview.net/forum?id=2xog9w4SJv",
+    "published": "2026-10-03",
+    "status": "pending",
+    "review_topic": "code"
   }
 ]

@@ -1495,8 +1495,8 @@
     "alt": "SensitiveSplat估算每个高斯发生微小变化时渲染画面会改变多少。模型按区域分配可保留的高斯数量，再读取保留掩码和输入图像，调整剩余高斯，让压缩后的场景仍能覆盖原有表面。"
   },
   "2612.25145": {
-    "url": "https://arxiv.org/html/2612.25145v1/mapsplat_fig2a.png",
-    "source": "https://arxiv.org/html/2612.25145v1#S2.F2",
+    "url": "https://arxiv.org/html/2612.25145v2/mapsplat_fig2a.png",
+    "source": "https://arxiv.org/html/2612.25145v2#S2.F2",
     "alt": "MapSplat把多张未标定位姿的照片送入冻结的MapAnything，给每个预测点加上高斯形状与不透明度。训练时再从几台没参与输入的相机渲染深度，利用这些视角才看得到的表面纠正几何。测试只需输入照片，换视角后也能补出部分遮挡区域。"
   },
   "2612.24275": {
@@ -2210,8 +2210,8 @@
     "alt": "StatefulSplats把重访照片定位到原来的三维高斯场景。视觉语言模型先圈出变化，再从分割候选里选定物体。系统联合多视角估计物体的刚体运动或关节变化，只更新受影响的高斯。"
   },
   "2612.33028": {
-    "url": "https://arxiv.org/html/2612.33028v1/fig1.png",
-    "source": "https://arxiv.org/html/2612.33028v1#S1.F1",
+    "url": "https://arxiv.org/html/2612.33028v2/fig1.png",
+    "source": "https://arxiv.org/html/2612.33028v2#S1.F1",
     "alt": "SGAMP把机器人一路拍到的视频按时间分段。它从部分画面建场景图，生成可核对的问题，找出本机记忆中漏记的物体关系，再按传输预算把最值得重看的片段交给边缘端大模型。"
   },
   "2612.30012": {
@@ -2265,8 +2265,8 @@
     "alt": "DMap让冻结的多视图网络同时给出粗相机、深度和匹配特征。解码器从多张照片中找对应点，再在局部细化坐标。优化器把每个像素的深度暂时消去，先解较小的相机方程，再反求稠密几何。"
   },
   "2612.36604": {
-    "url": "https://arxiv.org/html/2612.36604v1/figures/event4d_architecture_v3.png",
-    "source": "https://arxiv.org/html/2612.36604v1#S3.F2",
+    "url": "https://arxiv.org/html/2612.36604v2/figures/event4d_architecture_v3.png",
+    "source": "https://arxiv.org/html/2612.36604v2#S3.F2",
     "alt": "Neuro4D在两次RGB曝光之间持续编码亮度变化事件。每个重建时刻都沿用最近的RGB图像，按图像距今多久调整事件特征的注入量，更新相机表示，联合输出该时刻的深度、三维点图与相机位姿。"
   },
   "2612.33834": {
@@ -2285,8 +2285,8 @@
     "alt": "MapMT用车载环视图像重建车道线等矢量地图元素。教师先在清晰图像上预测折线，按置信度和几何距离去重，学生从受遮挡的画面恢复这些线，并对齐俯视特征。部署沿用原建图网络。"
   },
   "2612.36406": {
-    "url": "https://arxiv.org/html/2612.36406v1/shared_harness.png",
-    "source": "https://arxiv.org/html/2612.36406v1#S3.F5",
+    "url": "https://arxiv.org/html/2612.36406v2/shared_harness.png",
+    "source": "https://arxiv.org/html/2612.36406v2#S3.F5",
     "alt": "RoamBench让模型在实景重建的三维环境里边走边记，依据当前画面和历史记忆更新路线与地点记录。评测把到达目的地、交出可行路线、重建沿途地点分别计分，再固定行走轨迹改变定位信息，定位记忆出错的环节。"
   },
   "2611.02474": {
@@ -2553,5 +2553,95 @@
     "url": "https://arxiv.org/html/2612.36775v1/fig02_certified_repair.svg",
     "source": "https://arxiv.org/html/2612.36775v1#S4.F2",
     "alt": "图2展示相机位姿修订后，哪些区域可以复用旧证据，哪些必须重新计算。"
+  },
+  "2612.38685": {
+    "source": "https://arxiv.org/html/2612.38685v1#S1.F2",
+    "url": "https://arxiv.org/html/2612.38685v1/figures/architecture.png",
+    "alt": "GoForward先用两端时刻的环视图像估计深度，让高斯沿局部表面铺开。渲染中间时刻时，再把目标像素投回源相机，只从通过遮挡与运动检查的区域取回纹理。行驶中的车辆沿用四维高斯给出的画面。"
+  },
+  "2612.38768": {
+    "source": "https://arxiv.org/html/2612.38768v1#S3.F2",
+    "url": "https://arxiv.org/html/2612.38768v1/images/method_overview.png",
+    "alt": "SNAP4D把一块表面表示为一组高斯。父高斯跟踪几何，附着其上的子高斯补纹理。每来一帧RGB-D，先估计运动并融合深度，再调整外观，避免为了对齐颜色而移动真实表面。"
+  },
+  "2612.38456": {
+    "source": "https://arxiv.org/html/2612.38456v1#S1.F2",
+    "url": "https://arxiv.org/html/2612.38456v1/Figure_2.png",
+    "alt": "VCSplat让网络预测相机和高斯几何，再把所有输入图像一起代入带正则项的最小二乘问题，求出共享颜色。训练时将新视角的误差穿过求解器传回几何分支，学习怎样摆放高斯才能同时解释多张照片。"
+  },
+  "2612.39658": {
+    "source": "https://arxiv.org/html/2612.39658v1#S3.F4",
+    "url": "https://arxiv.org/html/2612.39658v1/figures/architecture.png",
+    "alt": "模型把带位姿的RGB图像切成局部特征，估计每块沿相机射线的深度及不确定性，用三维分布重叠程度调整跨视角注意力。共享场景记忆回答任意位置是否存在表面。训练教师能看额外视角，推理只用给定照片。"
+  },
+  "2612.39740": {
+    "source": "https://arxiv.org/html/2612.39740v1#S1.F2",
+    "url": "https://arxiv.org/html/2612.39740v1/pipeline.png",
+    "alt": "ALBUM接收多张未标定位姿的照片和一个点提示，把同一物体在不同视角下的纹理与几何汇成一组特征。它先在可替换的模型库里匹配物体，再利用选中模型的表面坐标，估计相对第一台相机的平移、旋转和统一尺度。"
+  },
+  "2612.38041": {
+    "source": "https://arxiv.org/html/2612.38041v1#S3.F2",
+    "url": "https://arxiv.org/html/2612.38041v1/fig_architecture.png",
+    "alt": "Quarry将连续RGB-D和里程计位姿写进三维语义场。接到指令后才从当前地图提取实例，把语言编译成可反复执行的Chora空间运算。地图随观测修正，规划器收到的目标区与禁行区也随之变化。"
+  },
+  "2612.38470": {
+    "source": "https://arxiv.org/html/2612.38470v1#S2.F3",
+    "url": "https://arxiv.org/html/2612.38470v1/Main_v9.png",
+    "alt": "RoboGeo在同一批CARLA驾驶场景里改变六台相机的安装几何，重新渲染图像并记录对应外参。作者分别更换图像或标定，再把两者同时更新，测量视角变化和跨车型部署对鸟瞰图感知的影响。"
+  },
+  "2612.39578": {
+    "source": "https://arxiv.org/html/2612.39578v1#S3.F2",
+    "url": "https://arxiv.org/html/2612.39578v1/framework.png",
+    "alt": "WorldVerse把参考照片和目标相机位姿放进同一序列，按相机在各坐标上的相对次序编码空间位置。已有点云或高斯场时，先从目标视角渲染颜色、深度和透明度，再让视频扩散模型参照这些几何线索补全目标画面。"
+  },
+  "2612.39166": {
+    "url": "https://arxiv.org/html/2612.39166v1/re3d-framework.png",
+    "source": "https://arxiv.org/html/2612.39166v1#S3.F3",
+    "alt": "Re3D先把视频里的目标落到三维地图，逐个去掉观察视角重算距离。若答案依赖某一帧，就从看得到目标的已知机位出发，沿时间轴寻找补充视角，重建后再测。最后只把通过稳定性检查的几何证据交给答题模型。"
+  },
+  "2612.38762": {
+    "url": "https://arxiv.org/html/2612.38762v1/fig2_benchmark.png",
+    "source": "https://arxiv.org/html/2612.38762v1#S1.F2",
+    "alt": "BeyondSight把证据分散在不同位置，让模型操作第一人称相机寻找线索，再回答空间问题。评测根据轨迹检查模型是否看到了所需前提，分别记录行动失败、没找齐证据和看齐后仍推错的比例。"
+  },
+  "2612.38632": {
+    "url": "https://arxiv.org/html/2612.38632v1/fig04.png",
+    "source": "https://arxiv.org/html/2612.38632v1#S4.F4",
+    "alt": "Memor把多视图图像编码成共享记忆，只用位姿和几何任务预训练。冻结主干后，语言定位模块先让文本查询这份记忆，再让每个三维点独立读取文本与记忆，判断它是否属于描述的目标。新视角到达后，旧位置也能再查一次。"
+  },
+  "2612.06016": {
+    "url": "https://arxiv.org/html/2612.06016v1/ARCHITECTURE_v2.png",
+    "source": "https://arxiv.org/html/2612.06016v1#S3.F2",
+    "alt": "TinkerCube先让问答模型联合读取图像外观、相机关系与场景特征。给出移动指令时，语言模型的隐状态引导几何模块估计目标相机与深度。参考点云投到新视角后，生成模块依据覆盖掩码区分能从旧画面投影出来的部分和需要补画的位置。"
+  },
+  "2610.36022": {
+    "url": "https://raw.githubusercontent.com/hku-sail/GeoUG/main/docs/assets/qual_d3_depth.png",
+    "source": "https://github.com/hku-sail/GeoUG#see-geoug-in-action",
+    "alt": "GeoUG先根据图像和问题写出候选答案，随后决定要不要生成深度图复核。若需要，就把三个尺度的深度通道还原成米制距离，测量目标位置并决定是否改答。训练时把保留初答与生成后作答的收益相减，同时扣除生成成本。"
+  },
+  "2612.39090": {
+    "url": "https://arxiv.org/html/2612.39090v1/interaction_loop.png",
+    "source": "https://arxiv.org/html/2612.39090v1#S3.F3",
+    "alt": "StreamRender-H3让赛车引擎根据玩家操作计算碰撞和相机运动，把每帧的世界状态压成13类语义图。首张参考图与文字固定整局外观，蒸馏后的MiniMax-H3结合语义图和近期画面，每次用两步去噪生成8帧赛车视频。"
+  },
+  "2611.25838": {
+    "url": "https://arxiv.org/html/2611.25838v2/pipeline-v116-sketch.png",
+    "source": "https://arxiv.org/html/2611.25838v2#S3.F3",
+    "alt": "ContextRenderer在每个片段开始时让游戏引擎执行动作，按新状态更新几何代理与可见角色的参考图，并改写事件描述。扩散渲染器保留开场画面，把近期历史分级压缩，既能在新角色入场时更新外观，又能延续上一段的场景。"
+  },
+  "2611.40848": {
+    "url": "https://arxiv.org/html/2611.40848v1/fig2_pipeline.png",
+    "source": "https://arxiv.org/html/2611.40848v1#S1.F2",
+    "alt": "ClayBench让编程智能体按逐秒指令搭建动态草模，再把草模交给视频生成器。评测者拿同一张清单对照脚本执行的动作与最终画面，另给去掉草模的首帧生成打分，从而定位错误最先出在哪一步。"
+  },
+  "2612.13678": {
+    "url": "https://arxiv.org/html/2612.13678v1/pipeline.png",
+    "source": "https://arxiv.org/html/2612.13678v1#S2.F2",
+    "alt": "Program2Video让语言模型把每个对象的运动写进一段短程序。编译器按时间计算碰撞和遮挡，绘制带颜色与朝向标记的控制视频。视频扩散模型跟随它出图。改变初速度后，程序会重算之后的运动。"
+  },
+  "2612.39604": {
+    "url": "https://arxiv.org/html/2612.39604v1/overview.png",
+    "source": "https://arxiv.org/html/2612.39604v1#S3.F1",
+    "alt": "作者用MAVE把输入视频还原成可复用的Blender场景，保存物体形状、相机轨迹与动画关键帧。智能体把多条修改写成同一段脚本，先执行并检查白模运动，再把改过的白模与首帧送进SolarRenderer。成片有误时可以回到场景中修正。"
   }
 }

@@ -5587,20 +5587,20 @@
       }
     },
     "2612.25145": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2612.25145v1",
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.25145v2",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "abstract": {
-        "text": "We introduce MapSplat",
-        "source": "https://arxiv.org/abs/2612.25145v1",
+        "text": "MapSplat reduces depth error in novel regions by 61% relative to its MapAnything backbone",
+        "source": "https://arxiv.org/abs/2612.25145v2",
         "excerpt": true
       },
       "contributions": {
         "items": [
-          "We augment feed-forward geometry transformers with a Gaussian head and replace per-view depth supervision with novel-view depth rendering supervision"
+          "replace per-view depth supervision with novel-view depth rendering supervision"
         ],
         "status": "passage",
-        "source": "https://arxiv.org/html/2612.25145v1#S1.I1.i1.p1.1",
+        "source": "https://arxiv.org/html/2612.25145v2#S1.I1.i1.p1.1",
         "excerpt": true
       }
     },
@@ -8281,19 +8281,19 @@
       }
     },
     "2612.33028": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2612.33028v1",
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.33028v2",
       "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
       "abstract": {
-        "text": "Embodied question answering (EQA) suffers from limited onboard reasoning capacity, leading to",
-        "source": "https://arxiv.org/abs/2612.33028v1",
+        "text": "Embodied question answering (EQA) suffers from limited onboard reasoning capacity, leading to degraded answer accuracy.",
+        "source": "https://arxiv.org/abs/2612.33028v2",
         "excerpt": true
       },
       "contributions": {
         "items": [
           "SGAMP constructs scene graphs from a small pilot subset"
         ],
-        "source": "https://arxiv.org/html/2612.33028v1#S1.p3.1",
+        "source": "https://arxiv.org/html/2612.33028v2#S1.p3.1",
         "status": "passage",
         "excerpt": true
       }
@@ -8478,18 +8478,18 @@
       "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
     },
     "2612.36604": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2612.36604v1",
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.36604v2",
       "abstract": {
-        "text": "Reconstructing dynamic 3D scenes over time (4D reconstruction) from a single",
-        "source": "https://arxiv.org/abs/2612.36604v1",
+        "text": "Event cameras asynchronously capture per-pixel brightness changes at microsecond resolution",
+        "source": "https://arxiv.org/abs/2612.36604v2",
         "excerpt": true
       },
       "contributions": {
         "items": [
-          "We present Neuro4D, the first feed-forward event- and RGB-based 4D reconstruction model"
+          "Neuro4D performs 4D reconstruction through a single feed-forward architecture, achieving more accurate reconstruction."
         ],
-        "source": "https://arxiv.org/html/2612.36604v1#S1.I1",
+        "source": "https://arxiv.org/html/2612.36604v2#S1.I1",
         "status": "passage",
         "excerpt": true
       },
@@ -8550,18 +8550,18 @@
       "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
     },
     "2612.36406": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2612.36406v1",
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.36406v2",
       "abstract": {
-        "text": "How close are general vision-language models (VLMs) to supporting the long-horizon",
-        "source": "https://arxiv.org/abs/2612.36406v1",
+        "text": "We introduce RoamBench, a closed-loop benchmark with 90 real-world scenes reconstructed using 3D Gaussian Splatting.",
+        "source": "https://arxiv.org/abs/2612.36406v2",
         "excerpt": true
       },
       "contributions": {
         "items": [
-          "Scene set of 90 large real-world 3DGS scenes in eight venue categories"
+          "Evaluation of seven general VLMs under a shared harness."
         ],
-        "source": "https://arxiv.org/html/2612.36406v1#S1.I1",
+        "source": "https://arxiv.org/html/2612.36406v2#S1.I1",
         "status": "passage",
         "excerpt": true
       },
@@ -9564,6 +9564,347 @@
           "Capability-first task organization."
         ],
         "source": "https://arxiv.org/html/2611.17681v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.38685": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.38685v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Feed-forward 4D Gaussian Splatting (4DGS) enables scalable driving-scene reconstruction",
+        "source": "https://arxiv.org/abs/2612.38685v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "bridges geometry-grounded surface scaffolding with query-time observation reuse"
+        ],
+        "source": "https://arxiv.org/html/2612.38685v1#S1.I1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.38768": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.38768v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Online 4D reconstruction of dynamic scenes from a handheld RGB-D camera has seen significant progress. However, recovering dense geometry and high-quality appearance at the same time remains challenging. Fusion-based methods recover non-rigid surfaces but offer limited appearance modeling, while Gaussian-based methods achieve high-quality appearance but favor render-related objectives, losing geometric detail. We therefore present SNAP4D, an online 4D reconstruction method built around a Gaussian family representation that combines persistent, trackable surface-anchored Gaussians with flexible, expressive appearance-residual Gaussians attached to the surface. We further introduce an online surface-and-appearance update that estimates motion, fuses geometry, and refines appearance in successive stages while keeping the fused surface geometry fixed during appearance refinement. Finally, we introduce SNAP4D-Bench, a real-world benchmark captured in a multi-view studio that provides reference camera trajectory, reference geometry, and novel views, addressing the shortcomings of existing benchmarks. We show that our method achieves state-of-the-art geometric accuracy and competitive novel-view rendering quality on both existing benchmarks and ours. Project Page: this https URL",
+        "source": "https://arxiv.org/abs/2612.38768v1"
+      },
+      "contributions": {
+        "items": [
+          "We present SNAP4D, an online 4D reconstruction method with a Gaussian family representation, whose surface-anchored parents form a persistent, trackable surface while their appearance-residual children enable expressive appearance modeling.",
+          "We propose a family-aware rasterizer for stable compositing of our Gaussian families, together with an online SNAP update that estimates motion, fuses geometry from depth observations, and refines appearance while keeping the surface geometry fixed.",
+          "We introduce SNAP4D-Bench, a real-world benchmark for 4D reconstruction that jointly provides per-timestamp reference geometry, handheld RGB-D sequences with tracked camera poses, and independent novel views for evaluating appearance."
+        ],
+        "source": "https://arxiv.org/html/2612.38768v1#S1.I1",
+        "status": "explicit"
+      }
+    },
+    "2612.38456": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.38456v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Feed-forward 3D Gaussian Splatting (FF-3DGS) reconstructs 3D scenes from sparse images",
+        "source": "https://arxiv.org/abs/2612.38456v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "formulate geometry-conditioned color estimation as a regularized least-squares problem"
+        ],
+        "source": "https://arxiv.org/html/2612.38456v1#S1.I1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.39658": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.39658v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "A few photos of a room show only part of it, yet people readily guess what lies behind the sofa. Recent 3D foundation models rebuild the visible part of a scene well, but their training never asks about the rest. We study amortized completion: from k posed RGB frames, answer whether any 3D point is surface, including points no frame saw. We start with a small encoder that combines views using only their camera poses. Trained to predict unseen views, it locates objects better than raw features with poses when views are few, but its errors stay large, because a pose does not say how far away things are. This motivates our main model, which distils depth from a frozen LiDAR autoencoder, turns each patch into an uncertain 3D point, and lets patches of different views attend to each other when they may be the same place. We train it with questions that can be inferred from the given frames, and a teacher that sees the answers. On held-out ARKitScenes rooms, this training pipeline lifts the VGGT, CUT3R and Point3R architectures from 0.17-0.23 to 0.56 F1 on unseen surface, in every room. Inside the pipeline, our attention recovers more hidden surface than the VGGT and CUT3R mixers, at a cost linear in k.",
+        "source": "https://arxiv.org/abs/2612.39658v1"
+      },
+      "contributions": {
+        "items": [
+          "A study of pose-based fusion (Sec. 2). An encoder trained only to predict unseen views makes four views worth 4.6 to 6.4 pose-aware raw views, and shows where pose alone falls short.",
+          "A training pipeline (Sec. 3.2). Claim 1: it raises unseen-surface F1 and held-out-view AUC for the VGGT, CUT3R and Point3R architectures in every test room, even when the conventional models get the true cameras.",
+          "Geometry-prior attention (Sec. 3.1). Claim 2: with everything else fixed, it recovers more hidden surface than the VGGT and CUT3R mixers and has a higher F1 than the CUT3R mixer, at a cost linear in k. It does not improve the ranking of held-out views."
+        ],
+        "source": "https://arxiv.org/html/2612.39658v1#S1.I1",
+        "status": "explicit"
+      }
+    },
+    "2612.39740": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.39740v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "We introduce ALBUM, a feed-forward model for instance-level geometric reconstruction from multi-view RGB images, point prompts, and an asset library. Each reconstructed object is represented by a library asset placed in a shared scene coordinate frame using predicted 7-DoF pose (translation, rotation, and scale). The network unifies asset retrieval and layout estimation in one model for instance-level spatial understanding. The model aggregates multi-view visual and geometric features into a shared instance representation for asset retrieval and layout estimation. It matches this representation with candidate references to select an asset, then uses the selected asset's canonical references to estimate its layout. Inference requires no per-scene optimization, and scene and asset features can be reused across queries. This reference-based design allows users to replace the asset library at inference time without fine-tuning the model. To train the model, we augment existing datasets with 6,961 curated textured assets and 100K constructed scene layouts. On ALBUM-Bench, our method improves exact-asset recognition over retrieval baselines and layout accuracy over generative and pose-estimation baselines. On Scan2CAD, given ground-truth point prompts and scene-specific CAD candidates, our model achieves 42.7\\% class-averaged and 48.4\\% instance-averaged alignment accuracy. Qualitative results on Replica, 3D-FRONT, and ScanNet++ further demonstrate generalization to unseen scenes and assets with user-provided libraries. Project page: this https URL",
+        "source": "https://arxiv.org/abs/2612.39740v1"
+      },
+      "contributions": {
+        "items": [
+          "We introduce ALBUM, a feed-forward model for joint asset retrieval and layout estimation from unposed multi-view images, point prompts, and an external asset library.",
+          "We develop a shared matcher for asset retrieval and a layout decoder conditioned on canonical asset geometry. Both use the same instance tokens and support changes to the asset library without retraining.",
+          "We assemble multi-source training data and supplement them with 100,414 constructed layouts from 6,961 curated assets, providing linked instance, identity, and layout supervision for scaling instance-level reconstruction."
+        ],
+        "source": "https://arxiv.org/html/2612.39740v1#S1.I1",
+        "status": "explicit"
+      }
+    },
+    "2612.38041": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.38041v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Safe robot navigation often requires satisfying semantic and spatial constraints disclosed via natural language",
+        "source": "https://arxiv.org/abs/2612.38041v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "Query-time instancing over an instance-free feature field lets us answer early"
+        ],
+        "source": "https://arxiv.org/html/2612.38041v1#S1.I1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.38470": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.38470v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Multi-camera bird's-eye-view (BEV) perception models are commonly trained and evaluated on a fixed camera rig",
+        "source": "https://arxiv.org/abs/2612.38470v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "both camera-rig and cross-platform changes for camera-geometry robustness"
+        ],
+        "source": "https://arxiv.org/html/2612.38470v1#S1.I1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.39578": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.39578v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Generative world modeling transforms limited observations into a coherent 3D world",
+        "source": "https://arxiv.org/abs/2612.39578v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We present WorldVerse, a versatile model with frame-wise latents, bidirectional joint attention, and RankRoPE"
+        ],
+        "source": "https://arxiv.org/html/2612.39578v1#S1.I1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.39166": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.39166v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Spatial reasoning is an important problem for world modeling and embodied AI.",
+        "source": "https://arxiv.org/abs/2612.39166v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "The 3D map reveals which clues a measurement still misses"
+        ],
+        "source": "https://arxiv.org/html/2612.39166v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.38762": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.38762v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Recent benchmarks often frame spatial intelligence as a perception-centric task.",
+        "source": "https://arxiv.org/abs/2612.38762v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "the views show only premises, never the answer"
+        ],
+        "source": "https://arxiv.org/html/2612.38762v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.38632": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.38632v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "can pose and geometry pretraining alone produce one memory that serves them all?",
+        "source": "https://arxiv.org/abs/2612.38632v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "every task reads one shared memory through the same interface"
+        ],
+        "source": "https://arxiv.org/html/2612.38632v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.06016": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.06016v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Spatial reasoning, 3D reconstruction, and novel-view synthesis describe complementary aspects of the physical world",
+        "source": "https://arxiv.org/abs/2612.06016v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "TinkerCube integrates spatial understanding, 3D scene modeling, and controllable novel-view generation"
+        ],
+        "source": "https://arxiv.org/html/2612.06016v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2610.36022": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/pdf/2610.36022v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Image and video generators can produce spatially consistent visual content",
+        "source": "https://arxiv.org/abs/2610.36022v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We study geometric generation as both training supervision and reasoning evidence"
+        ],
+        "source": "https://arxiv.org/pdf/2610.36022v1#page=2",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.39090": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.39090v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Interactive worlds must maintain deterministic state transitions under user input",
+        "source": "https://arxiv.org/abs/2612.39090v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We decouple deterministic game simulation from streaming video synthesis across flat semantic streams"
+        ],
+        "source": "https://arxiv.org/html/2612.39090v1#S1.I1.i1.p1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2611.25838": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2611.25838v2",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Interactive game world models separate executable world evolution from visual",
+        "source": "https://arxiv.org/abs/2611.25838v2",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose ContextRenderer, an autoregressive video diffusion framework combining DCL and RHC"
+        ],
+        "source": "https://arxiv.org/html/2611.25838v2#S1.I1.i1.p1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2611.40848": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2611.40848v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Video generation models synthesize photorealistic shots, yet their 4D geometry",
+        "source": "https://arxiv.org/abs/2611.40848v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We formulate the two-stage Text-to-Clay-to-Video evaluation task and construct ClayBench"
+        ],
+        "source": "https://arxiv.org/html/2611.40848v1#S1.I1.i1.p1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.13678": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.13678v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We argue that a control representation should (i) encode multiple factors (such as identity, location, motion, timing, stacking order, and camera movement) in a unified control space that can be used to supervise a video generator, and (ii) be easy for users and LLM agents to author and revise predictably. We introduce Program2Video, which controls video with compact visual programs written in our domain-specific language (DSL), from which a compiler computes the motion. The compiled program is rasterized into a control video that can be previewed and edited before a video model is invoked. Heterogeneous controls compile into one shared vocabulary and can be combined, and users edit the programs directly, either as text or through an interactive control UI. For training, we extract keyframes from augmented professional motion-graphics templates, whose deterministic execution gives the exact geometry and timing of every entity, and fine-tune a pretrained video diffusion transformer with low-rank adapters. Trained solely on motion graphics, the model follows these programs more closely than existing controls, including on realistic videos and editing. On realistic and motion-graphics benchmarks with exact spatiotemporal references, Program2Video achieves better geometric and temporal accuracy than multiple baselines and commonly used input representations, which a user study and a VLM judge additionally confirm. On Physics-IQ Verified, it lifts the base model Wan 2.2 by +12 pts. Code and benchmarks will be released upon acceptance. Project webpage at this https URL",
+        "source": "https://arxiv.org/abs/2612.13678v1"
+      },
+      "contributions": {
+        "items": [
+          "visual programs as a control vocabulary that unifies layout, timing, rotation, depth, camera motion and physical events of multiple entities in one control video, and a video model adapted to follow it, including user-input video editing;",
+          "a DSL and compiler with which a user or an LLM agent writes and edits programs, so that physics, camera projection, and occlusion follow from a few predictable choices;",
+          "training data extracted from professional motion-graphics templates, which pairs rendered videos with their exact keyframes, and an evaluation of control, edits and authoring on motion graphics and realistic videos."
+        ],
+        "source": "https://arxiv.org/html/2612.13678v1#S1.I1",
+        "status": "explicit"
+      }
+    },
+    "2612.39604": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.39604v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Instruction-guided video editing requires modifying target content while preserving unrelated",
+        "source": "https://arxiv.org/abs/2612.39604v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We shift video editing from pixel mapping to editing executable 3D scene code"
+        ],
+        "source": "https://arxiv.org/html/2612.39604v1#S1.I1.i1.p1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "report-code-video-model": {
+      "version": "作者技术报告",
+      "source": "https://code-video-model.github.io/tech_report.pdf",
+      "abstract": {
+        "text": "Video diffusion models generate realistic videos in a black box.",
+        "excerpt": true,
+        "source": "https://code-video-model.github.io/tech_report.pdf#page=1"
+      },
+      "contributions": {
+        "items": [
+          "We introduce Code Video Model, which turns a prompt into an executable program"
+        ],
+        "source": "https://code-video-model.github.io/tech_report.pdf#page=4",
         "status": "passage",
         "excerpt": true
       }

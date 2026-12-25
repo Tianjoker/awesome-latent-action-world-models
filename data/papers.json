@@ -10690,8 +10690,8 @@
     "doi": null,
     "project": null,
     "code": null,
-    "arxiv_version": 1,
-    "revised_at": "2026-12-15T18:59:02Z",
+    "arxiv_version": 2,
+    "revised_at": "2026-12-24T00:36:54Z",
     "model_types": [
       "遮挡几何补全"
     ],
@@ -15728,7 +15728,7 @@
   },
   {
     "id": "2612.33028",
-    "title": "Collaborative embodied question answering via scene-graph augmented memory probing",
+    "title": "Collaborative Embodied Question Answering via Scene-Graph Augmented Memory Probing",
     "authors": [
       "Jiahui He",
       "Yujie Wan",
@@ -15747,8 +15747,8 @@
     "doi": null,
     "code": null,
     "project": null,
-    "arxiv_version": 1,
-    "revised_at": "2026-12-20T08:48:46Z",
+    "arxiv_version": 2,
+    "revised_at": "2026-12-23T13:59:58Z",
     "model_types": [
       "具身问答与选择性记忆更新"
     ],
@@ -16109,8 +16109,8 @@
     "doi": null,
     "code": null,
     "project": "https://github.com/dulangaweerakoon/Neuro4D",
-    "arxiv_version": 1,
-    "revised_at": "2026-12-22T09:14:53Z",
+    "arxiv_version": 2,
+    "revised_at": "2026-12-23T06:04:22Z",
     "model_types": [
       "事件与图像融合重建"
     ],
@@ -16226,7 +16226,23 @@
     "id": "2612.36406",
     "title": "RoamBench: What's Next for VLMs in General Mobility Beyond Arrival?",
     "authors": [
-      "ZYT AI Team"
+      "Jinghang Li",
+      "Yang Liu",
+      "Ziqi Gao",
+      "Zihan Huang",
+      "Dunbo Ning",
+      "Jintao Zhao",
+      "Xiangjun Deng",
+      "Gang Wang",
+      "Xuejiao Xu",
+      "Jiajin Su",
+      "Haiwei Kuang",
+      "Rong Tang",
+      "Haoqin Ji",
+      "Chuangrong Chen",
+      "Weijie Fu",
+      "Peiliang Li",
+      "Xiaozhi Chen"
     ],
     "published": "2026-12-22",
     "group": "spatial",
@@ -16236,9 +16252,9 @@
     "arxiv": "2612.36406",
     "doi": null,
     "code": null,
-    "project": null,
-    "arxiv_version": 1,
-    "revised_at": "2026-12-22T06:51:09Z",
+    "project": "https://zyt-aim.github.io/ZYT-RoamBench",
+    "arxiv_version": 2,
+    "revised_at": "2026-12-23T07:17:06Z",
     "model_types": [
       "导航空间记忆评测"
     ],
@@ -16734,7 +16750,8 @@
     ],
     "openreview": "https://openreview.net/forum?id=C68dkCRT6J",
     "publication_status": "ICLR 2027 公开投稿 · arXiv公开稿",
-    "added_at": "2026-12-24T02:58:35Z"
+    "added_at": "2026-12-24T02:58:35Z",
+    "openreview_date": "2026-10-03"
   },
   {
     "id": "2612.36775",
@@ -16983,7 +17000,8 @@
     ],
     "openreview": "https://openreview.net/forum?id=5dWjXQoyPp",
     "publication_status": "ICLR 2027 公开投稿 · arXiv公开稿",
-    "added_at": "2026-12-24T02:58:35Z"
+    "added_at": "2026-12-24T02:58:35Z",
+    "openreview_date": "2026-10-03"
   },
   {
     "id": "2612.36711",
@@ -17081,7 +17099,8 @@
     ],
     "openreview": "https://openreview.net/forum?id=O7JmoH92hs",
     "publication_status": "早期投稿GLARE已从ICLR 2027撤回 · 当前为GRACE公开预印本",
-    "added_at": "2026-12-24T02:58:35Z"
+    "added_at": "2026-12-24T02:58:35Z",
+    "openreview_date": "2026-10-03"
   },
   {
     "id": "2612.38305",
@@ -17187,7 +17206,8 @@
     ],
     "openreview": "https://openreview.net/forum?id=dFKWjI4rsa",
     "publication_status": "ICLR 2027 公开投稿 · arXiv公开稿",
-    "added_at": "2026-12-24T02:58:35Z"
+    "added_at": "2026-12-24T02:58:35Z",
+    "openreview_date": "2026-10-03"
   },
   {
     "id": "2612.37418",
@@ -17223,7 +17243,8 @@
       "三维高斯"
     ],
     "publication_status": "ACM Multimedia 2026",
-    "added_at": "2026-12-24T02:58:35Z"
+    "added_at": "2026-12-24T02:58:35Z",
+    "published_source": "https://doi.org/10.1145/3767308.3835091"
   },
   {
     "id": "2612.37525",
@@ -17258,7 +17279,8 @@
     ],
     "openreview": "https://openreview.net/forum?id=XSoAH3GPyx",
     "publication_status": "ICLR 2027 公开投稿 · arXiv公开稿",
-    "added_at": "2026-12-24T02:58:35Z"
+    "added_at": "2026-12-24T02:58:35Z",
+    "openreview_date": "2026-10-03"
   },
   {
     "id": "2612.33696",
@@ -17391,7 +17413,8 @@
     ],
     "openreview": "https://openreview.net/forum?id=rB5EnFgmGI",
     "publication_status": "ICLR 2027 公开投稿 · arXiv公开稿",
-    "added_at": "2026-12-24T02:58:35Z"
+    "added_at": "2026-12-24T02:58:35Z",
+    "openreview_date": "2026-10-03"
   },
   {
     "id": "2612.37736",
@@ -17674,7 +17697,8 @@
     "tags": [],
     "openreview": "https://openreview.net/forum?id=p9iUCwQasD",
     "publication_status": "ICLR 2027 公开投稿 · arXiv公开稿",
-    "added_at": "2026-12-24T02:58:35Z"
+    "added_at": "2026-12-24T02:58:35Z",
+    "openreview_date": "2026-10-03"
   },
   {
     "id": "2612.37697",
@@ -17907,7 +17931,8 @@
     ],
     "openreview": "https://openreview.net/forum?id=A2C5edhRjI",
     "publication_status": "NeurIPS 2026 Poster · arXiv公开稿",
-    "added_at": "2026-12-24T02:58:35Z"
+    "added_at": "2026-12-24T02:58:35Z",
+    "openreview_date": "2026-11-18"
   },
   {
     "id": "2610.00970",
@@ -18096,5 +18121,643 @@
     ],
     "tags": [],
     "added_at": "2026-12-24T02:58:35Z"
+  },
+  {
+    "id": "2612.38685",
+    "title": "GoForward: Geometry- and Observation-Grounded Feed-Forward 4D Gaussian Reconstruction for Autonomous Driving",
+    "authors": [
+      "Rui Yang",
+      "Peng Sun",
+      "Pei Liu",
+      "Lang Zhang",
+      "Mingyue Feng",
+      "Yaonong Wang",
+      "Jun Ma"
+    ],
+    "published": "2026-12-23",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "GoForward先用两端时刻的环视图像估计深度，让高斯沿局部表面铺开。渲染中间时刻时，再把目标像素投回源相机，只从通过遮挡与运动检查的区域取回纹理。行驶中的车辆沿用四维高斯给出的画面。",
+    "source": "https://arxiv.org/abs/2612.38685",
+    "arxiv": "2612.38685",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-23T09:24:11Z",
+    "model_types": [
+      "驾驶场景的四维高斯重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "多视图重建",
+      "四维重建"
+    ],
+    "added_at": "2026-12-25T02:29:49Z"
+  },
+  {
+    "id": "2612.38768",
+    "title": "SNAP4D: Dual Surface and Appearance Representation for Online 4D Non-rigid Reconstruction from an RGB-D Camera",
+    "authors": [
+      "Hamza Pehlivan",
+      "Lin Geng Foo",
+      "Vladislav Golyanik",
+      "Marc Habermann",
+      "Christian Theobalt"
+    ],
+    "published": "2026-12-23",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "SNAP4D把一块表面表示为一组高斯。父高斯跟踪几何，附着其上的子高斯补纹理。每来一帧RGB-D，先估计运动并融合深度，再调整外观，避免为了对齐颜色而移动真实表面。",
+    "source": "https://arxiv.org/abs/2612.38768",
+    "arxiv": "2612.38768",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-23T10:10:33Z",
+    "model_types": [
+      "在线非刚体表面重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "专项评测",
+      "四维重建",
+      "RGB-D"
+    ],
+    "added_at": "2026-12-25T02:29:49Z"
+  },
+  {
+    "id": "2612.38456",
+    "title": "VCSplat: Learning Geometry through View-Consistent Color Estimation for Feed-Forward 3D Gaussian Splatting",
+    "authors": [
+      "Joonsik Nam",
+      "Suwoong Yeom",
+      "Seunggyu Choi",
+      "Geonho Cha",
+      "Dongyoon Wee",
+      "Suk-Ju Kang"
+    ],
+    "published": "2026-12-23",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "VCSplat让网络预测相机和高斯几何，再把所有输入图像一起代入带正则项的最小二乘问题，求出共享颜色。训练时将新视角的误差穿过求解器传回几何分支，学习怎样摆放高斯才能同时解释多张照片。",
+    "source": "https://arxiv.org/abs/2612.38456",
+    "arxiv": "2612.38456",
+    "doi": null,
+    "code": null,
+    "project": "https://wwwjjn.github.io/VCSplat-project_page/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-23T07:04:48Z",
+    "model_types": [
+      "无位姿多视图高斯重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "多视图重建",
+      "相机位姿"
+    ],
+    "added_at": "2026-12-25T02:29:49Z"
+  },
+  {
+    "id": "2612.39658",
+    "title": "Seeing Behind the Frames: Amortized Scene Completion from Sparse Posed Views with Depth-Distilled, Geometry-Prior Attention",
+    "authors": [
+      "Sanjeev Manivannan",
+      "Vinay Chennamolla",
+      "Sharanya Gupta Shathavelli",
+      "Ashish Reddy Tummuri"
+    ],
+    "published": "2026-12-23",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "模型把带位姿的RGB图像切成局部特征，估计每块沿相机射线的深度及不确定性，用三维分布重叠程度调整跨视角注意力。共享场景记忆回答任意位置是否存在表面。训练教师能看额外视角，推理只用给定照片。",
+    "source": "https://arxiv.org/abs/2612.39658",
+    "arxiv": "2612.39658",
+    "doi": null,
+    "code": null,
+    "project": "https://github.com/SanjeevM2004/scene-views-that-matter",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-23T18:15:34Z",
+    "model_types": [
+      "稀疏视角下的不可见表面补全"
+    ],
+    "tags": [
+      "单环节方法",
+      "多视图重建",
+      "场景补全"
+    ],
+    "added_at": "2026-12-25T02:29:49Z"
+  },
+  {
+    "id": "2612.39740",
+    "title": "ALBUM: Asset Localization By Unified Matching",
+    "authors": [
+      "Huachen Gao",
+      "Xin Zhang",
+      "Youjia Zhang",
+      "Sibo Wu",
+      "Wending Zhou",
+      "Binbin Liu",
+      "Anpei Chen"
+    ],
+    "published": "2026-12-23",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "ALBUM接收多张未标定位姿的照片和一个点提示，把同一物体在不同视角下的纹理与几何汇成一组特征。它先在可替换的模型库里匹配物体，再利用选中模型的表面坐标，估计相对第一台相机的平移、旋转和统一尺度。",
+    "source": "https://arxiv.org/abs/2612.39740",
+    "arxiv": "2612.39740",
+    "doi": null,
+    "code": "https://github.com/Inception3D/ALBUM",
+    "project": "https://gaohchen.github.io/ALBUM/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-23T18:52:55Z",
+    "model_types": [
+      "多视图实例检索与三维布局"
+    ],
+    "tags": [
+      "单环节方法",
+      "专项评测",
+      "多视图重建",
+      "实例定位"
+    ],
+    "added_at": "2026-12-25T02:29:49Z"
+  },
+  {
+    "id": "2612.38041",
+    "title": "Anytime Spatio-Semantic 3D Grounding for Online Navigation",
+    "authors": [
+      "Andrew Jong",
+      "Omar Alama",
+      "Junyang Zhang",
+      "Lihong Jin",
+      "Muhammad Fadhil Ginting",
+      "Andrzej Reinke",
+      "Shayegan Omidshafiei",
+      "Ali-akbar Agha-mohammadi",
+      "David D. Fan",
+      "Wenshan Wang",
+      "Sebastian Scherer"
+    ],
+    "published": "2026-11-30",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "Quarry将连续RGB-D和里程计位姿写进三维语义场。接到指令后才从当前地图提取实例，把语言编译成可反复执行的Chora空间运算。地图随观测修正，规划器收到的目标区与禁行区也随之变化。",
+    "source": "https://arxiv.org/abs/2612.38041",
+    "arxiv": "2612.38041",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-22T23:18:25Z",
+    "model_types": [
+      "在线三维语言定位"
+    ],
+    "tags": [
+      "联合方法",
+      "空间记忆",
+      "具身导航"
+    ],
+    "openreview": "https://openreview.net/forum?id=paRG7TZms6",
+    "openreview_date": "2026-11-30",
+    "publication_status": "CoRL 2026 Workshop SISREN · arXiv公开稿",
+    "added_at": "2026-12-25T02:29:49Z"
+  },
+  {
+    "id": "2612.38470",
+    "title": "RoboGeo: Benchmarking Camera-Geometry Robustness in Multi-Camera BEV Perception",
+    "authors": [
+      "Jeongtae Kim",
+      "Giyong Moon",
+      "Chanyoung Lee",
+      "Soonmin Hwang"
+    ],
+    "published": "2026-12-23",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "RoboGeo在同一批CARLA驾驶场景里改变六台相机的安装几何，重新渲染图像并记录对应外参。作者分别更换图像或标定，再把两者同时更新，测量视角变化和跨车型部署对鸟瞰图感知的影响。",
+    "source": "https://arxiv.org/abs/2612.38470",
+    "arxiv": "2612.38470",
+    "doi": null,
+    "code": "https://github.com/shdragron/RoboGeo",
+    "project": "https://robogeo2027.github.io/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-23T07:16:11Z",
+    "model_types": [
+      "多相机几何鲁棒性评测"
+    ],
+    "tags": [
+      "专项评测",
+      "相机位姿",
+      "多视图感知"
+    ],
+    "publication_status": "WACV 2027 Evaluations & Datasets Track · arXiv公开稿",
+    "added_at": "2026-12-25T02:29:49Z"
+  },
+  {
+    "id": "2612.39578",
+    "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+    "authors": [
+      "Yuxue Yang",
+      "Chenjie Cao",
+      "Yisu Zhang",
+      "Xuhui Zuo",
+      "Yuyang Yin",
+      "Junta Wu",
+      "Lue Fan",
+      "Chunchao Guo",
+      "Tengfei Wang",
+      "Zhaoxiang Zhang"
+    ],
+    "published": "2026-12-23",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "WorldVerse把参考照片和目标相机位姿放进同一序列，按相机在各坐标上的相对次序编码空间位置。已有点云或高斯场时，先从目标视角渲染颜色、深度和透明度，再让视频扩散模型参照这些几何线索补全目标画面。",
+    "source": "https://arxiv.org/abs/2612.39578",
+    "arxiv": "2612.39578",
+    "doi": null,
+    "code": null,
+    "project": "https://world-verse.github.io/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-23T17:32:44Z",
+    "model_types": [
+      "多视图重访与空间记忆"
+    ],
+    "tags": [
+      "单环节方法",
+      "空间记忆",
+      "多视图重建"
+    ],
+    "added_at": "2026-12-25T02:29:49Z"
+  },
+  {
+    "id": "2612.39166",
+    "title": "Re3D: Towards Agentic Spatial Reasoning via Recursive 3D-Guided Evolution from Videos",
+    "authors": [
+      "Junlin He",
+      "Zikang Wang",
+      "Delin Zhao",
+      "Zhengrong Yue",
+      "Shaobin Zhuang",
+      "Xiaoyu Chen",
+      "Yali Wang"
+    ],
+    "published": "2026-12-23",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "Re3D先把视频里的目标落到三维地图，逐个去掉观察视角重算距离。若答案依赖某一帧，就从看得到目标的已知机位出发，沿时间轴寻找补充视角，重建后再测。最后只把通过稳定性检查的几何证据交给答题模型。",
+    "source": "https://arxiv.org/abs/2612.39166",
+    "arxiv": "2612.39166",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-23T14:10:15Z",
+    "model_types": [
+      "问题驱动的递归三维重建"
+    ],
+    "tags": [
+      "联合方法",
+      "视频空间问答",
+      "主动选帧"
+    ],
+    "added_at": "2026-12-25T02:29:49Z"
+  },
+  {
+    "id": "2612.38762",
+    "title": "Active Spatial Reasoning Beyond Local Perception",
+    "authors": [
+      "Zihang Lin",
+      "Aditi Tiwari",
+      "Zhenhailong Wang",
+      "Heng Ji"
+    ],
+    "published": "2026-12-23",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "BeyondSight把证据分散在不同位置，让模型操作第一人称相机寻找线索，再回答空间问题。评测根据轨迹检查模型是否看到了所需前提，分别记录行动失败、没找齐证据和看齐后仍推错的比例。",
+    "source": "https://arxiv.org/abs/2612.38762",
+    "arxiv": "2612.38762",
+    "doi": null,
+    "code": null,
+    "project": "https://github.com/jeffreylin122/Active-Spatial-Reasoning-Beyond-Local-Perception",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-23T10:07:53Z",
+    "model_types": [
+      "主动探索与空间推理评测"
+    ],
+    "tags": [
+      "专项评测",
+      "主动感知",
+      "跨房间推理"
+    ],
+    "added_at": "2026-12-25T02:29:49Z"
+  },
+  {
+    "id": "2612.38632",
+    "title": "Memor: Scaling Flexible Memory Decoding for Spatial Intelligence",
+    "authors": [
+      "Nikhil Keetha",
+      "Yuchen Zhang",
+      "Johannes Schönberger",
+      "Duncan Zauss",
+      "Manuel Lopez-Antequera",
+      "Mehar Khurana",
+      "Darshil Jariwala",
+      "Minsik Jeon",
+      "Saksham Sharma",
+      "Jay Karhade",
+      "Omar Alama",
+      "Lorenzo Bertoni",
+      "Linfei Pan",
+      "Kevin Sheridan",
+      "Khiem Vuong",
+      "Jensen Zhou",
+      "Christian Richardt",
+      "Peter Hedman",
+      "Samuel Rota Bulò",
+      "Shubham Tulsiani",
+      "Sebastian Scherer",
+      "Wenshan Wang",
+      "Deva Ramanan",
+      "Peter Kontschieder"
+    ],
+    "published": "2026-12-23",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "Memor把多视图图像编码成共享记忆，只用位姿和几何任务预训练。冻结主干后，语言定位模块先让文本查询这份记忆，再让每个三维点独立读取文本与记忆，判断它是否属于描述的目标。新视角到达后，旧位置也能再查一次。",
+    "source": "https://arxiv.org/abs/2612.38632",
+    "arxiv": "2612.38632",
+    "doi": null,
+    "code": "https://github.com/facebookresearch/memor",
+    "project": "https://facebookresearch.github.io/memor/index.html",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-23T09:01:44Z",
+    "model_types": [
+      "共享几何记忆与三维语言定位"
+    ],
+    "tags": [
+      "联合方法",
+      "场景记忆",
+      "三维指代定位"
+    ],
+    "added_at": "2026-12-25T02:29:49Z"
+  },
+  {
+    "id": "2612.06016",
+    "title": "Reason the Scene, Reconstruct the Space, Render the Unseen: TinkerCube for Spatial Intelligence",
+    "authors": [
+      "Zijian Zhang",
+      "Wenqing Tian",
+      "Lihua Zhang",
+      "Qiang Liu",
+      "Liang Wang"
+    ],
+    "published": "2026-12-03",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "TinkerCube先让问答模型联合读取图像外观、相机关系与场景特征。给出移动指令时，语言模型的隐状态引导几何模块估计目标相机与深度。参考点云投到新视角后，生成模块依据覆盖掩码区分能从旧画面投影出来的部分和需要补画的位置。",
+    "source": "https://arxiv.org/abs/2612.06016",
+    "arxiv": "2612.06016",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-03T16:27:27Z",
+    "model_types": [
+      "空间问答与语言控制的新视角生成"
+    ],
+    "tags": [
+      "联合方法",
+      "多视图几何",
+      "新视角合成"
+    ],
+    "added_at": "2026-12-25T02:29:49Z"
+  },
+  {
+    "id": "2610.36022",
+    "title": "Learning and Reasoning with Geometry: How Generation Helps Spatial Understanding",
+    "authors": [
+      "Rui Yang",
+      "Yanwei Li",
+      "Sili Chen",
+      "Jingjia Huang",
+      "Yi Lin",
+      "Hengshuang Zhao"
+    ],
+    "published": "2026-10-26",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "GeoUG先根据图像和问题写出候选答案，随后决定要不要生成深度图复核。若需要，就把三个尺度的深度通道还原成米制距离，测量目标位置并决定是否改答。训练时把保留初答与生成后作答的收益相减，同时扣除生成成本。",
+    "source": "https://arxiv.org/abs/2610.36022",
+    "arxiv": "2610.36022",
+    "doi": null,
+    "code": "https://github.com/hku-sail/GeoUG",
+    "project": "https://yangr116.github.io/geoug-project-page/",
+    "arxiv_version": 1,
+    "revised_at": "2026-10-26T17:47:28Z",
+    "model_types": [
+      "按需生成深度的空间推理"
+    ],
+    "tags": [
+      "联合方法",
+      "专项评测",
+      "度量深度",
+      "多视图生成"
+    ],
+    "added_at": "2026-12-25T02:29:49Z"
+  },
+  {
+    "id": "2612.39090",
+    "title": "StreamRender-H3: Interactive Coding Worlds with Real-time Streaming Diffusion Render",
+    "authors": [
+      "Yanzuo Lu",
+      "Tian Ye",
+      "Yitong Li",
+      "Shuchen Xue",
+      "Haozhe Liu",
+      "Jiankang Deng",
+      "Song Han",
+      "Enze Xie"
+    ],
+    "published": "2026-10-08",
+    "group": "code",
+    "representation": "program",
+    "summary": "StreamRender-H3让赛车引擎根据玩家操作计算碰撞和相机运动，把每帧的世界状态压成13类语义图。首张参考图与文字固定整局外观，蒸馏后的MiniMax-H3结合语义图和近期画面，每次用两步去噪生成8帧赛车视频。",
+    "source": "https://arxiv.org/abs/2612.39090",
+    "arxiv": "2612.39090",
+    "doi": null,
+    "code": "https://github.com/NVlabs/Sana",
+    "project": "https://nvlabs.github.io/Sana/Sol-Engine/StreamRender-H3/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-23T13:31:00Z",
+    "model_types": [
+      "核心方法",
+      "引擎状态驱动的流式渲染"
+    ],
+    "tags": [
+      "生成渲染"
+    ],
+    "published_source": "https://github.com/NVlabs/Sana/blob/9021e03b4dafaeb431580bc152f722c8292e6a16/Sol-Engine/StreamRender-H3/index.html",
+    "added_at": "2026-12-25T02:29:49Z"
+  },
+  {
+    "id": "2611.25838",
+    "title": "ContextRenderer: Dynamic-Context Video Generation for Interactive Game Worlds",
+    "authors": [
+      "Runze Wang",
+      "Fei Zha",
+      "Bing He",
+      "Ke Xu",
+      "Zhongyuan Wu",
+      "Yuxuan Xie",
+      "Wenzheng Wu",
+      "Zhongyuan Liu",
+      "Youcheng Cai",
+      "Ligang Liu"
+    ],
+    "published": "2026-11-19",
+    "group": "code",
+    "representation": "program",
+    "summary": "ContextRenderer在每个片段开始时让游戏引擎执行动作，按新状态更新几何代理与可见角色的参考图，并改写事件描述。扩散渲染器保留开场画面，把近期历史分级压缩，既能在新角色入场时更新外观，又能延续上一段的场景。",
+    "source": "https://arxiv.org/abs/2611.25838",
+    "arxiv": "2611.25838",
+    "doi": null,
+    "code": "https://github.com/Rainzor/ContextRenderer",
+    "project": "https://rainzor.github.io/contextrenderer/",
+    "arxiv_version": 2,
+    "revised_at": "2026-12-01T15:17:19Z",
+    "model_types": [
+      "核心方法",
+      "动态条件与跨片段记忆"
+    ],
+    "tags": [
+      "生成渲染"
+    ],
+    "added_at": "2026-12-25T02:29:49Z"
+  },
+  {
+    "id": "2611.40848",
+    "title": "ClayBench: Evaluating Text-to-Clay-to-Video Generation",
+    "authors": [
+      "Hohin Kwan",
+      "Xianghao Kong",
+      "Songlin Yang",
+      "Xuyi Yang",
+      "Zeyu Zhang",
+      "Lvmin Zhang",
+      "Anyi Rao"
+    ],
+    "published": "2026-11-30",
+    "group": "code",
+    "representation": "program",
+    "summary": "ClayBench让编程智能体按逐秒指令搭建动态草模，再把草模交给视频生成器。评测者拿同一张清单对照脚本执行的动作与最终画面，另给去掉草模的首帧生成打分，从而定位错误最先出在哪一步。",
+    "source": "https://arxiv.org/abs/2611.40848",
+    "arxiv": "2611.40848",
+    "doi": null,
+    "code": null,
+    "project": "https://mrakas.github.io/claybench/",
+    "arxiv_version": 1,
+    "revised_at": "2026-11-30T10:14:01Z",
+    "model_types": [
+      "专题评测"
+    ],
+    "tags": [
+      "代理引导渲染"
+    ],
+    "added_at": "2026-12-25T02:29:49Z"
+  },
+  {
+    "id": "2612.13678",
+    "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+    "authors": [
+      "Niladri Shekhar Dutt",
+      "Hyeonho Jeong",
+      "Niloy J. Mitra",
+      "Jakub Fiser"
+    ],
+    "published": "2026-12-08",
+    "group": "code",
+    "representation": "program",
+    "summary": "Program2Video让语言模型把每个对象的运动写进一段短程序。编译器按时间计算碰撞和遮挡，绘制带颜色与朝向标记的控制视频。视频扩散模型跟随它出图。改变初速度后，程序会重算之后的运动。",
+    "source": "https://arxiv.org/abs/2612.13678",
+    "arxiv": "2612.13678",
+    "doi": null,
+    "code": null,
+    "project": "https://program2video.github.io/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-08T18:55:21Z",
+    "model_types": [
+      "核心方法",
+      "可编译的运动控制程序"
+    ],
+    "tags": [
+      "生成渲染"
+    ],
+    "added_at": "2026-12-25T02:29:49Z"
+  },
+  {
+    "id": "2612.39604",
+    "title": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs",
+    "authors": [
+      "Zhengxuan Wei",
+      "Hanzhuo Huang",
+      "Xinghui Li",
+      "Xu Guo",
+      "Xunzhi Xiang",
+      "Zixuan Duan",
+      "Yucheng Wang",
+      "Qi Fan"
+    ],
+    "published": "2026-12-23",
+    "group": "code",
+    "representation": "program",
+    "summary": "作者用MAVE把输入视频还原成可复用的Blender场景，保存物体形状、相机轨迹与动画关键帧。智能体把多条修改写成同一段脚本，先执行并检查白模运动，再把改过的白模与首帧送进SolarRenderer。成片有误时可以回到场景中修正。",
+    "source": "https://arxiv.org/abs/2612.39604",
+    "arxiv": "2612.39604",
+    "doi": null,
+    "code": "https://github.com/nagara214/video-editing-as-coding",
+    "project": "https://nagara214.github.io/video-editing-as-coding/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-23T17:47:33Z",
+    "model_types": [
+      "核心方法",
+      "可执行场景的多轮编辑"
+    ],
+    "tags": [
+      "生成渲染"
+    ],
+    "added_at": "2026-12-25T02:29:49Z"
+  },
+  {
+    "id": "report-code-video-model",
+    "title": "Code Video Model",
+    "authors": [
+      "Zhiyang Liang",
+      "Jiawei Zhang",
+      "Guocheng Qian",
+      "Dongdong Chen",
+      "Ziyu Wan"
+    ],
+    "published": "2026-10-09",
+    "published_source": "https://github.com/code-video-model/code-video-model.github.io/commit/1d3a7c2edb45179708ca3225053d40c3dcda8c93",
+    "source": "https://code-video-model.github.io/",
+    "doi": "10.13140/RG.2.2.34014.80961",
+    "arxiv": null,
+    "arxiv_version": null,
+    "group": "code",
+    "representation": "program",
+    "summary": "Code Video Model把文字要求写成Three.js脚本。程序分别推进物体运动与相机时间，给出可预览的草模视频。冻结的MiniMax-H3只在前5个去噪步骤读取草模，其余步骤沿用文字与参考图，以免把草模的材质画进成片。",
+    "project": "https://code-video-model.github.io/",
+    "code": "https://github.com/code-video-model/CodeVideoModel",
+    "model_types": [
+      "核心方法",
+      "程序预演与分步渲染"
+    ],
+    "tags": [
+      "代理引导渲染"
+    ],
+    "pdf": "https://code-video-model.github.io/tech_report.pdf",
+    "added_at": "2026-12-25T02:29:49Z"
   }
 ]
