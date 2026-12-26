@@ -4044,5 +4044,140 @@
     "published": "2026-10-03",
     "status": "pending",
     "review_topic": "code"
+  },
+  {
+    "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+    "arxiv": "2612.41084",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.41084",
+    "published": "2026-12-24",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+    "arxiv": "2612.41443",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.41443",
+    "published": "2026-12-24",
+    "status": "pending",
+    "review_topic": "code"
+  },
+  {
+    "title": "STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model",
+    "arxiv": "2612.40330",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.40330",
+    "published": "2026-12-24",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "PlanePruner: Plane-Guided Visual Token Compression for 3D Spatial Reasoning",
+    "arxiv": "2612.40503",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.40503",
+    "published": "2026-12-24",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Inner PieceS: Temporally Consistent Depth for Dynamic Regions via Piecewise-Rigid Motion Averaging",
+    "arxiv": "2612.40637",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.40637",
+    "published": "2026-12-24",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "PanoDPG: Decoupled Pose and Geometry Estimation for High-Resolution Panoramic 3D Reconstruction",
+    "arxiv": "2612.40650",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.40650",
+    "published": "2026-12-24",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
+    "arxiv": "2612.40950",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.40950",
+    "published": "2026-12-24",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping",
+    "arxiv": "2612.41073",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.41073",
+    "published": "2026-12-24",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model",
+    "arxiv": "2612.41122",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.41122",
+    "published": "2026-12-24",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "FORA: Allocating Gaussians Across Time for Feed-Forward Driving Scene Reconstruction",
+    "arxiv": "2612.41130",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.41130",
+    "published": "2026-12-24",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Spatial World Model: Spatially Structured Latent Dynamics and Planning",
+    "arxiv": "2612.41156",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.41156",
+    "published": "2026-12-24",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+    "arxiv": "2612.41332",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.41332",
+    "published": "2026-12-24",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "GeoPlan: Geometric Foundation Model as a Planner",
+    "arxiv": "2612.41410",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.41410",
+    "published": "2026-12-24",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots",
+    "arxiv": "2612.41439",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.41439",
+    "published": "2026-12-24",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+    "arxiv": "2612.41456",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.41456",
+    "published": "2026-12-24",
+    "status": "pending",
+    "review_topic": "spatial"
   }
 ]

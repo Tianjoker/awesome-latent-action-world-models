@@ -17507,8 +17507,8 @@
     "doi": null,
     "code": "https://github.com/ant-research/Touch-AoE",
     "project": "https://ant-research.github.io/Touch-AoE/",
-    "arxiv_version": 1,
-    "revised_at": "2026-12-22T13:29:08Z",
+    "arxiv_version": 2,
+    "revised_at": "2026-12-24T10:33:24Z",
     "model_types": [
       "手物几何与触觉联合估计"
     ],
@@ -18258,7 +18258,7 @@
       "Youjia Zhang",
       "Sibo Wu",
       "Wending Zhou",
-      "Binbin Liu",
+      "Bingbing Liu",
       "Anpei Chen"
     ],
     "published": "2026-12-23",
@@ -18270,8 +18270,8 @@
     "doi": null,
     "code": "https://github.com/Inception3D/ALBUM",
     "project": "https://gaohchen.github.io/ALBUM/",
-    "arxiv_version": 1,
-    "revised_at": "2026-12-23T18:52:55Z",
+    "arxiv_version": 2,
+    "revised_at": "2026-12-24T05:50:32Z",
     "model_types": [
       "多视图实例检索与三维布局"
     ],
