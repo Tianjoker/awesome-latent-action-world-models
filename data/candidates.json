@@ -3907,125 +3907,9 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2608.18009",
     "published": "2026-08-18",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "Qwen-3D: A Generalist 3D Vision-Language Model for Spatial Understanding",
-    "arxiv": "2608.02980",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2608.02980",
-    "published": "2026-08-04",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "Where Have I Been? Benchmarking Trajectory-Level Spatial Reasoning in Egocentric Walkthroughs",
-    "arxiv": "2611.40471",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2611.40471",
-    "published": "2026-11-30",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "SMVP: Multi-View Visual Token Pruning for Accelerating Vision-Language Spatial Understanding",
-    "arxiv": "2612.06846",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.06846",
-    "published": "2026-12-04",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "DeSpatial: The devil of Agentic Spatial Reasoning Lies in 3D Itself",
-    "arxiv": "2610.20990",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2610.20990",
-    "published": "2026-10-14",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "MV-STRIDE: Enabling MLLMs to Master Multi-View Spatial Reasoning via Hierarchical Capability Modeling",
-    "arxiv": "2609.07258",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2609.07258",
-    "published": "2026-09-07",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
-    "arxiv": "2612.04338",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.04338",
-    "published": "2026-12-02",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "S-Mind: Internalizing Multi-View Geometry for Spatial Intelligence",
-    "arxiv": "2611.28649",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2611.28649",
-    "published": "2026-11-21",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "Seek-and-View Reasoning for Multi-View Spatial Understanding",
-    "arxiv": "2610.11810",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2610.11810",
-    "published": "2026-10-08",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "GeoReader: Learning Latent Geometry for Spatial Reasoning in Vision-Language Models",
-    "arxiv": "2610.18694",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2610.18694",
-    "published": "2026-10-13",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
-    "arxiv": "2612.02447",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.02447",
-    "published": "2026-12-01",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "ReTAC: Residual Test-Time Agentic Computation for Video Spatial Reasoning",
-    "arxiv": "2610.16315",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2610.16315",
-    "published": "2026-10-12",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "FrontierSpatial: Holistic Evaluation of Spatial Reasoning in Large Multimodal Models",
-    "arxiv": "2612.33522",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.33522",
-    "published": "2026-12-20",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "SIRA: Visibility-Coupled Memory for Grounded Reasoning in Long-Term Indoor Video",
-    "arxiv": "2612.37863",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.37863",
-    "published": "2026-12-22",
-    "status": "pending",
-    "review_topic": "spatial"
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "同名公开投稿早于回查起点，见https://openreview.net/forum?id=EcwICX8I30"
   },
   {
     "title": "Gen-RSI: Recursive Self-Improvement of Physical Video Generators through World Proxies",
@@ -4046,22 +3930,14 @@
     "review_topic": "code"
   },
   {
-    "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
-    "arxiv": "2612.41084",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.41084",
-    "published": "2026-12-24",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
     "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
     "arxiv": "2612.41443",
     "doi": null,
     "source": "https://arxiv.org/abs/2612.41443",
     "published": "2026-12-24",
-    "status": "pending",
-    "review_topic": "code"
+    "status": "dismissed",
+    "review_topic": "code",
+    "reason": "仅将外部结构视频作为渲染条件。"
   },
   {
     "title": "STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model",
@@ -4069,71 +3945,9 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2612.40330",
     "published": "2026-12-24",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "PlanePruner: Plane-Guided Visual Token Compression for 3D Spatial Reasoning",
-    "arxiv": "2612.40503",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.40503",
-    "published": "2026-12-24",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "Inner PieceS: Temporally Consistent Depth for Dynamic Regions via Piecewise-Rigid Motion Averaging",
-    "arxiv": "2612.40637",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.40637",
-    "published": "2026-12-24",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "PanoDPG: Decoupled Pose and Geometry Estimation for High-Resolution Panoramic 3D Reconstruction",
-    "arxiv": "2612.40650",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.40650",
-    "published": "2026-12-24",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
-    "arxiv": "2612.40950",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.40950",
-    "published": "2026-12-24",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping",
-    "arxiv": "2612.41073",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.41073",
-    "published": "2026-12-24",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model",
-    "arxiv": "2612.41122",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.41122",
-    "published": "2026-12-24",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "FORA: Allocating Gaussians Across Time for Feed-Forward Driving Scene Reconstruction",
-    "arxiv": "2612.41130",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.41130",
-    "published": "2026-12-24",
-    "status": "pending",
-    "review_topic": "spatial"
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "评测拆解工位的机器人操作。"
   },
   {
     "title": "Spatial World Model: Spatially Structured Latent Dynamics and Planning",
@@ -4141,8 +3955,9 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2612.41156",
     "published": "2026-12-24",
-    "status": "pending",
-    "review_topic": "spatial"
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "PointMaze潜空间路径规划。"
   },
   {
     "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
@@ -4150,8 +3965,9 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2612.41332",
     "published": "2026-12-24",
-    "status": "pending",
-    "review_topic": "spatial"
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "评测专业CAD设计工作流。"
   },
   {
     "title": "GeoPlan: Geometric Foundation Model as a Planner",
@@ -4159,24 +3975,70 @@
     "doi": null,
     "source": "https://arxiv.org/abs/2612.41410",
     "published": "2026-12-24",
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "核心输出为车辆规划轨迹。"
+  },
+  {
+    "title": "Bridging Blind Spots With Words: Decentralized Multi-View Spatial Reasoning via Language-Constrained Communication",
+    "arxiv": "2611.29112",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.29112",
+    "published": "2026-11-22",
     "status": "pending",
     "review_topic": "spatial"
   },
   {
-    "title": "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots",
-    "arxiv": "2612.41439",
+    "title": "STAC++: Plug-and-Play Adaptive Spatio-Temporal Aware Cache Compression for Streaming 3D Reconstruction",
+    "arxiv": "2611.28793",
     "doi": null,
-    "source": "https://arxiv.org/abs/2612.41439",
-    "published": "2026-12-24",
+    "source": "https://arxiv.org/abs/2611.28793",
+    "published": "2026-11-21",
     "status": "pending",
     "review_topic": "spatial"
   },
   {
-    "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-    "arxiv": "2612.41456",
+    "title": "BEHAVIOR-Spatial Benchmark: Evaluating Spatial Understanding for Robotics",
+    "arxiv": "2610.34051",
     "doi": null,
-    "source": "https://arxiv.org/abs/2612.41456",
-    "published": "2026-12-24",
+    "source": "https://arxiv.org/abs/2610.34051",
+    "published": "2026-10-25",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Stream4D: Streaming 4D Reconstruction with Training-free Motion Decoupling via Causal KV-Cache Attention",
+    "arxiv": "2610.31320",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.31320",
+    "published": "2026-10-22",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Causal Spatiotemporal State Evolution for Monocular 4D Reconstruction",
+    "arxiv": "2610.27594",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.27594",
+    "published": "2026-10-20",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "S2Tok: Streaming 3D Gaussian Reconstruction with Persistent Spatial Tokens",
+    "arxiv": "2610.08978",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2610.08978",
+    "published": "2026-10-06",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "AnalogDepth: Multi-view Geometry from FPV drones under Analog Video Transmission",
+    "arxiv": "2609.24312",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2609.24312",
+    "published": "2026-09-21",
     "status": "pending",
     "review_topic": "spatial"
   }

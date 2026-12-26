@@ -9242,7 +9242,8 @@
         ],
         "source": "https://arxiv.org/html/2612.37032v2#S1.I1",
         "status": "explicit"
-      }
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
     },
     "2612.16936": {
       "version": "arXiv v1",
@@ -9654,7 +9655,8 @@
         ],
         "source": "https://arxiv.org/html/2612.39740v2#S1.I1",
         "status": "explicit"
-      }
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/"
     },
     "2612.38041": {
       "version": "arXiv v1",
@@ -9903,6 +9905,532 @@
           "We introduce Code Video Model, which turns a prompt into an executable program"
         ],
         "source": "https://code-video-model.github.io/tech_report.pdf#page=4",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.41456": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.41456v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "a native MLLM that unifies streaming spatial reasoning and 3D reconstruction",
+        "source": "https://arxiv.org/abs/2612.41456v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "jointly decodes per-frame depth and camera pose while answering spatial questions"
+        ],
+        "source": "https://arxiv.org/html/2612.41456v1#S1.I1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.41439": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.41439v1",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "abstract": {
+        "text": "Robots that repeatedly operate in one place should become seasoned, learning how users' activities change object arrangements. Studying this ability requires long histories linking object states to the activities behind their changes. We introduce Seasoned Place, a real-world benchmark spanning two rooms, 180 chronologically ordered sessions, and 362 object instances. It provides RGB-D, LiDAR, and IMU observations, persistent instance identities, per-session 6DoF poses and complete meshes, and event annotations explaining object changes. Five tasks evaluate both the construction of place histories and their use for mapping, prediction, and event inference. Experiments show that time supports prediction within familiar routines, while events become important when timestamp-event correspondence is disrupted. Under this condition, adding events to an LLM baseline using history and time raises receptacle accuracy on changed objects from 39.5% to 79.9%. These findings establish the importance of evaluating temporal regularities and activity context separately when developing seasoned robots.",
+        "source": "https://arxiv.org/abs/2612.41439v1"
+      },
+      "contributions": {
+        "items": [
+          "Seasoned Place, a real dataset of two rooms, 180 ordered sessions, and 362 object instances, with persistent identities, per-session 6DoF poses and complete meshes, and event-linked changes.",
+          "Conventional and seasoned tasks evaluating the construction and use of place histories, with shared evaluation protocols and code.",
+          "A reference system, Preseasoned-SLAM, and controlled baseline evaluations showing that time supports routine prediction, while events improve prediction when timing becomes unreliable."
+        ],
+        "source": "https://arxiv.org/html/2612.41439v1#S1.I1",
+        "status": "explicit"
+      }
+    },
+    "2610.18694": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2610.18694v1",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "abstract": {
+        "text": "Vision-language models (VLMs) struggle with metric and multi-view relationships that remain implicit in RGB observations. Geometry foundation models recover this structure from RGB, but existing methods either fuse the estimated features with visual tokens and learn to use them from question answering alone, or align VLM latents with geometry features. Capturing geometry, however, does not ensure its use: zeroing the aligned latents of a released feature-alignment model leaves its accuracy unchanged. We introduce GeoReader, a framework that learns geometric representations for the VLM that reads them. First, we train lightweight Geometric Readers to produce continuous input tokens, supervising them with geometry descriptions decoded by a frozen VLM, so that the Readers express geometry in a form the target model can already read. We then freeze the Readers to preserve this interface while fine-tuning the VLM on spatial QA, with geometry injection conditioned on the question. Geometry descriptions serve only as training targets: at inference, the VLM answers directly from the continuous geometric tokens without generating a geometry chain of thought. With geometry predicted from RGB images, our approach reaches 94.3 on MindCube-Tiny with Qwen3-VL-4B and, with a multi-source QA mixture, an average of 72.5 across six additional spatial benchmarks with Qwen3.5-9B. These results suggest that a useful geometric representation is one the receiving model can use, not merely one from which geometry can be reconstructed.",
+        "source": "https://arxiv.org/abs/2610.18694v1"
+      },
+      "contributions": {
+        "items": [
+          "We propose explicitly connecting geometry information to spatial relationships expressed in language, separating adapting geometry to the VLM from applying it to spatial reasoning.",
+          "We introduce GeoReader, a two-stage framework that trains lightweight Geometric Readers through language supervision from a frozen VLM, then freezes the Readers and adapts the VLM for spatial QA with question-conditioned geometry injection (Sec. 3).",
+          "We demonstrate the effectiveness of GeoReader across seven spatial reasoning benchmarks and three VLM families, with ablations and geometry interventions supporting both the framework’s design and the model’s use of geometry information (Secs. 4.2–4.5)."
+        ],
+        "source": "https://arxiv.org/html/2610.18694v1#S1.I1",
+        "status": "explicit"
+      }
+    },
+    "2611.28649": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2611.28649v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "the ability to reason about 3D space from visual observations",
+        "source": "https://arxiv.org/abs/2611.28649v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "spatial tokens that consolidate the views into a unified 3D scene"
+        ],
+        "source": "https://arxiv.org/html/2611.28649v1#S1.I1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2610.20990": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2610.20990v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Spatial agents have access to reconstruction and segmentation tools, yet inconsistent predictions and fragmented object identities can prevent their outputs from becoming reliable 3D scene information. A simple oracle experiment exposes this perception bottleneck: replacing tool-predicted perception with ground-truth 3D bounding boxes raises an agent to nearly full score across five object-centric VSI-Bench tasks, while retaining the same reasoning tools. Motivated by this finding, we believe the devil of spatial reasoning lies in 3D itself, and introduce DeSpatial(Devil of Spatial), which explicitly decomposes spatial understanding into perception and reasoning. DeSpatial has a shared 3D perception tool to reconcile independent perception outputs into a unified, metric, gravity-aligned 3D scene. This perception tool has two core components: a) a joint segmentation--depth co-refinement module that consolidates masks of the same object and removes projection artifacts caused by inconsistent segmentation and depth within a single frame; b) a cross-view instance fusion module that consolidate voxel-overlapping instances but not allowed to merge same-frame instances. This fusion module additionally fuses spatially disjoint fragments caused by insufficient multi-view observations, by checking their 3D structure and source mask appearance. After receiving the complete and unified 3D scene information, the agent chooses reasoning or computational tools to solve the spatial problem. DeSpatial achieves leading performance on VSI-Bench, MindCube-Tiny, and ViewSpatial, with additional long-video results on VSI-SUPER, revealing the bottleneck of spatial understanding lies in a precise 3D perception itself.",
+        "source": "https://arxiv.org/abs/2610.20990v1"
+      },
+      "contributions": {
+        "items": [
+          "We identify the accuracy of 3D perception as a major bottleneck in agentic spatial understanding through an oracle experiment: given GT 3D boxes, an agent achieves strong performance with the same reasoning and computational tools. This locates the “devil” in the accuracy of the underlying 3D information: improving perception can unlock the agent’s existing reasoning capability without a more elaborate dynamic tool-calling mechanism.",
+          "We develop a shared 3D perception tool that addresses inconsistencies between independently predicted segmentation and depth. Its cross-view fusion uses voxel-overlap matching to recover associations between partial observations, while same-frame exclusions guard against merging distinct objects, jointly targeting high recall and precision. Visual identity verification further identifies fragments of the same object from spatially non-overlapping observations.",
+          "DeSpatial achieves leading agentic spatial-understanding performance on VSI-Bench, MindCube-Tiny, and ViewSpatial, and extends the evaluation to long-video spatial understanding on VSI-SUPER."
+        ],
+        "source": "https://arxiv.org/html/2610.20990v1#S1.I1",
+        "status": "explicit"
+      }
+    },
+    "2610.16315": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2610.16315v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Test-time agentic computation can improve multimodal large language models",
+        "source": "https://arxiv.org/abs/2610.16315v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "allocates supplementary computation to requirements unresolved by the current model–instance pair"
+        ],
+        "source": "https://arxiv.org/html/2610.16315v1#S1.p6",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.40204": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.40204v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Reliable collaborative SLAM (C-SLAM) requires robots to perceive robustly enough to remain localized independently, associate observations across viewpoints and platforms while rejecting false matches from perceptual aliasing, and communicate over intermittent, bandwidth-limited links. Existing multi-robot datasets capture only subsets of these challenges. We present the Northeastern University Robotic Observation and Mapping (NeuROAM) dataset, collected simultaneously by five heterogeneous robots on Northeastern University's Boston campus. NeuROAM comprises 67 sequences spanning 3.95 h and 12.7 km across 14 floors of two buildings and outdoor routes, including 28 elevator rides. The robots record stereo images, LiDAR scans, inertial measurements, and inter-robot link statistics, all timestamped by a shared GNSS-disciplined clock. We provide ground-truth trajectories in a common frame and 246 manually verified intra- and inter-robot revisits. We benchmark eight single-robot SLAM systems and find that no method evaluated on complete multi-floor routes tracks all of them reliably. Camera-based methods lose tracking during rapid motion in poorly lit or textureless areas, while LiDAR-based methods struggle in geometrically degenerate environments. To separate local estimation errors from failures in collaborative mapping, we evaluate two C-SLAM systems with ground-truth odometry. Even with unrestricted communication, both systems produce distorted team maps by accepting false loop closures between floors with similar layouts. Replaying the measured communication links further limits collaboration, with both systems detecting substantially fewer inter-robot revisits. NeuROAM provides a test bed for C-SLAM systems that sustain localization, resolve perceptual ambiguity, and make effective use of intermittent communication. Project Page: this https URL",
+        "source": "https://arxiv.org/abs/2612.40204v1"
+      },
+      "contributions": {
+        "items": [
+          "Measured inter-robot links. Each robot logs signal strength and packet loss for every radio neighbor and periodically measures throughput to a selected peer. These measurements are synchronized with the sensor observations, allowing the links to be replayed as the team moves across campus, enters buildings, and travels between floors.",
+          "Simultaneous recordings from a heterogeneous team. Spot, Hunter, Scout Mini, Go2, and Go2-W operated simultaneously, covering wheeled, legged, and wheeled-legged locomotion. Their overlapping routes allow us to evaluate place recognition across platform-dependent motion and viewpoints.",
+          "Campus-scale, multi-floor coverage. NeuROAM contains 67 sequences totaling 3.95 hours and 12.7 km across Northeastern University’s Boston campus, including 14 floors across two buildings (Fig. 4). The routes include 28 elevator rides, unlit basements, dense crowds, and indoor–outdoor transitions. Similar layouts on different floors create opportunities for false loop closures both within and between robots.",
+          "Ground-truth trajectories and revisits. Ground-truth poses are provided for all five robots in a common world frame. A revisit is a continuous segment of a robot’s route that overlaps an earlier traversal by the same robot or another team member. Using ground-truth trajectories, we identified and manually verified 143 intra-robot and 103 inter-robot revisits. These annotations let us report which revisits a system detects, which it misses, and how many false loop closures it produces.",
+          "Multi-modal sensor payload. Each robot carried a payload based on a common design, with stereo RGB cameras, a high resolution LiDAR, an IMU, a multi-band GNSS receiver, and a 2.4 GHz long range mesh radio. A shared GNSS-disciplined time base synchronizes observations across sensors and robots.",
+          "Open data and hardware. The release includes ROS 2 bags in MCAP format, per-payload calibrations in Kalibr format, ground-truth trajectories in TUM format, revisit annotations as a CSV file, and radio logs. The data, hardware specifications, and payload build instructions are available on the Project NeuROAM."
+        ],
+        "source": "https://arxiv.org/html/2612.40204v1#S1.I1",
+        "status": "explicit"
+      }
+    },
+    "2612.39860": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.39860v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Dynamic SLAM methods based on epipolar constraints provide a simple and efficient solution for distinguishing dynamic features. However, such constraints tend to fail under geometrically degenerate motion scenarios, such as pure rotation, long-range linear motion, or coplanar scene structures, leading to misclassification of dynamic features, trajectory drift, and inaccurate map reconstruction. To address these challenges, a parallel SLAM framework is proposed, integrating semantic guidance, degeneracy-aware dynamic feature discrimination, and robust keyframe selection to handle degenerate motions. Without requiring inertial measurements, the proposed method relies solely on visual information to enable dynamic feature removal, avoiding IMU drift. Specifically, a lightweight object detection module is introduced using the fast and compact YOLO-FASTEST model, enabling efficient semantic perception to provide prior information for dynamic point removal. Furthermore, a multi-frame Bayesian motion consistency criterion is proposed that jointly considers camera motion priors and observation residuals of feature points to enable dynamic feature discrimination in degenerate scenarios. In addition, an adaptive multi-metric keyframe insertion strategy is designed, jointly considering pose change magnitude, image entropy variation, and the ratio of constrained pixels, to enhance keyframe selection under motion-degenerate scenes. Experimental results demonstrate that the proposed method achieves superior trajectory accuracy and map completeness under various dynamic interference conditions, while maintaining real-time performance.",
+        "source": "https://arxiv.org/abs/2612.39860v1"
+      },
+      "contributions": {
+        "items": [
+          "A lightweight robust visual SLAM system is enhanced for degenerate motion scenarios, enabling stable tracking and accurate mapping in challenging dynamic environments.",
+          "A dynamic perception module leveraging prediction–observation residuals and multi-frame Bayesian inference to identify dynamic features under motion degeneracy, operating solely on visual information without inertial measurements.",
+          "An improved keyframe insertion strategy is proposed, leveraging multi-metric evaluation to select keyframes with adaptive thresholding, nhancing map quality under degenerate motion scenarios.",
+          "Extensive experiments validate the proposed method’s superiority in map completeness, trajectory accuracy, and real-time performance, demonstrating its effectiveness in dynamic SLAM scenarios."
+        ],
+        "source": "https://arxiv.org/html/2612.39860v1#S1.I1",
+        "status": "explicit"
+      }
+    },
+    "2612.41084": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.41084v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Video world models leverage video diffusion models to generate dynamic",
+        "source": "https://arxiv.org/abs/2612.41084v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We pair inverse code world modeling with multi-granularity event proxies"
+        ],
+        "source": "https://arxiv.org/html/2612.41084v1#S1.I1.i1.p1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.40964": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.40964v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Robot learning depends on environments in which to collect data,",
+        "source": "https://arxiv.org/abs/2612.40964v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "MoRA-World supports four levels of structural guidance and a shared action space"
+        ],
+        "source": "https://arxiv.org/html/2612.40964v1#S1.I1.i1.p1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.41293": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.41293v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Executable 3D worlds provide a controllable interface for video synthesis,",
+        "source": "https://arxiv.org/abs/2612.41293v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose WorldGPT, a geometry-grounded video synthesis framework that combines region-aware structural supervision"
+        ],
+        "source": "https://arxiv.org/html/2612.41293v1#S1.I1.i2.p1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.34071": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.34071v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Real-world trial and error is costly, limiting opportunities for robots",
+        "source": "https://arxiv.org/abs/2612.34071v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce CoSiT, a real-to-sim-to-real framework in which a fixed policy explores strategies"
+        ],
+        "source": "https://arxiv.org/html/2612.34071v1#S1.I1.i1.p1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2610.08684": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2610.08684v2",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "abstract": {
+        "text": "Render-to-real video transfer aims to convert synthetic 3D-rendered proxy video",
+        "source": "https://arxiv.org/abs/2610.08684v2",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "Controlled cue, interface, and 3D trajectory interventions"
+        ],
+        "source": "https://arxiv.org/html/2610.08684v2#S1.I1.i2.p1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.40503": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.40503v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Enabling vision-language models (VLMs) to understand three-dimensional scenes",
+        "source": "https://arxiv.org/abs/2612.40503v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce PlanePruner, a plane-guided visual token compression framework"
+        ],
+        "source": "https://arxiv.org/html/2612.40503v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.40637": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.40637v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Applications such as 4D reconstruction and robotics require temporally consistent depth",
+        "source": "https://arxiv.org/abs/2612.40637v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "A training-free correction that makes the depth of moving content temporally consistent"
+        ],
+        "source": "https://arxiv.org/html/2612.40637v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.40650": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.40650v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Panoramic imagery captures 360-degree scene context for applications such as robotics and virtual reality.",
+        "source": "https://arxiv.org/abs/2612.40650v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose PanoDPG, a task-decoupled framework combining low-resolution ERP pose estimation"
+        ],
+        "source": "https://arxiv.org/html/2612.40650v1#S1.I1.i2.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.40950": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.40950v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Robust 4D reconstruction and tracking are crucial for understanding the dynamic world.",
+        "source": "https://arxiv.org/abs/2612.40950v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We combine online window filtering with motion-focused displacement learning"
+        ],
+        "source": "https://arxiv.org/html/2612.40950v1#S1.I1.i2.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.41073": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.41073v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Dense monocular simultaneous localization and mapping (SLAM) is a fundamental problem in robotics",
+        "source": "https://arxiv.org/abs/2612.41073v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We present AdaFF-SLAM, a dense monocular SLAM system combining three modules"
+        ],
+        "source": "https://arxiv.org/html/2612.41073v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.41122": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.41122v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Gaussian Splatting (GS) enables SLAM systems to construct dense maps with high-quality rendering",
+        "source": "https://arxiv.org/abs/2612.41122v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "The three modules run asynchronously to improve online efficiency."
+        ],
+        "source": "https://arxiv.org/html/2612.41122v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.41130": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.41130v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "A preview localizes errors in the source images.",
+        "source": "https://arxiv.org/abs/2612.41130v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "FORA treats each extra Gaussian as a decision shared across space and time."
+        ],
+        "source": "https://arxiv.org/html/2612.41130v1#S1.p4.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.33522": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.33522v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "We consolidate 22 existing datasets into 7,838 questions paired with 11,825 images",
+        "source": "https://arxiv.org/abs/2612.33522v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce a unified taxonomy spanning 7 categories, 19 sub-categories, and 65 tasks"
+        ],
+        "source": "https://arxiv.org/html/2612.33522v1#S1.I1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.37863": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.37863v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Existing memory systems record what was seen but not when cameras were watching",
+        "source": "https://arxiv.org/abs/2612.37863v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "Coupling versioned object states with camera coverage yields scoped, graded absence certificates"
+        ],
+        "source": "https://arxiv.org/html/2612.37863v1#S1.I1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2611.40471": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2611.40471v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "a correct final answer alone cannot establish whether a model correctly identifies these intermediate facts",
+        "source": "https://arxiv.org/abs/2611.40471v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce Retrace, a benchmark for trajectory-level spatial reasoning"
+        ],
+        "source": "https://arxiv.org/html/2611.40471v1#S1.I1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2608.02980": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2608.02980v2",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "3D geometry provides a natural compression mechanism for visual streams",
+        "source": "https://arxiv.org/abs/2608.02980v2",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "A geometry-aware VLM backbone that integrates multi-view structure with 3D rotary positional embeddings"
+        ],
+        "source": "https://arxiv.org/html/2608.02980v2#S1.I1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2609.07258": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2609.07258v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "robust multi-view spatial reasoning remains a fundamental bottleneck",
+        "source": "https://arxiv.org/abs/2609.07258v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce a hierarchical, capability-dependent organization of multi-view spatial reasoning tasks"
+        ],
+        "source": "https://arxiv.org/html/2609.07258v1#S1.I1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2610.11810": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2610.11810v2",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Existing multi-view spatial reasoning remains constrained by sparse and fixed viewpoints.",
+        "source": "https://arxiv.org/abs/2610.11810v2",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce a novel Seek-and-View reasoning paradigm for multi-view spatial understanding"
+        ],
+        "source": "https://arxiv.org/html/2610.11810v2#S1.I1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.06846": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.06846v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Existing visual token pruning methods are mainly designed for the single-view setting.",
+        "source": "https://arxiv.org/abs/2612.06846v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "a plug-and-play method that operates over the joint multi-view token pool"
+        ],
+        "source": "https://arxiv.org/html/2612.06846v1#Sx1.I1.i2.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.04338": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.04338v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Spatial reasoning remains challenging for frontier vision-language models (VLMs).",
+        "source": "https://arxiv.org/abs/2612.04338v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "A coding-agent evolver edits the harness (prompts, tools, workflows)"
+        ],
+        "source": "https://arxiv.org/html/2612.04338v1#S1.p6.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.02447": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.02447v1",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "abstract": {
+        "text": "Given a question, the VLM selects the relevant objects, keyframes, and viewpoint",
+        "source": "https://arxiv.org/abs/2612.02447v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "a training-free framework that delegates 3D spatial computation to external modules"
+        ],
+        "source": "https://arxiv.org/html/2612.02447v1#S1.I1.i2.p1.1",
         "status": "passage",
         "excerpt": true
       }
