@@ -3980,66 +3980,130 @@
     "reason": "核心输出为车辆规划轨迹。"
   },
   {
-    "title": "Bridging Blind Spots With Words: Decentralized Multi-View Spatial Reasoning via Language-Constrained Communication",
-    "arxiv": "2611.29112",
+    "title": "Ithaca: Geometry-Aware 3D Memory for Revisiting Generated Worlds",
+    "arxiv": "2612.06631",
     "doi": null,
-    "source": "https://arxiv.org/abs/2611.29112",
+    "source": "https://arxiv.org/abs/2612.06631",
+    "published": "2026-12-03",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "4Sight: Feed-Forward 4D Reconstruction in the Dark",
+    "arxiv": "2612.04715",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.04715",
+    "published": "2026-12-02",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "CORA: Geometry- and Question-Aware Token Pruning for Multi-View 3D Reasoning in VLMs",
+    "arxiv": "2611.39210",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.39210",
+    "published": "2026-11-29",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "MoGe-4D: Efficient, Flexible, and Unified Dense 4D Reconstruction and Tracking",
+    "arxiv": "2611.32198",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.32198",
+    "published": "2026-11-24",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Continuous-time 4D Reconstruction via Event-guided Latent Feature Interpolation",
+    "arxiv": "2611.29838",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.29838",
     "published": "2026-11-22",
     "status": "pending",
     "review_topic": "spatial"
   },
   {
-    "title": "STAC++: Plug-and-Play Adaptive Spatio-Temporal Aware Cache Compression for Streaming 3D Reconstruction",
-    "arxiv": "2611.28793",
+    "title": "XM4D: 4D Reconstruction through Certifiable Geometric Optimization",
+    "arxiv": "2611.07902",
     "doi": null,
-    "source": "https://arxiv.org/abs/2611.28793",
-    "published": "2026-11-21",
+    "source": "https://arxiv.org/abs/2611.07902",
+    "published": "2026-11-05",
     "status": "pending",
     "review_topic": "spatial"
   },
   {
-    "title": "BEHAVIOR-Spatial Benchmark: Evaluating Spatial Understanding for Robotics",
-    "arxiv": "2610.34051",
+    "title": "Thinking from Above: Efficient Spatial Reasoning with Bird's-Eye-View Visual Tokens",
+    "arxiv": "2610.22700",
     "doi": null,
-    "source": "https://arxiv.org/abs/2610.34051",
-    "published": "2026-10-25",
+    "source": "https://arxiv.org/abs/2610.22700",
+    "published": "2026-10-15",
     "status": "pending",
     "review_topic": "spatial"
   },
   {
-    "title": "Stream4D: Streaming 4D Reconstruction with Training-free Motion Decoupling via Causal KV-Cache Attention",
-    "arxiv": "2610.31320",
+    "title": "ORMA: Optimization-based Monocular 4D Reconstruction of Articulated Animals",
+    "arxiv": "2609.37986",
     "doi": null,
-    "source": "https://arxiv.org/abs/2610.31320",
-    "published": "2026-10-22",
+    "source": "https://arxiv.org/abs/2609.37986",
+    "published": "2026-09-29",
     "status": "pending",
     "review_topic": "spatial"
   },
   {
-    "title": "Causal Spatiotemporal State Evolution for Monocular 4D Reconstruction",
-    "arxiv": "2610.27594",
+    "title": "3DZip: Spatial-Aware Feature Diversity-Guided Token Compression for 3D Question Answering",
+    "arxiv": "2608.01185",
     "doi": null,
-    "source": "https://arxiv.org/abs/2610.27594",
-    "published": "2026-10-20",
+    "source": "https://arxiv.org/abs/2608.01185",
+    "published": "2026-08-02",
     "status": "pending",
     "review_topic": "spatial"
   },
   {
-    "title": "S2Tok: Streaming 3D Gaussian Reconstruction with Persistent Spatial Tokens",
-    "arxiv": "2610.08978",
+    "title": "MeMix: Selective State Preservation for Streaming 3D Reconstruction",
+    "source": "https://openreview.net/forum?id=yQzCqXYYxJ",
+    "arxiv": null,
     "doi": null,
-    "source": "https://arxiv.org/abs/2610.08978",
-    "published": "2026-10-06",
+    "published": "2026-10-03",
     "status": "pending",
     "review_topic": "spatial"
   },
   {
-    "title": "AnalogDepth: Multi-view Geometry from FPV drones under Analog Video Transmission",
-    "arxiv": "2609.24312",
+    "title": "DiaStream: Distribution-Aware KV Cache for Streaming 3D Reconstruction",
+    "source": "https://openreview.net/forum?id=Rb1LMtqN7M",
+    "arxiv": null,
     "doi": null,
-    "source": "https://arxiv.org/abs/2609.24312",
-    "published": "2026-09-21",
+    "published": "2026-10-03",
     "status": "pending",
     "review_topic": "spatial"
+  },
+  {
+    "title": "View-AID: Multi-View Spatial Reasoning via Auxiliary-Image Distillation",
+    "source": "https://openreview.net/forum?id=luwUb88GQq",
+    "arxiv": null,
+    "doi": null,
+    "published": "2026-10-03",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "DM3SR: Benchmarking Deep Multi-View 3D Spatial Reasoning",
+    "source": "https://openreview.net/forum?id=dXeFNNkHfm",
+    "arxiv": null,
+    "doi": null,
+    "published": "2026-10-03",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "HippoSpatial: Persistent Spatial Scene Graphs for Multi-View Spatial Reasoning",
+    "source": "https://openreview.net/forum?id=03tTJSc6ue",
+    "arxiv": null,
+    "doi": null,
+    "published": "2026-10-03",
+    "status": "pending",
+    "review_topic": "spatial",
+    "reason": "OpenReview标注为撤回稿，需核查是否另有公开版本。"
   }
 ]

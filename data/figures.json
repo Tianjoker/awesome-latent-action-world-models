@@ -2788,5 +2788,75 @@
     "url": "https://arxiv.org/html/2612.02447v1/fig3_overview_img.png",
     "source": "https://arxiv.org/html/2612.02447v1#S2.F3",
     "alt": "SpatialPaw让视觉语言模型先选出问题涉及的物体、关键帧和观察视角。Depth Anything 3一次恢复深度与相机，SAM 3.1追踪目标。几何程序把目标位置和运动换到指定观察者的坐标系，用短文本交给原模型结合视频作答。多个候选答案共享输入缓存。"
+  },
+  "2611.28793": {
+    "source": "https://arxiv.org/html/2611.28793v1#S4.F2",
+    "url": "https://arxiv.org/html/2611.28793v1/pipeline_image.png",
+    "alt": "STAC++把历史图像块的键值按预测的三维位置存入八叉树。合并相邻区域前先估算注意力输出会变多少，优先保留影响大的几何细节。新视角到达后，模型还可以取回旧帧的中间特征，只重算末端几层，修正早先的重建。"
+  },
+  "2609.24312": {
+    "source": "https://arxiv.org/html/2609.24312v1#S2.F2",
+    "url": "https://arxiv.org/html/2609.24312v1/images/pipeline_.png",
+    "alt": "AnalogDepth把同一组画面分成两路。冻结的DA3-Small看干净视频，给出逐帧深度。学生看叠加真实模拟图传噪声的画面，通过LoRA学习复现教师深度。部署时学生直接从受干扰的多帧图像估计几何。"
+  },
+  "2612.40170": {
+    "source": "https://arxiv.org/html/2612.40170v1#S1.F2",
+    "url": "https://arxiv.org/html/2612.40170v1/epifine_overview.png",
+    "alt": "EpiFine把匹配点、单目深度和相对位姿都当作带误差的训练线索。它用极线约束方向，把深度的不确定范围投到另一幅图上形成线段，再用筛过的位姿消除剩余歧义。部署时只需两张图，回归网络一次输出旋转和带尺度的平移。"
+  },
+  "2612.38455": {
+    "source": "https://arxiv.org/pdf/2612.38455v1#page=4",
+    "url": "https://lhmd.top/zpressorpp/assets/images/pipeline.webp?v=2",
+    "alt": "ZPressor++从编码后的多视图特征计算相似度，根据整组视图覆盖的内容决定保留多少个代表视角。每个代表视角再从相似的邻居吸收细节，同一张图可以帮助多个代表视角。压缩结果能交给高斯重建头，也能供多个目标视角重复渲染。"
+  },
+  "2610.31320": {
+    "url": "https://arxiv.org/html/2610.31320v1/images/figure-4.png",
+    "source": "https://arxiv.org/html/2610.31320v1#S3.F4",
+    "alt": "Stream4D从当前帧查询历史缓存时的多层注意力中提取运动线索，结合预测深度生成动态掩码。在解码器浅层，掩码降低旧帧运动区域的键向量权重，让相机定位主要依靠稳定的背景，同时保留当前帧的运动物体。"
+  },
+  "2610.27594": {
+    "url": "https://arxiv.org/html/2610.27594v1/main.png",
+    "source": "https://arxiv.org/html/2610.27594v1#S3.F1",
+    "alt": "CSM让单目视频的几何特征沿帧序传播，交替采用时间优先与空间优先的扫描。模型用预测深度和相机运动算出静态场景对应的像素位移，再加上运动残差，用合成光流约束相邻帧的三维预测。"
+  },
+  "2610.08978": {
+    "url": "https://arxiv.org/html/2610.08978v1/pipeline_v6.png",
+    "source": "https://arxiv.org/html/2610.08978v1#S3.F2",
+    "alt": "S2Tok用一组可扩展的空间特征维护静态场景。新画面先修正已有特征，筛选器再挑出值得追加的图块。每一步都从更新后的整组特征重新解码三维高斯，让旧区域也能受益于新的观测。"
+  },
+  "2612.40151": {
+    "url": "https://arxiv.org/html/2612.40151v1/overview.png",
+    "source": "https://arxiv.org/html/2612.40151v1#S3.F2",
+    "alt": "MemAnchor按深度和位姿将历史帧的潜特征图块放进三维点库。重访时先投影一张参考帧，再从点库查询缺失图块，用拍摄时间与深度置信度消解冲突。去噪前期只在有历史依据的位置混入加噪后的记忆，后期交给视频模型细化。"
+  },
+  "2612.00289": {
+    "url": "https://arxiv.org/html/2612.00289v1/method_proxy2policy_cvpr_20261117.png",
+    "source": "https://arxiv.org/html/2612.00289v1#S3.F2",
+    "alt": "Proxy2Policy根据一张RGB-D图补出能开合的抽屉和被遮住的支撑面。仿真器先算出可执行的操作轨迹，Meridian沿腕部相机路径把粗略几何画成真实背景，再合成机械臂与物体。每帧配回同一仿真步的动作，供机器人策略训练。"
+  },
+  "2611.06627": {
+    "url": "https://research.nvidia.com/labs/cosmos-lab/cosmos-simulation/assets/transfer/transfer-depth-grid.jpg",
+    "source": "https://research.nvidia.com/labs/cosmos-lab/cosmos-simulation/#transfer",
+    "alt": "作者官网Sim-Transfer演示，左侧为仿真深度，右侧为按深度生成的彩色画面。"
+  },
+  "2611.29112": {
+    "source": "https://arxiv.org/html/2611.29112v1#S2.F2",
+    "url": "https://arxiv.org/html/2611.29112v1/figure_2_v2.5.png",
+    "alt": "图2对比两种视野分配方式。分散观察时只有答题者知道选项，集中观察时模型能看到所有图片。"
+  },
+  "2610.34051": {
+    "source": "https://arxiv.org/html/2610.34051v2#S3.F2",
+    "url": "https://arxiv.org/html/2610.34051v2/fig_dataset_showcase_paired.png",
+    "alt": "图2用同场景的问答、目标点和机器人行为展示三种测量的对应关系。"
+  },
+  "2612.41154": {
+    "source": "https://arxiv.org/html/2612.41154v1#S3.F3",
+    "url": "https://arxiv.org/html/2612.41154v1/GeoMo_pipeline_vector.png",
+    "alt": "图3把光流和跨帧点轨迹与相机运动估计合并，每个片段保留独立表示。"
+  },
+  "2612.36947": {
+    "source": "https://arxiv.org/html/2612.36947v1#S3.F3",
+    "url": "https://arxiv.org/html/2612.36947v1/figures/fig3.jpg",
+    "alt": "图3从航拍参考点云出发，分别校正地面相机和卫星图，右侧比较配准前后的投影。"
   }
 }

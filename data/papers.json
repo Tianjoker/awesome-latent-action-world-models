@@ -19758,5 +19758,544 @@
       "相机运动"
     ],
     "added_at": "2026-12-26T10:11:28Z"
+  },
+  {
+    "id": "2611.28793",
+    "title": "STAC++: Plug-and-Play Adaptive Spatio-Temporal Aware Cache Compression for Streaming 3D Reconstruction",
+    "authors": [
+      "Boyi Zhu",
+      "Youcheng Cai",
+      "Dong Wang"
+    ],
+    "published": "2026-11-21",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "STAC++把历史图像块的键值按预测的三维位置存入八叉树。合并相邻区域前先估算注意力输出会变多少，优先保留影响大的几何细节。新视角到达后，模型还可以取回旧帧的中间特征，只重算末端几层，修正早先的重建。",
+    "source": "https://arxiv.org/abs/2611.28793",
+    "arxiv": "2611.28793",
+    "doi": null,
+    "project": null,
+    "code": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-11-21T13:12:41Z",
+    "model_types": [
+      "流式重建的空间缓存压缩"
+    ],
+    "tags": [
+      "单环节方法",
+      "流式重建",
+      "空间记忆"
+    ],
+    "added_at": "2026-12-27T08:08:35Z"
+  },
+  {
+    "id": "2609.24312",
+    "title": "AnalogDepth: Multi-view Geometry from FPV drones under Analog Video Transmission",
+    "authors": [
+      "André Amorim",
+      "Pedro F. Proença"
+    ],
+    "published": "2026-09-21",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "AnalogDepth把同一组画面分成两路。冻结的DA3-Small看干净视频，给出逐帧深度。学生看叠加真实模拟图传噪声的画面，通过LoRA学习复现教师深度。部署时学生直接从受干扰的多帧图像估计几何。",
+    "source": "https://arxiv.org/abs/2609.24312",
+    "arxiv": "2609.24312",
+    "doi": null,
+    "project": null,
+    "code": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-09-21T09:12:12Z",
+    "model_types": [
+      "模拟图传退化下的多视图深度"
+    ],
+    "tags": [
+      "单环节方法",
+      "多视图重建",
+      "深度估计"
+    ],
+    "added_at": "2026-12-27T08:08:35Z"
+  },
+  {
+    "id": "2612.40170",
+    "title": "EpiFine: Learning a Metric Relative Pose Regressor from Unlabeled Image Pairs with Epipolar-Guided Multi-Constraint Supervision",
+    "authors": [
+      "Shigeki Kobayashi",
+      "Toru Tamaki",
+      "Naoya Chiba",
+      "Kazuyuki Miyazawa",
+      "Yusuke Uchida"
+    ],
+    "published": "2026-12-24",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "EpiFine把匹配点、单目深度和相对位姿都当作带误差的训练线索。它用极线约束方向，把深度的不确定范围投到另一幅图上形成线段，再用筛过的位姿消除剩余歧义。部署时只需两张图，回归网络一次输出旋转和带尺度的平移。",
+    "source": "https://arxiv.org/abs/2612.40170",
+    "arxiv": "2612.40170",
+    "doi": null,
+    "project": "https://sgk-000.github.io/epifine/",
+    "code": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-24T02:02:16Z",
+    "model_types": [
+      "无标注图像对的度量位姿估计"
+    ],
+    "tags": [
+      "单环节方法",
+      "相机位姿",
+      "度量尺度"
+    ],
+    "added_at": "2026-12-27T08:08:35Z"
+  },
+  {
+    "id": "2612.38455",
+    "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
+    "authors": [
+      "Weijie Wang",
+      "Donny Y. Chen",
+      "Zeyu Zhang",
+      "Duochao Shi",
+      "Akide Liu",
+      "Biao Wu",
+      "Jianfei Cai",
+      "Bohan Zhuang"
+    ],
+    "published": "2026-12-23",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "ZPressor++从编码后的多视图特征计算相似度，根据整组视图覆盖的内容决定保留多少个代表视角。每个代表视角再从相似的邻居吸收细节，同一张图可以帮助多个代表视角。压缩结果能交给高斯重建头，也能供多个目标视角重复渲染。",
+    "source": "https://arxiv.org/abs/2612.38455",
+    "arxiv": "2612.38455",
+    "doi": null,
+    "project": "https://lhmd.top/zpressorpp/",
+    "code": "https://github.com/ziplab/ZPressor",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-23T07:03:20Z",
+    "model_types": [
+      "稠密多视图重建的特征压缩"
+    ],
+    "tags": [
+      "单环节方法",
+      "多视图重建",
+      "新视角合成"
+    ],
+    "pdf": "https://arxiv.org/pdf/2612.38455v1",
+    "added_at": "2026-12-27T08:08:35Z"
+  },
+  {
+    "id": "2610.31320",
+    "title": "Stream4D: Streaming 4D Reconstruction with Training-free Motion Decoupling via Causal KV-Cache Attention",
+    "authors": [
+      "Wei Zhang",
+      "Ying Feng",
+      "Mengtong Wu",
+      "Shiqiang Gong",
+      "Huaqi Zhang",
+      "Qi Zhang"
+    ],
+    "published": "2026-10-22",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "Stream4D从当前帧查询历史缓存时的多层注意力中提取运动线索，结合预测深度生成动态掩码。在解码器浅层，掩码降低旧帧运动区域的键向量权重，让相机定位主要依靠稳定的背景，同时保留当前帧的运动物体。",
+    "source": "https://arxiv.org/abs/2610.31320",
+    "arxiv": "2610.31320",
+    "doi": "10.1145/3767308.3836547",
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-10-22T14:11:34Z",
+    "model_types": [
+      "动态场景的流式重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "流式三维重建",
+      "运动分割"
+    ],
+    "publication_status": "ACM MM 2026 接收",
+    "added_at": "2026-12-27T08:08:35Z"
+  },
+  {
+    "id": "2610.27594",
+    "title": "Causal Spatiotemporal State Evolution for Monocular 4D Reconstruction",
+    "authors": [
+      "Qiaowei Miao",
+      "Yijing Guo",
+      "Lipei Zhang",
+      "Qifeng Cheng",
+      "Yuru Xiao",
+      "Ziqian Ni",
+      "Sheng Yang"
+    ],
+    "published": "2026-10-20",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "CSM让单目视频的几何特征沿帧序传播，交替采用时间优先与空间优先的扫描。模型用预测深度和相机运动算出静态场景对应的像素位移，再加上运动残差，用合成光流约束相邻帧的三维预测。",
+    "source": "https://arxiv.org/abs/2610.27594",
+    "arxiv": "2610.27594",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-10-20T04:00:48Z",
+    "model_types": [
+      "单目动态场景重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "四维重建",
+      "几何与运动监督"
+    ],
+    "added_at": "2026-12-27T08:08:35Z"
+  },
+  {
+    "id": "2610.08978",
+    "title": "S2Tok: Streaming 3D Gaussian Reconstruction with Persistent Spatial Tokens",
+    "authors": [
+      "Fang Li",
+      "Jiraphon Yenphraphai",
+      "Quentin Herau",
+      "Depu Meng",
+      "Yihan Hu",
+      "Tianshuo Xu",
+      "Narendra Ahuja",
+      "Wei Zhan"
+    ],
+    "published": "2026-10-03",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "S2Tok用一组可扩展的空间特征维护静态场景。新画面先修正已有特征，筛选器再挑出值得追加的图块。每一步都从更新后的整组特征重新解码三维高斯，让旧区域也能受益于新的观测。",
+    "source": "https://arxiv.org/abs/2610.08978",
+    "arxiv": "2610.08978",
+    "doi": null,
+    "code": "https://github.com/Applied-Intuition-Open-Source/S2Tok",
+    "project": "https://s2tok.github.io/",
+    "arxiv_version": 1,
+    "revised_at": "2026-10-06T18:40:13Z",
+    "model_types": [
+      "流式三维高斯重建"
+    ],
+    "tags": [
+      "单环节方法",
+      "流式三维重建",
+      "空间记忆"
+    ],
+    "published_source": "https://openreview.net/forum?id=h2AYyJY7cs",
+    "openreview": "https://openreview.net/forum?id=h2AYyJY7cs",
+    "publication_status": "OpenReview公开投稿 · arXiv公开稿",
+    "added_at": "2026-12-27T08:08:35Z"
+  },
+  {
+    "id": "2612.40151",
+    "title": "MemAnchor: Memory-Anchored Denoising for Video World Models",
+    "authors": [
+      "Yunyi Chen",
+      "Yiyan Xu",
+      "Xingrui Wang",
+      "Jiahao Wang",
+      "Hansheng Zeng",
+      "Alan Yuille",
+      "Yu-Cheng Chou"
+    ],
+    "published": "2026-12-24",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "MemAnchor按深度和位姿将历史帧的潜特征图块放进三维点库。重访时先投影一张参考帧，再从点库查询缺失图块，用拍摄时间与深度置信度消解冲突。去噪前期只在有历史依据的位置混入加噪后的记忆，后期交给视频模型细化。",
+    "source": "https://arxiv.org/abs/2612.40151",
+    "arxiv": "2612.40151",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-24T01:34:27Z",
+    "model_types": [
+      "多视图重访与空间记忆"
+    ],
+    "tags": [
+      "单环节方法",
+      "空间记忆",
+      "视频世界模型"
+    ],
+    "added_at": "2026-12-27T08:08:35Z"
+  },
+  {
+    "id": "2612.00289",
+    "title": "Proxy2Policy: From a Single Image to Robot Policies via a Proxy Scene",
+    "authors": [
+      "Aoxiang Gu",
+      "Wenlong Dong",
+      "Chao Tang",
+      "Dehao Huang",
+      "Guangcheng Chen",
+      "Zhitian Chen",
+      "Yanci Wen",
+      "Bolin Zou",
+      "Hong Zhang"
+    ],
+    "published": "2026-11-30",
+    "group": "code",
+    "representation": "program",
+    "summary": "Proxy2Policy根据一张RGB-D图补出能开合的抽屉和被遮住的支撑面。仿真器先算出可执行的操作轨迹，Meridian沿腕部相机路径把粗略几何画成真实背景，再合成机械臂与物体。每帧配回同一仿真步的动作，供机器人策略训练。",
+    "source": "https://arxiv.org/abs/2612.00289",
+    "arxiv": "2612.00289",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-11-30T20:04:26Z",
+    "model_types": [
+      "核心方法"
+    ],
+    "tags": [
+      "生成渲染"
+    ],
+    "added_at": "2026-12-27T08:08:35Z"
+  },
+  {
+    "id": "2611.06627",
+    "title": "Interactive World Simulation with Cosmos for Physical AI",
+    "authors": [
+      "NVIDIA",
+      "Anis Ahmad",
+      "Jon Allen",
+      "Malik Aqeel Anwar",
+      "Jesse Archer",
+      "Maciej Bala",
+      "Piotr Barejko",
+      "Aarti Basant",
+      "Dan Blick",
+      "Taras Bolzhelarskyi",
+      "Henry Che",
+      "Jin Chen",
+      "Yukang Chen",
+      "Tae Eun Choe",
+      "Yuzhu Dong",
+      "Nat Duca",
+      "Liang Feng",
+      "Francesco Ferroni",
+      "Xiao Fu",
+      "Mohit Gambhir",
+      "Vivek Goel",
+      "Rony Goldenthal",
+      "Aryaman Gupta",
+      "Ali Hassani",
+      "Nathan Hayes-Roth",
+      "Yong He",
+      "Michael Honke",
+      "Shengyu Huang",
+      "Wei Huang",
+      "DeLesley Hutchins",
+      "Suneel Indupuru",
+      "Pooya Jannaty",
+      "Jingyi Jin",
+      "Janmesh Kalra",
+      "Ashna Khetan",
+      "Xin Kong",
+      "Aleksandr Korovko",
+      "Hui Kuang",
+      "Zhengfei Kuang",
+      "George Kurian",
+      "Jean-Francois Lafleche",
+      "Jayjun Lee",
+      "Justin Leung",
+      "William Lew",
+      "Xiang Li",
+      "Zhaoshuo Li",
+      "Chen-Hsuan Lin",
+      "Ming-Yu Liu",
+      "Xiangyu Lu",
+      "Yuhang Lu",
+      "Martin Ding Ma",
+      "Qianli Ma",
+      "Aditya Mahajan",
+      "Miguel Martin",
+      "Janarbek Matai",
+      "Jonathan McCaffrey",
+      "Qing Miao",
+      "Ashkan Mirzaei",
+      "Mustafa Munir",
+      "Sangmin Oh",
+      "David Pankratz",
+      "Trung Pham",
+      "Marilyn Reeb",
+      "Gavriel State",
+      "Jiaxiang Tang",
+      "Shitao Tang",
+      "Yue Tang",
+      "Tolou Tavakkoli",
+      "Alexander Temirov",
+      "Hweimi Tsou",
+      "Sergei Vasilev",
+      "Thomas Volk",
+      "Andrew Z. Wang",
+      "Hao Wang",
+      "Shijie Wang",
+      "Zhonghao Wang",
+      "David Wehr",
+      "Shumian Xin",
+      "Mengyao Xu",
+      "Yao Xu",
+      "Shuai Yang",
+      "Sophia Zalewski",
+      "Pengcuo Zeren",
+      "Cindy Zha",
+      "Jing Zhang",
+      "Yuliya Zhautouskaya",
+      "Kaiwen Zheng",
+      "Andrew Zhu",
+      "Rick Zhuang"
+    ],
+    "published": "2026-11-04",
+    "group": "code",
+    "representation": "program",
+    "summary": "Cosmos的Sim-Transfer让Isaac Lab按机器人动作更新物体接触与位置，再将仿真深度图和场景描述交给视频模型生成彩色观测。策略看过新画面再决定下一步，机器人放稳苹果与否由仿真状态判定。",
+    "source": "https://arxiv.org/abs/2611.06627",
+    "arxiv": "2611.06627",
+    "doi": null,
+    "code": "https://github.com/NVIDIA/cosmos-framework",
+    "project": "https://research.nvidia.com/labs/cosmos-lab/cosmos-simulation/",
+    "arxiv_version": 1,
+    "revised_at": "2026-11-04T15:11:04Z",
+    "model_types": [
+      "核心方法"
+    ],
+    "tags": [
+      "生成渲染"
+    ],
+    "added_at": "2026-12-27T08:08:35Z"
+  },
+  {
+    "id": "2611.29112",
+    "title": "Bridging Blind Spots With Words: Decentralized Multi-View Spatial Reasoning via Language-Constrained Communication",
+    "authors": [
+      "Soumyabrata Chaudhuri",
+      "Joydeep Ghosh"
+    ],
+    "published": "2026-11-22",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "每位观察者只看一张图，独立把与问题有关的线索写给看不到图的答题者。作者先用两套模型分别检查哪些题凭文字或单图就能解，再逐条抽走消息，看正确选项的概率降了多少，用这个差值训练观察者传递有用的空间关系。",
+    "source": "https://arxiv.org/abs/2611.29112",
+    "arxiv": "2611.29112",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-11-22T00:23:01Z",
+    "model_types": [
+      "多智能体多视图推理评测"
+    ],
+    "tags": [
+      "专项评测",
+      "单环节方法",
+      "多视图",
+      "空间问答"
+    ],
+    "added_at": "2026-12-27T08:08:35Z"
+  },
+  {
+    "id": "2610.34051",
+    "title": "BEHAVIOR-Spatial Benchmark: Evaluating Spatial Understanding for Robotics",
+    "authors": [
+      "Sirui Chen",
+      "Huang Huang",
+      "Qineng Wang",
+      "Wenlong Huang",
+      "Manling Li",
+      "Ruohan Zhang",
+      "Li Fei-Fei",
+      "Jiajun Wu"
+    ],
+    "published": "2026-10-03",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "BEHAVIOR-Spatial把同一批家居场景里的空间问答、目标点选与机器人执行配成对照。作者保留训练时的布置，只改指令指定的目标，检查机器人会不会换对象。再把模拟器给出的正确目标点画到图上，测量消除定位误差后动作还能改善多少。",
+    "source": "https://arxiv.org/abs/2610.34051",
+    "arxiv": "2610.34051",
+    "doi": null,
+    "code": "https://github.com/arielchen07/BEHAVIOR-Spatial-benchmark",
+    "project": null,
+    "arxiv_version": 2,
+    "revised_at": "2026-10-28T02:48:19Z",
+    "model_types": [
+      "空间指令理解与机器人行为评测"
+    ],
+    "tags": [
+      "专项评测",
+      "空间问答",
+      "具身导航",
+      "多视图"
+    ],
+    "openreview_date": "2026-10-03",
+    "openreview": "https://openreview.net/forum?id=Kr9yL2i3YQ",
+    "published_source": "https://openreview.net/forum?id=Kr9yL2i3YQ",
+    "publication_status": "ICLR 2027 公开投稿 · arXiv公开稿",
+    "added_at": "2026-12-27T08:08:35Z"
+  },
+  {
+    "id": "2612.41154",
+    "title": "GeoMo: Geometry Is Enough for Camera-Motion Recognition",
+    "authors": [
+      "Zeteng Lin",
+      "Xihui Wu",
+      "Mengyuan Ding"
+    ],
+    "published": "2026-12-24",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "GeoMo从一段视频均匀取16帧，用冻结的DA3估计深度与相机轨迹，用CoTracker3追踪画面中的点。它把两帧间的实际位移与相机旋转能解释的位移相比较，再用时序卷积结合三维轨迹，识别摇摄、横移或变焦等17种镜头运动。",
+    "source": "https://arxiv.org/abs/2612.41154",
+    "arxiv": "2612.41154",
+    "doi": null,
+    "code": "https://github.com/Lam810/GeoMo",
+    "project": "https://lam810.github.io/papers/geomo/",
+    "arxiv_version": 1,
+    "revised_at": "2026-12-24T15:47:05Z",
+    "model_types": [
+      "基于视差的相机运动识别"
+    ],
+    "tags": [
+      "单环节方法",
+      "单目视频",
+      "视差",
+      "相机位姿"
+    ],
+    "added_at": "2026-12-27T08:08:35Z"
+  },
+  {
+    "id": "2612.36947",
+    "title": "What Lies Beyond Cross-View Correspondence? A Benchmark for Satellite-Ground Observation Aggregation and Urban Modeling",
+    "authors": [
+      "Panwang Xia",
+      "Qiong Wu",
+      "Pufeng Huang",
+      "Changjun Zhu",
+      "Yi Liu",
+      "Mingtao Xiong",
+      "Zhi Zheng",
+      "Yongjun Zhang",
+      "Yi Wan"
+    ],
+    "published": "2026-12-22",
+    "group": "spatial",
+    "representation": "other",
+    "summary": "GeoCouple从已知相机位姿的航拍渲染图重建稠密点云，用它校正街景全景相机，再把卫星地图对齐到同一坐标系。作者按街区保留多条路线，分别检验地图检索与相机定位，并用相同区域的高度和留出街景评估三维模型。",
+    "source": "https://arxiv.org/abs/2612.36947",
+    "arxiv": "2612.36947",
+    "doi": null,
+    "code": null,
+    "project": null,
+    "arxiv_version": 1,
+    "revised_at": "2026-12-22T12:45:16Z",
+    "model_types": [
+      "卫星与街景跨视角定位及城市重建基准"
+    ],
+    "tags": [
+      "专项评测",
+      "多视图重建",
+      "卫星地图",
+      "跨镜头配准"
+    ],
+    "added_at": "2026-12-27T08:08:35Z"
   }
 ]

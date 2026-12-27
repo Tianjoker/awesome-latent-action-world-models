@@ -9575,5 +9575,211 @@
         "type": "企业"
       }
     ]
+  },
+  "2611.28793": {
+    "source": "https://arxiv.org/html/2611.28793v1",
+    "institutions": [
+      {
+        "name": "University of Science and Technology of China",
+        "type": "大学"
+      },
+      {
+        "name": "Anhui Jianzhu University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2609.24312": {
+    "source": "https://arxiv.org/html/2609.24312v1",
+    "institutions": [
+      {
+        "name": "NOVA University Lisbon",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.40170": {
+    "source": "https://arxiv.org/html/2612.40170v1",
+    "institutions": [
+      {
+        "name": "GO Drive Inc.",
+        "type": "企业"
+      },
+      {
+        "name": "Nagoya Institute of Technology",
+        "type": "大学"
+      },
+      {
+        "name": "The University of Osaka",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.38455": {
+    "source": "https://lhmd.top/zpressorpp/",
+    "institutions": [
+      {
+        "name": "Zhejiang University",
+        "type": "大学"
+      },
+      {
+        "name": "Monash University",
+        "type": "大学"
+      },
+      {
+        "name": "University of California, Berkeley",
+        "type": "大学"
+      },
+      {
+        "name": "University of Technology Sydney",
+        "type": "大学"
+      }
+    ]
+  },
+  "2610.31320": {
+    "source": "https://arxiv.org/html/2610.31320v1",
+    "institutions": [
+      {
+        "name": "Northwestern Polytechnical University",
+        "type": "大学"
+      },
+      {
+        "name": "vivo BlueImage Lab, vivo Mobile Communication Co., Ltd.",
+        "type": "企业"
+      }
+    ]
+  },
+  "2610.27594": {
+    "source": "https://arxiv.org/html/2610.27594v1",
+    "institutions": [
+      {
+        "name": "Zhejiang University",
+        "type": "大学"
+      },
+      {
+        "name": "ShanghaiTech University",
+        "type": "大学"
+      },
+      {
+        "name": "University of Cambridge",
+        "type": "大学"
+      },
+      {
+        "name": "NIO",
+        "type": "企业"
+      },
+      {
+        "name": "Harbin Institute of Technology",
+        "type": "大学"
+      }
+    ]
+  },
+  "2610.08978": {
+    "source": "https://s2tok.github.io/",
+    "institutions": [
+      {
+        "name": "Applied Intuition",
+        "type": "企业"
+      },
+      {
+        "name": "University of Illinois Urbana-Champaign",
+        "type": "大学"
+      },
+      {
+        "name": "Purdue University",
+        "type": "大学"
+      },
+      {
+        "name": "University of California, Berkeley",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.40151": {
+    "source": "https://arxiv.org/html/2612.40151v1",
+    "institutions": [
+      {
+        "name": "Johns Hopkins University",
+        "type": "大学"
+      },
+      {
+        "name": "The University of Hong Kong",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.00289": {
+    "source": "https://arxiv.org/html/2612.00289v1",
+    "institutions": [
+      {
+        "name": "Southern University of Science and Technology",
+        "type": "大学"
+      },
+      {
+        "name": "Samsung Robotics eXperience",
+        "type": "企业"
+      }
+    ]
+  },
+  "2611.06627": {
+    "source": "https://arxiv.org/pdf/2611.06627v1#page=1",
+    "institutions": [
+      {
+        "name": "NVIDIA",
+        "type": "企业"
+      }
+    ]
+  },
+  "2611.29112": {
+    "source": "https://arxiv.org/html/2611.29112v1",
+    "institutions": [
+      {
+        "name": "The University of Texas at Austin",
+        "type": "大学"
+      }
+    ]
+  },
+  "2610.34051": {
+    "source": "https://arxiv.org/html/2610.34051v2",
+    "institutions": [
+      {
+        "name": "Stanford University",
+        "type": "大学"
+      },
+      {
+        "name": "Northwestern University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.41154": {
+    "source": "https://arxiv.org/html/2612.41154v1",
+    "institutions": [
+      {
+        "name": "The Hong Kong University of Science and Technology (Guangzhou)",
+        "type": "大学"
+      },
+      {
+        "name": "Shenzhen University",
+        "type": "大学"
+      },
+      {
+        "name": "Northeastern University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.36947": {
+    "source": "https://arxiv.org/html/2612.36947v1",
+    "institutions": [
+      {
+        "name": "Wuhan University",
+        "type": "大学"
+      },
+      {
+        "name": "The Hong Kong Polytechnic University",
+        "type": "大学"
+      }
+    ]
   }
 }

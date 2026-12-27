@@ -10434,6 +10434,257 @@
         "status": "passage",
         "excerpt": true
       }
+    },
+    "2611.28793": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2611.28793v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Streaming 3D reconstruction must preserve geometry under limited memory",
+        "source": "https://arxiv.org/abs/2611.28793v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "unifies adaptive spatial memory compression and historical evidence reuse for long-term streaming reconstruction"
+        ],
+        "status": "passage",
+        "excerpt": true,
+        "source": "https://arxiv.org/html/2611.28793v1#S1.I1"
+      }
+    },
+    "2609.24312": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2609.24312v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Analog video transmission (VTX) remains widespread in FPV drones",
+        "source": "https://arxiv.org/abs/2609.24312v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "adapting a visual geometry foundation model (DA3) to analog FPV imagery"
+        ],
+        "status": "passage",
+        "excerpt": true,
+        "source": "https://arxiv.org/html/2609.24312v1#S1.I1"
+      }
+    },
+    "2612.40170": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.40170v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Estimating relative camera pose from an image pair is a fundamental computer vision task",
+        "source": "https://arxiv.org/abs/2612.40170v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "enables robust metric relative pose learning from unlabeled image pairs"
+        ],
+        "status": "passage",
+        "excerpt": true,
+        "source": "https://arxiv.org/html/2612.40170v1#S1.p9"
+      }
+    },
+    "2612.38455": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/pdf/2612.38455v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Pixel-aligned 3DGS predicts redundant per-pixel primitives",
+        "source": "https://arxiv.org/abs/2612.38455v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "a unified, pose-free, and query-agnostic view compression framework"
+        ],
+        "status": "passage",
+        "excerpt": true,
+        "source": "https://arxiv.org/pdf/2612.38455v1#page=2"
+      }
+    },
+    "2610.31320": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2610.31320v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "4D scene reconstruction requires robust handling of dynamic objects",
+        "source": "https://arxiv.org/abs/2610.31320v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We reveal that causal attention implicitly encodes rich temporal motion cues within the KV cache"
+        ],
+        "source": "https://arxiv.org/html/2610.31320v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2610.27594": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2610.27594v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "modeling visual geometry as a causally evolving state",
+        "source": "https://arxiv.org/abs/2610.27594v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose Causal Spatiotemporal Mamba (CSM), a feed-forward state-space framework"
+        ],
+        "source": "https://arxiv.org/html/2610.27594v1#S1.I1.i2.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2610.08978": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2610.08978v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Streaming 3D reconstruction requires more than a sequence of geometric predictions",
+        "source": "https://arxiv.org/abs/2610.08978v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We separate observation integration from state growth through spatially informed recurrent updates"
+        ],
+        "source": "https://arxiv.org/html/2610.08978v1#S1.I1.i2.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.40151": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.40151v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Interactive video world models generate scenes in response to user actions",
+        "source": "https://arxiv.org/abs/2612.40151v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce memory-anchored denoising, which directly constrains the noisy latent with reprojected history"
+        ],
+        "source": "https://arxiv.org/html/2612.40151v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.00289": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.00289v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Synthesizing demonstrations in reconstructed scenes reduces costly manual data collection for robot policy learning. For scalable deployment, we study demonstration synthesis from a single RGB-D image. However, effective demonstration synthesis requires both reliable physical interaction for trajectory generation and high-fidelity visual rendering for policy learning. Existing methods use one reconstructed scene for both, which a single view cannot faithfully recover. We propose Proxy2Policy to decouple them: trajectories from a simplified 3D proxy, visual observations from video generation. It (1) constructs a proxy scene, where VLM agents model task-relevant geometry until simulated trials succeed; (2) augments manipulation trajectories, where object-centric skills from successful trials are transferred to new layouts and connected via motion planning; and (3) generates observations, where the video generation model turns coarse proxy renderings along these trajectories into high-fidelity observations. For trajectories, our proxy scenes reach 99.0% replay success in simulation (vs. at most 64.5% for single-view baselines). For observations, our video generation halves perceptual error (LPIPS 0.23 vs. 0.46), and with trajectories fixed, policies trained on these observations outperform the best baseline by 37.0 ($\\pi_{0.5}$) and 46.5 (GR00T N1.7) points in simulation. For real-robot deployment, policies trained on our full demonstrations reach 73.8% mean success on four tasks, 1.7x the best baseline (42.5%).",
+        "source": "https://arxiv.org/abs/2612.00289v1"
+      },
+      "contributions": {
+        "items": [
+          "Decoupled single-view demonstration synthesis. We obtain trajectories from a simplified 3D proxy and observations from video generation, so neither requires a faithful reconstruction of the scene.",
+          "Agentic proxy construction and trajectory augmentation. Without teleoperation, VLM agents model task-relevant geometry, including occluded supports and articulated joints, until simulated trials succeed, from which object-centric skills are segmented, transformed to new object poses, and connected via motion planning.",
+          "Proxy-guided observation generation. A video model turns coarse proxy renderings into high-fidelity observations. Paired with simulated actions, these train policies reaching 1.7× the best baseline’s success on real robots."
+        ],
+        "source": "https://arxiv.org/html/2612.00289v1#S1.I1",
+        "status": "explicit"
+      }
+    },
+    "2611.06627": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/pdf/2611.06627v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "We present a shared framework that adapts Cosmos world foundation models for real-time interactive world simulation in Physical AI. By streaming visual observations in response to actions and scene controls, the framework enables users and embodied agents to interact with evolving virtual environments. It supports both predicting the visual consequences of actions and generating observations from physical state maintained by an external simulator. We demonstrate this approach across camera navigation and robot manipulation, controllable video transfer, and multi-view autonomous vehicle (AV) simulation. These examples provide a shared foundation for developing interactive virtual environments for Physical AI training and evaluation. Our code and model checkpoints are available at this https URL and this https URL. The project website is available at this https URL.",
+        "source": "https://arxiv.org/abs/2611.06627v1"
+      },
+      "contributions": {
+        "items": [
+          "We introduce a shared post-training framework for converting Cosmos world foundation models into interactive simulators."
+        ],
+        "source": "https://arxiv.org/pdf/2611.06627v1#page=4",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2611.29112": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2611.29112v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "N agents observe distinct viewpoints",
+        "source": "https://arxiv.org/abs/2611.29112v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "introducing explicit per-message word budget and a zero-view listener to isolate communication quality from perception"
+        ],
+        "source": "https://arxiv.org/html/2611.29112v1#S1.I1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2610.34051": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2610.34051v2",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "task success alone cannot establish whether spatial instructions are followed",
+        "source": "https://arxiv.org/abs/2610.34051v2",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "a diagnostic evaluation protocol that tests changed instructions in training layouts"
+        ],
+        "source": "https://arxiv.org/html/2610.34051v2#S1.p5",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.41154": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.41154v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "They can still confuse motions distinguished by parallax.",
+        "source": "https://arxiv.org/abs/2612.41154v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "a small network that reads measured 2D and 3D motion from frozen models."
+        ],
+        "source": "https://arxiv.org/html/2612.41154v1#S1.SS0.SSS0.Px1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.36947": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.36947v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Satellite and ground imagery provide complementary views of urban environments",
+        "source": "https://arxiv.org/abs/2612.36947v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "a construction protocol and four-city resource combining ground-camera correction against an aerial reference"
+        ],
+        "source": "https://arxiv.org/html/2612.36947v1#S1.p6",
+        "status": "passage",
+        "excerpt": true
+      }
     }
   }
 }
