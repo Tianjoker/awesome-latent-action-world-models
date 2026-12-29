@@ -4495,7 +4495,7 @@
         "type": "大学"
       }
     ],
-    "source": "https://arxiv.org/html/2612.14370v1"
+    "source": "https://arxiv.org/html/2612.14370v2"
   },
   "2612.14935": {
     "institutions": [
@@ -7375,7 +7375,7 @@
     ]
   },
   "2612.31692": {
-    "source": "https://arxiv.org/html/2612.31692v1",
+    "source": "https://arxiv.org/html/2612.31692v2",
     "institutions": [
       {
         "name": "University of Georgia",
@@ -9307,7 +9307,7 @@
     ]
   },
   "2612.41293": {
-    "source": "https://arxiv.org/html/2612.41293v1",
+    "source": "https://arxiv.org/html/2612.41293v2",
     "institutions": [
       {
         "name": "Hefei University of Technology",
@@ -9413,7 +9413,7 @@
     ]
   },
   "2612.40950": {
-    "source": "https://arxiv.org/html/2612.40950v1",
+    "source": "https://arxiv.org/html/2612.40950v2",
     "institutions": [
       {
         "name": "The Hong Kong University of Science and Technology",
@@ -9779,6 +9779,498 @@
       {
         "name": "The Hong Kong Polytechnic University",
         "type": "大学"
+      }
+    ]
+  },
+  "2612.41763": {
+    "source": "https://arxiv.org/pdf/2612.41763v1#page=1",
+    "institutions": [
+      {
+        "name": "Xi’an Jiaotong University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.42257": {
+    "source": "https://arxiv.org/html/2612.42257v1",
+    "institutions": [
+      {
+        "name": "University of Technology Nuremberg",
+        "type": "大学"
+      },
+      {
+        "name": "Inria",
+        "type": "研究机构"
+      },
+      {
+        "name": "École normale supérieure",
+        "type": "大学"
+      },
+      {
+        "name": "CNRS",
+        "type": "研究机构"
+      },
+      {
+        "name": "PSL Research University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.43200": {
+    "source": "https://arxiv.org/html/2612.43200v1",
+    "institutions": [
+      {
+        "name": "Wuhan University",
+        "type": "大学"
+      },
+      {
+        "name": "Shanghai Surveying and Mapping Institute",
+        "type": "研究机构"
+      },
+      {
+        "name": "Key Laboratory of Spatial-temporal Big Data Analysis and Application of Natural Resources in Megacities",
+        "type": "研究机构"
+      },
+      {
+        "name": "Guangzhou Urban Planning & Design Survey Research Institute",
+        "type": "研究机构"
+      }
+    ]
+  },
+  "2612.42756": {
+    "source": "https://arxiv.org/html/2612.42756v1",
+    "institutions": [
+      {
+        "name": "Beihang University",
+        "type": "大学"
+      },
+      {
+        "name": "InSpatio Research",
+        "type": "研究机构"
+      },
+      {
+        "name": "Zhejiang University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.42853": {
+    "source": "https://arxiv.org/html/2612.42853v1",
+    "institutions": [
+      {
+        "name": "Tsinghua University",
+        "type": "大学"
+      },
+      {
+        "name": "University of Chinese Academy of Sciences",
+        "type": "大学"
+      },
+      {
+        "name": "Inner Mongolia University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.43412": {
+    "source": "https://arxiv.org/html/2612.43412v1",
+    "institutions": [
+      {
+        "name": "University of Science and Technology of China",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.43640": {
+    "source": "https://arxiv.org/html/2612.43640v1",
+    "institutions": [
+      {
+        "name": "Nanyang Technological University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.08657": {
+    "source": "https://arxiv.org/pdf/2612.08657v1#page=1",
+    "institutions": [
+      {
+        "name": "National Taiwan University",
+        "type": "大学"
+      },
+      {
+        "name": "National Taiwan University of Science and Technology",
+        "type": "大学"
+      },
+      {
+        "name": "NTU AI Center of Research Excellence",
+        "type": "研究机构"
+      },
+      {
+        "name": "VinUniversity",
+        "type": "大学"
+      }
+    ]
+  },
+  "2608.01185": {
+    "source": "https://arxiv.org/html/2608.01185v1",
+    "institutions": [
+      {
+        "name": "Pusan National University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2611.39210": {
+    "source": "https://arxiv.org/html/2611.39210v2",
+    "institutions": [
+      {
+        "name": "Michigan State University",
+        "type": "大学"
+      },
+      {
+        "name": "National University of Singapore",
+        "type": "大学"
+      },
+      {
+        "name": "DatologyAI",
+        "type": "企业"
+      }
+    ]
+  },
+  "2610.22700": {
+    "source": "https://arxiv.org/html/2610.22700v1",
+    "institutions": [
+      {
+        "name": "Honda Research Institute USA",
+        "type": "研究机构"
+      }
+    ]
+  },
+  "2612.06631": {
+    "source": "https://arxiv.org/html/2612.06631v1",
+    "institutions": [
+      {
+        "name": "University of Arizona",
+        "type": "大学"
+      },
+      {
+        "name": "Oregon State University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.42007": {
+    "source": "https://arxiv.org/html/2612.42007v1",
+    "institutions": [
+      {
+        "name": "Nanjing University",
+        "type": "大学"
+      },
+      {
+        "name": "Jiangsu Key Laboratory of AI for Industries, Institute of AI for Industries, Chinese Academy of Sciences",
+        "type": "研究机构"
+      },
+      {
+        "name": "Nanjing University of Aeronautics and Astronautics",
+        "type": "大学"
+      },
+      {
+        "name": "The Chinese University of Hong Kong, Shenzhen",
+        "type": "大学"
+      },
+      {
+        "name": "Beijing Institute of Technology",
+        "type": "大学"
+      },
+      {
+        "name": "Zhongguancun Academy",
+        "type": "研究机构"
+      }
+    ]
+  },
+  "2612.43410": {
+    "source": "https://arxiv.org/html/2612.43410v1",
+    "institutions": [
+      {
+        "name": "Qualcomm XR Labs",
+        "type": "研究机构"
+      },
+      {
+        "name": "Czech Technical University in Prague",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.42406": {
+    "source": "https://arxiv.org/pdf/2612.42406v1#page=1",
+    "institutions": [
+      {
+        "name": "University of Maryland, College Park",
+        "type": "大学"
+      },
+      {
+        "name": "Carnegie Mellon University",
+        "type": "大学"
+      },
+      {
+        "name": "Cornell University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.04715": {
+    "source": "https://arxiv.org/html/2612.04715v1",
+    "institutions": [
+      {
+        "name": "University of Bristol",
+        "type": "大学"
+      }
+    ]
+  },
+  "2611.32198": {
+    "source": "https://arxiv.org/html/2611.32198v2",
+    "institutions": [
+      {
+        "name": "University of Science and Technology of China",
+        "type": "大学"
+      },
+      {
+        "name": "Microsoft Research",
+        "type": "企业"
+      },
+      {
+        "name": "University of Chinese Academy of Sciences",
+        "type": "大学"
+      },
+      {
+        "name": "Tsinghua University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2611.29838": {
+    "source": "https://arxiv.org/pdf/2611.29838v1#page=1",
+    "institutions": [
+      {
+        "name": "Seoul National University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2611.07902": {
+    "source": "https://arxiv.org/html/2611.07902v1",
+    "institutions": [
+      {
+        "name": "Harvard University",
+        "type": "大学"
+      },
+      {
+        "name": "University of California, Berkeley",
+        "type": "大学"
+      }
+    ]
+  },
+  "2609.37986": {
+    "source": "https://arxiv.org/pdf/2609.37986v1#page=1",
+    "institutions": [
+      {
+        "name": "University of Cambridge",
+        "type": "大学"
+      },
+      {
+        "name": "IMATI-CNR",
+        "type": "研究机构"
+      },
+      {
+        "name": "Technical University of Munich",
+        "type": "大学"
+      },
+      {
+        "name": "Munich Center for Machine Learning",
+        "type": "研究机构"
+      }
+    ]
+  },
+  "2612.41679": {
+    "source": "https://arxiv.org/html/2612.41679v1",
+    "institutions": [
+      {
+        "name": "Peking University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.41688": {
+    "source": "https://arxiv.org/html/2612.41688v1",
+    "institutions": [
+      {
+        "name": "Peking University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.42018": {
+    "source": "https://arxiv.org/html/2612.42018v1",
+    "institutions": [
+      {
+        "name": "i2CAT Foundation",
+        "type": "研究机构"
+      },
+      {
+        "name": "University of Klagenfurt",
+        "type": "大学"
+      },
+      {
+        "name": "NEC Laboratories Europe",
+        "type": "企业"
+      },
+      {
+        "name": "Catalan Institution for Research and Advanced Studies (ICREA)",
+        "type": "研究机构"
+      },
+      {
+        "name": "University of Zagreb",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.44390": {
+    "source": "https://arxiv.org/pdf/2612.44390v1#page=1",
+    "institutions": [
+      {
+        "name": "Southeast University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.42000": {
+    "source": "https://arxiv.org/html/2612.42000v1",
+    "institutions": [
+      {
+        "name": "The Chinese University of Hong Kong",
+        "type": "大学"
+      },
+      {
+        "name": "XPeng",
+        "type": "企业"
+      },
+      {
+        "name": "Shanghai Jiao Tong University",
+        "type": "大学"
+      },
+      {
+        "name": "Nanyang Technological University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.42579": {
+    "source": "https://arxiv.org/pdf/2612.42579v1#page=1",
+    "institutions": [
+      {
+        "name": "The World Narrative Model Team",
+        "type": "其他"
+      }
+    ]
+  },
+  "2611.38025": {
+    "source": "https://arxiv.org/html/2611.38025v1",
+    "institutions": [
+      {
+        "name": "University of California San Diego",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.43557": {
+    "source": "https://arxiv.org/html/2612.43557v1",
+    "institutions": [
+      {
+        "name": "Tsinghua University",
+        "type": "大学"
+      },
+      {
+        "name": "Ant Group",
+        "type": "企业"
+      }
+    ]
+  },
+  "2612.42213": {
+    "source": "https://arxiv.org/html/2612.42213v1",
+    "institutions": [
+      {
+        "name": "Sichuan University",
+        "type": "大学"
+      },
+      {
+        "name": "Tencent",
+        "type": "企业"
+      },
+      {
+        "name": "The Hong Kong University of Science and Technology",
+        "type": "大学"
+      },
+      {
+        "name": "Zhejiang University",
+        "type": "大学"
+      },
+      {
+        "name": "East China Normal University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.41988": {
+    "source": "https://arxiv.org/html/2612.41988v1",
+    "institutions": [
+      {
+        "name": "Tongji University",
+        "type": "大学"
+      },
+      {
+        "name": "Fudan University",
+        "type": "大学"
+      }
+    ]
+  },
+  "2612.00969": {
+    "source": "https://arxiv.org/html/2612.00969v2",
+    "institutions": [
+      {
+        "name": "University of British Columbia",
+        "type": "大学"
+      },
+      {
+        "name": "Pennsylvania State University",
+        "type": "大学"
+      },
+      {
+        "name": "California Institute of Technology",
+        "type": "大学"
+      },
+      {
+        "name": "University of Massachusetts at Amherst",
+        "type": "大学"
+      },
+      {
+        "name": "Zelos Tech",
+        "type": "企业"
+      }
+    ]
+  },
+  "2610.09254": {
+    "source": "https://arxiv.org/pdf/2610.09254v1#page=1",
+    "institutions": [
+      {
+        "name": "Stanford University",
+        "type": "大学"
+      },
+      {
+        "name": "NVIDIA",
+        "type": "企业"
+      },
+      {
+        "name": "Microsoft Research",
+        "type": "企业"
       }
     ]
   }

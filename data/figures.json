@@ -1225,8 +1225,8 @@
     "alt": "MAGE让视觉语言模型在画面里寻找尺寸可查的实物，把物体端点投回相对三维空间。系统结合真实尺寸的分布，估计整个场景的米制尺度，挑出置信度高的样本训练深度模型。"
   },
   "2612.14370": {
-    "source": "https://arxiv.org/html/2612.14370v1#S2.F2",
-    "url": "https://arxiv.org/html/2612.14370v1/figures/pipeline.png",
+    "source": "https://arxiv.org/html/2612.14370v2#S2.F2",
+    "url": "https://arxiv.org/html/2612.14370v2/figures/pipeline.png",
     "alt": "LongTermSeg3D把每个物体占用的体素记在一张共享三维地图上。新观测的颜色或深度与旧地图冲突时，系统先跟踪这个物体，等后续多帧确认它已经移走，再清除它独占的体素，保留与其他物体共用的部分。"
   },
   "2612.14935": {
@@ -2100,8 +2100,8 @@
     "alt": "SpatialAfford在已有三维点云中对齐多视角RGB-D观测，用物体间关系排除同类干扰。模型先圈出可能操作的部位，再找能看清该处的真实帧，最后从补充投影视角细化三维掩码。"
   },
   "2612.31692": {
-    "url": "https://arxiv.org/html/2612.31692v1/Introduction.png",
-    "source": "https://arxiv.org/html/2612.31692v1#Sx1.F1",
+    "url": "https://arxiv.org/html/2612.31692v2/Introduction.png",
+    "source": "https://arxiv.org/html/2612.31692v2#Sx1.F1",
     "alt": "FLaME把机器人沿途构建的RGB-D场景图和稀疏WiFi读数放进同一份分层记忆。高斯过程估计未测区域的信号及不确定性。语言模型能选择下一处测量点，也能在记忆中模拟移动信号源后再答题。"
   },
   "2612.30970": {
@@ -2695,8 +2695,8 @@
     "alt": "MoRA-World把一次真实示范写成任务程序，在新布局中重新规划动作并用物理引擎检查接触。通过检查的轨迹同时提供动作标签与多视角几何引导，视频模型据此生成同步的头部和双腕画面，供策略训练。评测时，策略读取生成画面，下一次动作再交给引擎执行。"
   },
   "2612.41293": {
-    "url": "https://arxiv.org/html/2612.41293v1/method.png",
-    "source": "https://arxiv.org/html/2612.41293v1#S1.F2",
+    "url": "https://arxiv.org/html/2612.41293v2/method.png",
+    "source": "https://arxiv.org/html/2612.41293v2#S1.F2",
     "alt": "WorldGPT执行场景程序，按相机和对象运动画出逐帧白模。生成器借助网格表面对应，把上一段画面里的纹理对齐到当前可见位置，匹配无效的区域沿用白模。训练时对文字和手部加大监督权重，以保留细小结构。"
   },
   "2612.34071": {
@@ -2725,8 +2725,8 @@
     "alt": "PanoDPG让同一组全景照片走两条路径。低分辨率经纬展开图提供整体朝向和相机位置，高分辨率立方体面恢复局部点图。少量共享标记负责在两条路径和不同面组之间交换信息，最后用估计的位姿把细节拼回统一坐标。"
   },
   "2612.40950": {
-    "url": "https://arxiv.org/html/2612.40950v1/02-transfer.png",
-    "source": "https://arxiv.org/html/2612.40950v1#S1.F2",
+    "url": "https://arxiv.org/html/2612.40950v2/02-transfer.png",
+    "source": "https://arxiv.org/html/2612.40950v2#S1.F2",
     "alt": "SIFT-4D检查每段真实视频里有多少三维轨迹覆盖运动物体，剔除运动监督不足的片段，对留下的动态轨迹加大位移损失权重。训练过程中另用验证视频检查点的位置和位移误差，按周期调节真实数据对模型更新的影响。"
   },
   "2612.41073": {
@@ -2858,5 +2858,160 @@
     "source": "https://arxiv.org/html/2612.36947v1#S3.F3",
     "url": "https://arxiv.org/html/2612.36947v1/figures/fig3.jpg",
     "alt": "图3从航拍参考点云出发，分别校正地面相机和卫星图，右侧比较配准前后的投影。"
+  },
+  "2612.41763": {
+    "source": "https://arxiv.org/html/2612.41763v1#S2.F1",
+    "url": "https://arxiv.org/html/2612.41763v1/method.png",
+    "alt": "Gate3R把同一组照片的图像特征缓存下来，分别接入和移除外部深度、位姿等先验。只有纯图像分支的平均置信度明显更高时，系统才舍弃先验，整组采用纯图像重建。"
+  },
+  "2612.42257": {
+    "source": "https://arxiv.org/html/2612.42257v1#S2.F2",
+    "url": "https://arxiv.org/html/2612.42257v1/Method.png",
+    "alt": "SLALOM从短窗RGB视频联合预测相机运动、完整物体三维框和语义向量。物体离开画面后仍留在地图上，重现时按空间距离和语义重新关联。同一物体在不同时间的观测共同约束相机轨迹和物体位置。"
+  },
+  "2612.43200": {
+    "source": "https://arxiv.org/html/2612.43200v1#S3.F2",
+    "url": "https://arxiv.org/html/2612.43200v1/figures/COS-GS-framework-two-panel.png",
+    "alt": "COS-GS先用无人机多视图重建高斯场景，按可见性、相邻视角的重复程度和语义一致性融合观测。每个高斯只存四个码字及权重。查询时用局部外观和码字共现修正文本匹配，再按目标在三维场景和当前画面的覆盖差异调整分割。"
+  },
+  "2612.42756": {
+    "source": "https://arxiv.org/html/2612.42756v1#S3.F2",
+    "url": "https://arxiv.org/html/2612.42756v1/overview.png",
+    "alt": "STAGEs用冻结的VGGT-Ω预测相机和深度，把像素投成三维高斯候选。背景跨时间合并，运动前景只在同一时刻融合。训练时平移并放大渲染窗口，让原始采样网格遮住的孔洞也产生损失。"
+  },
+  "2612.42853": {
+    "source": "https://arxiv.org/html/2612.42853v1#S2.F1",
+    "url": "https://arxiv.org/html/2612.42853v1/fig/method.jpg",
+    "alt": "AnchorGen用多台路侧相机拍到的同一辆车生成三维资产。先选与其余视图形状最一致的粗模型，只有多视图共同支持才补孔或删点。生成局部细节时，再按各视角在该位置的预测一致性融合采样速度。"
+  },
+  "2612.43412": {
+    "source": "https://arxiv.org/html/2612.43412v1#S4.F2",
+    "url": "https://arxiv.org/html/2612.43412v1/SCLR.png",
+    "alt": "SCLR在冻结的四维重建器中只解码被查询的像素行，再利用轨迹采样在通道上的线性关系，先压缩时间维度再读出少数时刻。沿时间插值时保留每个查询的参考帧，让三维轨迹从正确的位置出发。"
+  },
+  "2612.43640": {
+    "source": "https://arxiv.org/html/2612.43640v1#S3.F3",
+    "url": "https://arxiv.org/html/2612.43640v1/fig3.png",
+    "alt": "CriticHand把手部模型预测的网格渲染成深度，放回已抹去真实手部的场景深度中。冻结的视频扩散模型据此补画遮住的手，生成误差沿深度渲染过程传回手部预测头。适配完成后，推理只需原来的手部模型。"
+  },
+  "2612.08657": {
+    "source": "https://arxiv.org/pdf/2612.08657v1#page=6",
+    "url": "https://vaisr.github.io/projects/OVGGT-PP/static/images/pipeline.jpg",
+    "alt": "OVGGT++把有限缓存分给完整参考帧和筛选后的局部特征。部分早期帧固定坐标参照，其他位置优先覆盖新视角，最近帧暂缓淘汰。处理长街景时，另用重叠片段的相似变换和回环约束修正漂移。"
+  },
+  "2608.01185": {
+    "url": "https://arxiv.org/html/2608.01185v1/fig1.png",
+    "source": "https://arxiv.org/html/2608.01185v1#S1.F1",
+    "alt": "图1左侧按物体比较保留的词元，右侧展示3DZip的压缩流程。"
+  },
+  "2611.39210": {
+    "url": "https://arxiv.org/html/2611.39210v2/teaser_ivl3v_4p5pct_stack_col.png",
+    "source": "https://arxiv.org/html/2611.39210v2#S4.F3",
+    "alt": "图3展示InternVL3在4.5%参考预算下对同一问题保留的图像信息。"
+  },
+  "2610.22700": {
+    "url": "https://arxiv.org/html/2610.22700v1/fig/overview-figure.png",
+    "source": "https://arxiv.org/html/2610.22700v1#S1.F1",
+    "alt": "图1对照同一位置反复进入不同帧和投影后只占一个地面网格的两种表示。"
+  },
+  "2612.06631": {
+    "url": "https://arxiv.org/html/2612.06631v1/overview_figure.png",
+    "source": "https://arxiv.org/html/2612.06631v1#S3.F2",
+    "alt": "图2追踪柜子首次出现、写入三维记忆与后续重新进入视野的过程。"
+  },
+  "2612.42007": {
+    "url": "https://arxiv.org/html/2612.42007v1/framework.png",
+    "source": "https://arxiv.org/html/2612.42007v1#S1.F2",
+    "alt": "图2从局部场景图选组，到联合取景和抓取前核查。"
+  },
+  "2612.43410": {
+    "url": "https://arxiv.org/html/2612.43410v1/figures/imgs/justin_real_and_virtual_humans.png",
+    "source": "https://arxiv.org/html/2612.43410v1#S4.F4",
+    "alt": "图4将真实人体和虚拟人体放入同一场景，展示改变姿态后怎样重新测距。"
+  },
+  "2612.42406": {
+    "url": "https://raw.githubusercontent.com/EllenYiGe/Spatial-RSI/main/assets/overview.png",
+    "source": "https://arxiv.org/pdf/2612.42406v1#page=4",
+    "alt": "图3展示求解器如何取回流程，以及候选修改怎样通过几何检查和真实验证。"
+  },
+  "2612.04715": {
+    "url": "https://arxiv.org/html/2612.04715v1/4Sight.png",
+    "source": "https://arxiv.org/html/2612.04715v1#S1.F2",
+    "alt": "4Sight先估计暗光视频中的噪声、曝光和模糊，再按帧调整4RC的注意力特征，按图像块细化多层输出。训练时用明亮版本教模型辨认哪些区域互相对应，推理时仅凭暗光RGB片段恢复深度、相机位姿和三维点轨迹。"
+  },
+  "2611.32198": {
+    "url": "https://arxiv.org/html/2611.32198v2/architecture_cvpr.png",
+    "source": "https://arxiv.org/html/2611.32198v2#S3.F3",
+    "alt": "MoGe-4D先用粗分辨率编码整段视频。查询某帧像素后来去了哪里时，小编码器只需重读源图和缓存的两帧特征，同时给出目标时刻在两台相机坐标系下的三维位置。配对点图既可还原相机相对位姿，也能拼成物体轨迹。"
+  },
+  "2611.29838": {
+    "url": "https://arxiv.org/html/2611.29838v1/fig_network_4.png",
+    "source": "https://arxiv.org/html/2611.29838v1#S3.F2",
+    "alt": "作者把相邻两张RGB图的DA3特征和期间的亮度变化事件组合成连续特征场。查询任意中间时刻时，冻结的几何解码器直接输出深度和相机位姿。训练中还让预测的颜色变化重现传感器记录的事件，约束几何变化的时间。"
+  },
+  "2611.07902": {
+    "url": "https://arxiv.org/html/2611.07902v1/view-graph.png",
+    "source": "https://arxiv.org/html/2611.07902v1#S1.F2",
+    "alt": "XM4D把单目深度和二维轨迹按前景掩码分组。先让背景点在世界坐标下重合，求相机运动和逐帧深度尺度，再固定相机，求前景变形图各节点相对静止姿态的运动。两步都可检查优化解的最优性，恢复的几何用于初始化动态高斯渲染。"
+  },
+  "2609.37986": {
+    "url": "https://arxiv.org/html/2609.37986v1/architecture_new.png",
+    "source": "https://arxiv.org/html/2609.37986v1#S3.F2",
+    "alt": "ORMA从单目视频中挑一帧，用Hunyuan3D生成这只动物的外形，再套上SMAL+骨架。MegaSaM提供相机轨迹和深度，跨帧优化把图像语义对应到网格表面，恢复关节运动和动物在世界坐标中的位移。"
+  },
+  "2612.41679": {
+    "url": "https://arxiv.org/html/2612.41679v1/overview.png",
+    "source": "https://arxiv.org/html/2612.41679v1#S1.F2",
+    "alt": "PACE让无人机持续探索，后台用已采集的三张RGB-D图做局部对照。两份高斯模型从相同状态出发，只有一份多看一个视角。若第三个视角上的深度预测因此改善，规划器就优先让无人机转向或绕行补拍这类区域。"
+  },
+  "2612.41688": {
+    "url": "https://arxiv.org/html/2612.41688v1/overview.png",
+    "source": "https://arxiv.org/html/2612.41688v1#S3.F2",
+    "alt": "ActMVS++让视觉惯性里程计负责飞控，另用MASt3R估计关键帧之间的变换，再对着当前高斯地图调整相机，供多视图立体匹配算深度。规划器用全局锚点划分区域，局部转向过大时插入过渡视角，保留匹配需要的基线。"
+  },
+  "2612.42018": {
+    "url": "https://arxiv.org/html/2612.42018v1/figures/FIg1_system_6.png",
+    "source": "https://arxiv.org/html/2612.42018v1#S1.F1",
+    "alt": "作者用无人机实拍的图像池模拟补拍。先按区域剔除匹配不可靠的图片，只拟合目标物体的高斯，再估算各个候选视角能减少多少参数不确定性。通过改变初始覆盖密度和定位系统，检验这种选法比均匀拍摄多带来多少新视角收益。"
+  },
+  "2612.44390": {
+    "url": "https://arxiv.org/html/2612.44390v1/pipeline.png",
+    "source": "https://arxiv.org/html/2612.44390v1#S1.F2",
+    "alt": "CRISP-SLAM用冻结的π⁴从单目窗口预测深度和姿态，按静态场景视差筛掉随车运动的点，再融合全部轨迹、筛选后的轨迹和网络给出的三份旋转估计。后端联合校正轨迹与网络的系统性转角偏差，直到回环提供足够约束才更新相机内参。"
+  },
+  "2612.42000": {
+    "url": "https://arxiv.org/html/2612.42000v1/figures/fig1_assets/v2p_urban_proxy.jpg",
+    "source": "https://arxiv.org/html/2612.42000v1#S1.F1",
+    "alt": "图1局部，城市场景录像经模型简化后的代理画面。"
+  },
+  "2611.38025": {
+    "url": "https://arxiv.org/html/2611.38025v1/fig/img/ov_c_042.jpg",
+    "source": "https://arxiv.org/html/2611.38025v1#S3.F2",
+    "alt": "图2局部，引擎按角色和相机状态渲染的无纹理控制。"
+  },
+  "2612.43557": {
+    "url": "https://arxiv.org/html/2612.43557v1/VILM_Framework_Clean_Output.png",
+    "source": "https://arxiv.org/html/2612.43557v1#S1.F2",
+    "alt": "图2，目标相机的一次可见性查询同时为特征融合和关键帧投票提供输入。"
+  },
+  "2612.42213": {
+    "url": "https://arxiv.org/html/2612.42213v1/reworld_pipeline_v2.png",
+    "source": "https://arxiv.org/html/2612.42213v1#S3.F2",
+    "alt": "图2，从对应点约束深度到逐位置修复高斯渲染。"
+  },
+  "2612.41988": {
+    "url": "https://arxiv.org/html/2612.41988v1/figure2.png",
+    "source": "https://arxiv.org/html/2612.41988v1#S3.F2",
+    "alt": "图2，帧内关系和沿实例身份聚合的时间特征在门控处汇合。"
+  },
+  "2612.00969": {
+    "url": "https://arxiv.org/html/2612.00969v2/pipeline.png",
+    "source": "https://arxiv.org/html/2612.00969v2#S3.F2",
+    "alt": "图2，从单图标定到物理交互，再把首帧可见表面关联到新视角。"
+  },
+  "2610.09254": {
+    "url": "https://robo-render.github.io/static/images/fig2_model.png",
+    "source": "https://arxiv.org/pdf/2610.09254v1#page=3",
+    "alt": "图2，多视角深度、机械臂彩色掩码和语言共同控制视频生成。"
   }
 }

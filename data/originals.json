@@ -4597,12 +4597,12 @@
       }
     },
     "2612.14370": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2612.14370v1",
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.14370v2",
       "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
       "abstract": {
         "text": "objects can move or disappear",
-        "source": "https://arxiv.org/abs/2612.14370v1",
+        "source": "https://arxiv.org/abs/2612.14370v2",
         "excerpt": true
       },
       "contributions": {
@@ -4611,7 +4611,7 @@
         ],
         "status": "passage",
         "excerpt": true,
-        "source": "https://arxiv.org/html/2612.14370v1#S1.I1.i2.p1.1"
+        "source": "https://arxiv.org/html/2612.14370v2#S1.I1.i2.p1.1"
       }
     },
     "2612.14935": {
@@ -7897,19 +7897,22 @@
       }
     },
     "2612.31692": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2612.31692v1",
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.31692v2",
       "abstract": {
-        "text": "AI foundation models have significantly improved spatial reasoning over qualitative and quantitative relationships among physical objects, but many applications in robotics and sensing require reasoning about continuous spatial processes, such as temperature, gas, and radio propagation. These processes vary across space, are only partially observed through sparse measurements, and are shaped by physical structure and objects. To address this problem, we propose FLaME, which constructs a hierarchical spatial memory by combining scene context with spatial beliefs. By coupling this memory with large language models (LLMs), FLaME guides embodied decision-making and answers queries about partially observed spatial processes. To reason beyond current observations, FLaME couples this memory with a counterfactual model that predicts how the field changes under structured interventions. We also introduce FLaME-Sim, a simulator that generates diverse scenarios with ground-truth spatial fields and environment-specific Q&A pairs, and provides an embodied robotic interface for active sensing and perception measurements, reconstructing scene and spatial fields. We evaluate FLaME in both simulated and real-world experiments on static indoor WiFi fields across seven reasoning categories. In simulation, FLaME improves the overall reasoning score by 19.9 percentage points over the strongest baseline, demonstrating that grounding language in spatial memory enables embodied agents to sense, reason, and predict the effects of interventions on spatial processes.",
-        "source": "https://arxiv.org/abs/2612.31692v1"
+        "text": "AI foundation models have significantly improved spatial reasoning",
+        "source": "https://arxiv.org/abs/2612.31692v2",
+        "excerpt": true
       },
       "contributions": {
         "items": [
-          "To resolve these core limitations, we propose a novel framework termed FLaME, which structures hierarchical spatial memory as a scene graph paired with continuous spatial field beliefs computed via Gaussian Processes and couples this memory with a counterfactual model to predict field dynamics under structural interventions, as shown in Fig. 1. Furthermore, FLaME closes the embodied reasoning loop by enabling the LLM to select information-theoretic sensing actions that reduce uncertainty and gather the evidence needed to answer the user’s query. Because training this framework requires tightly coupling continuous latent fields with natural language, exposing a critical lack of ground-truth training data, we also developed FLaME-Sim, an embodied simulation engine that can generate WiFi signal fields in diverse indoor environments with deterministic Q&A pairs to enable supervised learning. Furthermore, we validate FLaME through extensive simulations and real-world WiFi experiments, demonstrating significant improvements in reasoning accuracy and sensing efficiency over supervised baselines."
+          "To resolve these core limitations, we propose a novel framework termed FLaME"
         ],
-        "source": "https://arxiv.org/html/2612.31692v1#Sx1.p3.1",
-        "status": "passage"
-      }
+        "source": "https://arxiv.org/html/2612.31692v2#Sx1.p3.1",
+        "status": "passage",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
     },
     "2612.30970": {
       "version": "arXiv v1",
@@ -10094,19 +10097,19 @@
       }
     },
     "2612.41293": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2612.41293v1",
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.41293v2",
       "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
       "abstract": {
         "text": "Executable 3D worlds provide a controllable interface for video synthesis,",
-        "source": "https://arxiv.org/abs/2612.41293v1",
+        "source": "https://arxiv.org/abs/2612.41293v2",
         "excerpt": true
       },
       "contributions": {
         "items": [
-          "We propose WorldGPT, a geometry-grounded video synthesis framework that combines region-aware structural supervision"
+          "We propose WorldGPT, a geometry-grounded video synthesis framework"
         ],
-        "source": "https://arxiv.org/html/2612.41293v1#S1.I1.i2.p1",
+        "source": "https://arxiv.org/html/2612.41293v2#S1.I1.i2.p1",
         "status": "passage",
         "excerpt": true
       }
@@ -10202,19 +10205,19 @@
       }
     },
     "2612.40950": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2612.40950v1",
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.40950v2",
       "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
       "abstract": {
         "text": "Robust 4D reconstruction and tracking are crucial for understanding the dynamic world.",
-        "source": "https://arxiv.org/abs/2612.40950v1",
+        "source": "https://arxiv.org/abs/2612.40950v2",
         "excerpt": true
       },
       "contributions": {
         "items": [
           "We combine online window filtering with motion-focused displacement learning"
         ],
-        "source": "https://arxiv.org/html/2612.40950v1#S1.I1.i2.p1.1",
+        "source": "https://arxiv.org/html/2612.40950v2#S1.I1.i2.p1.1",
         "status": "passage",
         "excerpt": true
       }
@@ -10684,6 +10687,581 @@
         "source": "https://arxiv.org/html/2612.36947v1#S1.p6",
         "status": "passage",
         "excerpt": true
+      }
+    },
+    "2612.41763": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.41763v1",
+      "abstract": {
+        "text": "Feed-forward 3D reconstructors increasingly accept optional geometric priors",
+        "source": "https://arxiv.org/abs/2612.41763v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "status": "passage",
+        "items": [
+          "we propose Gate3R, a training-free confidence gate"
+        ],
+        "source": "https://arxiv.org/html/2612.41763v1#S1.p5.1",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2612.42257": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.42257v1",
+      "abstract": {
+        "text": "Feed-forward 3D reconstruction models estimate camera motion and scene geometry from RGB video, but typically lack persistent representations of individual objects. We present SLALOM, a streaming RGB-only system for joint camera localization and persistent, metric-scale object mapping. At its core is a jointly trained multi-view transformer that predicts camera poses, amodal 3D cuboids, and semantic embeddings from short video windows. Local detections are integrated into a persistent object map, where repeated observations of the same objects introduce long-range constraints into an incremental camera-object factor graph. Joint optimization refines both camera trajectories and object geometry, allowing object mapping and localization to reinforce one another. On CA-1M, SLALOM achieves 20.7 AP15 and 14.2 AP25 for full-scene object mapping, outperforming MapDet3D, which achieves 16.5 AP15 and 10.6 AP25 and uses ground-truth camera poses. On ScanNetV2, SLALOM achieves an absolute trajectory error of 10.2 cm after Sim(3) alignment and 16.9 cm after scale-preserving SE(3) alignment, while simultaneously constructing a persistent object map. Ablations demonstrate that joint refinement and long-range object association improve both mapping and localization. Project page: this https URL.",
+        "source": "https://arxiv.org/abs/2612.42257v1"
+      },
+      "contributions": {
+        "items": [
+          "A jointly trained multi-view model that predicts metric camera motion, amodal 3D cuboids, and semantic embeddings directly from short RGB video windows, without externally supplied camera parameters or depth.",
+          "A persistent, metric-scale object mapping framework that exploits long-range object associations to jointly refine camera poses and object geometry through incremental factor graph optimization.",
+          "Competitive RGB-only object mapping and camera localization, outperforming pose-assisted RGB mapping methods on CA-1M and achieving trajectory estimation accuracy comparable to recent streaming reconstruction and SLAM methods on ScanNetV2."
+        ],
+        "source": "https://arxiv.org/html/2612.42257v1#S1.I1",
+        "status": "explicit"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "2612.43200": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.43200v1",
+      "abstract": {
+        "text": "Open-vocabulary 3D scene understanding allows users to locate objects in reconstructed scenes through natural-language queries.",
+        "source": "https://arxiv.org/abs/2612.43200v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We select visible observations by rendering contribution"
+        ],
+        "source": "https://arxiv.org/html/2612.43200v1#S1.I1",
+        "status": "explicit",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2612.42756": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.42756v1",
+      "abstract": {
+        "text": "Free-viewpoint exploration of dynamic scenes requires temporally faithful reconstruction and coherent appearance under viewpoint changes.",
+        "source": "https://arxiv.org/abs/2612.42756v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce STAGEs, a unified feed-forward model"
+        ],
+        "source": "https://arxiv.org/html/2612.42756v1#S1.I1",
+        "status": "explicit",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2612.42853": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.42853v1",
+      "abstract": {
+        "text": "Acquiring dense multi-view scans of individual vehicles is costly and time-consuming.",
+        "source": "https://arxiv.org/abs/2612.42853v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce AnchorGen, a framework for generating 3D vehicle assets from sparse roadside observations."
+        ],
+        "source": "https://arxiv.org/html/2612.42853v1#S1.I1",
+        "status": "explicit",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2612.43412": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.43412v1",
+      "abstract": {
+        "text": "Feed-forward 4D reconstruction models infer scene geometry and motion from video in a single pass, yet evaluating trajectory fields densely across pixels and timestamps remains computationally expensive. We present SCLR, a training-free, plug-and-play framework for Structure-Constrained Low-Rank Temporal Reconstruction in frozen feed-forward 4D models. SCLR first applies Query Support Aware Exact Computation (QSE) to evaluate the trajectory decoder only at queried pixels while preserving the dense output layout. It then uses Chebyshev Temporal Rank Reduction (CTR) to compute exact projected coefficients at sparse anchors using DTSH's channel-wise linearity, and reconstructs intermediate timestamps with piecewise-linear interpolation. Finally, Geometry Preserving SE(3) Temporal Reconstruction (GSR) interpolates anchor poses on SE(3) and maps them back to 3D point trajectories. Experiments across multiple datasets show that SCLR reduces inference time and memory while maintaining reconstruction quality; SE(3) temporal-anchor reconstruction also transfers to other feed-forward 4D models.",
+        "source": "https://arxiv.org/abs/2612.43412v1"
+      },
+      "contributions": {
+        "items": [
+          "We present SCLR as a training-free, plug-and-play framework for accelerating various frozen feed-forward 4D models without changing their pretrained weights.",
+          "We introduce QSE and CTR to exploit query row separability and DTSH’s channel-wise linearity, enabling exact spatial pruning and temporal rank reduction at selected anchors.",
+          "We develop GSR to interpolate sparse anchor poses on SE(3) while preserving each query’s reference frame, and evaluate the reconstruction across OmniX, 4RC, and Any4D."
+        ],
+        "source": "https://arxiv.org/html/2612.43412v1#S1.I1",
+        "status": "explicit"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "2612.43640": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.43640v1",
+      "abstract": {
+        "text": "We propose CriticHand, a method for learning 3D hand reconstruction from unlabeled video by exploiting the spatial understanding of video diffusion models. Existing hand reconstruction models rely heavily on large-scale datasets acquired with specialized capture systems or annotated through costly manual effort and optimization. Annotation inaccuracies and differences across capture setups can limit their generalization. We show that a frozen video diffusion model conditioned on the predicted hands can serve as a differentiable critic that is sensitive to both the 2D location and the depth of a hand: a hand at an incorrect position or depth makes the diffusion output inconsistent with the observed scene, increasing the model's flow-matching loss on the observed video. Using this signal to supervise MANO parameters requires a differentiable connection between the predicted hand geometry and the video diffusion model. We therefore render depth maps of the predicted hand meshes, composite them with estimated scene depth, and use the resulting depth control video to condition the frozen model. Gradients of the flow-matching loss then propagate through the renderer into the hand reconstruction model, enabling training without hand annotations. With just one hour of unlabeled egocentric video, CriticHand improves state-of-the-art off-the-shelf hand reconstruction models, reducing camera-space 3D hand error by 33-74% and also improving performance on a domain unseen during adaptation. Joint training with labeled data from existing datasets further improves performance on the unlabeled domains while largely preserving accuracy on the labeled ones.",
+        "source": "https://arxiv.org/abs/2612.43640v1"
+      },
+      "contributions": {
+        "items": [
+          "A video diffusion critic for 3D hands. We turn a frozen video diffusion model into a differentiable critic through masked video reconstruction conditioned on rendered hand depth, enabling any feed-forward MANO-based model to learn from video without hand annotations.",
+          "What makes the critic work. We characterize its sensitivity to hand position, depth and finger pose, show that it responds to the control only at high noise levels, and find that it works best when frozen and when hands the initial model misses are recovered.",
+          "Evidence across models and settings. Across three state-of-the-art models and three target domains, one hour of unlabeled video reduces camera-space hand error by 33–74%. CriticHand outperforms the evaluated label-free baselines and complements labeled supervision."
+        ],
+        "source": "https://arxiv.org/html/2612.43640v1#S1.I1",
+        "status": "explicit"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "2612.08657": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.08657v1",
+      "abstract": {
+        "text": "Reconstructing 3D geometry from streaming video requires continuous inference under bounded resources",
+        "source": "https://arxiv.org/abs/2612.08657v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We present OVGGT++, a training-free online streaming framework"
+        ],
+        "source": "https://arxiv.org/html/2612.08657v1#S1.p5.1",
+        "status": "explicit",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2608.01185": {
+      "source": "https://arxiv.org/html/2608.01185v1",
+      "version": "arXiv v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "projecting 2D visual features into world coordinates",
+        "source": "https://arxiv.org/abs/2608.01185v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We empirically reveal a severe object-level token imbalance induced by projection based multi-view aggregation"
+        ],
+        "source": "https://arxiv.org/html/2608.01185v1#S1.I1",
+        "status": "explicit",
+        "excerpt": true
+      }
+    },
+    "2611.39210": {
+      "source": "https://arxiv.org/html/2611.39210v2",
+      "version": "arXiv v2",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Multi-view 3D question answering requires vision-language models (VLMs) to process thousands of visual tokens from overlapping views. Pruning before joint question-scene processing can discard necessary evidence, while postponing selection increases the cost of early language-model layers. We find that question-to-visual attention provides weak object localization in early layers and becomes more informative in later layers. This motivates CORA, a training-free framework that coordinates compression at three complementary locations: within the vision encoder, before the language model, and within its later layers. First, depth and camera poses identify repeated surface observations, allowing pruning within the vision encoder. The resulting savings fund a larger early language-model context that preserves diverse scene evidence. Second, spatial coverage and representative selection populate this context with tokens capturing distinct scene regions and visual features. Third, after question-scene interaction, attention selects the evidence retained for later layers. The first two stages depend only on the scene and can be reused across questions. Across four VLM backbones and three 3D benchmarks, CORA achieves the highest score in 43 of 48 settings. At reference budgets of 4-4.5\\%, it retains 95.7\\% of full-token performance at matched encoder-plus-prefill FLOPs, compared with 87.6\\% for the strongest baseline. CORA also achieves a $3.58\\times$ time-to-first-token speedup under scene reuse and transfers to video question answering.",
+        "source": "https://arxiv.org/abs/2611.39210v2"
+      },
+      "contributions": {
+        "items": [
+          "We analyze the evolution of question-to-visual attention in multi-view 3D reasoning and show that later layers localize queried objects more reliably than early layers, motivating delayed question-conditioned pruning.",
+          "We introduce CORA, a training-free framework that combines geometric redundancy removal, representative scene selection, and question-conditioned pruning to allocate computation across the vision encoder and language model.",
+          "We demonstrate consistent improvements across four VLM backbones and three 3D benchmarks, together with measured inference speedups and transfer to two video benchmarks."
+        ],
+        "source": "https://arxiv.org/html/2611.39210v2#S1.I1",
+        "status": "explicit"
+      }
+    },
+    "2610.22700": {
+      "source": "https://arxiv.org/html/2610.22700v1",
+      "version": "arXiv v1",
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "abstract": {
+        "text": "embodied spatial reasoning requires organizing them in space.",
+        "source": "https://arxiv.org/abs/2610.22700v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "A parameter-free BEV tokenization interface for video MLLMs."
+        ],
+        "source": "https://arxiv.org/html/2610.22700v1#S1.I1",
+        "status": "explicit",
+        "excerpt": true
+      }
+    },
+    "2612.06631": {
+      "source": "https://arxiv.org/html/2612.06631v1",
+      "version": "arXiv v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "The promise of a world model is that anything it generates becomes part of a growing world that stays consistent when revisited. Existing video world models can recall what they observed, yet often fail to recover what they generated themselves, reinventing the scene when the camera returns. We present Ithaca, a video world model that makes its own generations part of a persistent 3D memory. Ithaca maintains a growing 3D representation of everything it has observed or generated. Its points carry RGB appearance and features from a geometry foundation model, both splatted into each target view to condition generation. Generated keyframes are written at the commanded camera poses into regions the memory does not yet cover, so the memory grows without overwriting observed content. On RealEstate10K, Ithaca outperforms four of five baselines in image fidelity on every protocol they run, and it ranks first among video models on R2M-Bench and second on WorldMemBench. Existing benchmarks score revisits of generated regions without ground truth, or returns to ground truth over short loops. We therefore introduce Journey, which does both on one long path: the camera explores unseen regions, revisits the content it generated there, and returns to its starting view. On Journey, Ithaca revisits generated content with 32% lower error than the closest prior 3D-memory model and returns home 5.1 dB closer to the ground truth.",
+        "source": "https://arxiv.org/abs/2612.06631v1"
+      },
+      "contributions": {
+        "items": [
+          "We propose to use a 3D memory that stores the position, color and a feature vector for each 3D Gaussian (Secs. 3.1 and 3.3).",
+          "A video generator is trained to follow the splatting result of this memory, with a novel segment hand-off that removes the jump at segment boundaries (Secs. 3.4 and 3.5).",
+          "Journey, a long-horizon benchmark of 585 frames in eight segments that tests video consistency with a camera path that returns to the initial location (Sec. 4).",
+          "Ithaca outperforms all similar-sized models on RealEstate10K and R2M-Bench, and is at second place on WorldMemBench. On Journey, Ithaca outperforms Spatia by 5.1 dB in PSNR and GEN3C by a significant 12% in LPIPS, while generating about 1.8× faster."
+        ],
+        "source": "https://arxiv.org/html/2612.06631v1#S1.I1",
+        "status": "explicit"
+      }
+    },
+    "2612.42007": {
+      "source": "https://arxiv.org/html/2612.42007v1",
+      "version": "arXiv v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Real-world environments are often densely cluttered",
+        "source": "https://arxiv.org/abs/2612.42007v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We integrate spatial grounding into task planning."
+        ],
+        "source": "https://arxiv.org/html/2612.42007v1#S1.I1",
+        "status": "explicit",
+        "excerpt": true
+      }
+    },
+    "2612.43410": {
+      "source": "https://arxiv.org/html/2612.43410v1",
+      "version": "arXiv v1",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "abstract": {
+        "text": "Existing work studies scene geometry and human motion largely in isolation.",
+        "source": "https://arxiv.org/abs/2612.43410v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "the first persistent RGB-based 3D memory integrating dynamic articulated humans into scene graphs"
+        ],
+        "source": "https://arxiv.org/html/2612.43410v1#S1.I1.i2.p1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.42406": {
+      "source": "https://arxiv.org/pdf/2612.42406v1",
+      "version": "arXiv v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "abstracting a scene into a mental model",
+        "source": "https://arxiv.org/abs/2612.42406v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "a harness that evolves recursively for agentic spatial reasoning through prompt and efficient geometric feedback."
+        ],
+        "source": "https://arxiv.org/pdf/2612.42406v1#page=3",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.04715": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.04715v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Feed-forward 4D reconstruction remains vulnerable to low light, particularly in 3D tracking. Although enhancement can improve visibility and depth estimation, it does not consistently restore accurate camera poses or 3D trajectories. We therefore introduce 4Sight, a parameter-efficient framework that adapts a pretrained 4D reconstruction model (4RC) to low-light videos while keeping its backbone and prediction heads frozen. With only 9.6M trainable parameters, 4Sight combines a Degradation-Conditioned Encoder (DCE), integrating low-rank updates with degradation-conditioned feature modulation, and Feature Refinement (FR) that refines the features read by the prediction heads. We further propose Clean-Twin Distillation, which transfers feature relations, camera geometry, and 3D motion from a frozen clean-video teacher, alongside ground-truth depth supervision. Across ten benchmarks, 4Sight reduces 4RC's tracking error by 28-45% and pose error by 29%. On real low-light data, it reduces pose error by 39%, while a two-stage enhancement-and-reconstruction pipeline worsens it.",
+        "source": "https://arxiv.org/abs/2612.04715v1"
+      },
+      "contributions": {
+        "items": [
+          "To the best of our knowledge, 4Sight is the first feed-forward low-light 4D reconstruction method that jointly recovers video depth, camera pose, and 3D point trajectories from low-light RGB video.",
+          "We design a parameter-efficient adaptation framework that combines a Degradation-Conditioned Encoder (DCE) with Feature Refinement (FR). DCE integrates low-rank attention updates with frame-wise degradation conditioning, while FR enables spatially varying, content-dependent refinement of features.",
+          "We introduce Clean-Twin Distillation, which transfers relational feature information, camera geometry, and 3D motion from a pretrained clean-video teacher to guide low-light adaptation."
+        ],
+        "source": "https://arxiv.org/html/2612.04715v1#S1.I1",
+        "status": "explicit"
+      }
+    },
+    "2611.32198": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2611.32198v2",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Reconstructing dynamic scenes from RGB video requires reasoning about both 3D geometry and motion across viewpoints, yet existing methods either split reconstruction and tracking into fragmented pipelines or face prohibitive dense spatiotemporal decoding costs. We introduce MoGe-4D, a feed-forward framework that unifies geometry and motion prediction via ordered queries of paired allocentric and egocentric dynamic point maps. Each query maps source pixels to a target time simultaneously in both camera frames, resolving relative camera pose in closed form while flexibly serving depth, dynamic registration, and dense 3D tracking. For efficient dense querying, MoGe-4D decouples scene modeling from query decoding: a high-capacity context encoder caches coarse global spatiotemporal features once, while a lightweight query encoder rapidly decodes dense point maps at flexible resolutions. Furthermore, as supervising dense 4D queries demands continuous 3D correspondences whose raw trajectory storage is prohibitive, we introduce RigIDTrack, a synthetic data pipeline and dataset that compresses surface dynamics into rigidity-regularized affine bodies, recovering exact arbitrary-frame 3D trajectories with $\\sim15\\%$ storage overhead over RGB-D video. Across diverse benchmarks, MoGe-4D achieves state-of-the-art dense 3D tracking, matches dedicated 3D foundation models in reconstruction, and runs substantially faster than prior 4D baselines.",
+        "source": "https://arxiv.org/abs/2611.32198v2"
+      },
+      "contributions": {
+        "source": "https://arxiv.org/html/2611.32198v2#S1.p3",
+        "items": [
+          "We introduce MoGe-4D, a feed-forward framework that realizes these goals through a unified query interface and a dual-encoder architecture (Fig. 2). Given an unposed video, an ordered source–target frame query predicts paired allocentric and egocentric point maps, locating source-frame pixels at the target time in the source and target camera coordinate systems, respectively (Fig. 2, left). Pairing both maps within a query directly captures dynamic geometry and relative camera pose, while varying source–target query combinations covers video depth estimation, multiview dynamic registration, and dense 3D tracking (Fig. 2, middle). To keep dense evaluation tractable, we decouple scene modeling from query decoding via a context–query dual encoder (Fig. 2, right): a high-capacity context encoder runs once at coarse resolution to cache global spatiotemporal features, while a lightweight query encoder re-encodes source images at flexible resolutions to decode dense point maps. This design amortizes global video computation across queries and decouples output resolution from the context backbone at high throughput."
+        ],
+        "status": "passage"
+      }
+    },
+    "2611.29838": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2611.29838v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "convert a video sequence into frames of registered point clouds",
+        "source": "https://arxiv.org/abs/2611.29838v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "source": "https://arxiv.org/html/2611.29838v1#S1.I1.i1.p1",
+        "items": [
+          "We propose event-guided latent feature interpolation, a framework for continuous-time 4D reconstruction"
+        ],
+        "status": "explicit",
+        "excerpt": true
+      }
+    },
+    "2611.07902": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2611.07902v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Accurate 4D reconstruction remains challenging: jointly estimating camera motion, scene geometry, and non-rigid deformation entails highly nonconvex optimization, making global optimality difficult to guarantee. We present XM4D, a framework for accurate and efficient 4D reconstruction built upon certifiably globally optimal geometric optimization. By separating the estimation of camera motion from non-rigid deformation, we formulate both stages as structured quadratically constrained quadratic programs (QCQP) that admit semidefinite programming (SDP) relaxations and verifiable global optimality certificates. For camera motion estimation, we lift static point tracks into 3D using foundational depth prediction models and formulate a scaled bundle adjustment problem that jointly estimates camera poses, depth scales, and static landmarks. By analytically eliminating translations and landmarks, we reduce the problem to a QCQP over scaled rotations. For non-rigid reconstruction, we represent dynamic motion using an embedded deformation graph (EDG) and show that its tracking, rigidity, and temporal regularization objectives similarly reduce to a rotation-only QCQP. Both problems admit SDP relaxations that we solve efficiently with a GPU-accelerated Burer-Monteiro solver based on Riemannian optimization. The recovered geometry further initializes dynamic Gaussian splatting for photometric refinement. Extensive experiments across seven benchmarks demonstrate accurate camera motion estimation on both static and dynamic scenes, efficient optimization that scales to thousands of frames, and state-of-the-art novel-view rendering quality.",
+        "source": "https://arxiv.org/abs/2611.07902v1"
+      },
+      "contributions": {
+        "items": [
+          "For static reconstruction, we build on the QCQP–SDP–BM framework of our conference version, XM [20], retaining its efficient optimization and global optimality certificates. We introduce a uniform sphere constraint that resolves the scale ambiguity without anchoring any individual frame.",
+          "For dynamic reconstruction, we design an EDG-based non-rigid reconstruction formulation that incorporates tracking, rigidity, and temporal smoothness into a structured QCQP. This formulation admits the same globally certifiable optimization framework.",
+          "We build XM4D, an accurate and efficient 4D reconstruction pipeline that combines certifiable geometric optimization with dynamic Gaussian splatting. Extensive experiments across seven benchmarks demonstrate leading camera accuracy, fast and scalable optimization, and the best average novel-view rendering performance on all three dynamic benchmarks (DyCheck, NVIDIA, and Syn4D)."
+        ],
+        "source": "https://arxiv.org/html/2611.07902v1#S1.I1",
+        "status": "explicit"
+      }
+    },
+    "2609.37986": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2609.37986v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Recovering articulated 4D representations of animals from monocular videos remains challenging",
+        "source": "https://arxiv.org/abs/2609.37986v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "source": "https://arxiv.org/html/2609.37986v1#S1.p5",
+        "items": [
+          "We further introduce PAW4D, a synthetic multi-species benchmark with ground-truth geometry and camera motion"
+        ],
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.41679": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.41679v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Active reconstruction with UAVs requires informative observations within limited flight time.",
+        "source": "https://arxiv.org/abs/2612.41679v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "source": "https://arxiv.org/html/2612.41679v1#S1.I1.i2.p1",
+        "items": [
+          "We introduce an asynchronous local Gaussian proxy that measures regional responses to additional supervision"
+        ],
+        "status": "explicit",
+        "excerpt": true
+      }
+    },
+    "2612.41688": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.41688v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Active scene reconstruction",
+        "source": "https://arxiv.org/abs/2612.41688v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "source": "https://arxiv.org/html/2612.41688v1#S1.I1.i2.p1",
+        "items": [
+          "We introduce a dual-stream pose estimation scheme that uses onboard visual-inertial odometry for flight control and metric alignment."
+        ],
+        "status": "explicit",
+        "excerpt": true
+      }
+    },
+    "2612.42018": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.42018v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Active 3D reconstruction of physical objects",
+        "source": "https://arxiv.org/abs/2612.42018v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "source": "https://arxiv.org/html/2612.42018v1#S1.p5",
+        "items": [
+          "we evaluate how the density of the structured initialization flight affects the margin left for active trajectory adaptation."
+        ],
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.44390": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.44390v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "monocular localization without camera calibration",
+        "source": "https://arxiv.org/abs/2612.44390v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "source": "https://arxiv.org/html/2612.44390v1#S1.I1.i2.p1",
+        "items": [
+          "We design a label-free, traffic-robust rotation module that combines depth-guided static parallax filtering with three-stream rotation consensus."
+        ],
+        "status": "explicit",
+        "excerpt": true
+      }
+    },
+    "2612.42000": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.42000v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Code World Models use executable 3D programs to control video generation",
+        "source": "https://arxiv.org/abs/2612.42000v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "translates both real footage and gameplay into low-poly proxies in eight native denoising steps."
+        ],
+        "source": "https://arxiv.org/html/2612.42000v1#S1.I1",
+        "status": "explicit",
+        "excerpt": true
+      }
+    },
+    "2612.42579": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.42579v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Long-form video production is inherently iterative.",
+        "source": "https://arxiv.org/abs/2612.42579v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce Polyphony, an agentic system for spatiotemporal orchestration of programmatic rendering (Code) and video synthesis (Pixel)."
+        ],
+        "source": "https://arxiv.org/html/2612.42579v1#S1.p4.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2611.38025": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2611.38025v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Rendering a game simulation into game-quality video with a generative model",
+        "source": "https://arxiv.org/abs/2611.38025v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "a streaming renderer for multi-character interaction behind a game engine"
+        ],
+        "source": "https://arxiv.org/html/2611.38025v1#S1.p6.1",
+        "status": "explicit",
+        "excerpt": true
+      }
+    },
+    "2612.43557": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.43557v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Video world models use explicit 3D memory to preserve spatial consistency across generated views.",
+        "source": "https://arxiv.org/abs/2612.43557v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose VILM, a voxel-indexed latent memory"
+        ],
+        "source": "https://arxiv.org/html/2612.43557v1#S1.I1",
+        "status": "explicit",
+        "excerpt": true
+      }
+    },
+    "2612.42213": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.42213v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a camera-conditioned feed-forward 3D reconstruction model through patch-wise depth alignment (TerraAlign) to reduce cross-view surface separation and establish a coherent scene scaffold. A tailored feed-forward Gaussian predictor (TerraInit) then initializes scene attributes to improve rendering at novel viewpoints while preserving the recovered geometry. For scene refinement, our location-wise scene-welding strategy (3D Spot-Welding) samples scene locations one at a time. At each location, we render directional views spanning the surroundings and restore them with a single-step, reference-conditioned diffusion transformer (TerraFix). We keep the restored targets fixed and perform multiple Gaussian updates to consolidate local texture details before moving on. Experiments on 50 scenes show higher mean visual-quality and aesthetic scores and lower mean tracking and flow-cycle errors than the compared reconstruction baselines. Ablation studies support the roles of depth alignment and learned initialization, while target reuse reduces restoration calls relative to per-step refresh. Project page: this https URL",
+        "source": "https://arxiv.org/abs/2612.42213v1"
+      },
+      "contributions": {
+        "items": [
+          "Patch-wise depth alignment (TerraAlign) to reconcile geometric inconsistencies across views and establish a reliable scene scaffold.",
+          "Tailored FFGS predictor (TerraInit) to improve initial novel-view Gaussian renders while preserving geometry.",
+          "Location-wise welding strategy (3D Spot-Welding with TerraFix) to integrate restored details into the shared scene location by location via repeated updates."
+        ],
+        "source": "https://arxiv.org/html/2612.42213v1#S1.I1",
+        "status": "explicit"
+      }
+    },
+    "2612.41988": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.41988v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "temporally consistent multi object 4D scenes from a monocular video",
+        "source": "https://arxiv.org/abs/2612.41988v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We formulate monocular multi-object 4D modeling as observation-conditioned generative 4D reconstruction and propose CoMO4D"
+        ],
+        "source": "https://arxiv.org/html/2612.41988v1#S1.I1",
+        "status": "explicit",
+        "excerpt": true
+      }
+    },
+    "2612.00969": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.00969v2",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Scaling robot learning requires large amounts of visual experience paired with robot actions, yet collecting such data in the real world is costly and difficult to scale. Physics simulators offer controllable interactions and accurate dynamics, while foundation video models provide powerful priors for photorealistic generation. However, translating simulated interactions into realistic videos remains challenging, as generated appearance can drift from physical states, particularly under object motion, occlusion, and novel viewpoints. We introduce WorldLifter, a physics-grounded video generation framework that transforms a single real-world image into diverse, action-controllable robot interaction videos. An agent-driven pipeline reconstructs task-relevant objects for physical simulation, while a foundation video model renders their interactions without requiring a complete 3D scene. By grounding visual appearance in simulated geometry through 3D anchors, entity-centric scene memory, and cross-view attention, WorldLifter achieves accurate physical control and consistent visual generation across motion and unseen viewpoints. Experiments show that WorldLifter achieves superior physical accuracy and visual consistency over existing video generation methods. More importantly, policies trained from scratch and pretrained agents both benefit from WorldLifter-generated experience, achieving improved real-world performance and substantially outperforming conventional simulation and video generation baselines.",
+        "source": "https://arxiv.org/abs/2612.00969v2"
+      },
+      "contributions": {
+        "items": [
+          "We propose WorldLifter, a physics-grounded video generation framework that produces photorealistic, physically accurate, and action-controllable videos from a single real-world image, substantially outperforming existing video generation methods.",
+          "We demonstrate that WorldLifter-generated videos enable training robot policies from scratch without real-world demonstrations, achieving zero-shot transfer to physical robots. We further show that powerful pretrained agents can improve their manipulation strategies through generated experience without updating model parameters.",
+          "We provide empirical evidence that visual fidelity is critical for robot policy learning. Despite achieving high success rates in simulation, policies trained on conventional simulator renderings struggle in the real world, whereas training with WorldLifter-generated videos substantially improves real-world performance."
+        ],
+        "source": "https://arxiv.org/html/2612.00969v2#S1.I1",
+        "status": "explicit"
+      }
+    },
+    "2610.09254": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/pdf/2610.09254v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Simulation enables large-scale, low-cost robot data generation, but policies trained in simulation often fail to transfer to the real world due to the sim-to-real visual discrepancies. Existing approaches often rely on intermediate representations, which can discard rich semantic information or require additional perception modules at deployment. We address this visual sim-to-real gap with RoboRender, a framework that converts simulated trajectories into photorealistic RGB videos for policy learning. RoboRender trains a robot-oriented video generation model conditioned on simulated depth videos, language instructions, and robot RGB mask videos, preserving simulator geometry, robot motion, and action labels while synthesizing realistic textures, backgrounds, and distractors. The generated RGB videos are paired with simulator-provided states and actions to train policies for zero-shot real-world deployment. On robot video test sets, our video model outperforms depth-conditioned video generation baselines in generation quality. In real-world experiments across pick-and-place, articulated-object manipulation, and mobile manipulation tasks, policies trained on RoboRender-generated data achieve a 71% average success rate, outperforming raw simulation renderings and conventional visual domain randomization by approximately 7.1x and 3.6x, respectively. We further show that policy performance improves with more generated videos per simulation trajectory, increasing opening-task success by 65 percentage points. These results demonstrate that generative video rendering mitigates the visual sim-to-real gap for zero-shot policy transfer. Project website: this https URL.",
+        "source": "https://arxiv.org/abs/2610.09254v1"
+      },
+      "contributions": {
+        "items": [
+          "We introduce RoboRender, a framework that converts simulated trajectories into photorealistic RGB demonstrations for zero-shot visual sim-to-real policy transfer.",
+          "We develop a robot-oriented video generation model conditioned on depth, language, and robot masks for grounded, controllable, and embodiment-aware video synthesis.",
+          "Real-robot experiments indicate that RoboRender enables significantly stronger zero-shot sim-to-real transfer than policies trained on raw simulation or conventional visual domain randomization, across pick-and-place, articulated-object manipulation, and mobile manipulation tasks."
+        ],
+        "status": "explicit",
+        "source": "https://arxiv.org/pdf/2610.09254v1#page=2"
       }
     }
   }
