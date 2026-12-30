@@ -5731,20 +5731,20 @@
       }
     },
     "2612.22951": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2612.22951v1",
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.22951v2",
       "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
       "abstract": {
         "text": "keep evolving outside the current view",
-        "source": "https://arxiv.org/abs/2612.22951v1",
+        "source": "https://arxiv.org/abs/2612.22951v2",
         "excerpt": true
       },
       "contributions": {
         "items": [
           "We present JiT-World, an agentic world model"
         ],
+        "source": "https://arxiv.org/html/2612.22951v2#S1.I1.i1.p1.1",
         "status": "passage",
-        "source": "https://arxiv.org/html/2612.22951v1#S1.I1.i1.p1.1",
         "excerpt": true
       }
     },
@@ -11262,6 +11262,649 @@
         ],
         "status": "explicit",
         "source": "https://arxiv.org/pdf/2610.09254v1#page=2"
+      }
+    },
+    "2612.45348": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.45348v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is itself part of the task. To evaluate the full pipeline, we introduce CodeWorld-Bench, which pairs recordings of the intended shots with editable reference programs across six task families. Each program renders a common guide for comparing generators on the same shot. Replay shows which requested actions occur and what the camera captures at sampled times. We assess the final video separately for task satisfaction and fidelity to the guide. Our evaluation covers 12 coding agent configurations and ten video generators. For the six generators that support direct generation, the pipeline with untextured agent-built guides raises the mean task score by 25.17 points out of 100, about two thirds of the gain with reference guides. Generators also reproduce errors in the plans they follow. We change one event in each of ten reference programs while keeping the request fixed. Across four generators, we detect the specified violation in 31 of 40 videos from edited guides and in none of the 40 controls.",
+        "source": "https://arxiv.org/abs/2612.45348v1"
+      },
+      "contributions": {
+        "items": [
+          "We present CodeWorld-Bench, a benchmark for the full code-to-video pipeline. By pairing reference recordings with editable scene programs, we evaluate scene construction, synthesis under a common plan, and end-to-end generation on the same requests.",
+          "We develop an event-level evaluation protocol that traces requested actions through program execution, rendering, and video synthesis. We use program replay to distinguish execution errors from limited visibility and single-event edits to reveal when guide fidelity conflicts with task satisfaction.",
+          "We quantify end-to-end gains over direct generation across task families. In a controlled comparison with two generators, restoring scene dynamics along a fixed camera path improves primary-event scores for both."
+        ],
+        "source": "https://arxiv.org/html/2612.45348v1#S1.I1.i1.p1.1",
+        "status": "explicit"
+      }
+    },
+    "2612.45052": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.45052v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "We aim to reconstruct scene-scale low-poly meshes with semantics from posed multi-view images. Existing low-poly mesh generators take a point cloud or a single image of an object, and extending them to multi-view scenes requires multi-stage pipelines or slow mesh extraction. Labeling the generated meshes with existing 2D or 3D segmentation methods can accumulate errors, since the labels may not follow the low-poly faces. We propose T3ssera, which directly generates the vertices and edges of a low-poly mesh and the semantics of its faces from images. A variational autoencoder compresses a low-poly mesh into a latent on sparse voxels, and a flow matching model generates this latent from the images. For scenes, the flow runs on overlapping cells with MultiDiffusion, and the decoder joins adjacent cells by sharing boundary vertices. For segmentation, a second flow trained on low-poly meshes generates a semantic latent on the same voxels. Its decoded features follow the low-poly faces and are text-aligned, so the faces can be segmented with any text query. On Toys4K objects, T3ssera reconstructs low-poly meshes with accuracy competitive with pipelines that simplify dense reconstructions and extracts the mesh an order of magnitude faster than field-based methods. On indoor scenes from ScanNet++ and on city blocks, it reconstructs scene-scale low-poly meshes on par with or better than these pipelines, and outperforms existing methods in semantic segmentation. Project page: https://pfnet-research.github.io/t3ssera/",
+        "source": "https://arxiv.org/abs/2612.45052v1"
+      },
+      "contributions": {
+        "items": [
+          "To our knowledge, the first method that generates low-poly meshes with per-face semantics directly from posed multi-view images.",
+          "A vertex–edge VAE with a coarse-to-fine decoder of vertices and edges, together with stitch vertices on the cell faces that join separately decoded cells into a single mesh, enabling a single image-conditioned flow with MultiDiffusion to generate a scene-scale low-poly mesh.",
+          "A semantic VAE and flow on the same sparse voxels that generate a text-aligned feature for each face, enabling open-vocabulary segmentation with arbitrary text queries.",
+          "Experiments showing that T3ssera scales from objects to indoor scenes and city blocks, with accuracy competitive with two-stage pipelines, an order of magnitude faster mesh extraction than field-based methods on objects, and better semantic segmentation than existing methods on scenes."
+        ],
+        "source": "https://arxiv.org/html/2612.45052v1#S1.I1",
+        "status": "explicit"
+      }
+    },
+    "2612.42338": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.42338v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction. To generate this video, the model must infer a feasible sequence of robot motions from a language instruction. Errors in the predicted motion can then propagate to the robot's actions. Recent methods guide the prediction with a human video of the task, but the WAM must still adapt the shown motion to the robot's embodiment and current scene. We instead follow a Code2World2Action pipeline, in which a coding agent solves the task in code and in a simulated world before the robot acts. This brings test-time reasoning and physics-based verification to the WAM. Our method, Coding-WAM, builds a physics twin of the current scene from a single RGB-D image. The agent translates the instruction into a program and revises it in the twin until the simulated robot completes the task. We render the successful rollout from the robot's viewpoint as a twin video, which the WAM follows in closed loop using live observations. The twin video thus carries a plan tested in code to the WAM's learned control, so the same policy handles unseen tasks and layouts without new human videos. Across seven unseen RoboTwin 2.0 tasks, the same WAM achieves a mean success rate of 61.6% with twin videos and 54.6% with human videos when fine-tuned on the same robot episodes. On a real robot, Coding-WAM places a previously unseen can at the specified target in 24 of 30 trials across novel layouts.",
+        "source": "https://arxiv.org/abs/2612.42338v1"
+      },
+      "contributions": {
+        "items": [
+          "We introduce the twin video, a simulated video of the robot itself performing the task in its current scene, as a new kind of reference for WAMs. Unlike a human video, it shows a motion that a coding agent has programmed and verified in simulation.",
+          "We propose Coding-WAM, a Code2World2Action pipeline that uses the twin video as a bridge between a coding agent’s reasoning in code and a WAM’s learned visuomotor control. Through this bridge, the WAM gains test-time reasoning and physics-based verification while still acting in closed loop.",
+          "We show in simulation and on a real robot arm that a twin video is a better reference than a human video. It lifts the average success rate on seven unseen RoboTwin 2.0 tasks from 54.6% to 61.6%, and Coding-WAM generalizes zero-shot to an unseen object in new layouts on the real robot."
+        ],
+        "source": "https://arxiv.org/html/2612.42338v1#S1.I1",
+        "status": "explicit"
+      }
+    },
+    "2612.44984": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.44984v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Visual effects (VFX) integrate synthetic events into filmed or generated scenes.",
+        "source": "https://arxiv.org/abs/2612.44984v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce CodeVFX, a novel framework"
+        ],
+        "source": "https://arxiv.org/html/2612.44984v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.45391": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.45391v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "abstract": {
+        "text": "Code-video agents use 3D programs to stage scenes",
+        "source": "https://arxiv.org/abs/2612.45391v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose Reelvolve, the first framework"
+        ],
+        "source": "https://arxiv.org/html/2612.45391v1#S1.I1.i1.p1.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.45392": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.45392v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract": {
+        "text": "Camera-controlled video generators simulate only what a camera sees. Once objects or ongoing actions leave the view, off-screen dynamics stall, breaking consistency across time and cameras. We trace this failure to state representation: these models passively cache past observations rather than modeling an underlying world, so unseen dynamics cannot progress coherently. We present Evo4D, an agentic framework that represents the world explicitly as an executable 4D scene program in Blender. Given a first frame and a prompt, a coding agent reconstructs the visible 3D scene, extends it into unseen regions, and evolves its dynamics over time through scripted motion and physics simulation. An independent critic agent audits the constructed scene and motion programs against rubrics derived from the inputs, routing failures back for closed-loop revision. Virtual cameras then render the verified 4D scene along target trajectories into proxy videos, which an off-the-shelf video model translates into photorealistic footage with faithful camera control. Because every camera observes one shared 4D world, off-screen events progress continuously in time and synchronized views agree across space. We also introduce GloMo-Bench, a benchmark for out-of-view world evolution under global object motion in single- and multi-view settings. Beyond static object permanence, it evaluates whether off-screen dynamics evolve coherently, requiring subjects that leave the frame to reach expected destinations while vacated regions remain empty. Using only off-the-shelf models, Evo4D achieves state-of-the-art performance, substantially improving task success on STEVO-Bench and the overall score on GloMo-Bench in both settings.",
+        "source": "https://arxiv.org/abs/2612.45392v1"
+      },
+      "contributions": {
+        "items": [
+          "Decoupled 4D scene state. We formulate camera-controlled video generation via four operators that construct (ℬ,𝒮), evolve (𝒯), and render (ℛ) a view-independent, executable 4D scene program.",
+          "Closed-loop agentic synthesis. An autonomous coding agent authors and refines 4D Blender programs using perception priors, physics simulation, and programmatic geometry checks, audited by an independent rubric-driven critic and paired with box-proxy rendering for photorealistic synthesis.",
+          "GloMo-Bench. We introduce a single- and multi-view benchmark for out-of-view global motion that tests whether models advance unseen trajectories to their destinations, vacate their origins, and maintain cross-view agreement—capabilities observation-bound caches cannot provide."
+        ],
+        "source": "https://arxiv.org/html/2612.45392v1#S1.I1",
+        "status": "explicit"
+      }
+    },
+    "2612.45812": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.45812v1",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "abstract": {
+        "text": "Executable 3D scene programs (e.g., Blender, this http URL) provide an exact, editable way to control object trajectories, 3D occlusions, camera motion, and multi-shot cuts in video generation. Existing code-to-video pipelines rely on a slow proxy-rendering step: a 3D engine renders a proxy video, which a video VAE encodes into reference tokens. This adds heavy rendering overhead and creates a gap between synthetic proxies and real video. We introduce PROFIT, a new proxy-free code-to-video generation paradigm that removes external 3D rendering and reference VAE encoding at inference while keeping the video DiT frozen. Instead of rendering pixels, PROFIT compiles 3D scene code into per-frame geometry, scene attributes, and a 3D floor grid, and maps them with a 3D encoder directly into the backbone's reference latent space. End-to-end fine-tuning on real videos further adapts the predicted latents to the frozen DiT, improving trajectory accuracy, scene structure, and visual aesthetics. At inference, PROFIT speeds up conditioning by 42--240$\\times$ over textureless 3D proxies and end-to-end generation by 1.11--1.57$\\times$ (up to 1.96--2.12$\\times$ when paired with early-step injection). Across two video backbones, PROFIT consistently outperforms native generation across compositional, 3D physics, trajectory, and multi-shot video benchmarks, including up to 3.2$\\times$ higher object bounding-box overlap on Physion and +0.174 DINO similarity to 3D proxies, while matching or surpassing rendered 3D proxies in motion alignment and visual quality.",
+        "source": "https://arxiv.org/abs/2612.45812v1"
+      },
+      "contributions": {
+        "items": [
+          "In view of these limitations, we ask whether a DiT can generate a video directly through its understanding of code rather than a 3D proxy. We thus present PROFIT, a new proxy-free DiT-based code-to-video generation paradigm that removes external 3D rendering and reference VAE encoding at inference without updating the backbone DiT. Rather than passing raw code to a text encoder or rendering proxy frames, PROFIT compiles 3D scene code (Blender or Three.js) into per-frame geometry, scene attributes, and a 3D floor grid that supplies texture-free camera parallax. A 3D encoder, trained via proxy-latent distillation followed by end-to-end fine-tuning on real videos, maps these features directly into the frozen backbone’s reference latent space. Across public benchmarks and multi-shot scenes, PROFIT cuts conditioning latency by 42–240× over textureless 3D proxies and end-to-end latency by 1.11–1.57× (up to 1.96–2.12× with early-step injection), while matching or surpassing rendered 3D proxies with frozen DiT weights."
+        ],
+        "source": "https://arxiv.org/html/2612.45812v1#S1.SS0.SSS0.Px2.p2.1",
+        "status": "passage"
+      }
+    },
+    "2612.43136": {
+      "version": "arXiv v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "source": "https://arxiv.org/html/2612.43136v1",
+      "abstract": {
+        "text": "Streaming Video-LLMs offer a promising interface for traffic monitoring, mobile robotics, and collaborative perception, yet most are designed for a single video stream.",
+        "source": "https://arxiv.org/abs/2612.43136v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose VISTA, combining motion-guided acquisition, lightweight response activation, and fixed-budget scheduling around a frozen Video-LLM."
+        ],
+        "source": "https://arxiv.org/html/2612.43136v1#Sx1.I1.i2",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.42952": {
+      "version": "arXiv v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "source": "https://arxiv.org/html/2612.42952v1",
+      "abstract": {
+        "text": "Under fast rotation without a shaft encoder, finite RGB exposures blur motion and create transfer zeros that erase periodic textures.",
+        "source": "https://arxiv.org/abs/2612.42952v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We present OrthoSpin-GS, an encoder-free non-coaxial framework that separates cross-orbit 3D reconstruction from conditional color recovery (Figs. 1 and 2)."
+        ],
+        "source": "https://arxiv.org/html/2612.42952v1#S1.p3.1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2612.04142": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.04142v1",
+      "abstract": {
+        "text": "Streaming 3D models enable online dense reconstruction",
+        "source": "https://arxiv.org/abs/2612.04142v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce VIStream, a tightly coupled factor graph-based visual-inertial system"
+        ],
+        "source": "https://arxiv.org/html/2612.04142v1#S1.I1",
+        "status": "explicit",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2612.03790": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.03790v1",
+      "abstract": {
+        "text": "Feed-forward 3D reconstruction models have made remarkable progress",
+        "source": "https://arxiv.org/abs/2612.03790v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We repurpose the existing attention heads as spatially anchored sub-patch channels"
+        ],
+        "source": "https://arxiv.org/html/2612.03790v1#S1.I1",
+        "status": "explicit",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2612.02440": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.02440v2",
+      "abstract": {
+        "text": "Multi-view visual geometry learning has made rapid progress, but its scalability remains limited by supervision. State-of-the-art reconstruction models typically rely on datasets with geometry and camera annotations, which are costly to obtain, while novel-view synthesis models similarly require calibrated multi-view data, restricting their ability to learn from raw video collections. We present Uni3D, a unified multi-view reconstruction and view synthesis framework for scalable visual geometry learning. Uni3D unifies these two tasks in a single model: a shared visual backbone produces per-view geometry tokens and learnable camera tokens, which are decoded by point and camera heads when 3D supervision is available, and consumed by the view synthesis branch when only video is available. An asymmetric attention mask routes information from reference views to target views, enabling the synthesis branch to be conditioned on cameras predicted by the reconstructor itself. Uni3D can therefore be trained jointly on labeled multi-view reconstruction datasets and unlabeled videos without camera annotations. Experiments show that unified training improves both reconstruction and novel-view synthesis over task-specific models, and that unlabeled videos provide effective supervision for scaling visual geometry learning.",
+        "source": "https://arxiv.org/abs/2612.02440v2"
+      },
+      "contributions": {
+        "status": "passage",
+        "items": [
+          "In this work, we present Uni3D, a unified model for multi-view reconstruction and novel-view synthesis that can leverage both annotated 3D data and unlabeled videos for training. Uni3D employs a shared multi-view encoder that processes reference and target views jointly, producing per-view geometry tokens and learnable camera tokens through alternating local and global attention layers. The reference-view geometry and camera tokens are decoded by a ‘reconstruction branch’ to obtain corresponding pointmaps and camera predictions which can be directly supervised by 3D labels when available. The view-synthesis branch takes the reference-view geometry tokens as scene content and the target-view cameras as the viewpoint specification, and synthesizes the corresponding target images. To avoid information leakage, we introduce an asymmetric multi-view attention mask that prevents reference-view tokens from attending to target-view tokens, ensuring that reconstruction is performed only from the reference observations while allowing the target-view tokens to infer cameras in a shared coordinate system. Our design yields two benefits: a) the synthesis decoder does not require externally provided camera annotations as its camera condition is predicted by the reconstruction model itself, and b) the task of novel view synthesis provides implicit supervision to the reference-view geometry tokens used as context. Together, these allow Uni3D to train a single model for both reconstruction and view synthesis while leveraging labeled multi-view reconstruction datasets as well as unlabeled videos without camera or geometry annotations."
+        ],
+        "source": "https://arxiv.org/html/2612.02440v2#S1.p3.1"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "2612.00946": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.00946v1",
+      "abstract": {
+        "text": "Feed-forward visual geometry models have recently shown remarkable capability in jointly predicting diverse geometric attributes, providing a general geometric foundation for human-centric perception tasks involving people, actions, and their surrounding environments. Yet, this accuracy often comes at a high computational cost, hindering their use in latency-sensitive settings requiring efficient geometric perception of humans and their surrounding scenes. We analyze that linear projections in attention and MLP layers dominate the inference workload, contributing the majority of total FLOPs. In this work, we adapt low-rank weight decomposition to feed-forward visual geometry models using singular value decomposition (SVD), aiming to reduce computational complexity and improve inference efficiency. While SVD offers an effective way to lower both parameter count and FLOPs, we show that fixed-ratio compression is inherently suboptimal, since the importance of singular components varies considerably across input samples. Motivated by this observation, we propose \\textbf{SVD$^3$}, a training-free, data-adaptive compression framework for visual geometry models. SVD$^3$ combines entropy-guided rank allocation with input-adaptive retention mapping: the former determines layer-wise low-rank decompositions under a predefined compute budget, while the latter assigns each input a discrete retention ratio based on statistics estimated from a calibration set. Extensive experiments on VGGT and $\\pi^3$ show that SVD$^3$ reduces inference cost by over 30\\%, with substantially smaller performance degradation than fixed-ratio compression baselines. Source code is included in the supplementary material.",
+        "source": "https://arxiv.org/abs/2612.00946v1"
+      },
+      "contributions": {
+        "items": [
+          "We identify that a uniform compression ratio leads to inconsistent performance across input samples of varying scene complexity, motivating the need for input-adaptive compression.",
+          "We propose SVD3, a data-adaptive low-rank decomposition framework for feed-forward visual geometry models that assigns per-sample compression ratios using raw-pixel Shannon entropy. It adjusts rank at inference time without multiple compressed checkpoints for different retention ratios.",
+          "Extensive experiments on two representative feed-forward visual geometry models validate that SVD3 consistently outperforms fixed-ratio baselines across a wide range of tasks and compression settings."
+        ],
+        "source": "https://arxiv.org/html/2612.00946v1#S1.I1",
+        "status": "explicit"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "2611.41415": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2611.41415v1",
+      "abstract": {
+        "text": "Perceiving 3D motion in live video calls for point tracking",
+        "source": "https://arxiv.org/abs/2611.41415v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce a hybrid long-short-term streaming memory with constant-size states"
+        ],
+        "source": "https://arxiv.org/html/2611.41415v1#S1.I1",
+        "status": "explicit",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2611.36099": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2611.36099v1",
+      "abstract": {
+        "text": "In this work, we enhance LingBot-Map with a reconsolidation mechanism, yielding LingBot-Map 2.0. Underlying this design is the observation that popular streaming reconstruction systems process each frame in a single pass, which often causes errors to accumulate over time. Instead, we adopt a hierarchical strategy in which the lower layers inherit the streaming capability of LingBot-Map, while the upper layers can switch between a streaming mode and a reconsolidation mode. The two modes share identical weights and differ only in the use of causal versus bidirectional attention. As a result, reconsolidation can be triggered at any time step, upon which the upper layers jointly re-process all selected keyframes and update the KV cache with the refined results, ensuring that subsequent streaming steps always benefit from the most up-to-date context. This capability, termed Geometric Context Reconsolidation (GCR), makes drift correction a native part of the model design, obviating the need for offline refinement. Alongside GCR, we also strengthen the base model of LingBot-Map 2.0, which outperforms existing streaming reconstruction counterparts across nine settings on seven datasets. Notably, our proposed feed-forward reconsolidation alone, without iterative optimization or an external back-end, suffices to lift LingBot-Map 2.0 above loop-closure-equipped streaming methods and offline models on most benchmarks.",
+        "source": "https://arxiv.org/abs/2611.36099v1"
+      },
+      "contributions": {
+        "items": [
+          "We introduce LingBot-Map 2.0, built around Geometric Context Reconsolidation (GCR), which revises past estimates by selectively reconsolidating the geometric context that produced them: the committed context is reused as is, and only the revisable context is recomputed.",
+          "We propose a mixed-mode training recipe that trains the revisable layers for causal streaming, bidirectional reconsolidation, and their transitions, with sequence scale normalization and adjacent relative pose supervision.",
+          "We evaluate LingBot-Map 2.0 on nine settings across seven datasets. In the streaming setting, it outperforms existing streaming methods on nearly all metrics; after reconsolidation, a purely feed-forward pass without an optimization backend, it surpasses streaming methods with loop-closure backends on long-trajectory and scene-level benchmarks, as well as offline models on most metrics (Fig. 1)."
+        ],
+        "source": "https://arxiv.org/html/2611.36099v1#S1.I1",
+        "status": "explicit"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "2611.33650": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2611.33650v1",
+      "abstract": {
+        "text": "Transformer-based 3D reconstruction models such as VGGT and $\\pi^3$ predict cameras, depth and point maps directly from many input views. Causal attention models such as StreamVGGT extend them to online video but cache all past tokens, so their total compute grows quadratically with the stream length. Recurrent models such as CUT3R and TTT3R keep a fixed-size state at constant cost, but they progressively forget early geometry. We present LinearVGGT, a hybrid model distilled from StreamVGGT, which uses Mamba2 layers for efficient sequence modeling in three of every four global layers. The remaining layers use register-guided sparse attention to retrieve a few relevant past frames, compensating for the limited exact long-range recall of Mamba2. Our distillation needs only 9\\% of the GPU hours and 31\\% of the training frames that StreamVGGT uses to learn from VGGT. LinearVGGT keeps an almost constant latency of 27 ms per frame over 1,024 frames and is on average $12 \\times$ faster than StreamVGGT. It outperforms its teacher and is competitive with the state-of-the-art streaming model LingBot-Map, while running $2.5\\times$ faster and using $2.7\\times$ less memory.",
+        "source": "https://arxiv.org/abs/2611.33650v1"
+      },
+      "contributions": {
+        "items": [
+          "We propose LinearVGGT, a streaming visual geometry transformer that interleaves Mamba2 layers with register-guided sparse attention, so that its cost stays nearly constant while it keeps the accuracy of causal attention;",
+          "We introduce a three-stage distillation for visual geometry transformers that turns a pretrained model into an accurate linear-time model with a small fraction of the data and compute that training such a model usually requires;",
+          "Extensive experiments show that LinearVGGT reaches state-of-the-art efficiency in streaming reconstruction while its accuracy remains competitive with that of state-of-the-art models."
+        ],
+        "source": "https://arxiv.org/html/2611.33650v1#S1.I1",
+        "status": "explicit"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "2611.27901": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2611.27901v2",
+      "abstract": {
+        "text": "Streaming visual geometry transformers retain historical key-value (KV) states as cross-view geometric memory, but growing caches constrain long-sequence inference. We systematically characterize KV quantization in streaming geometry and uncover two linked challenges: Nonuniform Geometric Sensitivity and Cache-Geometry Mismatch. Quantization sensitivity varies across precision choices and cache locations, while perturbed retrieval changes geometry-head inputs and propagates through subsequent predictions and KV writes. Guided by these findings, we propose QuantStream3D, to our knowledge the first dedicated KV quantization framework for streaming visual geometry transformers. Geometry-Guided Mixed-Precision KV Quantization protects sensitive cross-view evidence, while Geometry-Aligned Quantization-Aware Distillation jointly adapts transformer blocks and geometry heads on student-generated quantized history. Across five benchmarks and two backbones, QuantStream3D achieves near-lossless geometric accuracy in most settings with predominantly 2-bit KV caches, and many configurations surpass unquantized inference. Compared with LLM-oriented KV quantizers, it reduces TUM absolute trajectory error and NeuralRGBD completeness error by up to 57.4% and 69.7%, respectively. Integration with existing native cache-pruning methods further pushes compression while improving reconstruction quality on NeuralRGBD. Our optimized StreamVGGT backend achieves $5.05\\times$ physical KV compression and 23.1% lower latency at batch size one. Under a fixed memory budget on the same GPU, it supports $5.4\\times$ the maximum batch size and up to $1.67\\times$ the peak throughput of unquantized inference. Code and models: https://github.com/ZunhaiSu/QuantStream3D.",
+        "source": "https://arxiv.org/abs/2611.27901v2"
+      },
+      "contributions": {
+        "items": [
+          "Revealing the geometric impact of KV quantization. We systematically characterize KV quantization in streaming visual geometry transformers, uncovering Nonuniform Geometric Sensitivity and Cache–Geometry Mismatch. We expose the limits of LLM-derived KV quantization assumptions and establish an empirical and analytical basis for geometry-guided quantization and joint adaptation.",
+          "Unifying geometry-guided quantization and geometry-aligned adaptation. We introduce QuantStream3D, to our knowledge the first dedicated KV quantization framework for streaming visual geometry transformers. It couples Geometry-Guided Mixed-Precision KV Quantization with Geometry-Aligned QAD, preserving sensitive cross-view evidence while jointly adapting transformer blocks and geometry heads to student-generated quantized history.",
+          "Pushing the limits of compression beyond pruning. We integrate QuantStream3D with three existing native cache-pruning methods, reusing the same quantization policy and adapted weights. This composition achieves up to 6.27× additional KV compression over pruning alone with improved reconstruction quality on NeuralRGBD.",
+          "Delivering geometric accuracy and practical inference efficiency. We achieve near-lossless or improved geometric accuracy in most settings under predominantly 2-bit KV quantization. At fixed pretrained weights, our fused StreamVGGT backend delivers 5.05× physical KV compression and 23.1% lower inference latency at batch size one. With the same GPU and memory budget, it supports 5.4× the maximum batch size and delivers up to 1.67× the peak throughput of unquantized inference."
+        ],
+        "source": "https://arxiv.org/html/2611.27901v2#S1.I1",
+        "status": "explicit"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "2612.45341": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.45341v1",
+      "abstract": {
+        "text": "We present VAMANA4D, a feed-forward 4D Gaussian splatting method",
+        "source": "https://arxiv.org/abs/2612.45341v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We align dynamic triplanes with a tracked, texel-snapped box"
+        ],
+        "source": "https://arxiv.org/html/2612.45341v1#S1.I1",
+        "status": "explicit",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2612.45443": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2612.45443v1",
+      "abstract": {
+        "text": "Monocular 3D hand motion reconstruction remains challenging in hand-object interaction videos",
+        "source": "https://arxiv.org/abs/2612.45443v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "the first generative multi-view framework for monocular 3D hand motion reconstruction"
+        ],
+        "source": "https://arxiv.org/html/2612.45443v1#S1.I1",
+        "status": "explicit",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2611.07555": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2611.07555v1",
+      "abstract": {
+        "text": "We present MetricTrail, a streaming system for accurate camera motion estimation and dense reconstruction from long monocular videos. To keep inference efficient over long sequences, we revisit DPVO's sparse local estimator. We find that single-image metric depth substantially improves its trajectory accuracy, without retraining the correspondence network or enlarging the optimization window. Metric predictions initialize patch depths and remain as soft constraints during optimization. We further improve correspondence estimation through learned adapters that augment matching features and recurrent context with frozen DINOv3 representations. The correspondence estimator and adapters are trained on diverse short clips without additional long-sequence training. This modular design also allows the depth provider to be independently upgraded and supports supplied camera intrinsics and calibrated stereo observations without retraining. Under the reported RGB-only protocols, MetricTrail achieves the lowest average trajectory error among evaluated methods on KITTI, Oxford Spires, and VBR. Pairing the estimated poses with single-image depth predictions also produces strong dense reconstruction on indoor and outdoor benchmarks and coherent reconstructions of in-the-wild videos. With supplied intrinsics, the system processes KITTI-02 at 12.70 FPS with 3.21 GB peak GPU memory.",
+        "source": "https://arxiv.org/abs/2611.07555v1"
+      },
+      "contributions": {
+        "items": [
+          "Long-sequence streaming reconstruction system. We introduce MetricTrail, a streaming system that uses metric depth and pretrained visual representations to reconstruct long videos through efficient sparse geometric estimation.",
+          "Sparse local estimator. Metric-depth initialization and persistent constraints improve long-sequence accuracy without correspondence-network retraining or a larger optimization window.",
+          "Long-sequence accuracy and efficiency. We demonstrate leading trajectory accuracy under the evaluated protocols, strong dense reconstruction, and efficient local inference without additional long-sequence training."
+        ],
+        "source": "https://arxiv.org/html/2611.07555v1#S1.I1",
+        "status": "explicit"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "2610.25517": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2610.25517v1",
+      "abstract": {
+        "text": "We introduce ReDT, a feed-forward visual geometry transformer designed to scale multi-view reconstruction to high-definition (HD) inputs. Existing visual geometry transformers are typically trained at fixed, standard definition (SD) resolutions and exhibit degraded reconstruction quality and poor computational scaling to high input resolutions. While recent efficient architectures reduce the complexity of inter-frame attention, expensive intra-frame and encoder attention remain largely unaddressed, making HD reconstruction impractical with existing architectures. ReDT addresses both limitations with a resolution-aware architecture designed to scale to high-resolution inputs. The key idea of ReDT is to first map each view to a fixed-size set of basis tokens, compute correspondences in this compact constant-size basis space, and then project the outputs back to the original resolution for dense prediction. By decoupling the internal representation from input resolution during attention, ReDT substantially reduces the computational cost of high-resolution 3D reconstruction and improves model performance at all resolutions. Extensive experiments on multiple datasets spanning SD to FHD (2K) show that ReDT outperforms state-of-the-art visual geometry transformers in both reconstruction quality and computational efficiency. For instance, on the ETH3D (2K) dataset, ReDT achieves a $16\\times$ speedup, a $34\\%$ reduction in peak GPU memory usage, and a $33\\%$ reduction in chamfer distance over VGGT-$\\Omega$. Project Website.",
+        "source": "https://arxiv.org/abs/2610.25517v1"
+      },
+      "contributions": {
+        "items": [
+          "We systematically study the effect of resolution on visual geometry transformers and show that they suffer from performance degradations and poor scaling at higher resolutions.",
+          "We introduce ReDT, a resolution-aware visual geometry transformer informed by effective rank analysis. Inspired by our effective rank analysis, ReDT maps variable-resolution image features into a fixed-size basis tokens for resolution-independent geometric reasoning.",
+          "We demonstrate across extensive experiments that ReDT maintains or improves reconstruction quality as resolution increases, while providing favorable memory usage and runtime."
+        ],
+        "source": "https://arxiv.org/html/2610.25517v1#S1.I1",
+        "status": "explicit"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "2610.16945": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2610.16945v1",
+      "abstract": {
+        "text": "general-purpose embodied reasoning and planning",
+        "source": "https://arxiv.org/abs/2610.16945v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We recast metric scale recovery as joint estimation from uncertain semantic size priors."
+        ],
+        "source": "https://arxiv.org/html/2610.16945v1#S1.I1",
+        "status": "explicit",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2609.23286": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2609.23286v1",
+      "abstract": {
+        "text": "3D reconstruction from a lengthy video stream",
+        "source": "https://arxiv.org/abs/2609.23286v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "the initial saliency of a FFRM token reliably dictates its long-term importance across the stream"
+        ],
+        "source": "https://arxiv.org/html/2609.23286v1#S1.I1",
+        "status": "explicit",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2609.23733": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2609.23733v2",
+      "abstract": {
+        "text": "Feed-forward visual geometry models such as the Visual Geometry Grounded Transformer (VGGT) have recently enabled direct 3D reconstruction from multi-view images. Despite their promising performance, these models scale quadratically with the number of input views due to their global attention mechanism, resulting in substantial latency for long sequence inputs. There have been some recent efforts to accelerate VGGT, but they primarily focus on reducing token redundancy through token merging or key/value sparsification. Our work resolves this bottleneck from a different perspective by investigating architectural redundancy in visual geometry transformers. We show that the multi-head attention modules in VGGT's global-attention layers contain substantial architectural redundancy, with only a subset of heads carrying critical geometric information. In light of this observation, we propose VGGT-Prime, a compute-adaptive mixture-of-heads model that resolves this redundancy to accelerate visual geometry transformers while maintaining competitive reconstruction quality. The key idea of VGGT-Prime is to estimate the appropriate computation level for each global-attention head using a lightweight router and then dynamically assign each head to different computation modes. Extensive experiments on multiple datasets demonstrate that VGGT-Prime can achieve an $8\\times$ inference speedup over VGGT while maintaining competitive performance on camera pose, depth, and point-cloud predictions. We further show that VGGT-Prime is complementary to existing acceleration methods, such as token merging, further improving inference speed by up to $14\\times$ over VGGT.",
+        "source": "https://arxiv.org/abs/2609.23733v2"
+      },
+      "contributions": {
+        "items": [
+          "We present an in-depth analysis of the global attention mechanism in visual geometry transformers, revealing the presence of head-level architectural redundancy;",
+          "We propose VGGT-Prime, a compute-adaptive mixture-of-heads model for efficient visual geometry transformers, which adaptively routes each global attention head to an appropriate computation mode to reduce computational cost while maintaining reconstruction quality;",
+          "We conduct extensive experiments on several 3D reconstruction benchmark datasets, demonstrating that VGGT-Prime achieves state-of-the-art efficiency-accuracy trade-offs, generalizes across different backbones, and can be combined with existing acceleration methods to deliver further speedups."
+        ],
+        "source": "https://arxiv.org/html/2609.23733v2#Sx1.I1",
+        "status": "explicit"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "2610.11612": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2610.11612v1",
+      "abstract": {
+        "text": "This paper addresses multiview RGB-D point cloud registration",
+        "source": "https://arxiv.org/abs/2610.11612v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "a novel and powerful foundation-then-refinement paradigm for multiview RGB-D registration"
+        ],
+        "source": "https://arxiv.org/html/2610.11612v1#S1.I1",
+        "status": "explicit",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2610.09720": {
+      "version": "arXiv v1",
+      "source": "https://arxiv.org/html/2610.09720v1",
+      "abstract": {
+        "text": "Online reconstruction of dynamic 4D scenes from long, unposed streaming videos",
+        "source": "https://arxiv.org/abs/2610.09720v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "enabling continuous scene construction and photorealistic rendering"
+        ],
+        "source": "https://arxiv.org/html/2610.09720v1#S1.I1",
+        "status": "explicit",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2609.33253": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2609.33253v2",
+      "abstract": {
+        "text": "a geometry-routed multi-view diffusion model for sparse-view novel view synthesis",
+        "source": "https://arxiv.org/abs/2609.33253v2",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "A confidence-aware Visual Geometry Router"
+        ],
+        "source": "https://arxiv.org/html/2609.33253v2#S1.p5.1",
+        "status": "explicit",
+        "excerpt": true
+      },
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+    },
+    "2609.16603": {
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2609.16603v2",
+      "abstract": {
+        "text": "Full-context neural visual geometry is impractical for thousands of images, while sequence-based chunking poorly captures irregular non-local overlap in multi-sequence aerial collections. We present Graph-Guided Neural Visual Geometry for Aerial Registration (G3AR), a graph-guided framework for scalable dense neural geometry. Before local inference, G3AR builds a geometrically verified image-proximity graph that guides bounded overlapping chunks and induces a chunk graph whose maximum spanning tree defines alignment topology. Compatible backbones process chunks independently; shared-image predictions then estimate three-dimensional similarity (Sim(3)) transforms that register local cameras and geometry in a common frame. Across four real aerial scenes, G3AR improves pose error and runtime in matched VGGT- and Pi3-backed comparisons, while its DA3 variant achieves the lowest pose error among evaluated neural-geometry methods.",
+        "source": "https://arxiv.org/abs/2609.16603v2"
+      },
+      "contributions": {
+        "status": "passage",
+        "items": [
+          "We present G3AR: Graph-Guided Neural Visual Geometry for Scalable Multi-Sequence Aerial Registration, which adapts graph partitioning to dense neural geometry. A geometrically verified proximity graph guides bounded overlapping chunks for neural inference; their chunk graph defines a maximum spanning tree for shared-image Sim(3) alignment. Compatible backbones independently predict local cameras and geometry, supporting multi-GPU inference. Assembly requires no backbone retraining, global pose-graph refinement, or post-assembly bundle adjustment. On four real aerial scenes, G3AR reduces pose error over matched VGGT- and Pi3-backed baselines, while DA3 achieves the lowest evaluated neural pose error. On the 5,621-image synthetic Small City scene from MatrixCity (2023), its VGGT variant reduces pose error, point-cloud error, and runtime relative to VGGT-Long and MERG3R. With DA3, eight L40 GPUs achieve a 2.29× mean end-to-end speedup across the four real scenes."
+        ],
+        "source": "https://arxiv.org/html/2609.16603v2#S1.p3.1"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "2612.44750": {
+      "version": "arXiv v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "source": "https://arxiv.org/html/2612.44750v1",
+      "abstract": {
+        "text": "Zero-shot 3D visual grounding often restricts a scanned scene to a small set of query-relevant views before a vision-language model (VLM) makes its grounding decision.",
+        "source": "https://arxiv.org/abs/2612.44750v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We show that view preselection can be an accuracy-relevant design choice, not merely a computational shortcut."
+        ],
+        "source": "https://arxiv.org/html/2612.44750v1#S1.I1.i1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2611.28124": {
+      "version": "arXiv v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "source": "https://arxiv.org/html/2611.28124v1",
+      "abstract": {
+        "text": "3D vision-language models (3D VLMs) have demonstrated strong capabilities in 3D scene understanding and spatial reasoning.",
+        "source": "https://arxiv.org/abs/2611.28124v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We explicitly model the representation gap between the original and retained token sets, and formulate visual token pruning as minimizing the maximum representation error under a fixed token budget."
+        ],
+        "source": "https://arxiv.org/html/2611.28124v1#S1.I1.i1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2610.13035": {
+      "version": "arXiv v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://arxiv.org/html/2610.13035v1",
+      "abstract": {
+        "text": "Multi-view representations enable pretrained image and video vision-language models to understand 3D scenes, but their long visual token sequences make inference costly. Redundancy arises both from repeated observations of the same scene regions across views and from processing all visual tokens at every LLM layer, regardless of their relevance to the current computation. We propose GeoGR, a two-stage framework that jointly compresses scene representations and visual computation. At the projector level, GeoSemZip consolidates cross-view observations into 3D voxel tokens and combines semantic saliency with spatial coverage to construct a compact scene representation. Unselected voxel features are aggregated into contextual anchors to retain scene information that would otherwise be discarded. At the LLM level, we identify an effective visual computation window and observe that query-conditioned token relevance remains locally stable but changes over longer layer intervals. Guided by these findings, GroupRoute combines late entry and early exit with recoverable group-wise skipping. Low-relevance tokens bypass complete LLM layers while retaining their hidden states and can rejoin the active group at subsequent anchor layers selected under a computation budget. For compression-aware post-training, we construct a compact dataset of 67K samples by retaining 30% of the original training pool. With this protocol, GeoGR retains 95.2% and 96.8% of the dense post-trained models' performance on LLaVA-OneVision-7B and Video-3D LLM-7B, respectively, while accelerating LLM prefill by $6.8\\times$ and $6.1\\times$. These results demonstrate the consistent effectiveness of GeoGR across 3D VLMs with and without explicit 3D spatial encoding, highlighting a favorable performance-efficiency trade-off. The code is available at https://github.com/EIT-NLP/GeoGR.",
+        "source": "https://arxiv.org/abs/2610.13035v1"
+      },
+      "contributions": {
+        "items": [
+          "Our main contributions are as follows: (1) We propose GeoSemZip, a projector-level compression module that combines cross-view geometric consolidation with semantic saliency and spatial coverage. It aggregates unselected voxel features into contextual anchors to retain scene information under compression. (2) We identify effective visual computation windows in multi-view 3D VLMs and observe locally stable but evolving query-conditioned token relevance across layers. Guided by these findings, we propose GroupRoute, which combines Late Entry and Early Exit with Recoverable Group-wise Skipping. (3) We construct a compact 67K-sample dataset for compression-aware post-training of 3D VLMs and will release it publicly. (4) We propose GeoGR, a two-stage compression framework comprising GeoSemZip and GroupRoute that achieves a favorable performance-efficiency trade-off on LLaVA-OneVision-7B and Video-3D LLM-7B."
+        ],
+        "source": "https://arxiv.org/html/2610.13035v1#S1.p6.1",
+        "status": "explicit"
+      }
+    },
+    "2610.01999": {
+      "version": "arXiv v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "source": "https://arxiv.org/html/2610.01999v1",
+      "abstract": {
+        "text": "Spatial reasoning benchmarks evaluate vision-language models across diverse tasks, but task-level scores do not reveal which underlying capabilities account for success or failure.",
+        "source": "https://arxiv.org/abs/2610.01999v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "CROSS, a training-free library that turns these diagnoses into reusable geometric operators and task-specific skills."
+        ],
+        "source": "https://arxiv.org/html/2610.01999v1#S1.I1.i2",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2608.13226": {
+      "version": "arXiv v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "source": "https://arxiv.org/html/2608.13226v1",
+      "abstract": {
+        "text": "We introduce CoverPrune, a training-free framework that formulates inference-time token pruning as an Optimal Transport (OT) problem.",
+        "source": "https://arxiv.org/abs/2608.13226v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We introduce CoverPrune, a training-free token pruning framework for 3D VLMs that fundamentally shifts the pruning objective from maximizing token diversity to preserving visual evidence coverage."
+        ],
+        "source": "https://arxiv.org/html/2608.13226v1#S1.I1.i1",
+        "status": "passage",
+        "excerpt": true
+      }
+    },
+    "2609.36875": {
+      "version": "arXiv v2",
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "source": "https://arxiv.org/html/2609.36875v2",
+      "abstract": {
+        "text": "Accurate instance segmentation in dynamic scenes is important for downstream applications such as robotics and autonomous driving. Existing Segment Anything models operate primarily on 2D image or video masks and preserve identity through sequential memory, while promptable 4D instance segmentation built upon feed-forward visual geometry remains underexplored. We introduce S4VY, a Segment Anything model built on feed-forward 4D visual geometry. From a set of RGB observations, S4VY transforms shared visual-geometric features into an exhaustive set of class-agnostic 4D instance masks through a space-time query decoder, with each persistent object query binding one entity across all observations. This representation supports prompt-independent segmentation as well as point- and box- conditioned selection, without requiring a seed mask or temporal ordering. We further develop an agentic harness for natural-language grounding in the large observation space of a 4D scene. Active tree search identifies relevant frames without scanning every fixed window; a dual-stream grounder combines fine-grained VLM visual priors with geometry-consistent instance features through complementary bounding-box prediction and object-query matching; and an independent critic selects the final 4D instance mask from their predictions. Extensive experiments demonstrate state-of-the-art 4D instance segmentation and strong language-guided grounding performance under a unified evaluation spanning static and dynamic scenes.",
+        "source": "https://arxiv.org/abs/2609.36875v2"
+      },
+      "contributions": {
+        "items": [
+          "Feed-forward Segment Anything in 4D. We introduce a unified model that transforms shared visual-geometric representations into exhaustive class-agnostic 4D instances with persistent identities, while allowing any discovered instance to be selected by point or box prompts.",
+          "Agentic language grounding in 4D. We develop a grounding harness for large 4D observation spaces that combines VLM visual priors with geometry-consistent instance features through dual-stream prediction, active tree search, and comparative critic selection.",
+          "Evaluation across static and dynamic scenes. Extensive experiments establish state-of-the-art 4D instance segmentation and strong language grounding performance under unified evaluation."
+        ],
+        "source": "https://arxiv.org/html/2609.36875v2#S1.I1",
+        "status": "explicit"
+      }
+    },
+    "2612.34840": {
+      "version": "arXiv v2",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://arxiv.org/html/2612.34840v2",
+      "abstract": {
+        "text": "Most Vision-and-Language Navigation (VLN) methods rely on limited forward-facing views, requiring robots to move to observe other directions and risking missed navigation cues outside the field of view. Panoramic vision captures the circumferential coverage at a single robot pose yet introduces visual redundancy, computational overhead, semantic ambiguity across directions, and discrepancies between visual and geometric representations. To address these challenges, we propose OrbitVLN, a skill-orchestrated, edge-deployable panoramic VLN framework that integrates circular spatial reasoning, active panoramic perception, and modular skill execution. Specifically, OrbitVLN organizes the navigation process into three collaborative layers including perception, planning, and control coordinated by a high-level vision-language model (VLM). This design allows the VLM to focus on instruction understanding, spatial reasoning, and task-driven skill orchestration, while delegating low-level visual processing, geometric goal localization, and motion execution to specialized skills. To balance visual coverage and inference cost, we introduce Adaptive Panorama Querying (APQ), a forward-first, panorama-on-demand perception strategy. Based on the instruction, historical context, and forward visual cues, the VLM autonomously determines whether to request a panorama at the same robot pose. By anchoring spatial reasoning to the forward view and supplementing it with circumferential evidence when necessary, APQ reduces redundant visual input while providing more spatial information for key navigation decisions. By decoupling high-level semantic navigation from low-level sensor processing and robot-specific kinematics, OrbitVLN provides a scalable VLN framework across sensor configurations and robotic platforms.",
+        "source": "https://arxiv.org/abs/2612.34840v2"
+      },
+      "contributions": {
+        "items": [
+          "We propose OrbitVLN, a skill-orchestrated, edge-deployable framework for circular spatial reasoning that decouples high-level semantic navigation from sensor-dependent perception and robot-specific execution, enabling efficient closed-loop panoramic VLN.",
+          "We establish a geometry-aware navigation interface that explicitly aligns panoramic visual observations with robot-centric spatial representations and executable navigation goals, enabling unified navigation across diverse sensing configurations and robotic platforms.",
+          "We introduce Adaptive Panorama Querying (APQ), a forward-first, panorama-on-demand strategy that substantially reduces inference overhead by querying panoramic views only when needed and mitigating directional disorientation during navigation.",
+          "OrbitVLN achieves leading success rates of 76.1% and 75.6% on R2R-CE and RxR-CE, respectively, without additional navigation datasets. With scalable model sizes ranging from 0.8B to 4B, OrbitVLN supports efficient onboard inference and is successfully deployed on both quadrupedal and humanoid robots."
+        ],
+        "source": "https://arxiv.org/html/2612.34840v2#S1.I1",
+        "status": "explicit"
+      }
+    },
+    "2610.28622": {
+      "version": "arXiv v1",
+      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "source": "https://arxiv.org/html/2610.28622v1",
+      "abstract": {
+        "text": "We introduce MindView, a benchmark for generative multi-view spatial intelligence with 1,500 samples from 513 scenes across three indoor datasets.",
+        "source": "https://arxiv.org/abs/2610.28622v1",
+        "excerpt": true
+      },
+      "contributions": {
+        "items": [
+          "We propose MindCue, a training-free, query-guided evidence selector that improves both BAGEL and BAGEL-SFT over fixed and count-matched random baselines."
+        ],
+        "source": "https://arxiv.org/html/2610.28622v1#S1.I1.i3",
+        "status": "passage",
+        "excerpt": true
       }
     }
   }

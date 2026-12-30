@@ -190,10 +190,16 @@
 - 2023-12-17 · [Learning to Act without Actions](<https://arxiv.org/abs/2312.10812>) · [Code](<https://github.com/schmidtdominik/LAPO>)
 - 2018-05-21 · [Imitating Latent Policies from Observation](<https://arxiv.org/abs/1805.07914>) · [Code](<https://github.com/ashedwards/ILPO>)
 
-### Code World Models（86）
+### Code World Models（92）
 
+- 2026-12-29 · [Compile, Don&#x27;t Render: Direct Code-to-Video Generation Without 3D Proxy](<https://arxiv.org/abs/2612.45812>)
+- 2026-12-28 · [CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis](<https://arxiv.org/abs/2612.45348>) · [Code](<https://github.com/YiMu-VidGen/CodeWorld-Bench>) · [Project](<https://yimu-vidgen.github.io/CodeWorld-Bench/>)
+- 2026-12-28 · [CodeVFX: Programmable Proxies for Controllable and Editable Visual Effects](<https://arxiv.org/abs/2612.44984>)
+- 2026-12-28 · [Reelvolve: Recursively Self-Evolving Code-Video Agents](<https://arxiv.org/abs/2612.45391>) · [Code](<https://github.com/merrick-lei/reelvolve>) · [Project](<https://reelvolve.github.io/>)
+- 2026-12-28 · [Evo4D: Agentic Evolution of Seen &amp; Unseen 4D Worlds for Video Generation](<https://arxiv.org/abs/2612.45392>) · [Project](<https://jzr99.github.io/Evo4D/>)
 - 2026-12-26 · [Beyond Code or Pixels: Spatiotemporal Orchestration for Controllable Long-Form Video Generation](<https://arxiv.org/abs/2612.42579>)
 - 2026-12-25 · [ProxyAnything: Scalable Video-to-Proxy Synthesis for Code World Models](<https://arxiv.org/abs/2612.42000>) · [Project](<https://wangpuyi.github.io/ProxyAnything-page/>)
+- 2026-12-25 · [Code2World2Action: Code-Guided World Action Models](<https://arxiv.org/abs/2612.42338>) · [Code](<https://github.com/BWR-hhh/Coding-WAM>) · [Project](<https://bwr-hhh.github.io/Coding-WAM/>)
 - 2026-12-24 · [World2Code: Rethinking the Role of Video Diffusion in Code World Models](<https://arxiv.org/abs/2612.41084>) · [Project](<https://kevinwang363.github.io/World2Code/>)
 - 2026-12-24 · [MoRA-World: A World Robots Can Practice In](<https://arxiv.org/abs/2612.40964>) · [Code](<https://github.com/morphi-ai/MoRA-World>) · [Project](<https://morphi-ai.github.io/world-engine/>)
 - 2026-12-24 · [WorldGPT: Geometry-Grounded Video Synthesis with Revisit Consistency and Input Fidelity](<https://arxiv.org/abs/2612.41293>)
@@ -279,15 +285,20 @@
 - 2026-08-27 · [Magpie: Real-Time World Renderer for Interactive Games](<https://arxiv.org/abs/2608.27168>)
 - 2026-08-26 · [Code World Model: Coding Agent as World Brain](<https://arxiv.org/abs/2608.25927>) · [Code](<https://github.com/buaacyw/code-world-model>) · [Project](<https://buaacyw.github.io/cwm/>)
 
-### 空间重建与推理（307）
+### 空间重建与推理（337）
 
 - 2026-12-28 · [CRISP-SLAM: Calibration-Free Rotation-Consistent Feed-Forward-Guided Monocular SLAM for Kilometer-Scale Driving](<https://arxiv.org/abs/2612.44390>)
+- 2026-12-28 · [T3ssera: Generative Low-Poly Semantic Scene Reconstruction from Images](<https://arxiv.org/abs/2612.45052>) · [Project](<https://pfnet-research.github.io/t3ssera/>)
+- 2026-12-28 · [VAMANA4D: Compact 4D Gaussian Splatting from Casual Videos](<https://arxiv.org/abs/2612.45341>) · [Project](<https://vamana4d.github.io/>)
+- 2026-12-28 · [Help or Hinder? View Preselection in VLM-Based Zero-Shot 3D Grounding](<https://arxiv.org/abs/2612.44750>) · [Project](<https://github.com/WentingXu3o3/OTG>)
 - 2026-12-27 · [Structure-Constrained Low-Rank Temporal Modeling for Efficient 4D Reconstruction](<https://arxiv.org/abs/2612.43412>) · [Code](<https://github.com/LEO690201/SCLR>) · [Project](<https://leo690201.github.io/SCLR>)
 - 2026-12-27 · [Video Diffusion Models as Critics: Learning 3D Hand Reconstruction from Unlabeled Video](<https://arxiv.org/abs/2612.43640>) · [Code](<https://github.com/ZhexinLiang/CriticHand>) · [Project](<https://zhexinliang.github.io/CriticHand_page/>)
 - 2026-12-27 · [Human-Scene Graph: Agentic Body-Aware Spatial Reasoning](<https://arxiv.org/abs/2612.43410>) · [Project](<https://mirapurkrabek.github.io/human-scene-graph/>)
 - 2026-12-27 · [VILM: Voxel-Indexed Latent Memory for Video World Models](<https://arxiv.org/abs/2612.43557>)
-- 2026-12-26 · [STAGEs: Static-Temporal Adaptive Gaussian Estimation](<https://arxiv.org/abs/2612.42756>) · [Project](<https://inspatio.github.io/stages/>)
+- 2026-12-27 · [Use Multi-Eyes: Enhancing Video Large Language Models for Multi-View Collaborative Streaming Reasoning](<https://arxiv.org/abs/2612.43136>)
+- 2026-12-26 · [STAGEs: Static-Temporal Adaptive Gaussian Estimation](<https://arxiv.org/abs/2612.42756>) · [Code](<https://github.com/inspatio/stages>) · [Project](<https://inspatio.github.io/stages/>)
 - 2026-12-26 · [AnchorGen: Consistent 3D Vehicle Asset Generation from Sparse Roadside Observations](<https://arxiv.org/abs/2612.42853>)
+- 2026-12-26 · [OrthoSpin-GS: Non-Coaxial Event-RGB 3D Reconstruction and Conditional Color Recovery under Fast Rotation](<https://arxiv.org/abs/2612.42952>)
 - 2026-12-25 · [Gate3R: Confidence-Gated Prior Selection for Feed-Forward 3D Reconstruction](<https://arxiv.org/abs/2612.41763>)
 - 2026-12-25 · [SLALOM: Streaming Localization And Long-term Object Mapping from Video](<https://arxiv.org/abs/2612.42257>) · [Project](<https://fischer-tom.github.io/projects/slalom/>)
 - 2026-12-25 · [CLARiM: Closed-Loop Active Perception for Relational Grounding in Mobile Manipulation](<https://arxiv.org/abs/2612.42007>) · [Project](<https://nju3dv-humanoidgroup.github.io/CLARiM/>)
@@ -347,6 +358,7 @@
 - 2026-12-21 · [CodecSplat: Exploiting Video-Coding References for Online Dynamic Gaussian Splatting](<https://arxiv.org/abs/2612.35100>)
 - 2026-12-21 · [HistGeo-SLAM: Reliable Historical Geometry Fusion for Underwater Gaussian Splatting SLAM](<https://arxiv.org/abs/2612.34292>)
 - 2026-12-21 · [RewriteSLAM: Rewriting Visual Memory for a Changing World](<https://arxiv.org/abs/2612.34614>)
+- 2026-12-21 · [OrbitVLN: Circular Spatial Reasoning for Panoramic Vision-and-Language Navigation](<https://arxiv.org/abs/2612.34840>) · [Code](<https://github.com/AllenXinn/OrbitVLN>) · [Project](<https://allenxinn.github.io/OrbitVLN/>)
 - 2026-12-20 · [SpecuSpace: A Controlled Benchmark for Spatial Reasoning with Mirror Reflections](<https://arxiv.org/abs/2612.33040>)
 - 2026-12-20 · [On-Demand Feed-Forward 4D Gaussian Splatting](<https://arxiv.org/abs/2612.32778>)
 - 2026-12-20 · [Collaborative Embodied Question Answering via Scene-Graph Augmented Memory Probing](<https://arxiv.org/abs/2612.33028>)
@@ -512,25 +524,34 @@
 - 2026-12-03 · [Ithaca: Geometry-Aware 3D Memory for Revisiting Generated Worlds](<https://arxiv.org/abs/2612.06631>)
 - 2026-12-02 · [SpatialDarwin: Harness Evolution for Spatial Reasoning](<https://arxiv.org/abs/2612.04338>) · [Project](<https://spatialdarwin.github.io>)
 - 2026-12-02 · [4Sight: Feed-Forward 4D Reconstruction in the Dark](<https://arxiv.org/abs/2612.04715>)
+- 2026-12-02 · [VIStream: Visual-Inertial Fusion with Streaming 3D Model for Robust Tracking and Dense Reconstruction](<https://arxiv.org/abs/2612.04142>) · [Code](<https://github.com/RCL-Robotics/VIStream>) · [Project](<https://rcl-robotics.github.io/VIStream/>)
+- 2026-12-02 · [PVGT: Pixel-Aware Visual Geometry Transformer for Feed-Forward 3D Reconstruction](<https://arxiv.org/abs/2612.03790>) · [Project](<https://github.com/YijingGuo-June/PVGT>)
 - 2026-12-01 · [OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding](<https://arxiv.org/abs/2612.01380>) · [Project](<https://cau-vilab.github.io/OnQue/>)
 - 2026-12-01 · [SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents](<https://arxiv.org/abs/2612.02447>) · [Code](<https://github.com/cvlab-kaist/SpatialPaw>) · [Project](<https://cvlab-kaist.github.io/SpatialPaw/>)
+- 2026-12-01 · [Unified Multi-view Reconstruction and View Synthesis for Scalable Visual Geometry Learning](<https://arxiv.org/abs/2612.02440>) · [Code](<https://github.com/hzhupku/Uni3D>) · [Project](<https://uni3d-proj.github.io>)
+- 2026-12-01 · [Singular Value Decomposition for Visual Geometry Model Compression](<https://arxiv.org/abs/2612.00946>)
 - 2026-11-30 · [GeoRecall: Streaming Spatial Reasoning through Cross-Level Geometry and Historical Evidence Re-reading](<https://arxiv.org/abs/2611.40597>)
 - 2026-11-30 · [GT-VLM: Learning to Reason and Act with Geometry Tokens](<https://arxiv.org/abs/2611.41145>)
 - 2026-11-30 · [World As a Program: Programmable Spatial Reasoning for Multimodal LLMs](<https://arxiv.org/abs/2611.40532>) · [Project](<https://dreammr.github.io/WoRld-As-a-Program/>)
 - 2026-11-30 · [Dynamics-Claw: Harnessing Streaming Video in the Physical 4D World](<https://arxiv.org/abs/2611.41695>) · [Project](<https://dynamics-claw.pages.dev/>)
 - 2026-11-30 · [Anytime Spatio-Semantic 3D Grounding for Online Navigation](<https://arxiv.org/abs/2612.38041>) · [OpenReview](<https://openreview.net/forum?id=paRG7TZms6>) · CoRL 2026 Workshop SISREN · arXiv公开稿
 - 2026-11-30 · [Where Have I Been? Benchmarking Trajectory-Level Spatial Reasoning in Egocentric Walkthroughs](<https://arxiv.org/abs/2611.40471>)
+- 2026-11-30 · [StreamTAP3D: Streaming 3D Point Tracking with Hybrid Memory](<https://arxiv.org/abs/2611.41415>) · [Code](<https://github.com/Charlie839242/StreamTAP3D>) · [Project](<https://charlie839242.github.io/StreamTAP3D-page/>)
 - 2026-11-29 · [Nav3R: Streaming Scene Reconstruction for Embodied Understanding and Navigation](<https://arxiv.org/abs/2611.39285>) · [Code](<https://github.com/AIGeeksGroup/Nav3R>) · [Project](<https://aigeeksgroup.github.io/Nav3R/>)
 - 2026-11-29 · [CORA: Geometry- and Question-Aware Token Pruning for Multi-View 3D Reasoning in VLMs](<https://arxiv.org/abs/2611.39210>) · [Project](<https://nitishshukla86.github.io/CORA>)
 - 2026-11-27 · [Structured 3D Scene Representations Improve VLM Spatial Reasoning](<https://arxiv.org/abs/2611.38360>)
+- 2026-11-26 · [Reconsolidatable Streaming 3D Reconstruction](<https://arxiv.org/abs/2611.36099>) · [Code](<https://github.com/robbyant/lingbot-map-v2>) · [Project](<https://technology.robbyant.com/lingbot-map-v2>)
+- 2026-11-25 · [Linear-Time Online Visual Geometry Transformer with Hybrid Architecture](<https://arxiv.org/abs/2611.33650>) · [Code](<https://github.com/UNITES-Lab/linear-vggt>)
 - 2026-11-24 · [MoGe-4D: Efficient, Flexible, and Unified Dense 4D Reconstruction and Tracking](<https://arxiv.org/abs/2611.32198>) · [Project](<https://microsoft.github.io/MoGe-4D/>)
 - 2026-11-22 · [Bridging Blind Spots With Words: Decentralized Multi-View Spatial Reasoning via Language-Constrained Communication](<https://arxiv.org/abs/2611.29112>)
 - 2026-11-22 · [Continuous-time 4D Reconstruction via Event-guided Latent Feature Interpolation](<https://arxiv.org/abs/2611.29838>) · BMVC 2026
 - 2026-11-21 · [S-Mind: Internalizing Multi-View Geometry for Spatial Intelligence](<https://arxiv.org/abs/2611.28649>) · [Code](<https://github.com/KANABOON1/S-Mind>) · [Project](<https://kanaboon1.github.io/S-Mind/>)
 - 2026-11-21 · [STAC++: Plug-and-Play Adaptive Spatio-Temporal Aware Cache Compression for Streaming 3D Reconstruction](<https://arxiv.org/abs/2611.28793>)
 - 2026-11-20 · [StereoVLM: Binocular Vision-Language Models for Metric 3D Spatial Reasoning](<https://arxiv.org/abs/2611.27915>)
+- 2026-11-20 · [QuantStream3D: Geometry-Aligned Low-Bit KV Cache Quantization for Streaming Visual Geometry Transformers](<https://arxiv.org/abs/2611.27901>) · [Code](<https://github.com/ZunhaiSu/QuantStream3D>)
 - 2026-11-19 · [Thinking in Streams: Proactive Spatial Reasoning with Vision-Language Models](<https://arxiv.org/abs/2611.25865>)
 - 2026-11-18 · [Stable3R: Streaming 3D Reconstruction with Stable Geometric References](<https://arxiv.org/abs/2611.41722>) · [Code](<https://github.com/venite-xjc/Stable3R>) · [Project](<https://venite-xjc.github.io/Stable3R-page/>) · [OpenReview](<https://openreview.net/forum?id=A2C5edhRjI>) · NeurIPS 2026 Poster · arXiv公开稿
+- 2026-11-18 · [ReMiC: Representation-Driven Token Pruning for 3D VLMs via Minimax Hierarchical Clustering](<https://arxiv.org/abs/2611.28124>) · [Code](<https://github.com/yrbkf/ReMiC>)
 - 2026-11-16 · [A Robust SLAM System Enhanced for Degenerate Motion Scenarios via Semantic Filtering and Bayesian Motion Consistency](<https://arxiv.org/abs/2612.39860>)
 - 2026-11-15 · [Pros4D: Modeling Evolving 4D Worlds in Latent Space for Dynamic Spatial Reasoning](<https://arxiv.org/abs/2611.19803>) · [Project](<https://pros4d.github.io/>)
 - 2026-11-11 · [SpaceMCP: Vision Language Model Spatial Reasoning via Model Context Protocol](<https://arxiv.org/abs/2611.15680>)
@@ -538,6 +559,7 @@
 - 2026-11-09 · [DyGS-Dataset: A High-Fidelity and Temporal-stable Dynamic 3DGS Dataset](<https://arxiv.org/abs/2612.37418>) · [Project](<https://huggingface.co/datasets/LeeXiangNO1/DyNativeGaussian_sequence>) · ACM Multimedia 2026
 - 2026-11-06 · [BEV3SR: Evidence-Aware 3D Spatial Reasoning from Video](<https://arxiv.org/abs/2611.09816>)
 - 2026-11-05 · [XM4D: 4D Reconstruction through Certifiable Geometric Optimization](<https://arxiv.org/abs/2611.07902>) · [Code](<https://github.com/ComputationalRobotics/XM4D-release>) · [Project](<https://computationalrobotics.seas.harvard.edu/XM4D/>)
+- 2026-11-05 · [MetricTrail: Revisiting the Power of Metric Depth and Local Optimization for Long-Sequence Streaming 3D Reconstruction](<https://arxiv.org/abs/2611.07555>) · [Code](<https://github.com/nv-tlabs/vipe>) · [Project](<https://research.nvidia.com/labs/sil/projects/metrictrail/>)
 - 2026-11-03 · [Mamba3R: Fixed-Capacity Selective State Memory for Long-Sequence 3D Reconstruction](<https://arxiv.org/abs/2611.04221>)
 - 2026-11-01 · [Reconstruction as Spatial Evaluation: Diagnosing Cross-View Spatial Intelligence in Large Vision-Language Models](<https://arxiv.org/abs/2611.02026>)
 - 2026-10-31 · [SceneBound: How Much Should a Streaming 3D Reconstruction Model Remember?](<https://arxiv.org/abs/2611.00756>)
@@ -546,10 +568,15 @@
 - 2026-10-22 · [Stream4D: Streaming 4D Reconstruction with Training-free Motion Decoupling via Causal KV-Cache Attention](<https://arxiv.org/abs/2610.31320>) · ACM MM 2026 接收
 - 2026-10-21 · [Think-Capture: Active 3D Geometry Acquisition for Spatial Reasoning in Vision-Language Models](<https://arxiv.org/abs/2610.29232>) · [Code](<https://github.com/819346675/Think-Capture>)
 - 2026-10-20 · [Causal Spatiotemporal State Evolution for Monocular 4D Reconstruction](<https://arxiv.org/abs/2610.27594>)
+- 2026-10-18 · [ReDT: Resolution-Decoupled Visual Geometry Transformer](<https://arxiv.org/abs/2610.25517>)
 - 2026-10-15 · [DK-VLM: Geometry as Position for Spatial Reasoning in Vision-Language Models](<https://arxiv.org/abs/2610.22356>) · [Code](<https://github.com/sumuru789/DK-VLM>) · [Project](<https://sumuru789.github.io/DK-VLM-website/>)
 - 2026-10-15 · [Thinking from Above: Efficient Spatial Reasoning with Bird&#x27;s-Eye-View Visual Tokens](<https://arxiv.org/abs/2610.22700>)
 - 2026-10-14 · [Industrial-Grade Visual Odometry: Tightly Coupled Encoder Fusion in cuVSLAM](<https://arxiv.org/abs/2612.25196>)
+- 2026-10-12 · [UniMetric: Universal Metric Scale Recovery for Visual Geometry Foundation Models](<https://arxiv.org/abs/2610.16945>) · [Code](<https://github.com/yanglei18/UniMetric>)
+- 2026-10-09 · [GeoGR: Spatial-Semantic Token Compression and Group Routing for Efficient 3D VLMs](<https://arxiv.org/abs/2610.13035>) · [Code](<https://github.com/EIT-NLP/GeoGR>)
 - 2026-10-08 · [Slot3R: Set-Associative Spatial Memory for Streaming 3D Reconstruction](<https://arxiv.org/abs/2610.12282>) · [Code](<https://github.com/Westlake-AGI-Lab/Slot3R>) · [Project](<https://ashleyxyz.github.io/Slot-3R/>)
+- 2026-10-08 · [PointVGGT: Zero-Shot Multiview RGB-D Point Cloud Registration with Visual Geometry Foundation Priors](<https://arxiv.org/abs/2610.11612>) · [Project](<https://github.com/Jiang-HB/PointVGGT>)
+- 2026-10-07 · [DynStream: Online Streaming 4D Gaussian Reconstruction of Dynamic Worlds from Unposed Video](<https://arxiv.org/abs/2610.09720>)
 - 2026-10-06 · [SpaTime: Streaming Vision-Language Models for Spatio-temporal Reasoning](<https://arxiv.org/abs/2610.08713>)
 - 2026-10-03 · [LR-Bench: Diagnosing and Mitigating Left-Right Confusion in MLLMs for Human-Centric Spatial Understanding](<https://arxiv.org/abs/2612.30357>) · [OpenReview](<https://openreview.net/forum?id=ZAAw3xpEYj>) · OpenReview公开投稿 · arXiv公开稿
 - 2026-10-03 · [EvUBody: Resolving Kinematic Ambiguity in Event-Assisted Joint Upper-Body and Hand Reconstruction](<https://arxiv.org/abs/2612.33069>) · [Code](<https://github.com/xplin13/EvUBody>) · [Project](<https://xplin13.github.io/EvUBody/>) · [OpenReview](<https://openreview.net/forum?id=2YtEGorbS3>) · OpenReview公开投稿 · arXiv公开稿
@@ -570,20 +597,29 @@
 - 2026-10-03 · [S2Tok: Streaming 3D Gaussian Reconstruction with Persistent Spatial Tokens](<https://arxiv.org/abs/2610.08978>) · [Code](<https://github.com/Applied-Intuition-Open-Source/S2Tok>) · [Project](<https://s2tok.github.io/>) · [OpenReview](<https://openreview.net/forum?id=h2AYyJY7cs>) · OpenReview公开投稿 · arXiv公开稿
 - 2026-10-03 · [BEHAVIOR-Spatial Benchmark: Evaluating Spatial Understanding for Robotics](<https://arxiv.org/abs/2610.34051>) · [Code](<https://github.com/arielchen07/BEHAVIOR-Spatial-benchmark>) · [OpenReview](<https://openreview.net/forum?id=Kr9yL2i3YQ>) · ICLR 2027 公开投稿 · arXiv公开稿
 - 2026-10-03 · [CoMO4D: Temporally Consistent Multi-Object 4D Generation from a Single Monocular Video](<https://arxiv.org/abs/2612.41988>) · [OpenReview](<https://openreview.net/forum?id=sfkTQ77SdU>) · ICLR 2027 公开投稿 · arXiv公开稿
+- 2026-10-03 · [HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors](<https://arxiv.org/abs/2612.45443>) · [Project](<https://handcrafter-project.github.io/>) · [OpenReview](<https://openreview.net/forum?id=hBpdqcsLMz>)
+- 2026-10-03 · [MindView: Benchmarking Generative Multi-View Spatial Intelligence](<https://arxiv.org/abs/2610.28622>) · [Code](<https://github.com/Yanbo-23/MindView>) · [Project](<https://yanbo-23.github.io/MindView/>) · [OpenReview](<https://openreview.net/forum?id=egN29LQsiE>)
 - 2026-10-01 · [RelationVGGT: Visual Geometry Transformers for 3D Spatial Relation Segmentation](<https://arxiv.org/abs/2610.00970>) · [Code](<https://github.com/minsu1206/RelationVGGT>) · [Project](<https://relationvggt.github.io/>) · [OpenReview](<https://openreview.net/forum?id=sV4QSsSN7r>) · NeurIPS 2026 Poster · arXiv公开稿
+- 2026-10-01 · [From Reasoning Failures to Composable Video Spatial Intelligence](<https://arxiv.org/abs/2610.01999>)
 - 2026-09-30 · [KilometerVision: A New Frontier for Large-Scale Spatial Intelligence in VLMs](<https://arxiv.org/abs/2609.39588>) · [Project](<https://perception-test-challenge.github.io/kilometervision.html>)
 - 2026-09-29 · [Imagine3D-LLM: Teaching MLLMs to Imagine 3D Scenes Before Answering](<https://arxiv.org/abs/2609.38177>) · [Project](<https://cvlab-kaist.github.io/Imagine3D-LLM/>) · [OpenReview](<https://openreview.net/forum?id=masWIidGAx>)
 - 2026-09-29 · [ORMA: Optimization-based Monocular 4D Reconstruction of Articulated Animals](<https://arxiv.org/abs/2609.37986>) · [OpenReview](<https://openreview.net/forum?id=NuaRNsUfMl>) · ICLR 2027投稿已撤回，arXiv版本公开
+- 2026-09-29 · [S4VY: Segment Anything in Feed-Forward 4D Visual Geometry](<https://arxiv.org/abs/2609.36875>) · [Code](<https://github.com/Evergreen0929/S4VY>) · [Project](<https://evergreen0929.github.io/projects/s4vy.html>)
 - 2026-09-28 · [Geometric Encoding for Spatial Reasoning in Vision-Language Models](<https://arxiv.org/abs/2609.34148>)
 - 2026-09-28 · [Long Time No See: Benchmarking VLMs for Out-of-Sight Spatiotemporal Reasoning in Egocentric Videos](<https://arxiv.org/abs/2609.34630>) · [Code](<https://github.com/Beyond3D-bench/vlm-evaluation>) · [Project](<https://beyond3d-bench.github.io/website/>)
 - 2026-09-28 · [VCN-Bench: A Video-Contextualized Navigation Benchmark for Spatial Reasoning over Prior Visual Experience](<https://arxiv.org/abs/2609.34687>) · [Code](<https://github.com/siqiZ805/VCN-Bench>)
 - 2026-09-27 · [SpatialSpeak: QA-Native Reconstruction with Local and Global Context for Spatial Chain-of-Thought Reasoning](<https://arxiv.org/abs/2609.33616>) · [Project](<https://yangcaoai.github.io/SpatialSpeak/>)
+- 2026-09-27 · [VGGT-Diff: Visual Geometry Meets Diffusion for Sparse-View Novel View Synthesis](<https://arxiv.org/abs/2609.33253>) · [Code](<https://github.com/chenkangjie1123/VGGT-Diff>)
 - 2026-09-21 · [AnalogDepth: Multi-view Geometry from FPV drones under Analog Video Transmission](<https://arxiv.org/abs/2609.24312>)
+- 2026-09-20 · [RegVGGT: Sustainable Visual Geometry Grounding for Streaming via Regulated Memory](<https://arxiv.org/abs/2609.23286>) · [Code](<https://github.com/amao996/RegVGGT>)
+- 2026-09-20 · [VGGT-Prime: Compute-Adaptive Mixture-of-Heads for Efficient Visual Geometry Transformers](<https://arxiv.org/abs/2609.23733>)
+- 2026-09-15 · [G3AR: Graph-Guided Neural Visual Geometry for Scalable Multi-Sequence Aerial Registration](<https://arxiv.org/abs/2609.16603>)
 - 2026-09-08 · [Point4D: Long-range 4D Motion Reconstruction](<https://arxiv.org/abs/2609.09145>) · [Code](<https://github.com/point-4d/Point4D>) · [Project](<https://point-4d.github.io>)
 - 2026-09-07 · [MV-STRIDE: Enabling MLLMs to Master Multi-View Spatial Reasoning via Hierarchical Capability Modeling](<https://arxiv.org/abs/2609.07258>) · [Code](<https://github.com/co1dspring/MV-STRIDE>) · [Project](<https://co1dspring.github.io/MV-STRIDE/>)
 - 2026-09-03 · [Puffin-World: Scaling a Unified Multimodal Model with Native 3D World States](<https://arxiv.org/abs/2609.04196>) · [Code](<https://github.com/KangLiao929/Puffin>) · [Project](<https://kangliao929.github.io/projects/puffin-world/>)
 - 2026-08-27 · [Revisiting Local Context for Long-Horizon Streaming 3D Reconstruction](<https://arxiv.org/abs/2608.27529>) · [Code](<https://github.com/amap-cvlab/ABot-Recon>) · [Project](<https://amap-cvlab.github.io/ABot-Recon-html/>)
 - 2026-08-13 · [EgoMonth: A Month-Level Egocentric Video Benchmark for Long-Term Spatiotemporal Memory](<https://arxiv.org/abs/2608.13113>)
+- 2026-08-13 · [CoverPrune: Coverage-Driven Token Pruning for 3D VLMs via Optimal Transport](<https://arxiv.org/abs/2608.13226>) · [Code](<https://github.com/Brucess/CoverPrune>)
 - 2026-08-11 · [Multi-View Relational Distillation for Spatial Reasoning with Vision-Language Models](<https://arxiv.org/abs/2608.10864>) · [Code](<https://github.com/kietngt00/MVRD>) · [OpenReview](<https://openreview.net/forum?id=VZx7BlptSD>) · NeurIPS 2026 Poster · arXiv公开稿
 - 2026-08-06 · [GST-Bench: Can VLMs Develop Global Spatial Awareness from Video?](<https://arxiv.org/abs/2608.05747>) · [Code](<https://github.com/qwerirwq/GST-Bench>) · [Project](<https://qwerirwq.github.io/GST-Bench/>)
 - 2026-08-04 · [Qwen-3D: A Generalist 3D Vision-Language Model for Spatial Understanding](<https://arxiv.org/abs/2608.02980>) · [Code](<https://github.com/ll220/qwen3d>) · [Project](<https://qwen-3d.github.io/>)

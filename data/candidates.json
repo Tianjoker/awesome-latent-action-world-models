@@ -3918,7 +3918,8 @@
     "source": "https://openreview.net/forum?id=noC2O6ZFgM",
     "published": "2026-10-03",
     "status": "pending",
-    "review_topic": "code"
+    "review_topic": "code",
+    "reason": "OpenReview全文请求返回403，待核公开版本与方法证据。"
   },
   {
     "title": "CarPhy: A Carrier Physics Aware Pose Correction Agent for Interactive World Models",
@@ -3927,7 +3928,8 @@
     "source": "https://openreview.net/forum?id=2xog9w4SJv",
     "published": "2026-10-03",
     "status": "pending",
-    "review_topic": "code"
+    "review_topic": "code",
+    "reason": "OpenReview全文请求返回403，待核公开版本与方法证据。"
   },
   {
     "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
@@ -3986,7 +3988,8 @@
     "doi": null,
     "published": "2026-10-03",
     "status": "pending",
-    "review_topic": "spatial"
+    "review_topic": "spatial",
+    "reason": "OpenReview全文请求返回403，待核公开版本与方法证据。"
   },
   {
     "title": "DiaStream: Distribution-Aware KV Cache for Streaming 3D Reconstruction",
@@ -3995,7 +3998,8 @@
     "doi": null,
     "published": "2026-10-03",
     "status": "pending",
-    "review_topic": "spatial"
+    "review_topic": "spatial",
+    "reason": "OpenReview全文请求返回403，待核公开版本与方法证据。"
   },
   {
     "title": "View-AID: Multi-View Spatial Reasoning via Auxiliary-Image Distillation",
@@ -4004,7 +4008,8 @@
     "doi": null,
     "published": "2026-10-03",
     "status": "pending",
-    "review_topic": "spatial"
+    "review_topic": "spatial",
+    "reason": "OpenReview全文请求返回403，待核公开版本与方法证据。"
   },
   {
     "title": "DM3SR: Benchmarking Deep Multi-View 3D Spatial Reasoning",
@@ -4013,7 +4018,8 @@
     "doi": null,
     "published": "2026-10-03",
     "status": "pending",
-    "review_topic": "spatial"
+    "review_topic": "spatial",
+    "reason": "OpenReview全文请求返回403，待核公开版本与方法证据。"
   },
   {
     "title": "HippoSpatial: Persistent Spatial Scene Graphs for Multi-View Spatial Reasoning",
@@ -4023,7 +4029,7 @@
     "published": "2026-10-03",
     "status": "pending",
     "review_topic": "spatial",
-    "reason": "OpenReview标注为撤回稿，需核查是否另有公开版本。"
+    "reason": "ICLR 2027撤回稿，待核是否有其他可公开的全文版本。"
   },
   {
     "title": "AGE: Agentic Gaussian Editing in 3D Scenarios",
@@ -4076,220 +4082,14 @@
     "reason": "ICML 2026同题稿已在8月1日前公开。https://openreview.net/forum?id=uiGXPEvTH4"
   },
   {
-    "title": "VIStream: Visual-Inertial Fusion with Streaming 3D Model for Robust Tracking and Dense Reconstruction",
-    "arxiv": "2612.04142",
-    "source": "https://arxiv.org/abs/2612.04142",
-    "doi": null,
-    "published": "2026-12-02",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "PVGT: Pixel-Aware Visual Geometry Transformer for Feed-Forward 3D Reconstruction",
-    "arxiv": "2612.03790",
-    "source": "https://arxiv.org/abs/2612.03790",
-    "doi": null,
-    "published": "2026-12-02",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "Unified Multi-view Reconstruction and View Synthesis for Scalable Visual Geometry Learning",
-    "arxiv": "2612.02440",
-    "source": "https://arxiv.org/abs/2612.02440",
-    "doi": null,
-    "published": "2026-12-01",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "Singular Value Decomposition for Visual Geometry Model Compression",
-    "arxiv": "2612.00946",
-    "source": "https://arxiv.org/abs/2612.00946",
-    "doi": null,
-    "published": "2026-12-01",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "StreamTAP3D: Streaming 3D Point Tracking with Hybrid Memory",
-    "arxiv": "2611.41415",
-    "source": "https://arxiv.org/abs/2611.41415",
-    "doi": null,
-    "published": "2026-11-30",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "Reconsolidatable Streaming 3D Reconstruction",
-    "arxiv": "2611.36099",
-    "source": "https://arxiv.org/abs/2611.36099",
-    "doi": null,
-    "published": "2026-11-26",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "Linear-Time Online Visual Geometry Transformer with Hybrid Architecture",
-    "arxiv": "2611.33650",
-    "source": "https://arxiv.org/abs/2611.33650",
-    "doi": null,
-    "published": "2026-11-25",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "QuantStream3D: Geometry-Aligned Low-Bit KV Cache Quantization for Streaming Visual Geometry Transformers",
-    "arxiv": "2611.27901",
-    "source": "https://arxiv.org/abs/2611.27901",
-    "doi": null,
-    "published": "2026-11-20",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "ReMiC: Representation-Driven Token Pruning for 3D VLMs via Minimax Hierarchical Clustering",
-    "arxiv": "2611.28124",
-    "source": "https://arxiv.org/abs/2611.28124",
-    "doi": null,
-    "published": "2026-11-18",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "MetricTrail: Revisiting the Power of Metric Depth and Local Optimization for Long-Sequence Streaming 3D Reconstruction",
-    "arxiv": "2611.07555",
-    "source": "https://arxiv.org/abs/2611.07555",
-    "doi": null,
-    "published": "2026-11-05",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "ReDT: Resolution-Decoupled Visual Geometry Transformer",
-    "arxiv": "2610.25517",
-    "source": "https://arxiv.org/abs/2610.25517",
-    "doi": null,
-    "published": "2026-10-18",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "UniMetric: Universal Metric Scale Recovery for Visual Geometry Foundation Models",
-    "arxiv": "2610.16945",
-    "source": "https://arxiv.org/abs/2610.16945",
-    "doi": null,
-    "published": "2026-10-12",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "GeoGR: Spatial-Semantic Token Compression and Group Routing for Efficient 3D VLMs",
-    "arxiv": "2610.13035",
-    "source": "https://arxiv.org/abs/2610.13035",
-    "doi": null,
-    "published": "2026-10-09",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "PointVGGT: Zero-Shot Multiview RGB-D Point Cloud Registration with Visual Geometry Foundation Priors",
-    "arxiv": "2610.11612",
-    "source": "https://arxiv.org/abs/2610.11612",
-    "doi": null,
-    "published": "2026-10-08",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "DynStream: Online Streaming 4D Gaussian Reconstruction of Dynamic Worlds from Unposed Video",
-    "arxiv": "2610.09720",
-    "source": "https://arxiv.org/abs/2610.09720",
-    "doi": null,
-    "published": "2026-10-07",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "From Reasoning Failures to Composable Video Spatial Intelligence",
-    "arxiv": "2610.01999",
-    "source": "https://arxiv.org/abs/2610.01999",
-    "doi": null,
-    "published": "2026-10-01",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
     "title": "Seeing Is Not Addressing: Auditing Linguistic Access to Frozen Visual Geometry",
     "arxiv": "2609.37230",
     "source": "https://arxiv.org/abs/2609.37230",
     "doi": null,
     "published": "2026-09-29",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "S4VY: Segment Anything in Feed-Forward 4D Visual Geometry",
-    "arxiv": "2609.36875",
-    "source": "https://arxiv.org/abs/2609.36875",
-    "doi": null,
-    "published": "2026-09-29",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "VGGT-Diff: Visual Geometry Meets Diffusion for Sparse-View Novel View Synthesis",
-    "arxiv": "2609.33253",
-    "source": "https://arxiv.org/abs/2609.33253",
-    "doi": null,
-    "published": "2026-09-27",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "VGGT-Prime: Compute-Adaptive Mixture-of-Heads for Efficient Visual Geometry Transformers",
-    "arxiv": "2609.23733",
-    "source": "https://arxiv.org/abs/2609.23733",
-    "doi": null,
-    "published": "2026-09-20",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "RegVGGT: Sustainable Visual Geometry Grounding for Streaming via Regulated Memory",
-    "arxiv": "2609.23286",
-    "source": "https://arxiv.org/abs/2609.23286",
-    "doi": null,
-    "published": "2026-09-20",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "G3AR: Graph-Guided Neural Visual Geometry for Scalable Multi-Sequence Aerial Registration",
-    "arxiv": "2609.16603",
-    "source": "https://arxiv.org/abs/2609.16603",
-    "doi": "10.1145/3829339.3847824",
-    "published": "2026-09-15",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "CoverPrune: Coverage-Driven Token Pruning for 3D VLMs via Optimal Transport",
-    "arxiv": "2608.13226",
-    "source": "https://arxiv.org/abs/2608.13226",
-    "doi": null,
-    "published": "2026-08-13",
-    "status": "pending",
-    "review_topic": "spatial"
-  },
-  {
-    "title": "OrbitVLN: Circular Spatial Reasoning for Panoramic Vision-and-Language Navigation",
-    "arxiv": "2612.34840",
-    "doi": null,
-    "source": "https://arxiv.org/abs/2612.34840",
-    "published": "2026-12-21",
-    "status": "pending",
-    "review_topic": "spatial"
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "评测单图颜色、纹理与形状检索，未检验多视图空间关系。"
   },
   {
     "title": "Anchor3R: Streaming 3D Reconstruction with Transient Anchors for Long-Horizon Visual Mapping",
@@ -4297,8 +4097,8 @@
     "doi": null,
     "source": "https://openreview.net/forum?id=Q53ayGo2IE",
     "published": "2026-10-17",
-    "reason": "待比对早期版本与全文实验。",
-    "status": "pending",
+    "reason": "同题预印本已于2026年6月3日公开。https://arxiv.org/abs/2606.05035",
+    "status": "dismissed",
     "review_topic": "spatial"
   },
   {
@@ -4307,7 +4107,7 @@
     "doi": null,
     "source": "https://openreview.net/forum?id=HlS4kqyNKV",
     "published": "2026-11-18",
-    "reason": "待比对早期版本与全文实验。",
+    "reason": "OpenReview全文请求返回403，待核公开版本与方法证据。",
     "status": "pending",
     "review_topic": "spatial"
   },
@@ -4317,7 +4117,7 @@
     "doi": null,
     "source": "https://openreview.net/forum?id=VvTOafbWm6",
     "published": "2026-11-18",
-    "reason": "待比对早期版本与全文实验。",
+    "reason": "OpenReview全文请求返回403，待核公开版本与方法证据。",
     "status": "pending",
     "review_topic": "spatial"
   },
@@ -4327,18 +4127,154 @@
     "doi": null,
     "source": "https://openreview.net/forum?id=lzrWYKc261",
     "published": "2026-09-07",
-    "reason": "待比对早期版本与全文实验。",
+    "reason": "OpenReview全文请求返回403，待核公开版本与方法证据。",
     "status": "pending",
     "review_topic": "spatial"
   },
   {
-    "title": "MindView: Benchmarking Generative Multi-View Spatial Intelligence",
-    "arxiv": null,
+    "title": "$η_0$-RL Towards General Embodied Intelligence",
+    "arxiv": "2612.45317",
     "doi": null,
-    "source": "https://openreview.net/forum?id=egN29LQsiE",
-    "published": "2026-10-03",
-    "reason": "待比对早期版本与全文实验。",
-    "status": "pending",
-    "review_topic": "spatial"
+    "source": "https://arxiv.org/abs/2612.45317",
+    "published": "2026-12-28",
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "研究通用具身策略的强化学习，空间几何恢复和多视图推理均非主要方法。"
+  },
+  {
+    "title": "Learning spatiotemporal preferences from online travelogues for tourist itinerary planning",
+    "arxiv": "2612.45916",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.45916",
+    "published": "2026-12-29",
+    "status": "dismissed",
+    "review_topic": "spatial",
+    "reason": "根据游记建模景点偏好与游览路线，不涉及视觉几何。"
+  },
+  {
+    "title": "Remember Where It Was: Language-Indexed Spatial Memory for Embodied Instruction Following",
+    "arxiv": "2612.08462",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.08462",
+    "published": "2026-12-05",
+    "review_topic": "spatial",
+    "status": "pending"
+  },
+  {
+    "title": "DejaVenu: Metric-Free Dynamic Spatial Memory for Mobile Robots in Changing Environments",
+    "arxiv": "2612.06469",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.06469",
+    "published": "2026-12-03",
+    "review_topic": "spatial",
+    "status": "pending"
+  },
+  {
+    "title": "GyroViBA: Gyroscope-Guided Correspondence and Differentiable Bundle Adjustment for Visual Odometry",
+    "arxiv": "2612.03749",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.03749",
+    "published": "2026-12-02",
+    "review_topic": "spatial",
+    "status": "pending"
+  },
+  {
+    "title": "4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild",
+    "arxiv": "2612.02443",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.02443",
+    "published": "2026-12-01",
+    "review_topic": "spatial",
+    "status": "pending"
+  },
+  {
+    "title": "One 4RROW, Every Target: Unified 4D Reconstruction and Recognition",
+    "arxiv": "2612.01686",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.01686",
+    "published": "2026-12-01",
+    "review_topic": "spatial",
+    "status": "pending"
+  },
+  {
+    "title": "CoReMem: Coverage-Aware Multi-Resolution Spatial Memory for Vision-Language Navigation",
+    "arxiv": "2612.01187",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.01187",
+    "published": "2026-12-01",
+    "review_topic": "spatial",
+    "status": "pending"
+  },
+  {
+    "title": "Humans in Space: Benchmarking Dynamic Human-Grounded Spatial Reasoning",
+    "arxiv": "2612.00948",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.00948",
+    "published": "2026-12-01",
+    "review_topic": "spatial",
+    "status": "pending"
+  },
+  {
+    "title": "MURIS: A Map-Centric Multimodal Model and Benchmark for Indoor Spatial Reasoning",
+    "arxiv": "2611.41423",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.41423",
+    "published": "2026-11-30",
+    "review_topic": "spatial",
+    "status": "pending"
+  },
+  {
+    "title": "RevealBelief: Calibrated Spatial Reasoning from Revealing Views",
+    "arxiv": "2611.40517",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.40517",
+    "published": "2026-11-30",
+    "review_topic": "spatial",
+    "status": "pending"
+  },
+  {
+    "title": "Who Moved? Camera-Object Motion Ambiguity in Feed-Forward 4D Reconstruction",
+    "arxiv": "2611.40498",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.40498",
+    "published": "2026-11-30",
+    "review_topic": "spatial",
+    "status": "pending"
+  },
+  {
+    "title": "MoDiR: Motion-Aware Compositional Dictionaries for Efficient Feed-Forward 4D Reconstruction",
+    "arxiv": "2611.38529",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.38529",
+    "published": "2026-11-28",
+    "review_topic": "spatial",
+    "status": "pending"
+  },
+  {
+    "title": "DynMF2: Rigid Motion Factorization by Expectation-Maximization for Monocular 4D Reconstruction and Motion Segmentation",
+    "arxiv": "2611.34931",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.34931",
+    "published": "2026-11-25",
+    "review_topic": "spatial",
+    "status": "pending"
+  },
+  {
+    "title": "Recall4D: Forgetting, Not Misalignment, Limits Long-Horizon Feed-Forward 4D Reconstruction",
+    "arxiv": "2611.33655",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.33655",
+    "published": "2026-11-25",
+    "review_topic": "spatial",
+    "status": "pending"
+  },
+  {
+    "title": "HARI4D: Hand-Articulation Aware 4D Reconstruction of Human-Object Interaction",
+    "arxiv": "2611.32932",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2611.32932",
+    "published": "2026-11-24",
+    "review_topic": "spatial",
+    "status": "pending"
   }
 ]

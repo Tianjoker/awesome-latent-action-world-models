@@ -1535,9 +1535,9 @@
     "alt": "4DCodeArena给编程智能体一张图片或视频开头，要求它在Blender中还原场景，再沿用原场景完成指定变化。隐藏的验证程序检查场景结构、偏轴视图与过渡过程，分别判定目标是否完成、哪些属性应当保持。"
   },
   "2612.22951": {
-    "url": "https://arxiv.org/html/2612.22951v1/figure2-overview.png",
-    "source": "https://arxiv.org/html/2612.22951v1#S3.F2",
-    "alt": "JiT-World根据用户行进方向，在进入陌生区域前才生成那里的三维包围盒。角色与用户共同改写盒子的位置和状态，系统把盒子投影成二维轨迹，再按相机位姿找回历史画面，让视频模型延续场景外观。"
+    "url": "https://arxiv.org/html/2612.22951v2/figure2-overview.png",
+    "source": "https://arxiv.org/html/2612.22951v2#S3.F2",
+    "alt": "JiT-World沿玩家即将进入的区域布置三维包围盒。世界引擎执行玩家动作和角色程序，即使角色离开镜头，也会更新其位置。视频模型读取当前视角下的二维框、物体描述和按位姿找回的历史画面，补出外观和细微动作。"
   },
   "2612.24488": {
     "url": "https://arxiv.org/html/2612.24488v1/pipeline.png",
@@ -3013,5 +3013,180 @@
     "url": "https://robo-render.github.io/static/images/fig2_model.png",
     "source": "https://arxiv.org/pdf/2610.09254v1#page=3",
     "alt": "图2，多视角深度、机械臂彩色掩码和语言共同控制视频生成。"
+  },
+  "2612.45348": {
+    "url": "https://arxiv.org/html/2612.45348v1/cw057-pipeline-paper.png",
+    "source": "https://arxiv.org/html/2612.45348v1#S3.F4",
+    "alt": "CodeWorld-Bench让编程智能体按首帧和要求编排Three.js场景，分别回放程序、检查相机画面，再核对生成视频。评测者还能固定镜头只改一个事件，观察视频模型会遵守原始指令，还是照搬错误的参考动画。"
+  },
+  "2612.45052": {
+    "url": "https://arxiv.org/html/2612.45052v1/overview.png",
+    "source": "https://arxiv.org/html/2612.45052v1#S2.F2",
+    "alt": "T3ssera从带相机位姿的多视图照片直接生成低面数网格。两条生成分支共享稀疏体素，一条预测顶点与连边，在分块交界处拼接大平面，另一条给每个面预测能与文字匹配的特征。输入物体名称就能在场景里选出相应表面。"
+  },
+  "2612.42338": {
+    "url": "https://arxiv.org/html/2612.42338v1/overview_ppt.png",
+    "source": "https://arxiv.org/html/2612.42338v1#S3.F2",
+    "alt": "Coding-WAM用一张RGB-D图建出桌面物理模型。智能体把操作指令写成程序，在仿真里反复试抓、放置和检查结果，成功后从机器人视角渲染参考视频。世界动作模型把参考和实时观测一起用于预测下一段视频，再解码机械臂动作。"
+  },
+  "2612.44984": {
+    "url": "https://arxiv.org/html/2612.44984v1/fig_codevfx_02_layout_01_detail_panel_b.png",
+    "source": "https://arxiv.org/html/2612.44984v1#S1.F2",
+    "alt": "CodeVFX把首帧和特效要求写成可修改的Three.js场景。程序逐帧推进物体位置、形变和透明度，把动画渲染成RGB参考视频，扩散模型据此补出真实特效。下一轮改颜色或时机时，智能体修改同一份程序，保留其他设定。"
+  },
+  "2612.45391": {
+    "url": "https://arxiv.org/html/2612.45391v1/Reelvolve-framework-v4.png",
+    "source": "https://arxiv.org/html/2612.45391v1#S2.F2",
+    "alt": "Reelvolve让智能体用Three.js程序安排物体运动和镜头，渲染参考动画来控制视频生成。它重放同一次制作的中间结果，单独改变场景或生成条件，根据成片的偏差修改通用制作流程，把验证过的改法用于下一批场景。"
+  },
+  "2612.45392": {
+    "url": "https://arxiv.org/html/2612.45392v1/agent4d_method.png",
+    "source": "https://arxiv.org/html/2612.45392v1#S1.F2",
+    "alt": "Evo4D用首帧和文字在Blender中重建可见场景，沿预定镜头路线补齐看不到的区域。脚本和物理模拟让物体离开视野后继续运动。各台相机从同一时刻的场景渲染参考动画，视频模型再根据首帧外观生成各自的画面。"
+  },
+  "2612.43136": {
+    "source": "https://arxiv.org/html/2612.43136v1#Sx4.F2",
+    "url": "https://arxiv.org/html/2612.43136v1/method.png",
+    "alt": "VISTA从同步摄像头的视频流中优先保留运动区域，也留出一部分位置记录静态背景。每路独立判断证据是否充分，任一路触发后，再把标有机位和时间的当前与历史画面交给冻结的问答模型。MV-StreamVQA同时检查跨机位作答和等待时机。"
+  },
+  "2612.42952": {
+    "source": "https://arxiv.org/html/2612.42952v1#S3.F2",
+    "url": "https://arxiv.org/html/2612.42952v1/method.png",
+    "alt": "OrthoSpin-GS让两台位置不同的相机观察高速旋转零件。从RGB与事件轮廓估计转轴，再用事件时序恢复旋转方向与角度，沿各自成像射线拟合同一个三维高斯场。只有材质颜色和两视图相位都满足检查，才用亮度变化补回曝光丢失的色彩。"
+  },
+  "2612.04142": {
+    "source": "https://arxiv.org/html/2612.04142v1#S2.F1",
+    "url": "https://arxiv.org/html/2612.04142v1/system-overview.png",
+    "alt": "VIStream把单目视频送入流式三维模型，利用同步惯性测量恢复尺度和初始运动。滑窗优化同时估计相机运动、共享坐标变换与每帧深度尺度，把校正后的深度反投影到同一张米制地图。"
+  },
+  "2612.03790": {
+    "source": "https://arxiv.org/html/2612.03790v1#S3.F2",
+    "url": "https://arxiv.org/html/2612.03790v1/method_overview.png",
+    "alt": "PVGT从无位姿图像保留原分辨率像素特征，把图块内不同位置分给不同注意力头。局部像素调节跨视图匹配，匹配结果再更新对应位置的特征，几何头据此预测相机位姿与深度。"
+  },
+  "2612.02440": {
+    "source": "https://arxiv.org/html/2612.02440v2#S3.F2",
+    "url": "https://arxiv.org/html/2612.02440v2/method2.png",
+    "alt": "Uni3D把一段视频分成参考帧和目标帧。编码器禁止参考帧读取目标图像，用参考帧估计几何，再用模型预测的目标相机合成目标图。即使视频没有相机或深度标注，目标图也能给重建分支提供监督。"
+  },
+  "2612.00946": {
+    "source": "https://arxiv.org/html/2612.00946v1#S3.F2",
+    "url": "https://arxiv.org/html/2612.00946v1/SVD-Pi3-pipeline.png",
+    "alt": "SVD³预先分解视觉几何模型的权重，用校准图像确定像素熵阈值。推理时根据当前输入的熵选取保留秩，从同一套分解矩阵中截取对应部分，按场景复杂度分配估计深度、位姿和点图所需的计算。"
+  },
+  "2611.41415": {
+    "source": "https://arxiv.org/html/2611.41415v1#S3.F3",
+    "url": "https://arxiv.org/html/2611.41415v1/figure3.png",
+    "alt": "StreamTAP3D逐帧从单目视频预测深度与相机，用短期队列保留近期运动，再为每个点维护固定大小的长期记忆。二维跟踪给出观看射线，把三维更新限制在目标像素对应的方向，逐帧输出世界坐标轨迹。"
+  },
+  "2611.36099": {
+    "source": "https://arxiv.org/html/2611.36099v1#S3.F3",
+    "url": "https://arxiv.org/html/2611.36099v1/method.png",
+    "alt": "LingBot-Map 2.0从单目视频逐帧估计相机和深度。低层保留因果特征，高层可重新读取已到达的关键帧，双向更新过去的估计，再把修订后的记忆写回缓存供后续帧使用。"
+  },
+  "2611.33650": {
+    "source": "https://arxiv.org/html/2611.33650v1#S2.F2",
+    "url": "https://arxiv.org/html/2611.33650v1/3d_overview.png",
+    "alt": "LinearVGGT用Mamba2递推压缩历史，每隔三层插入一次稀疏注意力。当前帧保留对首帧的访问，再用寄存器向量挑选相关旧帧与关键图块，预测相机、深度和点图。"
+  },
+  "2611.27901": {
+    "source": "https://arxiv.org/html/2611.27901v2#S4.F3",
+    "url": "https://arxiv.org/html/2611.27901v2/fig03_qad.png",
+    "alt": "QuantStream3D在流式几何模型中按通道量化历史键值，给敏感帧和层保留更高精度。学生用自己量化过的历史预测后续视角，跟随原精度教师一起调整主干与几何头，恢复深度、相机和场景结构。"
+  },
+  "2612.45341": {
+    "source": "https://arxiv.org/html/2612.45341v1#S1.F3",
+    "url": "https://arxiv.org/html/2612.45341v1/method.png",
+    "alt": "VAMANA4D从普通单目视频估计相机和三维特征，只存一份静态背景。作者跟踪运动物体，让逐帧特征平面对齐到同一网格，压成视频码流。手机按需解码静态与动态高斯，从指定视点重放场景。"
+  },
+  "2612.45443": {
+    "source": "https://arxiv.org/html/2612.45443v1#S3.F2",
+    "url": "https://arxiv.org/html/2612.45443v1/pipeline.png",
+    "alt": "HandCrafter从单目交互视频估计深度，把可见区域投影到其他视点，再由视频扩散模型补全缺口。手部分支在去噪中汇合不同视角的特征，用MANO解码手形和运动，估计被物体遮挡的手指姿态。"
+  },
+  "2611.07555": {
+    "source": "https://arxiv.org/html/2611.07555v1#S3.F2",
+    "url": "https://arxiv.org/html/2611.07555v1/pipeline.png",
+    "alt": "MetricTrail用MoGe-2给单目视频中的稀疏图块估计米制深度，在局部优化中持续约束它们。冻结的DINOv3辅助图块匹配，优化器联合修正相机位姿和深度，再把每帧的稠密深度图拼到同一坐标系。"
+  },
+  "2610.25517": {
+    "source": "https://arxiv.org/html/2610.25517v1#S3.F4",
+    "url": "https://arxiv.org/html/2610.25517v1/images/Model_Arch.png",
+    "alt": "ReDT把每张高清图的可变数量图块投影到固定数量的基向量，在较小的空间里交换多视图信息，再映回原像素网格预测几何。投影考虑每个采样点覆盖的面积，让同一结构换分辨率后仍能得到相近的表示。"
+  },
+  "2610.16945": {
+    "source": "https://arxiv.org/html/2610.16945v1#S3.F3",
+    "url": "https://arxiv.org/html/2610.16945v1/figures/framework.jpg",
+    "alt": "UniMetric让视觉语言模型估计画面中常见物体的高度区间，再从重建点云量出它们相对支撑面的高度。每个物体给出一段可接受的缩放比例，联合求出一个尺度，同步校准深度、点云和相机平移。"
+  },
+  "2609.23286": {
+    "source": "https://arxiv.org/html/2609.23286v1#S3.F3",
+    "url": "https://arxiv.org/html/2609.23286v1/pipeline.png",
+    "alt": "RegVGGT在新帧到达时估计图块对后续匹配的价值。部分层只保留全局参照和当前信息，其余层按注意力头挑出每帧最显著的少量图块，供后续相机定位和深度预测反复使用。"
+  },
+  "2609.23733": {
+    "source": "https://arxiv.org/html/2609.23733v2#Sx3.F4",
+    "url": "https://arxiv.org/html/2609.23733v2/Figures/Fig-Model-Architecture.png",
+    "alt": "VGGT-Prime预估每个全局注意力头对几何预测的影响。最重要的头仍逐对计算，次要的头用共享上下文加逐图块残差，最弱的头取均值。所有视图都保留，模型按输入分配跨图匹配的计算量。"
+  },
+  "2610.11612": {
+    "source": "https://arxiv.org/html/2610.11612v1#S2.F3",
+    "url": "https://arxiv.org/html/2610.11612v1/pipeline2.png",
+    "alt": "PointVGGT从无序扫描的彩色图一次估出相机布局，再用传感器深度把布局换成米。在预测的三维空间内按体素找跨视图对应点，联合最小化三维匹配误差和重投影误差，只调整相机位姿。"
+  },
+  "2610.09720": {
+    "source": "https://arxiv.org/html/2610.09720v1#S3.F2",
+    "url": "https://arxiv.org/html/2610.09720v1/method.png",
+    "alt": "DynStream把无位姿视频按时间切成小段，逐帧估计相对段首相机的位姿和局部三维高斯，再按相机变换与尺度把各段拼在一起。静态结构写入长期地图，动态高斯只在对应时刻参与渲染。"
+  },
+  "2609.33253": {
+    "source": "https://arxiv.org/html/2609.33253v2#S3.F2",
+    "url": "https://arxiv.org/html/2609.33253v2/pipeline_new3.png",
+    "alt": "VGGT-Diff用VGGT-Ω估计源图像的三维点和置信度，把外观特征投到目标相机。对遮挡处保留前后层候选，由扩散模型补出不可见区域。训练时沿同一三维点约束不同视图的预测误差，允许反光等外观随视角变化。"
+  },
+  "2609.16603": {
+    "source": "https://arxiv.org/html/2609.16603v2#S1.F2",
+    "url": "https://arxiv.org/html/2609.16603v2/Figures/method_outline.jpg",
+    "alt": "G3AR先用拍摄顺序和图像检索找出可能重叠的航拍照片，经几何验证和邻接传播构成图。它把图划成有共享照片的小组，组内独立预测几何，再沿最大生成树用公共相机对齐各组的旋转、平移和尺度。"
+  },
+  "2612.44750": {
+    "source": "https://arxiv.org/html/2612.44750v1#S1.F2",
+    "url": "https://arxiv.org/html/2612.44750v1/figure1.png",
+    "alt": "OTG从室内扫描中按描述检索多张RGB图，一次调用视觉语言模型选图并框出目标。固定SAM3分割、深度反投影和Mask3D候选匹配，只改变输入视图的数量与顺序，分别检查模型能否看见目标、选对视图、画准框。"
+  },
+  "2611.28124": {
+    "source": "https://arxiv.org/html/2611.28124v1#S1.F2",
+    "url": "https://arxiv.org/html/2611.28124v1/framework.png",
+    "alt": "ReMiC把多视图特征按三维位置分区，每区建一棵聚类树，在共享预算下优先细分代表误差最大的区域。随后允许特征跨区重新归类，在原簇和新簇的交集中重选代表，把保留下来的真实视觉令牌交给语言模型。"
+  },
+  "2610.13035": {
+    "source": "https://arxiv.org/html/2610.13035v1#S4.F3",
+    "url": "https://arxiv.org/html/2610.13035v1/GeoGR.png",
+    "alt": "GeoGR用输入深度与位姿把跨视角图块归到同一体素，保留显著区域，再把余下特征并入分散的空间锚点。语言模型仅在中间若干层处理视觉特征，暂时无关的组保留旧状态，后续层可重新调用。"
+  },
+  "2610.01999": {
+    "source": "https://arxiv.org/html/2610.01999v1#S4.F3",
+    "url": "https://arxiv.org/html/2610.01999v1/cross_method_v3.png",
+    "alt": "CROSS用SAM3识别和跟踪物体，结合DA3估计的度量几何与相机位姿，把场景整理到同一坐标系。按题型组合测距、换坐标和更新朝向等运算，直接给模型补充计算结果，或让代码智能体调用这些运算。"
+  },
+  "2608.13226": {
+    "source": "https://arxiv.org/html/2608.13226v1#S2.F2",
+    "url": "https://arxiv.org/html/2608.13226v1/main_figure.png",
+    "alt": "CoverPrune把视频图块的语义特征、三维位置和帧时间放进同一个匹配代价。它用最优传输估计已保留的图块还遗漏了哪些观察，在空间近邻内贪心补选代表，让语言模型用更短的输入判断物体距离与方位。"
+  },
+  "2609.36875": {
+    "source": "https://evergreen0929.github.io/projects/s4vy.html",
+    "url": "https://evergreen0929.github.io/project_assets/s4vy/seg_roundabout.jpg",
+    "alt": "S4VY作者项目页的环岛场景实例分割示例"
+  },
+  "2612.34840": {
+    "source": "https://arxiv.org/html/2612.34840v2#S3.F2",
+    "url": "https://arxiv.org/html/2612.34840v2/framework.png",
+    "alt": "OrbitVLN先用前视画面确定机器人朝向，再按指令和历史观察决定是否补看同一位置的全景图。语言模型选择可达候选或指出终点像素，几何模块把图像方位换算成世界坐标，规划器再生成行走路径。"
+  },
+  "2610.28622": {
+    "source": "https://arxiv.org/html/2610.28622v1#S3.F2",
+    "url": "https://arxiv.org/html/2610.28622v1/pipeline.png",
+    "alt": "MindView给出同一房间的多张RGB照片和一句指令，隐藏目标图和相机参数，要求模型生成指定位置看到的画面。作者用真实目标图核对内容与视角，再用MindCue从输入图估计场景点和目标相机，优先补入能覆盖目标可见区域的参考图。"
   }
 }
