@@ -4276,5 +4276,203 @@
     "published": "2026-11-24",
     "review_topic": "spatial",
     "status": "pending"
+  },
+  {
+    "title": "Discovering Efficient Formulas from Code World Models",
+    "arxiv": "2612.47064",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.47064",
+    "published": "2026-12-29",
+    "status": "pending",
+    "review_topic": "code"
+  },
+  {
+    "title": "CodeDrive: An Agentic Code World Model for Autonomous Driving",
+    "arxiv": "2612.48247",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.48247",
+    "published": "2026-12-30",
+    "status": "pending",
+    "review_topic": "code"
+  },
+  {
+    "title": "HomeHazard3D: Benchmarking Robot Safety and Reliabilityin Reconstructed 3D Household Scenes",
+    "arxiv": "2612.46049",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.46049",
+    "published": "2026-12-29",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "OSM-VSLAM: A General OpenStreetMap-Aided Framework for On-Road Stereo Visual SLAM",
+    "arxiv": "2612.46086",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.46086",
+    "published": "2026-12-29",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Separating Look-Alike Places and Aligning Revisits in Feed-Forward 3D Reconstruction",
+    "arxiv": "2612.46116",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.46116",
+    "published": "2026-12-29",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "PASAR-3D: Skeleton-Guided Part-Level Reconstruction of Road Furniture from a Single Image",
+    "arxiv": "2612.46247",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.46247",
+    "published": "2026-12-29",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving",
+    "arxiv": "2612.46525",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.46525",
+    "published": "2026-12-29",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "4D Reconstruction of Badminton Rallies from Monocular Video through Impact and Swing Dynamics",
+    "arxiv": "2612.47094",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.47094",
+    "published": "2026-12-29",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
+    "arxiv": "2612.47186",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.47186",
+    "published": "2026-12-29",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Scale3DVG: Progressive Cross-Scale Visual-Language Alignment for Zero-Shot 3D Visual Grounding",
+    "arxiv": "2612.47580",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.47580",
+    "published": "2026-12-30",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Raster-Free View Synthesis with Point-Anchored Geometric Embeddings",
+    "arxiv": "2612.47825",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.47825",
+    "published": "2026-12-30",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "SpatialStream: Internal Structure-Guided Adaptive Spatial Injection for Vision-Language Models",
+    "arxiv": "2612.47836",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.47836",
+    "published": "2026-12-30",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Seeing Is Not Believing: Object Permanence for Online Zero-Shot 3D Segmentation in a Changing World",
+    "arxiv": "2612.47963",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.47963",
+    "published": "2026-12-30",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Game as Environment: Advancing Spatial Reasoning in VLMs with a 3D Open-World Game",
+    "arxiv": "2612.47971",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.47971",
+    "published": "2026-12-30",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "RG-VLN: Benchmarking Underspecified Request Grounding in Vision-Language Navigation",
+    "arxiv": "2612.47997",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.47997",
+    "published": "2026-12-30",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "PHOIR: Point-Based Hand-Object Interaction Reconstruction in World Space from Egocentric Videos",
+    "arxiv": "2612.48124",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.48124",
+    "published": "2026-12-30",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Roadside-Aided Drift Correction for Streaming Visual Reconstruction",
+    "arxiv": "2612.48154",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.48154",
+    "published": "2026-12-30",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "VGGSaT: Learning Pose and Geometry in Orbit",
+    "arxiv": "2612.48477",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.48477",
+    "published": "2026-12-30",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+    "arxiv": "2612.48539",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.48539",
+    "published": "2026-12-30",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "MambaMolt: Low-Rank Recurrent State Truncation with Iterative SVD Update for Memory-Efficient Hybrid Mamba Inference",
+    "arxiv": "2612.48579",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.48579",
+    "published": "2026-12-30",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+    "arxiv": "2612.48731",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.48731",
+    "published": "2026-12-30",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "A Unified 3D Generation Model for the Agent Era",
+    "arxiv": "2612.49085",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.49085",
+    "published": "2026-12-30",
+    "status": "pending",
+    "review_topic": "spatial"
   }
 ]

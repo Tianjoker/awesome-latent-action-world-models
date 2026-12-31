@@ -5047,21 +5047,18 @@
       }
     },
     "2612.10865": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2612.10865v1",
-      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.10865v2",
       "abstract": {
-        "text": "Feedforward 3D reconstruction models predict cameras and geometry in a single pass",
-        "source": "https://arxiv.org/abs/2612.10865v1",
-        "excerpt": true
+        "text": "Feedforward 3D reconstruction models predict cameras and geometry in a single pass: unlike classical Structure-from-Motion, they cannot refine their estimates, and their accuracy drops on more difficult problems. We trace this degradation to their fixed depth: in a controlled study, trained transformers propagate pose information only locally through the graph of overlapping views, and the depth they need grows linearly with the view-graph radius. We propose a simple, architecture-agnostic recipe that loops a pretrained feedforward model, adding depth at test time by reusing its weights and letting the model correct its own estimate, with the image encodings re-injected at every iteration as an anchor. Trained at random depths with the memory of a single pass, it stays stable far beyond its training horizon and adapts its iterations to each input. Applied to VGGT-$\\Omega$, the recipe yields LoopMap, which outperforms all feedforward and optimization-based baselines in camera and geometry accuracy across 23 datasets on average, with margins that grow on hard view graphs and long sequences. Iterating improves accuracy even on the easiest view graphs, and the same model also reconstructs scenes incrementally, hierarchically, or across sessions without being trained for it. We release model weights and code.",
+        "source": "https://arxiv.org/abs/2612.10865v2"
       },
       "contributions": {
         "items": [
-          "turns pretrained feedforward models into looped latent optimizers"
+          "our main contributions are: (1) controlled evidence that trained transformers propagate camera poses by only about one hop per layer, so that the depth needed for global pose estimation grows with the view-graph radius; (2) a simple, architecture-agnostic recipe that turns pretrained feedforward models into looped latent optimizers, which remain stable beyond their training horizon and adapt its computation to each input; (3) LoopMap, which outperforms all feedforward and optimization-based baselines in camera and geometry accuracy, with margins that grow on hard view graphs and long sequences; and (4) evidence that the looped model exhibits an optimizer-like behavior, enabling a single model for global, incremental, hierarchical, and multi-session SfM paradigms without being explicitly trained for all of them. (5) We release model weights and code."
         ],
-        "status": "passage",
-        "source": "https://arxiv.org/html/2612.10865v1#S1.p7.1",
-        "excerpt": true
+        "source": "https://arxiv.org/html/2612.10865v2#S1.p7.1",
+        "status": "explicit"
       }
     },
     "2612.12494": {
@@ -5497,21 +5494,20 @@
       }
     },
     "2612.22227": {
-      "version": "arXiv v2",
-      "source": "https://arxiv.org/html/2612.22227v2",
-      "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "version": "arXiv v3",
+      "source": "https://arxiv.org/html/2612.22227v3",
       "abstract": {
-        "text": "Can these same priors guide iterative refinement of the reconstruction?",
-        "source": "https://arxiv.org/abs/2612.22227v2",
-        "excerpt": true
+        "text": "Pretrained geometry transformers learn strong geometric priors for estimating camera poses and scene geometry from multiple images in a single forward pass. Can these same priors guide iterative refinement of the reconstruction? We introduce GeoPilot, which turns a frozen geometry transformer into a camera pose endpoint predictor. At each iteration, we use the current poses to transform local point maps into a common coordinate frame. We encode the resulting 3D coordinates as additional rotations in the positional encoding of cross-view attention. Given the images and this geometric feedback, the transformer predicts target poses. A separate sampler updates the current poses using these predictions. We analyze how geometric feedback and successive endpoint predictions affect pose refinement. We evaluate camera pose and reconstruction with Pi3 and VGGT and study where to apply feedback. With Pi3, we compare seven deterministic and stochastic samplers on uniform and nonuniform time grids and vary the number of predictor calls. Different trajectories can change later predictions for the same images and weights. With Pi3 and Euler, geometric feedback raises mean reconstruction F1 on HiRoom and ETH3D, while camera AUC@3 decreases on ETH3D. These findings suggest that pretrained geometry transformers can serve as endpoint predictors for iterative reconstruction without additional training.",
+        "source": "https://arxiv.org/abs/2612.22227v3"
       },
       "contributions": {
         "items": [
-          "We separate endpoint prediction from pose updates."
+          "We turn a pretrained geometry transformer into a pose endpoint predictor without additional training. We encode the current reconstruction in cross-view attention through 3D rotary increments, keeping the original weights and prediction heads.",
+          "We separate endpoint prediction from pose updates. This allows deterministic and stochastic samplers to use the same frozen predictor and lets us vary the time grid independently of the network.",
+          "We analyze how a changing target affects Euler refinement and derive the variance of a Brownian bridge step with a fixed target. We trace successive predictions in Pi3 and test how the choice of feedback layers affects pose and reconstruction accuracy in Pi3 and VGGT."
         ],
-        "status": "passage",
-        "source": "https://arxiv.org/html/2612.22227v2#S1.I1.i2.p1.1",
-        "excerpt": true
+        "source": "https://arxiv.org/html/2612.22227v3#S1.I1",
+        "status": "explicit"
       }
     },
     "2612.22443": {

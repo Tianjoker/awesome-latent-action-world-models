@@ -9674,8 +9674,8 @@
     "doi": null,
     "code": "https://github.com/facebookresearch/loopmap",
     "project": "https://facebookresearch.github.io/loopmap/",
-    "arxiv_version": 1,
-    "revised_at": "2026-12-07T11:26:33Z",
+    "arxiv_version": 2,
+    "revised_at": "2026-12-29T13:46:04Z",
     "model_types": [
       "迭代式多视图重建"
     ],
@@ -10512,6 +10512,7 @@
     "authors": [
       "Qianliang Wu",
       "Yaqing Ding",
+      "Guofeng Mei",
       "Guangwei Gao",
       "Weiping Ding",
       "Hengrong Ju",
@@ -10526,8 +10527,8 @@
     "doi": null,
     "project": null,
     "code": null,
-    "arxiv_version": 2,
-    "revised_at": "2026-12-23T01:47:30Z",
+    "arxiv_version": 3,
+    "revised_at": "2026-12-30T13:27:20Z",
     "model_types": [
       "免训练迭代几何重建"
     ],
@@ -20057,6 +20058,7 @@
     "title": "Interactive World Simulation with Cosmos for Physical AI",
     "authors": [
       "NVIDIA",
+      ":",
       "Anis Ahmad",
       "Jon Allen",
       "Malik Aqeel Anwar",
