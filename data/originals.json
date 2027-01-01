@@ -10776,11 +10776,11 @@
       "license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/"
     },
     "2612.43412": {
-      "version": "arXiv v1",
-      "source": "https://arxiv.org/html/2612.43412v1",
+      "version": "arXiv v2",
+      "source": "https://arxiv.org/html/2612.43412v2",
       "abstract": {
         "text": "Feed-forward 4D reconstruction models infer scene geometry and motion from video in a single pass, yet evaluating trajectory fields densely across pixels and timestamps remains computationally expensive. We present SCLR, a training-free, plug-and-play framework for Structure-Constrained Low-Rank Temporal Reconstruction in frozen feed-forward 4D models. SCLR first applies Query Support Aware Exact Computation (QSE) to evaluate the trajectory decoder only at queried pixels while preserving the dense output layout. It then uses Chebyshev Temporal Rank Reduction (CTR) to compute exact projected coefficients at sparse anchors using DTSH's channel-wise linearity, and reconstructs intermediate timestamps with piecewise-linear interpolation. Finally, Geometry Preserving SE(3) Temporal Reconstruction (GSR) interpolates anchor poses on SE(3) and maps them back to 3D point trajectories. Experiments across multiple datasets show that SCLR reduces inference time and memory while maintaining reconstruction quality; SE(3) temporal-anchor reconstruction also transfers to other feed-forward 4D models.",
-        "source": "https://arxiv.org/abs/2612.43412v1"
+        "source": "https://arxiv.org/abs/2612.43412v2"
       },
       "contributions": {
         "items": [
@@ -10788,10 +10788,9 @@
           "We introduce QSE and CTR to exploit query row separability and DTSH’s channel-wise linearity, enabling exact spatial pruning and temporal rank reduction at selected anchors.",
           "We develop GSR to interpolate sparse anchor poses on SE(3) while preserving each query’s reference frame, and evaluate the reconstruction across OmniX, 4RC, and Any4D."
         ],
-        "source": "https://arxiv.org/html/2612.43412v1#S1.I1",
+        "source": "https://arxiv.org/html/2612.43412v2#S1.I1",
         "status": "explicit"
-      },
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      }
     },
     "2612.43640": {
       "version": "arXiv v1",

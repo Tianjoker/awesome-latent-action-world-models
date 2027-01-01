@@ -4474,5 +4474,68 @@
     "published": "2026-12-30",
     "status": "pending",
     "review_topic": "spatial"
+  },
+  {
+    "title": "ConsCa: Context-Aware Scale Estimation for Long-Horizon Monocular 3D Reconstruction",
+    "arxiv": "2612.49943",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.49943",
+    "published": "2026-12-31",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera",
+    "arxiv": "2612.49995",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.49995",
+    "published": "2026-12-31",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "ZYT-MoBoT-0.5: A Generalist Robot Mobility System",
+    "arxiv": "2612.50262",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.50262",
+    "published": "2026-12-31",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "TwinRecon: Unposed Generative Reconstruction via Coupled Shape-Pointmap Diffusion",
+    "arxiv": "2612.50274",
+    "doi": "10.1145/3829340.3842183",
+    "source": "https://arxiv.org/abs/2612.50274",
+    "published": "2026-12-31",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Real-Time Stereo Visual Odometry with Learned Stereo Edges on Sparse Patches",
+    "arxiv": "2612.50580",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.50580",
+    "published": "2026-12-31",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "Tracking Between Frames: High-Rate On-Chip Motion Priors for Visual Odometry",
+    "arxiv": "2612.50785",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.50785",
+    "published": "2026-12-31",
+    "status": "pending",
+    "review_topic": "spatial"
+  },
+  {
+    "title": "TANDEM: An MLLM-Guided Policy for Tactile-Informed Manipulation Beyond Demonstrations",
+    "arxiv": "2612.51071",
+    "doi": null,
+    "source": "https://arxiv.org/abs/2612.51071",
+    "published": "2026-12-31",
+    "status": "pending",
+    "review_topic": "spatial"
   }
 ]

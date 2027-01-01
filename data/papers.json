@@ -9706,8 +9706,8 @@
     "doi": null,
     "code": "https://github.com/HorizonRobotics/LoFT",
     "project": "https://horizonrobotics.github.io/robot_lab/loft",
-    "arxiv_version": 1,
-    "revised_at": "2026-12-08T05:22:03Z",
+    "arxiv_version": 2,
+    "revised_at": "2026-12-31T06:31:25Z",
     "model_types": [
       "循环视频几何模型"
     ],
@@ -20472,8 +20472,8 @@
     "source": "https://arxiv.org/abs/2612.43412",
     "arxiv": "2612.43412",
     "doi": null,
-    "arxiv_version": 1,
-    "revised_at": "2026-12-27T09:56:57Z",
+    "arxiv_version": 2,
+    "revised_at": "2026-12-31T07:58:43Z",
     "id": "2612.43412",
     "group": "spatial",
     "representation": "other",
